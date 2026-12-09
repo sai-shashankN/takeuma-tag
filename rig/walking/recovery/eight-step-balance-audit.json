@@ -1,0 +1,47 @@
+{
+  "checkpoint": "eighth-continuous.json",
+  "passes_by_step": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "torso_balance": {
+    "1": {
+      "torso_lean_peak_deg": 7.36,
+      "torso_lean_rms_deg": 3.79
+    },
+    "2": {
+      "torso_lean_peak_deg": 10.77,
+      "torso_lean_rms_deg": 6.14
+    },
+    "3": {
+      "torso_lean_peak_deg": 14.04,
+      "torso_lean_rms_deg": 9.6
+    },
+    "4": {
+      "torso_lean_peak_deg": 25.06,
+      "torso_lean_rms_deg": 18.26
+    },
+    "5": {
+      "torso_lean_peak_deg": 21.11,
+      "torso_lean_rms_deg": 14.03
+    },
+    "6": {
+      "torso_lean_peak_deg": 21.12,
+      "torso_lean_rms_deg": 14.52
+    },
+    "7": {
+      "torso_lean_peak_deg": 22.22,
+      "torso_lean_rms_deg": 17.46
+    },
+    "8": {
+      "torso_lean_peak_deg": 20.56,
+      "torso_lean_rms_deg": 16.39
+    }
+  }
+}

@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Takeuma Tag</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: #171c1e;
+      color: #f5efdf;
+      --muted: #b8b8aa;
+      --line: #3a4242;
+      --orange: #ffad75;
+      --teal: #9ad9cb;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    button { font: inherit; color: inherit; cursor: pointer; }
+    button:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+    .shell { max-width: 1100px; margin: auto; padding: clamp(16px, 4vw, 40px); }
+    header, .arena-strip, .controls { display: flex; justify-content: space-between; gap: 16px; align-items: center; flex-wrap: wrap; }
+    h1 { font-size: clamp(2.25rem, 6vw, 4.25rem); margin: 0; font-weight: 730; letter-spacing: -.065em; line-height: 1; }
+    h1 span { color: var(--orange); }
+    .round { color: var(--muted); margin: 10px 0 0; }
+    .stats { display: flex; gap: clamp(20px, 4vw, 45px); margin: 0; }
+    .stats div { min-width: 57px; }
+    dt { color: var(--muted); font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; }
+    dd { margin: 3px 0 0; font-size: clamp(1.4rem, 4vw, 2.14rem); font-weight: 660; font-variant-numeric: tabular-nums; line-height: 1; }
+    #time[data-urgent] { color: var(--orange); }
+    .arena-strip { margin: 23px 0 10px; }
+    .arena-nav { display: flex; gap: 6px; flex-wrap: wrap; }
+    .arena-nav button, .keys button, #restart {
+      border: 1px solid var(--line); border-radius: 7px; background: #212829; padding: 7px 12px;
+    }
+    .arena-nav button[aria-pressed="true"] { color: #12342e; background: var(--teal); border-color: var(--teal); font-weight: 650; }
+    .arena-nav button:disabled { opacity: .42; cursor: default; }
+    #arena-description { margin: 0; color: var(--muted); font-size: .9rem; }
+    .match-options { display: flex; align-items: center; gap: 11px 16px; flex-wrap: wrap; margin-bottom: 11px; }
+    .match-options label { color: var(--muted); font-size: .84rem; }
+    .match-options select { margin-left: 5px; font: inherit; color: #f5efdf; background: #212829; border: 1px solid var(--line); border-radius: 7px; padding: 5px 8px; max-width: 100%; }
+    .match-options select:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+    .field { position: relative; overflow: hidden; isolation: isolate; background: #dedac7; border-radius: 12px; border: 1px solid #d3cbb3; }
+    canvas { width: 100%; height: auto; display: block; aspect-ratio: 900 / 520; }
+    .veil {
+      position: absolute; inset: 0; background: #22252558; display: grid; place-items: center;
+      padding: 10px; text-align: center;
+    }
+    .veil[hidden] { display: none; }
+    .card { background: #1e2526; border: 1px solid #485353; border-radius: 12px; padding: clamp(14px, 4vw, 29px); max-width: 360px; box-shadow: 0 12px 40px #2225; }
+    .card h2 { margin: 0; font-size: clamp(1.25rem, 4vw, 2rem); line-height: 1.06; letter-spacing: -.04em; }
+    .card p { margin: 8px 0 13px; color: var(--muted); font-size: .92rem; }
+    #action { background: var(--orange); color: #302116; border: 0; border-radius: 7px; font-weight: 700; padding: 8px 16px; }
+    .motion { display: grid; grid-template-columns: max-content 1fr max-content; align-items: center; gap: 11px; font-size: .85rem; margin: 12px 0; }
+    .motion output { color: var(--muted); min-width: 6ch; text-align: right; font-variant-numeric: tabular-nums; }
+    .meter { height: 7px; background: #323b3b; border-radius: 20px; overflow: hidden; }
+    #strain-bar { height: 100%; background: var(--teal); border-radius: inherit; width: 0; }
+    #strain-bar[data-unstable] { background: var(--orange); }
+    .controls { border-top: 1px solid var(--line); padding-top: 12px; }
+    .keys { display: flex; flex-wrap: wrap; gap: 6px; }
+    .keys[hidden] { display: none; }
+    .keys button { padding: 5px 8px; font-size: .84rem; touch-action: none; color: var(--muted); }
+    .keys button[data-held] { background: #335651; border-color: #65998f; color: #fff; }
+    kbd { font-family: inherit; color: #f7efdd; font-weight: 680; margin-right: 3px; }
+    .options { color: var(--muted); display: flex; gap: 12px; align-items: center; font-size: .84rem; }
+    #restart { padding: 4px 9px; font-size: .84rem; }
+    @media (max-width: 600px) { .arena-strip, .controls { gap: 9px; } .round { font-size: .9rem; } }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div><h1>Takeuma <span>Tag</span></h1><p class="round" id="round-intro">Keep at least one runner untagged for 30 seconds.</p></div>
+      <dl class="stats">
+        <div><dt>Time</dt><dd id="time">30.0</dd></div>
+        <div><dt>Runners left</dt><dd id="runners-left" aria-live="polite">3 / 3</dd></div>
+        <div><dt id="falls-label">Falls</dt><dd id="falls">0</dd></div>
+      </dl>
+    </header>
+    <div class="arena-strip">
+      <div class="arena-nav" role="group" aria-label="Arena">
+        <button type="button" data-arena="courtyard" aria-pressed="true">Courtyard</button>
+        <button type="button" data-arena="maze" aria-pressed="false">Maze</button>
+        <button type="button" data-arena="obstacles" aria-pressed="false">Obstacles</button>
+      </div>
+      <p id="arena-description">Open ground for building speed and practising turns.</p>
+    </div>
+    <div class="match-options">
+      <label>Match
+        <select id="match-mode">
+          <option value="play-scripted">Play vs. scripted chaser</option>
+          <option value="play-learned" data-requires-training>Play vs. learned chaser</option>
+          <option value="watch-stationary" data-requires-training>Watch chaser vs. stationary target</option>
+          <option value="watch-pursuit" data-requires-training>Watch chaser vs. moving target</option>
+          <option value="watch-both" data-requires-training>Watch both learned policies</option>
+        </select>
+      </label>
+      <label id="team-control">Runners
+        <select id="team-size">
+          <option value="1">1</option>
+          <option value="3" selected>3</option>
+        </select>
+      </label>
+      <label id="checkpoint-control" hidden>Chaser checkpoint
+        <select id="checkpoint">
+          <option value="untrained">Before training</option>
+          <option value="stationary">After stationary-target training</option>
+          <option value="pursuit" selected>After moving-target training</option>
+        </select>
+      </label>
+    </div>
+    <section class="field" aria-label="Takeuma Tag arena">
+      <canvas id="game" width="900" height="520" aria-label="Top-down stilt tag arena. In play mode you control the teal runner."></canvas>
+      <div class="veil" id="veil">
+        <div class="card">
+          <h2 id="round-title">Ready to run?</h2>
+          <p id="round-message">You’re teal. Brake before sharp turns and lean into the corner.</p>
+          <button id="action" type="button">Start round</button>
+        </div>
+      </div>
+    </section>
+    <div class="motion">
+      <span>Balance strain</span><div class="meter" aria-hidden="true"><div id="strain-bar"></div></div><output id="speed" aria-label="Speed">0 px/s</output>
+    </div>
+    <div class="controls">
+      <div class="keys" id="movement-controls" role="group" aria-label="Movement controls">
+        <button type="button" data-key="KeyW" aria-label="Accelerate"><kbd>W</kbd> Push</button>
+        <button type="button" data-key="KeyS" aria-label="Brake"><kbd>S</kbd> Brake</button>
+        <button type="button" data-key="KeyA" aria-label="Turn left"><kbd>A</kbd> Left</button>
+        <button type="button" data-key="KeyD" aria-label="Turn right"><kbd>D</kbd> Right</button>
+        <button type="button" data-key="KeyQ" aria-label="Lean left"><kbd>Q</kbd> Lean left</button>
+        <button type="button" data-key="KeyE" aria-label="Lean right"><kbd>E</kbd> Lean right</button>
+      </div>
+      <div class="options"><span><kbd>Space</kbd> Pause</span><button id="restart" type="button">Restart</button></div>
+    </div>
+  </main>
+  <script id="simulation">
+    const WIDTH = 900;
+    const HEIGHT = 520;
+    const WALL = 30;
+    const RADIUS = 13;
+    const STEP = 1 / 120;
+    const ROUND_SECONDS = 30;
+    const RECOVERY_SECONDS = 2;
+    const STUMBLE_LIMIT = 0.86;
+
+    const arenas = {
+      courtyard: { description: 'Open ground for building speed and practising turns.', walls: [] },
+      maze: {
+        description: 'Tight corners and switchbacks. Leave space to brake.',
+        walls: [
+          { x: 270, y: WALL, w: 29, h: 297 }, { x: 574, y: 192, w: 29, h: 298 },
+          { x: 388, y: 188, w: 115, h: 23 }, { x: 386, y: 339, w: 121, h: 23 },
+        ],
+      },
+      obstacles: {
+        description: 'Posts, low-grip patches and a moving gate.',
+        walls: [
+          { x: 254, y: 135, w: 37, h: 90 }, { x: 254, y: 336, w: 37, h: 78 },
+          { x: 595, y: 115, w: 38, h: 79 }, { x: 619, y: 307, w: 38, h: 88 },
+        ],
+        patches: [ { x: 315, y: 55, w: 242, h: 111 }, { x: 432, y: 362, w: 137, h: 101 } ],
+      },
+    };
+
+    const clamp = (value, low, high) => Math.max(low, Math.min(high, value));
+    const magnitude = ({ vx, vy }) => Math.hypot(vx, vy);
+    const wrap = angle => Math.atan2(Math.sin(angle), Math.cos(angle));
+    const overlaps = (x, y, box, radius = RADIUS) => {
+      const dx = x - clamp(x, box.x, box.x + box.w);
+      const dy = y - clamp(y, box.y, box.y + box.h);
+      return dx * dx + dy * dy < radius * radius;
+    };
+
+    function makeRider(x, y, heading, color) {
+      return { x, y, vx: 0, vy: 0, heading, color, tilt: 0, tiltRate: 0, down: 0, falls: 0, stride: 0, tagged: false };
+    }
+
+    function fallRider(rider) {
+      if (rider.down > 0) return;
+      rider.down = RECOVERY_SECONDS;
+      rider.falls += 1;
+      rider.vx = rider.vy = rider.tilt = rider.tiltRate = 0;
+    }
+
+    function obstaclesFor(id, elapsed) {
+      const walls = arenas[id].walls;
+      return id === 'obstacles'
+        ? [...walls, { x: 445, y: 206 + Math.sin(elapsed * 1.4) * 111, w: 26, h: 106, moving: true }]
+        : walls;
+    }
+
+    function moveRider(rider, input, walls, patches, dt, power = 1) {
+      if (rider.down > 0) {
+        rider.down = Math.max(0, rider.down - dt);
+        return;
+      }
+
+      const speed = magnitude(rider);
+      const turnRate = input.turn * 3.35 / (1 + speed / 136);
+      rider.heading = wrap(rider.heading + turnRate * dt);
+      const fx = Math.cos(rider.heading);
+      const fy = Math.sin(rider.heading);
+      const sx = -fy;
+      const sy = fx;
+      const sideSpeed = rider.vx * sx + rider.vy * sy;
+      const onPatch = patches.some(patch => overlaps(rider.x, rider.y, patch, 1));
+      const grip = onPatch ? 118 : 252;
+      const sideAcceleration = clamp(-sideSpeed * 7, -grip, grip);
+
+      rider.vx += (fx * input.push * 167 * power + sx * sideAcceleration) * dt;
+      rider.vy += (fy * input.push * 167 * power + sy * sideAcceleration) * dt;
+      const newSpeed = magnitude(rider);
+      const brake = Number(input.brake) * (onPatch ? 155 : 267);
+      const retained = newSpeed ? Math.min(1, Math.max(0, newSpeed - (brake + 0.40 * newSpeed) * dt) / newSpeed, 246 * power / newSpeed) : 0;
+      rider.vx *= retained;
+      rider.vy *= retained;
+
+      const nextX = rider.x + rider.vx * dt;
+      const nextY = rider.y + rider.vy * dt;
+      let impact = 0;
+      if (nextX < WALL + RADIUS || nextX > WIDTH - WALL - RADIUS || walls.some(wall => overlaps(nextX, rider.y, wall))) {
+        impact += Math.abs(rider.vx);
+        rider.vx *= -0.12;
+      } else rider.x = nextX;
+      if (nextY < WALL + RADIUS || nextY > HEIGHT - WALL - RADIUS || walls.some(wall => overlaps(rider.x, nextY, wall))) {
+        impact += Math.abs(rider.vy);
+        rider.vy *= -0.12;
+      } else rider.y = nextY;
+
+      // In a right turn, inertia tips the rider left. Leaning right counters it.
+      const desiredTilt = -turnRate * speed / (onPatch ? 263 : 317) + input.lean * 0.56;
+      rider.tiltRate += (16 * (desiredTilt - rider.tilt) - 6 * rider.tiltRate) * dt;
+      rider.tilt += rider.tiltRate * dt;
+      rider.stride += magnitude(rider) * dt / 17;
+      if (impact > 139 || Math.abs(rider.tilt) > STUMBLE_LIMIT) fallRider(rider);
+    }
+
+    function hasLine(ax, ay, bx, by, walls) {
+      const samples = Math.ceil(Math.hypot(bx - ax, by - ay) / 11);
+      for (let i = 1; i <= samples; i++) {
+        const t = i / samples;
+        const x = ax + (bx - ax) * t;
+        const y = ay + (by - ay) * t;
+        if (walls.some(wall => overlaps(x, y, wall, RADIUS + 7))) return false;
+      }
+      return true;
+    }
+
+    function followRoute(chaser, runner, walls) {
+      if (hasLine(chaser.x, chaser.y, runner.x, runner.y, walls)) return runner;
+
+      const grid = 25;
+      const edge = WALL + RADIUS + 6;
+      const columns = Math.floor((WIDTH - edge * 2) / grid) + 1;
+      const rows = Math.floor((HEIGHT - edge * 2) / grid) + 1;
+      const cells = [];
+      let start = -1;
+      let end = -1;
+      let startDistance = Infinity;
+      let endDistance = Infinity;
+      for (let index = 0; index < columns * rows; index++) {
+        const x = edge + (index % columns) * grid;
+        const y = edge + Math.floor(index / columns) * grid;
+        const blocked = walls.some(wall => overlaps(x, y, wall, RADIUS + 8));
+        cells.push({ x, y, blocked, previous: -1 });
+        if (blocked) continue;
+        const fromStart = (x - chaser.x) ** 2 + (y - chaser.y) ** 2;
+        const fromEnd = (x - runner.x) ** 2 + (y - runner.y) ** 2;
+        if (fromStart < startDistance) { startDistance = fromStart; start = index; }
+        if (fromEnd < endDistance) { endDistance = fromEnd; end = index; }
+      }
+      if (start < 0 || end < 0) return runner;
+
+      const queue = [start];
+      cells[start].previous = start;
+      for (let cursor = 0; cursor < queue.length && cells[end].previous < 0; cursor++) {
+        const index = queue[cursor];
+        for (const [dc, dr] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
+          const col = index % columns + dc;
+          const row = Math.floor(index / columns) + dr;
+          if (col < 0 || col >= columns || row < 0 || row >= rows) continue;
+          const next = row * columns + col;
+          if (cells[next].blocked || cells[next].previous >= 0) continue;
+          cells[next].previous = index;
+          queue.push(next);
+        }
+      }
+      if (cells[end].previous < 0) return runner;
+      const route = [];
+      for (let index = end; index !== start; index = cells[index].previous) route.push(cells[index]);
+      return route.find(cell => hasLine(chaser.x, chaser.y, cell.x, cell.y, walls)) ?? cells[start];
+    }
+
+    function chase(chaser, target) {
+      const angle = wrap(Math.atan2(target.y - chaser.y, target.x - chaser.x) - chaser.heading);
+      const turn = clamp(angle * 1.65, -1, 1);
+      return { turn, lean: turn * 0.83, push: Math.abs(angle) < 1.24 ? 1 : 0.32, brake: Math.abs(angle) > 0.92 && magnitude(chaser) > 135 };
+    }
+
+    function newRound(id, runnerCount = 1) {
+      const runner = makeRider(714, 257, -Math.PI / 2, '#157f73');
+      const runners = [runner];
+      if (runnerCount === 3) {
+        runners.push(makeRider(778, 172, Math.PI, '#704e9a'), makeRider(767, 351, -0.35, '#325e9b'));
+      }
+      return { id, elapsed: 0, result: null, planIn: 0, target: null, runner, runners,
+        runnersLeft: runners.length, runnerContacts: new Set(), bumps: [], chaser: makeRider(145, 257, 0, '#cc5934') };
+    }
+
+    const IDLE_INPUT = { push: 0, brake: 0, turn: 0, lean: 0 };
+    const DECISION_STEPS = 8;
+    const POLICY_FEATURES = 23;
+    const POLICY_SIZE = POLICY_FEATURES * 3 + 1;
+
+    function rayClearance(rider, angle, walls) {
+      const dx = Math.cos(angle);
+      const dy = Math.sin(angle);
+      const inset = WALL + RADIUS;
+      let distance = 180;
+      if (Math.abs(dx) > 1e-6) distance = Math.min(distance, ((dx > 0 ? WIDTH - inset : inset) - rider.x) / dx);
+      if (Math.abs(dy) > 1e-6) distance = Math.min(distance, ((dy > 0 ? HEIGHT - inset : inset) - rider.y) / dy);
+      for (const wall of walls) {
+        const xmin = wall.x - RADIUS, xmax = wall.x + wall.w + RADIUS;
+        const ymin = wall.y - RADIUS, ymax = wall.y + wall.h + RADIUS;
+        const vertical = Math.abs(dx) <= 1e-6;
+        const horizontal = Math.abs(dy) <= 1e-6;
+        if (vertical && (rider.x < xmin || rider.x > xmax)) continue;
+        if (horizontal && (rider.y < ymin || rider.y > ymax)) continue;
+        const x1 = vertical ? -Infinity : (xmin - rider.x) / dx;
+        const x2 = vertical ? Infinity : (xmax - rider.x) / dx;
+        const y1 = horizontal ? -Infinity : (ymin - rider.y) / dy;
+        const y2 = horizontal ? Infinity : (ymax - rider.y) / dy;
+        const near = Math.max(Math.min(x1, x2), Math.min(y1, y2), 0);
+        const far = Math.min(Math.max(x1, x2), Math.max(y1, y2));
+        if (near <= far) distance = Math.min(distance, near);
+      }
+      return clamp(distance / 180, 0, 1);
+    }
+
+    function policyInput(weights, rider, other, walls) {
+      const fx = Math.cos(rider.heading), fy = Math.sin(rider.heading);
+      const dx = other.x - rider.x, dy = other.y - rider.y;
+      const distance = Math.max(1, Math.hypot(dx, dy));
+      const front = (dx * fx + dy * fy) / distance;
+      const side = (dy * fx - dx * fy) / distance;
+      const speed = magnitude(rider) / 246;
+      const forward = (rider.vx * fx + rider.vy * fy) / 246;
+      const lateral = (rider.vy * fx - rider.vx * fy) / 246;
+      const close = Math.max(0, 1 - distance / 115);
+      const ahead = rayClearance(rider, rider.heading, walls);
+      const left = rayClearance(rider, rider.heading - 0.72, walls);
+      const right = rayClearance(rider, rider.heading + 0.72, walls);
+      const wallRisk = 1 - ahead;
+      const closing = ((rider.vx - other.vx) * dx + (rider.vy - other.vy) * dy) / (distance * 246);
+      const observations = [1, front, side, Math.min(1, distance / 380), close, forward, lateral,
+        rider.tilt, rider.tiltRate / 4, (other.vx * fx + other.vy * fy) / 246,
+        (other.vy * fx - other.vx * fy) / 246, clamp(closing, -1, 1), ahead, left, right,
+        right - left, wallRisk, speed, side * speed, side * close, front * close, wallRisk * speed, front * speed];
+      let drive = 0, steering = 0, lean = 0;
+      for (let i = 0; i < POLICY_FEATURES; i++) {
+        drive += weights[i] * observations[i];
+        steering += weights[POLICY_FEATURES + i] * observations[i];
+        lean += weights[POLICY_FEATURES * 2 + i] * observations[i];
+      }
+      const throttle = Math.tanh(drive);
+      const turn = Math.tanh(steering);
+      return { push: Math.max(0, throttle), brake: Math.max(0, -throttle), turn,
+        lean: Math.tanh(lean + weights[POLICY_SIZE - 1] * turn) };
+    }
+
+    function movingTargetInput(rider, elapsed, phase = 0) {
+      const aim = { x: 450 + 260 * Math.cos(elapsed * 0.27 + phase),
+        y: 260 + 148 * Math.sin(elapsed * 0.39 + phase) };
+      const angle = wrap(Math.atan2(aim.y - rider.y, aim.x - rider.x) - rider.heading);
+      const turn = clamp(angle * 1.7, -1, 1);
+      return { turn, lean: turn * 0.82, push: Math.abs(angle) < 1.2 ? 0.74 : 0.24,
+        brake: Math.abs(angle) > 0.8 && magnitude(rider) > 90 ? 0.58 : 0 };
+    }
+
+    function nearestRunner(round) {
+      let best = null;
+      let distance = Infinity;
+      for (const runner of round.runners) {
+        if (runner.tagged) continue;
+        const candidate = (runner.x - round.chaser.x) ** 2 + (runner.y - round.chaser.y) ** 2;
+        if (candidate < distance) { best = runner; distance = candidate; }
+      }
+      return best;
+    }
+
+    function tryShift(rider, dx, dy, walls) {
+      const x = rider.x + dx;
+      const y = rider.y + dy;
+      if (x < WALL + RADIUS || x > WIDTH - WALL - RADIUS || y < WALL + RADIUS || y > HEIGHT - WALL - RADIUS) return false;
+      if (walls.some(wall => overlaps(x, y, wall))) return false;
+      rider.x = x;
+      rider.y = y;
+      return true;
+    }
+
+    function resolveRunnerContacts(round, walls) {
+      const runners = round.runners;
+      const contacts = new Set();
+      const newTouches = [];
+      for (let i = 0; i < runners.length; i++) {
+        const first = runners[i];
+        if (first.tagged) continue;
+        for (let j = i + 1; j < runners.length; j++) {
+          const second = runners[j];
+          if (second.tagged || Math.hypot(second.x - first.x, second.y - first.y) > RADIUS * 2) continue;
+          const pair = i * runners.length + j;
+          contacts.add(pair);
+          if (!round.runnerContacts.has(pair)) newTouches.push([first, second]);
+        }
+      }
+      round.runnerContacts = contacts;
+
+      for (const [first, second] of newTouches) {
+        const dx = second.x - first.x, dy = second.y - first.y;
+        const distance = Math.hypot(dx, dy);
+        const nx = distance ? dx / distance : 1;
+        const ny = distance ? dy / distance : 0;
+        const gap = Math.max(0, RADIUS * 2 + 0.25 - distance);
+        if (first.down <= 0 || second.down <= 0) {
+          round.bumps.push({ x: (first.x + second.x) / 2, y: (first.y + second.y) / 2, time: round.elapsed });
+        }
+        fallRider(first);
+        fallRider(second);
+
+        const movedFirst = tryShift(first, -nx * gap / 2, -ny * gap / 2, walls);
+        const movedSecond = tryShift(second, nx * gap / 2, ny * gap / 2, walls);
+        if (!movedFirst && movedSecond) tryShift(second, nx * gap / 2, ny * gap / 2, walls);
+        if (movedFirst && !movedSecond) tryShift(first, -nx * gap / 2, -ny * gap / 2, walls);
+      }
+      round.bumps = round.bumps.filter(bump => round.elapsed - bump.time < 0.65);
+    }
+
+    function advancePair(round, runnerInput, chaserInput, dt, walls = obstaclesFor(round.id, round.elapsed), runnerPower = 1) {
+      if (round.result) return;
+      round.elapsed += dt;
+      const patches = arenas[round.id].patches ?? [];
+      const teamInputs = Array.isArray(runnerInput);
+      for (let index = 0; index < round.runners.length; index++) {
+        const runner = round.runners[index];
+        if (runner.tagged) continue;
+        const input = teamInputs ? runnerInput[index] : runnerInput;
+        moveRider(runner, input ?? IDLE_INPUT, walls, patches, dt, runnerPower);
+      }
+      if (round.runners.length > 1) resolveRunnerContacts(round, walls);
+      moveRider(round.chaser, chaserInput, walls, patches, dt, 0.96);
+      if (round.elapsed + 1e-8 >= ROUND_SECONDS) {
+        round.result = 'escaped';
+      } else if (!round.chaser.down) {
+        for (const runner of round.runners) {
+          if (runner.tagged || Math.hypot(round.chaser.x - runner.x, round.chaser.y - runner.y) >= RADIUS * 2 + 1) continue;
+          runner.tagged = true;
+          round.runnersLeft--;
+          round.planIn = 0;
+        }
+        if (round.runnersLeft === 0) round.result = 'tagged';
+      }
+    }
+
+    function advanceRound(round, input, dt) {
+      if (round.result) return;
+      const walls = obstaclesFor(round.id, round.elapsed);
+      round.planIn -= dt;
+      if (round.planIn <= 0) {
+        round.target = followRoute(round.chaser, nearestRunner(round), walls);
+        round.planIn = 0.12;
+      }
+      advancePair(round, input, chase(round.chaser, round.target), dt, walls);
+    }
+  </script>
+  <script id="trained-policies" type="application/json">{"untrained":[0.19943191590397127,-0.1387805133808427,0.2691331499643774,0.14489989900491257,-0.0839885719455308,-0.24068554955786264,-0.008955759755885764,-0.2533082201279396,-0.19567381705114506,-0.26112871773336677,0.07533467099029557,0.1317969846856214,0.23351132972067778,-0.10815626786638459,-0.21205786518553316,-0.07060245581015032,-0.06590282552037657,0.1962118231780062,-0.04405007661499668,0.07839108201987303,0.15620672085162027,0.08439223015627738,0.12534090107920579,-0.062187368505721666,0.16358615719155623,-0.06636559753881248,0.03538206655991201,0.13780717282736646,0.089865142801954,0.057790266429271056,-0.12513704705914555,-0.07395537767941361,-0.15639734047050818,-0.2950311888298792,0.1447847248000983,-0.043435949206197366,-0.17693054373868253,0.07487826118822588,-0.17504672481489766,-0.2581301382333983,0.11393588851852399,0.018012120446658664,-0.19780106952500098,0.16077037941613687,-0.06336170895207967,-0.02582685001887418,0.12445550901595358,0.03953029273228657,0.2769185963482698,-0.10172189120267797,0.022217053631161412,0.06720787669265715,0.08027582053067343,-0.2501546078772415,-0.03583802925433691,0.07416596951998818,-0.167608224649457,0.07589808510625555,0.2659228585937404,-0.06751497962957725,-0.18792977249692056,0.09409946653212097,0.17438706415725513,0.05566968700085137,-0.019496927315904224,-0.17195549145107086,0.027919515753066077,0.022831512337164687,0.12673247920514963,0.07311417351173352],"stationary":[0.41503133970561584,1.2919771794557713,0.42598786906137975,-0.4567385663313679,-0.16484459997969408,0.5503323767175353,-0.4420606813877786,-0.2728444930996413,0.33355630042939854,0.34976770487596287,0.37311229239109817,0.7246881719902125,0.4187635847696254,0.15801801443525276,0.7257821675700946,-0.035135476700093204,0.6028775682349612,-1.132884795942254,-0.05335327957469699,0.4501509233289034,0.6491113465966001,0.01995553584283879,-0.1379000621714992,0.6880359104496406,-0.01788183802858786,2.779697473591748,-1.3454975791171857,0.44263287438341314,-0.2099164896002277,0.22126817505382257,-0.91903034924659,-1.709111836932296,1.098017240362081,-0.9534705509047322,1.0802546551860925,0.5786795995482847,-1.1723180162229394,0.7287228190379058,0.4220755214547566,0.30068562947634353,0.5878422786976916,-0.4562662298675424,-0.051114677008535725,-0.5130216989812157,0.37726651673236866,-1.1267466773429735,0.7803171884541147,-0.26037521941784414,-0.043242925523365325,-0.46126986016345334,0.8456353755653985,-0.3718078546697127,-0.8300104931267742,0.05877223737334521,-0.018084805473173683,0.05625481992340578,-0.6831498608726598,-0.40094077003757606,1.7299091017978891,-0.8375010458813237,-0.21127869156053408,-0.3381367581162129,0.07237014971363265,-0.9175438783336778,0.20813201111376362,-0.3152970439333425,0.7927104774934399,-0.9624927748430658,0.6894397942266051,0.9837793293148269],"pursuit":[0.2740989683410143,1.7581410673488798,0.05526621658863381,-0.09183880867804152,-0.4221722607938051,1.0449437148266698,-0.9879206865599379,-0.23978441782451093,0.8713331730431226,0.4442083656236989,0.14454161679083516,0.9059762407923111,0.2466849294369913,0.45889265980441796,0.08644297980240652,0.5308307307205172,0.8606541745601701,-1.3617148310974192,0.3247660975676537,0.8144267929537383,0.8479738121830315,0.1431586768561225,0.205198007516429,0.7079142817477162,-0.22503159353820096,3.6331392855380393,-1.3226671389520226,0.5287159751183123,-0.78426741950375,0.038884921802217934,-1.3921735454496127,-1.5700838396136263,1.9474703095977137,0.48153569691252085,0.8823710743561735,1.0195663695066794,-1.0851683666178304,0.41107845828290385,0.243961552865221,-0.03847030356595987,0.7942441783955211,0.21037750737113184,0.5358578197223535,-0.13157137098568483,0.3895892746034042,-1.0281909638158913,0.9756434147871687,-0.41536158601602885,-1.1155468093167349,-0.6044051821626055,0.9870559857764316,-1.0985173543831366,-0.9329707523420895,-0.4207566673026658,-0.043319988605001664,0.24821253265210338,0.031505065026408346,-0.3591442072033675,1.0516325842303629,-1.0451841591560334,-0.9219923464902624,0.07643053724895685,-0.20017911152246542,-0.4340447129514487,0.1353358663863405,-0.08559662069468557,0.37122113163356935,-1.5144777440351616,0.5223061026547516,0.7446500814591511],"runner":[1.9616806047677895,0.9122180820757761,-0.0821433553178177,-0.6337941742736709,0.3461223475944583,-1.4779531724068815,-1.1358001865026488,-2.2650139275019874,-1.512396692137274,-0.16330572481965613,0.23846926144319536,0.6212956880217576,0.34037383531996085,0.9392874415675093,0.08538470287103885,-1.46414532398031,-0.9142962958346952,-0.9954432446778634,0.7975504719888533,0.626636627761984,-0.3016212351198499,0.7641791476099655,0.1647306793256062,1.2317850165284518,0.12756536074120625,-0.4781671071142082,-1.176083336469573,0.7036278316887279,-0.07560357424234543,-0.03415652133752659,-0.08263841267224756,-0.6123769491778506,-1.3526752377209799,-1.152238646885242,-0.9154540910960326,-0.3576180769424583,-1.5921899210004609,0.4158015413645205,-0.15811438329473798,-2.0902114502002056,0.2262253719201468,-0.6812926501287069,-0.49708298539783835,1.3072635070052097,-0.09149844838906539,2.2995197174269695,-0.07696858097623958,-1.0129133479242753,0.029517020482420477,-0.5079395117430001,-0.5980350151881473,0.5621352654648859,-0.9926315206283194,-0.05418313104515341,-0.9782065209457492,0.7195139649263778,-1.244919546710577,0.2597764607117677,-0.37438797750453406,0.5473584450228868,-0.148353011486574,0.9118736201419176,-0.20492936511872956,-1.7041718935014152,0.770174747718854,-1.302959541126887,0.3140829175004215,-0.40178931264873846,1.0352782948838746,1.0479175765006534]}</script>
+  <script>
+    const canvas = document.querySelector('#game');
+    const ctx = canvas.getContext('2d');
+    const ui = Object.fromEntries(['time', 'falls', 'falls-label', 'runners-left', 'round-intro', 'arena-description',
+      'veil', 'round-title', 'round-message', 'action', 'speed', 'strain-bar', 'restart', 'match-mode', 'team-size',
+      'team-control', 'checkpoint', 'checkpoint-control', 'movement-controls']
+      .map(id => [id, document.getElementById(id)]));
+    const arenaButtons = [...document.querySelectorAll('[data-arena]')];
+    const controlButtons = [...document.querySelectorAll('[data-key]')];
+    const keys = new Set();
+    const touches = new Map();
+    const aliases = { ArrowUp: 'KeyW', ArrowDown: 'KeyS', ArrowLeft: 'KeyA', ArrowRight: 'KeyD' };
+    const policies = JSON.parse(document.querySelector('#trained-policies').textContent);
+    const available = ['untrained', 'stationary', 'pursuit', 'runner'].every(key =>
+      Array.isArray(policies[key]) && policies[key].length === POLICY_SIZE && policies[key].every(Number.isFinite));
+    document.querySelectorAll('[data-requires-training]').forEach(option => { option.disabled = !available; });
+    let mode = 'play-scripted';
+    let round;
+    let state = 'ready';
+    let frameTime = 0;
+    let accumulator = 0;
+
+    function rectangle(x, y, w, h, color) {
+      ctx.fillStyle = color;
+      ctx.fillRect(x, y, w, h);
+    }
+
+    function circle(x, y, radius, color) {
+      ctx.beginPath();
+      ctx.arc(x, y, radius, 0, Math.PI * 2);
+      ctx.fillStyle = color;
+      ctx.fill();
+    }
+
+    function drawRider(rider) {
+      const { x, y, heading, tilt, down, color, stride } = rider;
+      const fx = Math.cos(heading);
+      const fy = Math.sin(heading);
+      const sx = -fy;
+      const sy = fx;
+      const strideLength = Math.min(magnitude(rider) / 25, 7);
+      const bodyX = x + sx * tilt * 24 + (down ? fx * 19 : fx * 3);
+      const bodyY = y + sy * tilt * 24 - (down ? 3 : 18);
+
+      ctx.save();
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 2;
+      ctx.globalAlpha = 0.45;
+      ctx.beginPath();
+      ctx.ellipse(x, y, 13, 8, 0, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.restore();
+
+      for (const side of [-1, 1]) {
+        const pace = Math.sin(stride) * strideLength * side;
+        const footX = x + sx * side * 6 + fx * pace;
+        const footY = y + sy * side * 6 + fy * pace;
+        ctx.strokeStyle = '#564329';
+        ctx.lineWidth = 3.6;
+        ctx.lineCap = 'round';
+        ctx.beginPath();
+        ctx.moveTo(footX, footY);
+        ctx.lineTo(bodyX + sx * side * 8, bodyY + sy * side * 8 - 8);
+        ctx.stroke();
+        circle(footX, footY, 2.7, '#2e332b');
+      }
+
+      circle(bodyX, bodyY, down ? 8 : 10, color);
+      circle(bodyX + fx * 4 - 1, bodyY + fy * 4 - 3, 2.5, '#fff3dd');
+      if (down) {
+        ctx.font = '600 13px Segoe UI, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillStyle = '#6f3824';
+        ctx.fillText(`${down.toFixed(1)} s`, x, y + 24);
+      }
+    }
+
+    function draw() {
+      rectangle(0, 0, WIDTH, HEIGHT, '#c8c0a8');
+      rectangle(WALL, WALL, WIDTH - WALL * 2, HEIGHT - WALL * 2, '#e3deca');
+      ctx.strokeStyle = '#d6ceb7';
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      for (let x = WALL + 32; x < WIDTH - WALL; x += 32) { ctx.moveTo(x, WALL); ctx.lineTo(x, HEIGHT - WALL); }
+      for (let y = WALL + 32; y < HEIGHT - WALL; y += 32) { ctx.moveTo(WALL, y); ctx.lineTo(WIDTH - WALL, y); }
+      ctx.stroke();
+      ctx.strokeStyle = '#b5aa91';
+      ctx.strokeRect(WALL, WALL, WIDTH - WALL * 2, HEIGHT - WALL * 2);
+
+      for (const patch of arenas[round.id].patches ?? []) {
+        rectangle(patch.x, patch.y, patch.w, patch.h, '#cbd9d0');
+        ctx.strokeStyle = '#a4bab1';
+        ctx.setLineDash([5, 5]);
+        ctx.strokeRect(patch.x, patch.y, patch.w, patch.h);
+        ctx.setLineDash([]);
+      }
+      for (const wall of obstaclesFor(round.id, round.elapsed)) {
+        rectangle(wall.x + 4, wall.y + 5, wall.w, wall.h, '#bfb39a');
+        rectangle(wall.x, wall.y, wall.w, wall.h, wall.moving ? '#ae774c' : '#6a7062');
+        rectangle(wall.x, wall.y, wall.w, 4, wall.moving ? '#d4a56f' : '#8b9080');
+      }
+
+      const riders = [...round.runners.filter(runner => !runner.tagged), round.chaser];
+      riders.sort((first, second) => first.y - second.y).forEach(drawRider);
+      ctx.save();
+      ctx.strokeStyle = '#9e4c22';
+      ctx.lineWidth = 3;
+      for (const bump of round.bumps) {
+        const progress = (round.elapsed - bump.time) / 0.65;
+        ctx.globalAlpha = 1 - progress;
+        ctx.beginPath();
+        ctx.arc(bump.x, bump.y, 9 + 25 * progress, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+      ctx.restore();
+    }
+
+    const watching = () => mode.startsWith('watch-');
+    const comparing = () => mode === 'watch-stationary' || mode === 'watch-pursuit';
+
+    function makeMatch(id) {
+      const match = newRound(id, comparing() ? 1 : Number(ui['team-size'].value));
+      if (comparing() || mode === 'watch-both') {
+        // Fix the same starting position for a fair checkpoint replay.
+        Object.assign(match.runner, id === 'courtyard' ? { x: 587, y: 310, heading: -0.25 } : { heading: -0.25 });
+        Object.assign(match.chaser, { x: 348, y: 242, heading: -1.05 });
+      }
+      return match;
+    }
+
+    function showState(next) {
+      state = next;
+      ui.veil.hidden = next === 'running';
+      const team = round.runners.length > 1;
+      const replay = watching() ? 'Replay' : 'Run again';
+      const survivors = `${round.runnersLeft} of ${round.runners.length}`;
+      const labels = {
+        ready: watching()
+          ? ['Watch a round', team ? 'The chaser has 30 seconds to tag all three. Runners fall if they bump into each other.'
+            : `Watch the ${comparing() ? 'chaser’s' : 'runner’s'} balance and falls.`, 'Start round']
+          : ['Ready to run?', team ? 'You’re teal. If you touch a teammate, you’ll both fall for two seconds.'
+            : 'You’re teal. Brake before sharp turns and lean into the corner.', 'Start round'],
+        paused: ['Paused', 'The round timer is stopped.', 'Resume'],
+        escaped: [team ? 'Runners win!' : watching() ? 'Runner escaped' : 'You escaped!',
+          team ? `${survivors} runners stayed untagged for 30 seconds.` : 'The runner stayed away for all 30 seconds.', replay],
+        tagged: [team ? 'All runners tagged' : 'Tagged!', `The chase lasted ${round.elapsed.toFixed(1)} seconds.`, watching() ? 'Replay' : 'Try again'],
+      };
+      if (labels[next]) [ui['round-title'].textContent, ui['round-message'].textContent, ui.action.textContent] = labels[next];
+    }
+
+    function refreshStats() {
+      const left = Math.max(0, ROUND_SECONDS - round.elapsed);
+      const rider = comparing() ? round.chaser : round.runner;
+      const team = round.runners.length > 1;
+      const remaining = `${round.runnersLeft} / ${round.runners.length}`;
+      if (ui['runners-left'].textContent !== remaining) ui['runners-left'].textContent = remaining;
+      ui.time.textContent = left.toFixed(1);
+      ui.time.toggleAttribute('data-urgent', left < 7);
+      ui.falls.textContent = comparing() ? rider.falls : round.runners.reduce((total, runner) => total + runner.falls, 0);
+      ui.speed.textContent = rider.tagged ? '—' : `${Math.round(magnitude(rider))} px/s`;
+      const strain = rider.tagged ? 0 : rider.down ? 1 : clamp(Math.abs(rider.tilt) / STUMBLE_LIMIT, 0, 1);
+      ui['strain-bar'].style.width = `${strain * 100}%`;
+      ui['strain-bar'].toggleAttribute('data-unstable', strain > 0.66);
+      const intro = watching() ? 'Watch the Courtyard-trained policies.'
+        : team && rider.tagged ? 'You’re tagged. Watch your teammates finish the round.'
+        : team ? 'Keep at least one runner untagged for 30 seconds.' : 'Outlast the chaser for 30 seconds.';
+      if (ui['round-intro'].textContent !== intro) ui['round-intro'].textContent = intro;
+    }
+
+    function selectArena(id) {
+      round = makeMatch(comparing() ? 'courtyard' : id);
+      accumulator = 0;
+      ui['falls-label'].textContent = comparing() ? 'Chaser falls' : round.runners.length > 1 ? 'Team falls' : 'Runner falls';
+      ui['arena-description'].textContent = comparing()
+        ? 'Every checkpoint runs the same Courtyard setup.' : arenas[round.id].description;
+      arenaButtons.forEach(button => {
+        button.setAttribute('aria-pressed', String(button.dataset.arena === round.id));
+        button.disabled = comparing() && button.dataset.arena !== 'courtyard';
+      });
+      showState('ready');
+      refreshStats();
+      draw();
+    }
+
+    function toggleRound() {
+      if (state === 'running') return showState('paused');
+      if (state !== 'paused' && state !== 'ready') round = makeMatch(round.id);
+      accumulator = 0;
+      showState('running');
+    }
+
+    function active(key) { return keys.has(key) || [...touches.values()].includes(key); }
+
+    function reflectControls() {
+      controlButtons.forEach(button => button.toggleAttribute('data-held', active(button.dataset.key)));
+    }
+
+    function stepMatch(input) {
+      if (round.result) return;
+      const step = Math.round(round.elapsed / STEP);
+      const walls = obstaclesFor(round.id, round.elapsed);
+      if (step % DECISION_STEPS === 0 || !round.runnerInputs) {
+        if (mode !== 'play-scripted') {
+          const checkpoint = comparing() ? ui.checkpoint.value : 'pursuit';
+          round.chaserInput = policyInput(policies[checkpoint], round.chaser, nearestRunner(round), walls);
+        }
+        round.runnerInputs = round.runners.map((runner, index) => {
+          if (runner.tagged || (!watching() && index === 0) || mode === 'watch-stationary') return IDLE_INPUT;
+          if (mode === 'watch-pursuit') return movingTargetInput(runner, round.elapsed);
+          return available ? policyInput(policies.runner, runner, round.chaser, walls)
+            : movingTargetInput(runner, round.elapsed, index * 2);
+        });
+      }
+      if (!watching()) round.runnerInputs[0] = input;
+      if (mode === 'play-scripted') advanceRound(round, round.runnerInputs, STEP);
+      else advancePair(round, round.runnerInputs, round.chaserInput, STEP, walls, mode === 'watch-pursuit' ? 0.78 : 1);
+    }
+
+    function loop(now) {
+      const delta = Math.min(0.05, (now - frameTime) / 1000);
+      frameTime = now;
+      if (state === 'running') {
+        accumulator += delta;
+        const input = { push: Number(active('KeyW')), brake: active('KeyS'),
+          turn: Number(active('KeyD')) - Number(active('KeyA')), lean: Number(active('KeyE')) - Number(active('KeyQ')) };
+        while (accumulator >= STEP && !round.result) {
+          stepMatch(input);
+          accumulator -= STEP;
+        }
+        if (round.result) showState(round.result);
+        draw();
+        refreshStats();
+      }
+      requestAnimationFrame(loop);
+    }
+
+    for (const button of arenaButtons) button.addEventListener('click', () => selectArena(button.dataset.arena));
+    ui['match-mode'].addEventListener('change', () => {
+      mode = ui['match-mode'].value;
+      ui['team-control'].hidden = comparing();
+      ui['checkpoint-control'].hidden = !comparing();
+      ui['movement-controls'].hidden = watching();
+      selectArena(round.id);
+    });
+    ui['team-size'].addEventListener('change', () => selectArena(round.id));
+    ui.checkpoint.addEventListener('change', () => selectArena(round.id));
+    ui.action.addEventListener('click', toggleRound);
+    ui.restart.addEventListener('click', () => { selectArena(round.id); toggleRound(); });
+
+    window.addEventListener('keydown', event => {
+      const key = aliases[event.code] ?? event.code;
+      if (controlButtons.some(button => button.dataset.key === key)) {
+        event.preventDefault();
+        keys.add(key);
+        reflectControls();
+      } else if (key === 'Space' && !event.repeat && !event.target.closest?.('button')) {
+        event.preventDefault();
+        toggleRound();
+      }
+    });
+    window.addEventListener('keyup', event => { keys.delete(aliases[event.code] ?? event.code); reflectControls(); });
+
+    for (const button of controlButtons) {
+      button.addEventListener('pointerdown', event => {
+        button.setPointerCapture(event.pointerId);
+        touches.set(event.pointerId, button.dataset.key);
+        reflectControls();
+      });
+      button.addEventListener('lostpointercapture', event => { touches.delete(event.pointerId); reflectControls(); });
+    }
+
+    window.addEventListener('blur', () => {
+      keys.clear();
+      touches.clear();
+      reflectControls();
+      if (state === 'running') showState('paused');
+    });
+
+    selectArena('courtyard');
+    requestAnimationFrame(loop);
+  </script>
+</body>
+</html>

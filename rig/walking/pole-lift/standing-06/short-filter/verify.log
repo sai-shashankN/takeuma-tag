@@ -1,0 +1,36 @@
+   3 s  held-out 5/5  stress 5/6
+    (0.0, 0.0)     pass   3.00 s  tilt  1.1° rms  drift    4 mm  feet 106%
+    (0.016, 0.0)   pass   3.00 s  tilt  5.4° rms  drift   18 mm  feet 108%
+    (-0.016, 0.0)  pass   3.00 s  tilt  1.7° rms  drift    2 mm  feet 102%
+    (0.0, 0.014)   pass   3.00 s  tilt  1.1° rms  drift    4 mm  feet 106%
+    (0.0, -0.014)  pass   3.00 s  tilt  1.1° rms  drift    4 mm  feet 106%
+    (0.03, 0.0)    pass   3.00 s  tilt  1.4° rms  drift   15 mm  feet 107%
+    (-0.03, 0.0)   FAIL   3.00 s  tilt  9.9° rms  drift    1 mm  feet 84%
+    (0.0, 0.03)    pass   3.00 s  tilt  1.1° rms  drift    5 mm  feet 106%
+    (0.0, -0.03)   pass   3.00 s  tilt  1.1° rms  drift    5 mm  feet 106%
+    (0.02, 0.02)   pass   3.00 s  tilt  3.8° rms  drift   18 mm  feet 108%
+    (-0.02, -0.02) pass   3.00 s  tilt  2.7° rms  drift    2 mm  feet 101%
+   6 s  held-out 5/5  stress 6/6
+    (0.0, 0.0)     pass   6.00 s  tilt  1.2° rms  drift    4 mm  feet 106%
+    (0.016, 0.0)   pass   6.00 s  tilt  4.2° rms  drift   18 mm  feet 108%
+    (-0.016, 0.0)  pass   6.00 s  tilt  1.6° rms  drift    3 mm  feet 103%
+    (0.0, 0.014)   pass   6.00 s  tilt  1.1° rms  drift    4 mm  feet 106%
+    (0.0, -0.014)  pass   6.00 s  tilt  1.1° rms  drift    4 mm  feet 106%
+    (0.03, 0.0)    pass   6.00 s  tilt  1.3° rms  drift   15 mm  feet 106%
+    (-0.03, 0.0)   pass   6.00 s  tilt  8.1° rms  drift    1 mm  feet 102%
+    (0.0, 0.03)    pass   6.00 s  tilt  1.1° rms  drift    5 mm  feet 106%
+    (0.0, -0.03)   pass   6.00 s  tilt  1.1° rms  drift    5 mm  feet 106%
+    (0.02, 0.02)   pass   6.00 s  tilt  3.1° rms  drift   18 mm  feet 108%
+    (-0.02, -0.02) pass   6.00 s  tilt  2.2° rms  drift    3 mm  feet 102%
+  10 s  held-out 5/5  stress 6/6
+    (0.0, 0.0)     pass  10.00 s  tilt  1.2° rms  drift    4 mm  feet 106%
+    (0.016, 0.0)   pass  10.00 s  tilt  3.5° rms  drift   18 mm  feet 107%
+    (-0.016, 0.0)  pass  10.00 s  tilt  1.5° rms  drift    3 mm  feet 103%
+    (0.0, 0.014)   pass  10.00 s  tilt  1.2° rms  drift    5 mm  feet 106%
+    (0.0, -0.014)  pass  10.00 s  tilt  1.2° rms  drift    5 mm  feet 106%
+    (0.03, 0.0)    pass  10.00 s  tilt  1.2° rms  drift   15 mm  feet 106%
+    (-0.03, 0.0)   pass  10.00 s  tilt  6.7° rms  drift    2 mm  feet 103%
+    (0.0, 0.03)    pass  10.00 s  tilt  1.2° rms  drift    5 mm  feet 106%
+    (0.0, -0.03)   pass  10.00 s  tilt  1.2° rms  drift    5 mm  feet 106%
+    (0.02, 0.02)   pass  10.00 s  tilt  2.6° rms  drift   18 mm  feet 107%
+    (-0.02, -0.02) pass  10.00 s  tilt  1.9° rms  drift    3 mm  feet 103%

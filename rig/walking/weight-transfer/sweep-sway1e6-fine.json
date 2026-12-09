@@ -1,0 +1,62 @@
+{
+  "controller": "C:/Users/LENOVO/Specializations/RAS/TakeumaTag/rig/walking/standing-lqr/lqr-controller.json",
+  "schedule": "rig\\walking\\weight-transfer\\schedule-left-sway1e6-fine.json",
+  "ramp_s": 2.0,
+  "hold_s": 2.0,
+  "results": [
+    {
+      "amount_rad": 0.1,
+      "share_target": null,
+      "theta_hold_rad": -0.1,
+      "right_shoe_offset_max_mm": 6.9,
+      "seconds": 13.0,
+      "fell": false,
+      "left_tip_share_hold_min": 0.651,
+      "left_tip_share_hold_mean": 0.66,
+      "left_tip_share_end": 0.5,
+      "right_foot_min_share_hold": 0.29,
+      "left_foot_min_share_hold": 0.687,
+      "com_lateral_hold_mm": 55.7,
+      "lean_peak_deg": 7.4,
+      "torso_rms_deg": 4.35,
+      "tip_drift_m": 0.0091,
+      "completed": true
+    },
+    {
+      "amount_rad": 0.125,
+      "share_target": null,
+      "theta_hold_rad": -0.125,
+      "right_shoe_offset_max_mm": 19.5,
+      "seconds": 13.0,
+      "fell": false,
+      "left_tip_share_hold_min": 0.692,
+      "left_tip_share_hold_mean": 0.706,
+      "left_tip_share_end": 0.499,
+      "right_foot_min_share_hold": 0.191,
+      "left_foot_min_share_hold": 0.693,
+      "com_lateral_hold_mm": 70.3,
+      "lean_peak_deg": 7.4,
+      "torso_rms_deg": 4.38,
+      "tip_drift_m": 0.0147,
+      "completed": true
+    },
+    {
+      "amount_rad": 0.1375,
+      "share_target": null,
+      "theta_hold_rad": -0.1375,
+      "right_shoe_offset_max_mm": 304.7,
+      "seconds": 9.446,
+      "fell": true,
+      "left_tip_share_hold_min": 0.572,
+      "left_tip_share_hold_mean": 0.831,
+      "left_tip_share_end": null,
+      "right_foot_min_share_hold": 0.0,
+      "left_foot_min_share_hold": 0.42,
+      "com_lateral_hold_mm": 81.5,
+      "lean_peak_deg": 39.9,
+      "torso_rms_deg": 6.38,
+      "tip_drift_m": 0.3515,
+      "completed": false
+    }
+  ]
+}

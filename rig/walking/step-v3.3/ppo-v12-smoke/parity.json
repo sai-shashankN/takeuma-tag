@@ -1,0 +1,35 @@
+{
+  "exact_ticks": 919,
+  "cases": [
+    {
+      "seed": 2701,
+      "max_tilt_deg": 25.91542738481076,
+      "max_unloaded_tilt_deg": 3.633559139015081,
+      "legacy_pass": true,
+      "strict_pass": false,
+      "strict_hold_s": 0.132,
+      "landing_error_m": 0.017574146104076625,
+      "stable_loaded_s": 0.924
+    },
+    {
+      "seed": 2702,
+      "max_tilt_deg": 11.675575169039814,
+      "max_unloaded_tilt_deg": 3.631888346854336,
+      "legacy_pass": true,
+      "strict_pass": true,
+      "strict_hold_s": 0.14400000000000002,
+      "landing_error_m": 0.014201091237015564,
+      "stable_loaded_s": 0.528
+    },
+    {
+      "seed": 2703,
+      "max_tilt_deg": 23.989881858013966,
+      "max_unloaded_tilt_deg": 4.10963255366521,
+      "legacy_pass": true,
+      "strict_pass": false,
+      "strict_hold_s": 0.14400000000000002,
+      "landing_error_m": 0.01579082174965817,
+      "stable_loaded_s": 0.936
+    }
+  ]
+}

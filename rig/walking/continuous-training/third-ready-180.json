@@ -1,0 +1,53 @@
+{
+  "format": "takeuma-third-step-v1",
+  "generation": 36,
+  "seed": 825691,
+  "horizon_s": 1.8,
+  "settings": {
+    "tempo": 1.0660085430609483,
+    "roll_gain": 0.5844625031995588,
+    "swing_gain": 1.2505805528061529,
+    "fore": 0.09164555184367587,
+    "lean": 0.06377607482153533,
+    "knee": -0.19893859365614538,
+    "elbow": 0.1429382366578239,
+    "phase_lead_s": 0.1116370073099544,
+    "early_pitch": -0.3569919397088392,
+    "early_roll": -0.021854985917002804,
+    "plant_time": 0.6100685142421933,
+    "tracking": 0.738588274023964,
+    "swing_tracking": 0.5932813394457251,
+    "velocity_pitch": 0.054367741515403814,
+    "velocity_roll": 0.09321420988588755,
+    "level_pitch": -0.16480395317535979,
+    "level_roll": -0.1065202685469239,
+    "support_hip": -0.12499048088804858,
+    "support_elbow": -0.18832639933747405
+  },
+  "training_strict": 1,
+  "training_relaxed": 1,
+  "training_total": 1,
+  "nominal": {
+    "start_s": 5.45,
+    "duration_s": 1.8,
+    "fell": false,
+    "advance_m": 0.2122,
+    "lift_m": 0.0375,
+    "drift_m": 0.0085,
+    "single_support_s": 0.38,
+    "final_mounted_s": 0.5,
+    "longest_late_mounted_s": 0.91,
+    "capture_distance_m": 0.0006,
+    "com_velocity_m_s": [
+      0.0064,
+      -0.0003
+    ],
+    "handoff_ready": true,
+    "strict": true,
+    "relaxed": true,
+    "score": 15.407859
+  },
+  "first": "plant-profile.json",
+  "tuning": "chained-tune.json",
+  "feedback": "third-compact-start.json"
+}

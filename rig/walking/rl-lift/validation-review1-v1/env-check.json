@@ -1,0 +1,33 @@
+{
+  "check_env": "not run",
+  "script": {
+    "cost": 11.399144650119826,
+    "fell": false,
+    "end_s": 3.12,
+    "cap_mean": 11.164521251227399,
+    "cap_min": 0.0,
+    "cap_below5_frac": 0.6666666666666666,
+    "unloaded_s": 0.07200000000000001,
+    "shoe_mean": 25.470611182536814,
+    "shoe_min": 0.0,
+    "cap_lift_mm": 2.589216118476411,
+    "final_caps": [
+      488.3274296730306,
+      37.35830245565409
+    ]
+  },
+  "zero_action": {
+    "fell": false,
+    "cap_mean": 11.164521251057002,
+    "shoe_mean": 25.470611182812334,
+    "unloaded_s": 0.07200000000000001,
+    "final_caps": [
+      488.3274296191825,
+      37.35830246836321
+    ],
+    "replanted": false,
+    "unloaded_seated_s": 0.048,
+    "peak_signed_clearance_mm": 1.912384866578973
+  },
+  "zero_action_return": -19.726704227399427
+}

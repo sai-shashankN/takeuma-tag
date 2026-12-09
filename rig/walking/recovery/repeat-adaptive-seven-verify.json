@@ -1,0 +1,52 @@
+{
+  "start": "seventh-cycle-prefix.json",
+  "controller": "repeat-adaptive-seven.json",
+  "requested_steps": 4,
+  "completed_steps": 1,
+  "end_s": 18.556,
+  "steps": [
+    {
+      "start_s": 15.67,
+      "duration_s": 1.776,
+      "fell": false,
+      "advance_m": 0.2257,
+      "lift_m": 0.0872,
+      "drift_m": 0.0079,
+      "single_support_s": 0.53,
+      "final_mounted_s": 0.68,
+      "longest_late_mounted_s": 0.68,
+      "capture_distance_m": 0.0263,
+      "com_velocity_m_s": [
+        0.0383,
+        -0.0478
+      ],
+      "handoff_ready": true,
+      "strict": true,
+      "relaxed": true,
+      "score": 14.904253,
+      "swing_shoe_alignment_m": 0.0749
+    },
+    {
+      "start_s": 17.446,
+      "duration_s": 1.11,
+      "fell": true,
+      "advance_m": 0.1162,
+      "lift_m": 0.0927,
+      "drift_m": 0.0171,
+      "single_support_s": 0.17,
+      "final_mounted_s": 0.0,
+      "longest_late_mounted_s": 0.71,
+      "capture_distance_m": 0.7704,
+      "com_velocity_m_s": [
+        0.7066,
+        -1.2645
+      ],
+      "handoff_ready": false,
+      "strict": false,
+      "relaxed": false,
+      "score": 5.884111,
+      "swing_shoe_alignment_m": 0.1061
+    }
+  ],
+  "cycle_pose_deviations": []
+}

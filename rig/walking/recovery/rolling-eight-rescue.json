@@ -1,0 +1,126 @@
+{
+  "prefix": "seventh-verified.json",
+  "prefix_passed": true,
+  "seed": 911019,
+  "settings": {
+    "rounds": 3,
+    "population": 16,
+    "elites": 4,
+    "adaptive_end": false,
+    "minimum_rounds": 0,
+    "require_settled": true,
+    "lookahead": 0
+  },
+  "requested_extra_steps": 2,
+  "completed_extra_steps": 1,
+  "end_s": 20.36,
+  "halt": "no sufficiently stable next swing within search budget",
+  "steps": [
+    {
+      "step": 8,
+      "template": "eighth-reseat-prefix",
+      "planning_s": 14.198,
+      "attempts": 60,
+      "forecast": {
+        "start_s": 17.86,
+        "duration_s": 2.5,
+        "fell": false,
+        "advance_m": 0.2057,
+        "lift_m": 0.0893,
+        "drift_m": 0.0178,
+        "single_support_s": 0.55,
+        "final_mounted_s": 1.02,
+        "longest_late_mounted_s": 1.02,
+        "capture_distance_m": 0.0325,
+        "com_velocity_m_s": [
+          -0.062,
+          -0.0017
+        ],
+        "handoff_ready": true,
+        "strict": true,
+        "relaxed": true,
+        "score": 17.73265,
+        "swing_shoe_alignment_m": 0.0109,
+        "stance_width_m": 0.6914,
+        "swing_lead_m": 0.3254
+      },
+      "live": {
+        "start_s": 17.86,
+        "duration_s": 2.5,
+        "fell": false,
+        "advance_m": 0.2057,
+        "lift_m": 0.0893,
+        "drift_m": 0.0178,
+        "single_support_s": 0.55,
+        "final_mounted_s": 1.02,
+        "longest_late_mounted_s": 1.02,
+        "capture_distance_m": 0.0325,
+        "com_velocity_m_s": [
+          -0.062,
+          -0.0017
+        ],
+        "handoff_ready": true,
+        "strict": true,
+        "relaxed": true,
+        "score": 17.73265,
+        "swing_shoe_alignment_m": 0.0109
+      },
+      "standing_handoff": {
+        "controller": "hold-seven.json",
+        "forecast": {
+          "duration_s": 2.2,
+          "passed": true,
+          "fell": false,
+          "max_tip_drift_m": 0.0169,
+          "loaded_s": 1.66,
+          "final_loaded_s": 1.28,
+          "capture_gap_m": 0.0039,
+          "final_speed_m_s": 0.0266,
+          "score": 7.0686
+        },
+        "live": {
+          "duration_s": 2.2,
+          "passed": true,
+          "fell": false,
+          "max_tip_drift_m": 0.0169,
+          "loaded_s": 1.66,
+          "final_loaded_s": 1.28,
+          "capture_gap_m": 0.0039,
+          "final_speed_m_s": 0.0266,
+          "score": 7.0686
+        }
+      },
+      "checkpoint": "rolling-eight-rescue-step-8.json"
+    },
+    {
+      "step": 9,
+      "template": "sixth-balanced",
+      "planning_s": 7.135,
+      "attempts": 54,
+      "forecast": {
+        "start_s": 20.36,
+        "duration_s": 0.85,
+        "fell": true,
+        "advance_m": 0.1839,
+        "lift_m": 0.0047,
+        "drift_m": 0.017,
+        "single_support_s": 0.05,
+        "final_mounted_s": 0.0,
+        "longest_late_mounted_s": 0.01,
+        "capture_distance_m": 0.655,
+        "com_velocity_m_s": [
+          -1.0653,
+          0.2718
+        ],
+        "handoff_ready": false,
+        "strict": false,
+        "relaxed": false,
+        "score": 3.549597,
+        "swing_shoe_alignment_m": 0.1585,
+        "stance_width_m": 0.4374,
+        "swing_lead_m": -0.1316
+      },
+      "live": null
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "kick_m_s": 0.03,
+  "fell": false,
+  "seconds": 14.102,
+  "clear_3mm_longest_s": 0.0,
+  "airborne_stretches": 0,
+  "airborne_s": 0.0,
+  "max_clearance_mm": 3.0,
+  "shoes_min_N": [
+    374.1,
+    14.8
+  ],
+  "left_tip_drift_mm": 2.7,
+  "lean_peak_deg": 7.4,
+  "share_end_range": [
+    0.45,
+    0.559
+  ],
+  "pass": false
+}

@@ -1,0 +1,328 @@
+{
+  "source": {
+    "policy_sha256": "956a026312bd213529b77d25c593fb1346e88952097b95cb5dbb483f64499f94",
+    "bias_sha256": "464d79c1c8994f74a6d39f42007654f7d51fbe6778db1f05f58c01524d19666c",
+    "model_sha256": "f9e362db4a762f459b0de657d73f705adb4a4ddf86aa1f71f81af08eaa0c0e1b",
+    "mount_sha256": "7672caafc51e3ae5d853146188ef429fa583f99ada5fa16bb0d873b91a36d8a6",
+    "mujoco": "3.17.0",
+    "shoe_gap_ticks": 1,
+    "schema": 1,
+    "position_jitter": 0.00015,
+    "velocity_jitter": 0.001,
+    "authority_requested": 3.0
+  },
+  "authority": [
+    {
+      "action": "left_hip_roll",
+      "ctrlrange_rad": [
+        -0.55,
+        0.55
+      ],
+      "requested_rad": 0.75,
+      "effective_span_rad": 0.55,
+      "scale": 2.2,
+      "capped": true
+    },
+    {
+      "action": "left_hip_pitch",
+      "ctrlrange_rad": [
+        -1.0,
+        1.0
+      ],
+      "requested_rad": 0.75,
+      "effective_span_rad": 0.75,
+      "scale": 3.0,
+      "capped": false
+    },
+    {
+      "action": "left_knee",
+      "ctrlrange_rad": [
+        -1.8,
+        0.08000000000000007
+      ],
+      "requested_rad": 0.75,
+      "effective_span_rad": 0.75,
+      "scale": 3.0,
+      "capped": false
+    },
+    {
+      "action": "left_ankle_pitch",
+      "ctrlrange_rad": [
+        -0.75,
+        0.75
+      ],
+      "requested_rad": 0.75,
+      "effective_span_rad": 0.75,
+      "scale": 3.0,
+      "capped": false
+    },
+    {
+      "action": "left_ankle_roll",
+      "ctrlrange_rad": [
+        -0.55,
+        0.55
+      ],
+      "requested_rad": 0.75,
+      "effective_span_rad": 0.55,
+      "scale": 2.2,
+      "capped": true
+    },
+    {
+      "action": "left_shoulder_roll",
+      "ctrlrange_rad": [
+        -0.75,
+        0.75
+      ],
+      "requested_rad": 0.44999999999999996,
+      "effective_span_rad": 0.44999999999999996,
+      "scale": 3.0,
+      "capped": false
+    },
+    {
+      "action": "left_shoulder_pitch",
+      "ctrlrange_rad": [
+        -1.25,
+        1.4500000000000002
+      ],
+      "requested_rad": 0.44999999999999996,
+      "effective_span_rad": 0.44999999999999996,
+      "scale": 3.0,
+      "capped": false
+    },
+    {
+      "action": "left_elbow",
+      "ctrlrange_rad": [
+        -0.06000000000000005,
+        2.55
+      ],
+      "requested_rad": 0.44999999999999996,
+      "effective_span_rad": 0.44999999999999996,
+      "scale": 3.0,
+      "capped": false
+    },
+    {
+      "action": "right_hip_roll",
+      "ctrlrange_rad": [
+        -0.55,
+        0.55
+      ],
+      "requested_rad": 0.75,
+      "effective_span_rad": 0.55,
+      "scale": 2.2,
+      "capped": true
+    },
+    {
+      "action": "right_hip_pitch",
+      "ctrlrange_rad": [
+        -1.0,
+        1.0
+      ],
+      "requested_rad": 0.75,
+      "effective_span_rad": 0.75,
+      "scale": 3.0,
+      "capped": false
+    },
+    {
+      "action": "right_knee",
+      "ctrlrange_rad": [
+        -1.8,
+        0.08000000000000007
+      ],
+      "requested_rad": 0.75,
+      "effective_span_rad": 0.75,
+      "scale": 3.0,
+      "capped": false
+    },
+    {
+      "action": "right_ankle_pitch",
+      "ctrlrange_rad": [
+        -0.75,
+        0.75
+      ],
+      "requested_rad": 0.75,
+      "effective_span_rad": 0.75,
+      "scale": 3.0,
+      "capped": false
+    },
+    {
+      "action": "right_ankle_roll",
+      "ctrlrange_rad": [
+        -0.55,
+        0.55
+      ],
+      "requested_rad": 0.75,
+      "effective_span_rad": 0.55,
+      "scale": 2.2,
+      "capped": true
+    },
+    {
+      "action": "right_shoulder_roll",
+      "ctrlrange_rad": [
+        -0.75,
+        0.75
+      ],
+      "requested_rad": 0.44999999999999996,
+      "effective_span_rad": 0.44999999999999996,
+      "scale": 3.0,
+      "capped": false
+    },
+    {
+      "action": "right_shoulder_pitch",
+      "ctrlrange_rad": [
+        -1.25,
+        1.4500000000000002
+      ],
+      "requested_rad": 0.44999999999999996,
+      "effective_span_rad": 0.44999999999999996,
+      "scale": 3.0,
+      "capped": false
+    },
+    {
+      "action": "right_elbow",
+      "ctrlrange_rad": [
+        -0.06000000000000005,
+        2.55
+      ],
+      "requested_rad": 0.44999999999999996,
+      "effective_span_rad": 0.44999999999999996,
+      "scale": 3.0,
+      "capped": false
+    },
+    {
+      "action": "hand_pull",
+      "ctrlrange_N": [
+        0.0,
+        45.0
+      ],
+      "scale": 1.0,
+      "capped": true
+    }
+  ],
+  "passed": true,
+  "seeds": [
+    2701,
+    2702,
+    2703,
+    2704,
+    2705,
+    2706,
+    2707,
+    2708,
+    2709,
+    2710,
+    2711,
+    2712,
+    2713,
+    2714,
+    2715,
+    2716,
+    2717,
+    2718,
+    2719,
+    2720,
+    2721,
+    2722,
+    2723,
+    2724,
+    2725,
+    2726,
+    2727,
+    2728,
+    2729,
+    2730,
+    2731,
+    2732,
+    2733,
+    2734,
+    2735,
+    2736,
+    2737,
+    2738,
+    2739,
+    2740,
+    2741,
+    2742,
+    2743,
+    2744,
+    2745,
+    2746,
+    2747,
+    2748,
+    2749,
+    2750,
+    2751,
+    2752,
+    2753,
+    2754,
+    2755,
+    2756,
+    2757,
+    2758,
+    2759,
+    2760,
+    2761,
+    2762,
+    2763,
+    2764,
+    2765,
+    2766,
+    2767,
+    2768,
+    2769,
+    2770,
+    2771,
+    2772,
+    2773,
+    2774,
+    2775,
+    2776,
+    2777,
+    2778,
+    2779,
+    2780,
+    2781,
+    2782,
+    2783,
+    2784,
+    2785,
+    2786,
+    2787,
+    2788,
+    2789,
+    2790,
+    2791,
+    2792,
+    2793,
+    2794,
+    2795,
+    2796,
+    2797,
+    2798,
+    2799,
+    2800,
+    2801,
+    2802,
+    2803,
+    2804,
+    2805,
+    2806,
+    2807,
+    2808,
+    2809,
+    2810,
+    2811,
+    2812,
+    2813,
+    2814,
+    2815,
+    2816,
+    2817,
+    2818,
+    2819,
+    2820
+  ],
+  "active_ticks": 36941,
+  "successes": 77,
+  "falls": 2,
+  "hold_goal_s": 0.19
+}

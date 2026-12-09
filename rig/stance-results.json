@@ -1,0 +1,506 @@
+{
+  "checkpoint_generation": 18,
+  "scenario": "stance",
+  "held_out_seed": 625873,
+  "horizon_s": 12.0,
+  "scripted_ready": 0,
+  "learned_ready": 14,
+  "cases": [
+    {
+      "start": {
+        "label": "nominal",
+        "velocity_x": 0.0,
+        "velocity_y": 0.0,
+        "timing_offset": 0.0,
+        "motor_scale": 1.0
+      },
+      "scripted": {
+        "score": 9.40319,
+        "fell": true,
+        "ready": false,
+        "time_s": 3.65,
+        "mounted_s": 3.26,
+        "final_mounted_s": 0.0,
+        "minimum_pelvis_m": 0.6171,
+        "right_tip_forward_m": -0.0069,
+        "left_tip_drift_m": 0.0232
+      },
+      "learned": {
+        "score": 35.71637,
+        "fell": false,
+        "ready": true,
+        "time_s": 11.99,
+        "mounted_s": 11.64,
+        "final_mounted_s": 11.64,
+        "minimum_pelvis_m": 0.798,
+        "right_tip_forward_m": -0.0003,
+        "left_tip_drift_m": 0.0036
+      }
+    },
+    {
+      "start": {
+        "label": "variation 1",
+        "velocity_x": -0.02103183798257134,
+        "velocity_y": 0.027930323141367452,
+        "timing_offset": 0.04,
+        "motor_scale": 0.9654680499470123
+      },
+      "scripted": {
+        "score": 5.50054,
+        "fell": true,
+        "ready": false,
+        "time_s": 2.41,
+        "mounted_s": 2.0,
+        "final_mounted_s": 2.0,
+        "minimum_pelvis_m": 0.6295,
+        "right_tip_forward_m": -0.0068,
+        "left_tip_drift_m": 0.0179
+      },
+      "learned": {
+        "score": 35.585,
+        "fell": false,
+        "ready": true,
+        "time_s": 11.99,
+        "mounted_s": 11.6,
+        "final_mounted_s": 11.6,
+        "minimum_pelvis_m": 0.798,
+        "right_tip_forward_m": -0.0005,
+        "left_tip_drift_m": 0.0039
+      }
+    },
+    {
+      "start": {
+        "label": "variation 2",
+        "velocity_x": -0.018306890416554616,
+        "velocity_y": -0.008387459230313518,
+        "timing_offset": 0.0,
+        "motor_scale": 0.9798968054023058
+      },
+      "scripted": {
+        "score": 5.69081,
+        "fell": true,
+        "ready": false,
+        "time_s": 2.43,
+        "mounted_s": 2.06,
+        "final_mounted_s": 2.06,
+        "minimum_pelvis_m": 0.6338,
+        "right_tip_forward_m": -0.0065,
+        "left_tip_drift_m": 0.0166
+      },
+      "learned": {
+        "score": 35.70882,
+        "fell": false,
+        "ready": true,
+        "time_s": 11.99,
+        "mounted_s": 11.64,
+        "final_mounted_s": 11.64,
+        "minimum_pelvis_m": 0.798,
+        "right_tip_forward_m": -0.0005,
+        "left_tip_drift_m": 0.0036
+      }
+    },
+    {
+      "start": {
+        "label": "variation 3",
+        "velocity_x": 0.0413284461317938,
+        "velocity_y": 0.010467742402055724,
+        "timing_offset": 0.04,
+        "motor_scale": 0.9229063674795356
+      },
+      "scripted": {
+        "score": 4.66147,
+        "fell": true,
+        "ready": false,
+        "time_s": 2.15,
+        "mounted_s": 1.72,
+        "final_mounted_s": 0.0,
+        "minimum_pelvis_m": 0.604,
+        "right_tip_forward_m": 0.0082,
+        "left_tip_drift_m": 0.0167
+      },
+      "learned": {
+        "score": 35.54917,
+        "fell": false,
+        "ready": true,
+        "time_s": 11.99,
+        "mounted_s": 11.6,
+        "final_mounted_s": 11.6,
+        "minimum_pelvis_m": 0.798,
+        "right_tip_forward_m": 0.0001,
+        "left_tip_drift_m": 0.0039
+      }
+    },
+    {
+      "start": {
+        "label": "variation 4",
+        "velocity_x": -0.0707314856667275,
+        "velocity_y": 0.07946160172620768,
+        "timing_offset": -0.04,
+        "motor_scale": 0.9336429867692764
+      },
+      "scripted": {
+        "score": 3.86126,
+        "fell": true,
+        "ready": false,
+        "time_s": 1.79,
+        "mounted_s": 1.46,
+        "final_mounted_s": 1.46,
+        "minimum_pelvis_m": 0.6312,
+        "right_tip_forward_m": -0.0073,
+        "left_tip_drift_m": 0.0171
+      },
+      "learned": {
+        "score": 6.96662,
+        "fell": true,
+        "ready": false,
+        "time_s": 2.87,
+        "mounted_s": 2.52,
+        "final_mounted_s": 0.02,
+        "minimum_pelvis_m": 0.4879,
+        "right_tip_forward_m": -0.0219,
+        "left_tip_drift_m": 0.0359
+      }
+    },
+    {
+      "start": {
+        "label": "variation 5",
+        "velocity_x": -0.02225096788575469,
+        "velocity_y": 0.07761304930382777,
+        "timing_offset": -0.04,
+        "motor_scale": 0.949961903614552
+      },
+      "scripted": {
+        "score": 5.43605,
+        "fell": true,
+        "ready": false,
+        "time_s": 2.31,
+        "mounted_s": 1.98,
+        "final_mounted_s": 1.98,
+        "minimum_pelvis_m": 0.6291,
+        "right_tip_forward_m": -0.0069,
+        "left_tip_drift_m": 0.0181
+      },
+      "learned": {
+        "score": 35.82698,
+        "fell": false,
+        "ready": true,
+        "time_s": 11.99,
+        "mounted_s": 11.68,
+        "final_mounted_s": 11.68,
+        "minimum_pelvis_m": 0.7981,
+        "right_tip_forward_m": -0.0005,
+        "left_tip_drift_m": 0.0044
+      }
+    },
+    {
+      "start": {
+        "label": "variation 6",
+        "velocity_x": 0.027469939482053965,
+        "velocity_y": -0.004883243362070591,
+        "timing_offset": 0.04,
+        "motor_scale": 0.9911754897230786
+      },
+      "scripted": {
+        "score": 5.28422,
+        "fell": true,
+        "ready": false,
+        "time_s": 2.35,
+        "mounted_s": 1.94,
+        "final_mounted_s": 1.94,
+        "minimum_pelvis_m": 0.6023,
+        "right_tip_forward_m": 0.008,
+        "left_tip_drift_m": 0.0199
+      },
+      "learned": {
+        "score": 35.57025,
+        "fell": false,
+        "ready": true,
+        "time_s": 11.99,
+        "mounted_s": 11.6,
+        "final_mounted_s": 11.6,
+        "minimum_pelvis_m": 0.798,
+        "right_tip_forward_m": -0.0001,
+        "left_tip_drift_m": 0.0036
+      }
+    },
+    {
+      "start": {
+        "label": "variation 7",
+        "velocity_x": 0.055386157707972714,
+        "velocity_y": -0.05950505362539672,
+        "timing_offset": 0.04,
+        "motor_scale": 0.9579781011246522
+      },
+      "scripted": {
+        "score": 4.23511,
+        "fell": true,
+        "ready": false,
+        "time_s": 2.01,
+        "mounted_s": 1.58,
+        "final_mounted_s": 0.0,
+        "minimum_pelvis_m": 0.6025,
+        "right_tip_forward_m": 0.0081,
+        "left_tip_drift_m": 0.0185
+      },
+      "learned": {
+        "score": 35.51108,
+        "fell": false,
+        "ready": true,
+        "time_s": 11.99,
+        "mounted_s": 11.6,
+        "final_mounted_s": 11.6,
+        "minimum_pelvis_m": 0.7979,
+        "right_tip_forward_m": 0.0002,
+        "left_tip_drift_m": 0.0034
+      }
+    },
+    {
+      "start": {
+        "label": "variation 8",
+        "velocity_x": 0.018440510674648497,
+        "velocity_y": -0.056010573623393456,
+        "timing_offset": 0.0,
+        "motor_scale": 0.9560206708309756
+      },
+      "scripted": {
+        "score": 5.88502,
+        "fell": true,
+        "ready": false,
+        "time_s": 2.51,
+        "mounted_s": 2.14,
+        "final_mounted_s": 2.14,
+        "minimum_pelvis_m": 0.5956,
+        "right_tip_forward_m": 0.0084,
+        "left_tip_drift_m": 0.0198
+      },
+      "learned": {
+        "score": 35.70034,
+        "fell": false,
+        "ready": true,
+        "time_s": 11.99,
+        "mounted_s": 11.64,
+        "final_mounted_s": 11.64,
+        "minimum_pelvis_m": 0.798,
+        "right_tip_forward_m": -0.0002,
+        "left_tip_drift_m": 0.0031
+      }
+    },
+    {
+      "start": {
+        "label": "variation 9",
+        "velocity_x": -0.01749946888052674,
+        "velocity_y": -0.00855621027092214,
+        "timing_offset": 0.04,
+        "motor_scale": 0.9217064850882173
+      },
+      "scripted": {
+        "score": 5.74615,
+        "fell": true,
+        "ready": false,
+        "time_s": 2.49,
+        "mounted_s": 2.08,
+        "final_mounted_s": 2.08,
+        "minimum_pelvis_m": 0.6298,
+        "right_tip_forward_m": -0.0069,
+        "left_tip_drift_m": 0.0158
+      },
+      "learned": {
+        "score": 35.58735,
+        "fell": false,
+        "ready": true,
+        "time_s": 11.99,
+        "mounted_s": 11.6,
+        "final_mounted_s": 11.6,
+        "minimum_pelvis_m": 0.798,
+        "right_tip_forward_m": -0.0005,
+        "left_tip_drift_m": 0.0036
+      }
+    },
+    {
+      "start": {
+        "label": "variation 10",
+        "velocity_x": 0.0408667061157222,
+        "velocity_y": -0.010921879058564399,
+        "timing_offset": -0.04,
+        "motor_scale": 0.9649713898867733
+      },
+      "scripted": {
+        "score": 4.66489,
+        "fell": true,
+        "ready": false,
+        "time_s": 2.07,
+        "mounted_s": 1.72,
+        "final_mounted_s": 0.0,
+        "minimum_pelvis_m": 0.6067,
+        "right_tip_forward_m": 0.0079,
+        "left_tip_drift_m": 0.0174
+      },
+      "learned": {
+        "score": 35.79259,
+        "fell": false,
+        "ready": true,
+        "time_s": 11.99,
+        "mounted_s": 11.68,
+        "final_mounted_s": 11.68,
+        "minimum_pelvis_m": 0.7981,
+        "right_tip_forward_m": 0.0001,
+        "left_tip_drift_m": 0.0036
+      }
+    },
+    {
+      "start": {
+        "label": "variation 11",
+        "velocity_x": -0.005517635318529127,
+        "velocity_y": 0.031216589226690183,
+        "timing_offset": -0.04,
+        "motor_scale": 0.9993767491135398
+      },
+      "scripted": {
+        "score": 7.22482,
+        "fell": true,
+        "ready": false,
+        "time_s": 2.89,
+        "mounted_s": 2.56,
+        "final_mounted_s": 2.56,
+        "minimum_pelvis_m": 0.6339,
+        "right_tip_forward_m": -0.0064,
+        "left_tip_drift_m": 0.0181
+      },
+      "learned": {
+        "score": 35.83736,
+        "fell": false,
+        "ready": true,
+        "time_s": 11.99,
+        "mounted_s": 11.68,
+        "final_mounted_s": 11.68,
+        "minimum_pelvis_m": 0.7981,
+        "right_tip_forward_m": -0.0004,
+        "left_tip_drift_m": 0.0039
+      }
+    },
+    {
+      "start": {
+        "label": "variation 12",
+        "velocity_x": -0.0758429853958552,
+        "velocity_y": -0.006560509976094447,
+        "timing_offset": 0.0,
+        "motor_scale": 0.896893368945123
+      },
+      "scripted": {
+        "score": 3.79177,
+        "fell": true,
+        "ready": false,
+        "time_s": 1.81,
+        "mounted_s": 1.44,
+        "final_mounted_s": 1.44,
+        "minimum_pelvis_m": 0.6227,
+        "right_tip_forward_m": -0.008,
+        "left_tip_drift_m": 0.0173
+      },
+      "learned": {
+        "score": 5.78309,
+        "fell": true,
+        "ready": false,
+        "time_s": 2.51,
+        "mounted_s": 2.12,
+        "final_mounted_s": 0.0,
+        "minimum_pelvis_m": 0.4968,
+        "right_tip_forward_m": -0.022,
+        "left_tip_drift_m": 0.031
+      }
+    },
+    {
+      "start": {
+        "label": "variation 13",
+        "velocity_x": 0.05233256119583464,
+        "velocity_y": 0.020119317361767378,
+        "timing_offset": 0.04,
+        "motor_scale": 0.9446808467756215
+      },
+      "scripted": {
+        "score": 4.35707,
+        "fell": true,
+        "ready": false,
+        "time_s": 2.05,
+        "mounted_s": 1.64,
+        "final_mounted_s": 1.64,
+        "minimum_pelvis_m": 0.5893,
+        "right_tip_forward_m": 0.009,
+        "left_tip_drift_m": 0.0217
+      },
+      "learned": {
+        "score": 35.52482,
+        "fell": false,
+        "ready": true,
+        "time_s": 11.99,
+        "mounted_s": 11.6,
+        "final_mounted_s": 11.6,
+        "minimum_pelvis_m": 0.798,
+        "right_tip_forward_m": 0.0002,
+        "left_tip_drift_m": 0.0041
+      }
+    },
+    {
+      "start": {
+        "label": "variation 14",
+        "velocity_x": 0.060755267013366046,
+        "velocity_y": -0.07477378337964484,
+        "timing_offset": -0.04,
+        "motor_scale": 0.9708671613544481
+      },
+      "scripted": {
+        "score": 4.12078,
+        "fell": true,
+        "ready": false,
+        "time_s": 1.89,
+        "mounted_s": 1.56,
+        "final_mounted_s": 1.56,
+        "minimum_pelvis_m": 0.5948,
+        "right_tip_forward_m": 0.0086,
+        "left_tip_drift_m": 0.02
+      },
+      "learned": {
+        "score": 35.73349,
+        "fell": false,
+        "ready": true,
+        "time_s": 11.99,
+        "mounted_s": 11.68,
+        "final_mounted_s": 11.68,
+        "minimum_pelvis_m": 0.7978,
+        "right_tip_forward_m": 0.0003,
+        "left_tip_drift_m": 0.0034
+      }
+    },
+    {
+      "start": {
+        "label": "variation 15",
+        "velocity_x": -0.0006648110543213542,
+        "velocity_y": -0.03205944995888832,
+        "timing_offset": -0.04,
+        "motor_scale": 0.9558872769745652
+      },
+      "scripted": {
+        "score": 8.97884,
+        "fell": true,
+        "ready": false,
+        "time_s": 3.47,
+        "mounted_s": 3.12,
+        "final_mounted_s": 0.0,
+        "minimum_pelvis_m": 0.6236,
+        "right_tip_forward_m": -0.007,
+        "left_tip_drift_m": 0.0194
+      },
+      "learned": {
+        "score": 35.83649,
+        "fell": false,
+        "ready": true,
+        "time_s": 11.99,
+        "mounted_s": 11.68,
+        "final_mounted_s": 11.68,
+        "minimum_pelvis_m": 0.7981,
+        "right_tip_forward_m": -0.0003,
+        "left_tip_drift_m": 0.0033
+      }
+    }
+  ]
+}

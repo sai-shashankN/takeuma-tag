@@ -1,0 +1,129 @@
+{'reference': {'replanted': 11, 'full': 7, 'fell': 0}, 'literal': {'replanted': 0, 'full': 0, 'fell': 12}, 'corrected': {'replanted': 11, 'full': 7, 'fell': 0}}; corrected control trace matches: True
+oracle exit 0
+warm-started from rig\walking\rl-lift\ppo-v6-2m\ppo-1000000.zip
+BC epoch 1/12: weighted MSE 0.594480
+BC epoch 2/12: weighted MSE 0.082574
+BC epoch 3/12: weighted MSE 0.060619
+BC epoch 4/12: weighted MSE 0.051325
+BC epoch 5/12: weighted MSE 0.045621
+BC epoch 6/12: weighted MSE 0.041600
+BC epoch 7/12: weighted MSE 0.038396
+BC epoch 8/12: weighted MSE 0.035800
+BC epoch 9/12: weighted MSE 0.033657
+BC epoch 10/12: weighted MSE 0.031835
+BC epoch 11/12: weighted MSE 0.030320
+BC epoch 12/12: weighted MSE 0.028978
+Saved rig\walking\rl-lift\bc-v8-bounded.zip. Old linear labels outside bounds: 0.82%
+BC OK
+v6: 66/120 full, 107 replants, 2 falls, residual saturation 88.1%, mean |raw motor| 2.70
+v8: 0/120 full, 22 replants, 79 falls, residual saturation 3.8%, mean |raw motor| 0.33
+Zero-shot target missed. See rig\walking\rl-lift\zero-shot-v8-bounded-vs-v6.json
+COMPARE PASS
+Using cpu device
+warm-started from rig\walking\rl-lift\bc-v8-bounded.zip
+0 steps | validation 0/120 full, 79 falls, LCB 0.000 | test 0/36 full at 0.15s
+Logging to rig\walking\rl-lift\ppo-v8-bounded-1m\tensorboard\PPO_1
+-----------------------------------------
+| lift/                   |             |
+|    fell                 | 0.923       |
+|    mean_abs_pull_N      | 10.8        |
+|    target_replanted     | 0           |
+| reward_sums/            |             |
+|    air_overrun          | -0.26       |
+|    approach             | 0.227       |
+|    cap_up_timeout       | -0.154      |
+|    early_place          | -0.108      |
+|    effort               | -0.602      |
+|    fall                 | -13.8       |
+|    friction_margin      | -0.914      |
+|    hold_proximity       | 0.03        |
+|    hold_tick            | 0.0875      |
+|    place_progress       | -0.004      |
+|    pull_slew            | -2.73       |
+|    replant              | 0           |
+|    replant_ready        | -6.52e-05   |
+|    residual             | -0.878      |
+|    residual_slew        | -1.76       |
+|    shoe_high            | -1.16       |
+|    shoe_low             | -9.52       |
+|    slip_speed           | -8.65       |
+|    stance_cop           | -13.1       |
+|    useful_pull          | -7.06e-06   |
+| rollout/                |             |
+|    ep_len_mean          | 233         |
+|    ep_rew_mean          | -53.1       |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 1955        |
+|    iterations           | 5           |
+|    time_elapsed         | 31          |
+|    total_timesteps      | 61440       |
+| train/                  |             |
+|    approx_kl            | 0.005732275 |
+|    clip_fraction        | 0.18        |
+|    clip_range           | 0.1         |
+|    entropy_loss         | -13.3       |
+|    explained_variance   | 0.883       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 1.98        |
+|    n_updates            | 20          |
+|    policy_gradient_loss | -0.00991    |
+|    std                  | 0.669       |
+|    value_loss           | 4.6         |
+-----------------------------------------
+100,008 steps | validation 0/120 full, 76 falls, LCB 0.000 | test 0/36 full at 0.15s
+------------------------------------------------
+| eval/                         |              |
+|    falls                      | 76           |
+|    mean_abs_raw_motor         | 0.326        |
+|    mean_pull_N                | 1.96         |
+|    raw_motor_outside_fraction | 0.0282       |
+|    successes                  | 0            |
+|    wilson_lcb                 | 0            |
+| lift/                         |              |
+|    fell                       | 0.909        |
+|    mean_abs_pull_N            | 10.7         |
+|    target_replanted           | 0            |
+| reward_sums/                  |              |
+|    air_overrun                | -0.288       |
+|    approach                   | 0.227        |
+|    cap_up_timeout             | -0.151       |
+|    early_place                | -0.129       |
+|    effort                     | -0.601       |
+|    fall                       | -13.6        |
+|    friction_margin            | -0.906       |
+|    hold_proximity             | 0.0331       |
+|    hold_tick                  | 0.0964       |
+|    place_progress             | -0.00939     |
+|    pull_slew                  | -2.52        |
+|    replant                    | 0            |
+|    replant_ready              | -8.11e-05    |
+|    residual                   | -0.878       |
+|    residual_slew              | -1.75        |
+|    shoe_high                  | -1.1         |
+|    shoe_low                   | -9.93        |
+|    slip_speed                 | -8.42        |
+|    stance_cop                 | -13.2        |
+|    useful_pull                | -8.21e-06    |
+| rollout/                      |              |
+|    ep_len_mean                | 231          |
+|    ep_rew_mean                | -52.7        |
+|    success_rate               | 0            |
+| time/                         |              |
+|    fps                        | 1448         |
+|    iterations                 | 10           |
+|    time_elapsed               | 84           |
+|    total_timesteps            | 122880       |
+| train/                        |              |
+|    approx_kl                  | 0.0052721486 |
+|    clip_fraction              | 0.197        |
+|    clip_range                 | 0.1          |
+|    entropy_loss               | -13.3        |
+|    explained_variance         | 0.908        |
+|    learning_rate              | 0.0001       |
+|    loss                       | 1.75         |
+|    n_updates                  | 45           |
+|    policy_gradient_loss       | -0.0131      |
+|    std                        | 0.671        |
+|    value_loss                 | 3.5          |
+------------------------------------------------

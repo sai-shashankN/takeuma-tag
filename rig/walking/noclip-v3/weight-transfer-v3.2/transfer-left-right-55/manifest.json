@@ -1,0 +1,51 @@
+{
+  "id": "transfer-left-right-55-v3.2",
+  "status": "promoted at 55%; out-and-back plus hold kicks passed 10/10",
+  "created": "2026-12-07T16:46:28+00:00",
+  "command": "C:/Python313/python.exe rig/walking/noclip-v3/weight-transfer-v3.2/run_transfer.py --controller rig/walking/noclip-v3/standing-v3.2/round2/standing-lqr-v3.2/lqr-controller.json --knots rig/walking/noclip-v3/weight-transfer-v3.2/transfer-left-right-55/schedule.json --out rig/walking/noclip-v3/weight-transfer-v3.2/repro-gate.json --target .55 --ramp 2",
+  "working_directory": "C:\\Users\\LENOVO\\Specializations\\RAS\\TakeumaTag",
+  "seed": "deterministic",
+  "python": "3.13.3",
+  "mujoco": "3.17.0",
+  "numpy": "2.5.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "timestep_s": 0.002,
+  "control_period_s": 0.012,
+  "grip": {
+    "stiffness": 20.0,
+    "damping": 1.0,
+    "cap": 8.0,
+    "tilt_stiffness": 60.0,
+    "tilt_damping": 4.0,
+    "tilt_cap": 15.0
+  },
+  "scripts": {
+    "standing_reset.py": "dfa2419cda86818b5665187c18d73cf1a54073ec256ff2438747e0927ab1bd49",
+    "standing_lqr.py": "cf2dbadd5034f2a3de87dffb2ce193cfc88000dece43c8c470e7d50b41802c33",
+    "grip.py": "407b1abb2e8e3f4bd57bc3d76a18f67a5be9f11878349bad23790d7643bda904",
+    "weight_transfer.py": "6fc26b8c8f25e96bbde3136e527ac392596272cdc877b5c942f7571d4b5f13f9",
+    "pole_lift.py": "a2750f9ee8c15bd056881598df2756313b17f0a58861da81de29d5818aa45095",
+    "tvlqr_lift.py": "fef40418a3fd36c841d8f3ecf5a67e2902eda48ed99563a3cbfd200d5eb63568",
+    "single_support.py": "7bd40aa12cda7d5173966bfff362e23e36b43fb36879086b4d9a2d2984c67b91",
+    "one_stilt.py": "66baf17bbf6f2be0d2439cbad05f5c222a0bea1edd1d1c173fdf06e3650184cd",
+    "ilqr_lift.py": "1d1f98d1fd2bf1de112b13f938dfb24097fdce8dfb1d27b8c16671b95e44fada",
+    "takeuma_standing.xml": "54a8e4cc6a106aa6885eefd3c2fdddbb6b5a56d5e54ef77689fab09aa4992ec6"
+  },
+  "inputs": {
+    "rig/walking/noclip-v3/standing-v3.2/round2/standing-lqr-v3.2/lqr-controller.json": "e3123511eee55fca5b348481b6b44ae90e30bf0cda6dc2d0642ad385de240a1b",
+    "rig/standing_reset.py": "dfa2419cda86818b5665187c18d73cf1a54073ec256ff2438747e0927ab1bd49",
+    "rig/contact_geometry.py": "b163db1af6bbfa6fdab72ecc463c7193f475967dfca1e3681d2f34473599f219",
+    "rig/capture_placement.py": "8ec154816a94acdec2b38f6dc69d2b0537498db0da82a69c01dadad71a4e9bfd",
+    "rig/walking/noclip-v3/weight-transfer-v3.2/solve_knots.py": "d0231f4f8234a4cb0979b712cf47753869818718fe274d0bcd6a8bfc034ef3c8",
+    "rig/walking/noclip-v3/weight-transfer-v3.2/run_transfer.py": "b461dd81c94e6fb372fc45db30989288fce9568d98c4992f7eca6c5bec022116",
+    "rig/walking/noclip-v3/weight-transfer-v3.2/knots-first.json": "328d76b3a67ac20be009f51012c7fe9b690842a09a966f3778048aa7d52aeb1f"
+  },
+  "outputs": {
+    "rig/walking/noclip-v3/weight-transfer-v3.2/transfer-left-right-55/schedule.json": "a00ec603f809500607a770e8132b4a849f1944c315bb51765372e0f6e1b15492",
+    "rig/walking/noclip-v3/weight-transfer-v3.2/transfer-left-right-55/gate.json": "160b99b3201873548121cec40d96224e19ab0baeb7e8b2ce8c65f4c6d72422de",
+    "rig/walking/noclip-v3/weight-transfer-v3.2/transfer-left-right-55/left-replay.json": "7fa7fb0df84b88f15a43edb769d18589ae1df25757b65811c2917e8ab351edae",
+    "rig/walking/noclip-v3/weight-transfer-v3.2/transfer-left-right-55/left-loads.json": "9c118bbe0f43cbef84c7a04a754dafb3cfa2d607e6ed5ebb29e8dd31cba55c1c",
+    "rig/walking/noclip-v3/weight-transfer-v3.2/transfer-left-right-55/left-transfer.gif": "76fdc017c801dd41ef2ce12c6fe61023f4769c02fe99e85402bdde6ec602765e"
+  },
+  "git_commit": null
+}

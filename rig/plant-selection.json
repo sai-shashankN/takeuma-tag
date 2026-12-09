@@ -1,0 +1,101 @@
+{
+  "suite": "selection",
+  "seed": 419381,
+  "horizon_s": 8.5,
+  "trial_count": 42,
+  "selected": "cem-long-hold-mid-freeze",
+  "selection": {
+    "previous": {
+      "results": {
+        "trials": 42,
+        "strict": 0,
+        "relaxed": 0,
+        "falls": 42,
+        "median_time_s": 3.98,
+        "median_max_drift_m": 0.112,
+        "median_capture_distance_m": 0.0355,
+        "median_peak_peg_load_n": 1251.1
+      }
+    },
+    "cem-long-hold-freeze": {
+      "results": {
+        "trials": 42,
+        "strict": 33,
+        "relaxed": 33,
+        "falls": 6,
+        "median_time_s": 8.5,
+        "median_max_drift_m": 0.0155,
+        "median_capture_distance_m": 0.0046,
+        "median_peak_peg_load_n": 886.6
+      },
+      "method": "CEM-profile",
+      "generation": 79,
+      "update": null,
+      "seed": 804112
+    },
+    "cem-long-hold-mid-freeze": {
+      "results": {
+        "trials": 42,
+        "strict": 34,
+        "relaxed": 34,
+        "falls": 6,
+        "median_time_s": 8.5,
+        "median_max_drift_m": 0.0155,
+        "median_capture_distance_m": 0.0046,
+        "median_peak_peg_load_n": 499.2
+      },
+      "method": "CEM-profile",
+      "generation": 36,
+      "update": null,
+      "seed": 804112
+    },
+    "cem-holding-tail-freeze": {
+      "results": {
+        "trials": 42,
+        "strict": 28,
+        "relaxed": 28,
+        "falls": 11,
+        "median_time_s": 8.5,
+        "median_max_drift_m": 0.0166,
+        "median_capture_distance_m": 0.0046,
+        "median_peak_peg_load_n": 734.1
+      },
+      "method": "CEM-tail",
+      "generation": 68,
+      "update": null,
+      "seed": 804113
+    },
+    "ppo-long-hold-freeze": {
+      "results": {
+        "trials": 42,
+        "strict": 33,
+        "relaxed": 33,
+        "falls": 6,
+        "median_time_s": 8.5,
+        "median_max_drift_m": 0.0176,
+        "median_capture_distance_m": 0.0046,
+        "median_peak_peg_load_n": 540.8
+      },
+      "method": "PPO",
+      "generation": null,
+      "update": 110,
+      "seed": 184442
+    },
+    "cem-wide-velocity-freeze": {
+      "results": {
+        "trials": 42,
+        "strict": 31,
+        "relaxed": 31,
+        "falls": 9,
+        "median_time_s": 8.5,
+        "median_max_drift_m": 0.0163,
+        "median_capture_distance_m": 0.0046,
+        "median_peak_peg_load_n": 662.0
+      },
+      "method": "CEM-profile",
+      "generation": 34,
+      "update": null,
+      "seed": 804114
+    }
+  }
+}

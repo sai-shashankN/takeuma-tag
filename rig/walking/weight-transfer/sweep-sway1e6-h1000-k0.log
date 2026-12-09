@@ -1,0 +1,6 @@
+  knot at 0.000 rad: settled after 5 s, max joint speed 0.017
+1 knots saved to rig\walking\weight-transfer\schedule-left-sway1e6-h1000-k0.json
+shift 0.120 rad: ok   right shoe max offset 9.3 mm; left tip share during hold 0.679 (min) 0.691 (mean), back to 0.5; right shoe min 0.245 of weight; CoM 67.3 mm; peak lean 7.4°; rms 4.72°
+shift 0.150 rad: FELL right shoe max offset 491.0 mm; left tip share during hold 0.709 (min) 0.742 (mean), back to None; right shoe min 0.08 of weight; CoM 86.1 mm; peak lean 38.1°; rms 12.38°
+shift 0.180 rad: FELL right shoe max offset 134.1 mm; left tip share during hold 0.486 (min) 0.941 (mean), back to None; right shoe min 0.0 of weight; CoM 221.2 mm; peak lean 38.3°; rms 13.34°
+shift 0.210 rad: FELL right shoe max offset 626.9 mm; left tip share during hold 0.385 (min) 0.949 (mean), back to None; right shoe min 0.0 of weight; CoM 247.6 mm; peak lean 39.9°; rms 7.28°

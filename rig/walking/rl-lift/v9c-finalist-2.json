@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "v9_lift_reference",
+  "parameters": {
+    "shift_mm": 24.704238663008443,
+    "shift_lead_s": 0.14660600122568795,
+    "lift_height_scale": 0.47225200498721515,
+    "pull_hold_s": 0.12149570514959052,
+    "release_s": 0.174242410337542
+  }
+}

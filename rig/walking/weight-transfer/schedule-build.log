@@ -1,0 +1,5 @@
+  knot at 0.000 rad: settled after 5 s, max joint speed 0.000
+  knot at 0.025 rad: settled, left tip share 54.0%, max joint speed 0.003
+  knot at 0.050 rad: settled, left tip share 58.2%, max joint speed 0.013
+  knot at 0.075 rad: fell at 9.46 s, schedule stops
+3 knots saved to C:\Users\LENOVO\Specializations\RAS\TakeumaTag\rig\walking\weight-transfer\schedule-left.json

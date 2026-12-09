@@ -1,0 +1,51 @@
+collected 50/250 episodes
+collected 100/250 episodes
+collected 150/250 episodes
+collected 200/250 episodes
+collected 250/250 episodes
+collected 50/250 episodes
+collected 100/250 episodes
+collected 150/250 episodes
+collected 200/250 episodes
+collected 250/250 episodes
+Eligible joint share of weighted BC error: 3.5%
+diag 0
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\Specializations\RAS\TakeumaTag\rig\walking\rl-lift\v8g.py", line 201, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\LENOVO\Specializations\RAS\TakeumaTag\rig\walking\rl-lift\v8g.py", line 197, in main
+    (diagnostic if args.mode == "diagnose" else gate)(args)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\LENOVO\Specializations\RAS\TakeumaTag\rig\walking\rl-lift\v8g.py", line 109, in gate
+    cap_probe = CappedMean(linear, [True, True, False], MEAN_CAP)
+  File "C:\Users\LENOVO\Specializations\RAS\TakeumaTag\rig\walking\rl-lift\lift_v8g_policy.py", line 12, in __init__
+    self.load_state_dict(layer.state_dict())
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\torch\nn\modules\module.py", line 2643, in load_state_dict
+    raise RuntimeError(
+    ...<3 lines>...
+    )
+RuntimeError: Error(s) in loading state_dict for CappedMean:
+	Missing key(s) in state_dict: "bias". 
+gate 1
+usage: smoke.py [-h] --out OUT [--workers WORKERS] [--steps STEPS]
+                [--version {v1,v2,v3,v4,v5,v6,v7,v8}]
+                [--eval-every EVAL_EVERY]
+                [--abort-no-replant-at ABORT_NO_REPLANT_AT]
+                [--require-replant] [--init-from INIT_FROM]
+                [--bias-profile BIAS_PROFILE] [--v8e] [--v8g-gate V8G_GATE]
+                [--init-std INIT_STD | --init-std-from-demos]
+                [--critic-warmup-steps CRITIC_WARMUP_STEPS]
+                [--bc-beta BC_BETA] [--bc-beta-min BC_BETA_MIN]
+                [--bc-decay-steps BC_DECAY_STEPS]
+                [--pull-tau-ms {0,10,20,30,50}] [--tau-sweep TAU_SWEEP]
+                [--learning-rate LEARNING_RATE]
+                [--final-learning-rate FINAL_LEARNING_RATE]
+                [--target-kl TARGET_KL] [--n-steps N_STEPS]
+                [--batch-size BATCH_SIZE] [--n-epochs N_EPOCHS]
+                [--clip-range CLIP_RANGE] [--ent-coef ENT_COEF]
+                [--max-grad-norm MAX_GRAD_NORM]
+                {check,physics,train}
+smoke.py: error: [Errno 2] No such file or directory: 'rig\\walking\\rl-lift\\v8g-gate.json'
+ppo 2

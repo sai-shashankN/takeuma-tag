@@ -1,0 +1,18 @@
+{
+  "steps": 300000,
+  "best_step": 0,
+  "best_validation_lcb": 0.46081543419687576,
+  "stop_reason": "validation LCB did not improve for three evaluations",
+  "elapsed_s": 234.38473140005954,
+  "steps_per_s": 1279.9468557870566,
+  "approx_kl": 0.001966201001778245,
+  "clip_fraction": 0.06394856770833333,
+  "learning_rate": 3e-05,
+  "target_kl": 0.015,
+  "ent_coef": 0.0005,
+  "ppo_switch": {
+    "step": 250008,
+    "reason": "scheduled_250k_transition"
+  },
+  "train_assist_N": 1.640704
+}

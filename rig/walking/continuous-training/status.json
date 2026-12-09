@@ -1,0 +1,17 @@
+{
+  "prefix": "repeat-pair-six-verify-step-8.json",
+  "verified_steps": 8,
+  "round": 317,
+  "champions": {
+    "reach": "step-009-round-000316-reach.json",
+    "settle": "step-009-round-000317-settle.json",
+    "middle": "step-009-round-000315-middle.json"
+  },
+  "failures": 0,
+  "candidate": "step-009-round-000317-settle.json",
+  "profile": "settle",
+  "pid": 6420,
+  "reason": "Stop requested",
+  "status": "stopped",
+  "updated_utc": "2026-12-07T04:21:02.708860+00:00"
+}

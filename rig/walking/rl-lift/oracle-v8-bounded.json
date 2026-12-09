@@ -1,0 +1,730 @@
+{
+  "counts": {
+    "reference": {
+      "replanted": 11,
+      "full": 7,
+      "fell": 0
+    },
+    "literal": {
+      "replanted": 0,
+      "full": 0,
+      "fell": 12
+    },
+    "corrected": {
+      "replanted": 11,
+      "full": 7,
+      "fell": 0
+    }
+  },
+  "corrected_matches_reference": true,
+  "cases": [
+    {
+      "seed": 2701,
+      "reference": {
+        "seed": 2701,
+        "replanted": true,
+        "full": true,
+        "fell": false,
+        "ticks": 306,
+        "active_motor_clip_fraction": 0.0
+      },
+      "literal": {
+        "seed": 2701,
+        "replanted": false,
+        "full": false,
+        "fell": true,
+        "ticks": 255,
+        "active_motor_clip_fraction": 0.051875,
+        "first_difference_tick": {
+          "observation": 83,
+          "teacher_action": 83,
+          "ctrl": 83,
+          "qpos": 83,
+          "qvel": 83
+        },
+        "max_abs_error": {
+          "observation": 6.945086479187012,
+          "teacher_action": 2.0,
+          "ctrl": 0.6,
+          "qpos": 0.5304178002582978,
+          "qvel": 6.945086411667874
+        },
+        "first_motor_clip_tick": 87,
+        "clipped_motor_commands": 83
+      },
+      "corrected": {
+        "seed": 2701,
+        "replanted": true,
+        "full": true,
+        "fell": false,
+        "ticks": 306,
+        "active_motor_clip_fraction": 0.0,
+        "first_difference_tick": {
+          "observation": null,
+          "teacher_action": null,
+          "ctrl": null,
+          "qpos": null,
+          "qvel": null
+        },
+        "max_abs_error": {
+          "observation": 0.0,
+          "teacher_action": 0.0,
+          "ctrl": 0.0,
+          "qpos": 0.0,
+          "qvel": 0.0
+        },
+        "first_motor_clip_tick": null,
+        "clipped_motor_commands": 0
+      }
+    },
+    {
+      "seed": 2702,
+      "reference": {
+        "seed": 2702,
+        "replanted": true,
+        "full": true,
+        "fell": false,
+        "ticks": 302,
+        "active_motor_clip_fraction": 0.0
+      },
+      "literal": {
+        "seed": 2702,
+        "replanted": false,
+        "full": false,
+        "fell": true,
+        "ticks": 247,
+        "active_motor_clip_fraction": 0.045625,
+        "first_difference_tick": {
+          "observation": 79,
+          "teacher_action": 79,
+          "ctrl": 79,
+          "qpos": 79,
+          "qvel": 79
+        },
+        "max_abs_error": {
+          "observation": 9.2296724319458,
+          "teacher_action": 2.0,
+          "ctrl": 0.6,
+          "qpos": 0.523386253742545,
+          "qvel": 9.229672369069018
+        },
+        "first_motor_clip_tick": 102,
+        "clipped_motor_commands": 73
+      },
+      "corrected": {
+        "seed": 2702,
+        "replanted": true,
+        "full": true,
+        "fell": false,
+        "ticks": 302,
+        "active_motor_clip_fraction": 0.0,
+        "first_difference_tick": {
+          "observation": null,
+          "teacher_action": null,
+          "ctrl": null,
+          "qpos": null,
+          "qvel": null
+        },
+        "max_abs_error": {
+          "observation": 0.0,
+          "teacher_action": 0.0,
+          "ctrl": 0.0,
+          "qpos": 0.0,
+          "qvel": 0.0
+        },
+        "first_motor_clip_tick": null,
+        "clipped_motor_commands": 0
+      }
+    },
+    {
+      "seed": 2703,
+      "reference": {
+        "seed": 2703,
+        "replanted": true,
+        "full": true,
+        "fell": false,
+        "ticks": 311,
+        "active_motor_clip_fraction": 0.0
+      },
+      "literal": {
+        "seed": 2703,
+        "replanted": false,
+        "full": false,
+        "fell": true,
+        "ticks": 254,
+        "active_motor_clip_fraction": 0.054375,
+        "first_difference_tick": {
+          "observation": 88,
+          "teacher_action": 88,
+          "ctrl": 88,
+          "qpos": 88,
+          "qvel": 88
+        },
+        "max_abs_error": {
+          "observation": 9.737195014953613,
+          "teacher_action": 2.0,
+          "ctrl": 0.6000000000000001,
+          "qpos": 0.4956530108532186,
+          "qvel": 9.737194798340928
+        },
+        "first_motor_clip_tick": 92,
+        "clipped_motor_commands": 87
+      },
+      "corrected": {
+        "seed": 2703,
+        "replanted": true,
+        "full": true,
+        "fell": false,
+        "ticks": 311,
+        "active_motor_clip_fraction": 0.0,
+        "first_difference_tick": {
+          "observation": null,
+          "teacher_action": null,
+          "ctrl": null,
+          "qpos": null,
+          "qvel": null
+        },
+        "max_abs_error": {
+          "observation": 0.0,
+          "teacher_action": 0.0,
+          "ctrl": 0.0,
+          "qpos": 0.0,
+          "qvel": 0.0
+        },
+        "first_motor_clip_tick": null,
+        "clipped_motor_commands": 0
+      }
+    },
+    {
+      "seed": 2704,
+      "reference": {
+        "seed": 2704,
+        "replanted": true,
+        "full": true,
+        "fell": false,
+        "ticks": 312,
+        "active_motor_clip_fraction": 0.0
+      },
+      "literal": {
+        "seed": 2704,
+        "replanted": false,
+        "full": false,
+        "fell": true,
+        "ticks": 265,
+        "active_motor_clip_fraction": 0.04125,
+        "first_difference_tick": {
+          "observation": 89,
+          "teacher_action": 89,
+          "ctrl": 89,
+          "qpos": 89,
+          "qvel": 89
+        },
+        "max_abs_error": {
+          "observation": 7.864937782287598,
+          "teacher_action": 2.0,
+          "ctrl": 0.6496459773836736,
+          "qpos": 0.522885221833651,
+          "qvel": 7.864937717144657
+        },
+        "first_motor_clip_tick": 93,
+        "clipped_motor_commands": 66
+      },
+      "corrected": {
+        "seed": 2704,
+        "replanted": true,
+        "full": true,
+        "fell": false,
+        "ticks": 312,
+        "active_motor_clip_fraction": 0.0,
+        "first_difference_tick": {
+          "observation": null,
+          "teacher_action": null,
+          "ctrl": null,
+          "qpos": null,
+          "qvel": null
+        },
+        "max_abs_error": {
+          "observation": 0.0,
+          "teacher_action": 0.0,
+          "ctrl": 0.0,
+          "qpos": 0.0,
+          "qvel": 0.0
+        },
+        "first_motor_clip_tick": null,
+        "clipped_motor_commands": 0
+      }
+    },
+    {
+      "seed": 2705,
+      "reference": {
+        "seed": 2705,
+        "replanted": true,
+        "full": true,
+        "fell": false,
+        "ticks": 308,
+        "active_motor_clip_fraction": 0.0
+      },
+      "literal": {
+        "seed": 2705,
+        "replanted": false,
+        "full": false,
+        "fell": true,
+        "ticks": 276,
+        "active_motor_clip_fraction": 0.04375,
+        "first_difference_tick": {
+          "observation": 85,
+          "teacher_action": 85,
+          "ctrl": 85,
+          "qpos": 85,
+          "qvel": 85
+        },
+        "max_abs_error": {
+          "observation": 9.717519760131836,
+          "teacher_action": 2.0,
+          "ctrl": 0.6000000000000001,
+          "qpos": 0.5131889228626975,
+          "qvel": 9.7175196576359
+        },
+        "first_motor_clip_tick": 87,
+        "clipped_motor_commands": 70
+      },
+      "corrected": {
+        "seed": 2705,
+        "replanted": true,
+        "full": true,
+        "fell": false,
+        "ticks": 308,
+        "active_motor_clip_fraction": 0.0,
+        "first_difference_tick": {
+          "observation": null,
+          "teacher_action": null,
+          "ctrl": null,
+          "qpos": null,
+          "qvel": null
+        },
+        "max_abs_error": {
+          "observation": 0.0,
+          "teacher_action": 0.0,
+          "ctrl": 0.0,
+          "qpos": 0.0,
+          "qvel": 0.0
+        },
+        "first_motor_clip_tick": null,
+        "clipped_motor_commands": 0
+      }
+    },
+    {
+      "seed": 2706,
+      "reference": {
+        "seed": 2706,
+        "replanted": true,
+        "full": true,
+        "fell": false,
+        "ticks": 306,
+        "active_motor_clip_fraction": 0.0
+      },
+      "literal": {
+        "seed": 2706,
+        "replanted": false,
+        "full": false,
+        "fell": true,
+        "ticks": 264,
+        "active_motor_clip_fraction": 0.051875,
+        "first_difference_tick": {
+          "observation": 83,
+          "teacher_action": 83,
+          "ctrl": 83,
+          "qpos": 83,
+          "qvel": 83
+        },
+        "max_abs_error": {
+          "observation": 9.447731018066406,
+          "teacher_action": 2.0,
+          "ctrl": 0.6000000000000001,
+          "qpos": 0.546502258332796,
+          "qvel": 8.068238064005682
+        },
+        "first_motor_clip_tick": 87,
+        "clipped_motor_commands": 83
+      },
+      "corrected": {
+        "seed": 2706,
+        "replanted": true,
+        "full": true,
+        "fell": false,
+        "ticks": 306,
+        "active_motor_clip_fraction": 0.0,
+        "first_difference_tick": {
+          "observation": null,
+          "teacher_action": null,
+          "ctrl": null,
+          "qpos": null,
+          "qvel": null
+        },
+        "max_abs_error": {
+          "observation": 0.0,
+          "teacher_action": 0.0,
+          "ctrl": 0.0,
+          "qpos": 0.0,
+          "qvel": 0.0
+        },
+        "first_motor_clip_tick": null,
+        "clipped_motor_commands": 0
+      }
+    },
+    {
+      "seed": 2707,
+      "reference": {
+        "seed": 2707,
+        "replanted": true,
+        "full": false,
+        "fell": false,
+        "ticks": 306,
+        "active_motor_clip_fraction": 0.0
+      },
+      "literal": {
+        "seed": 2707,
+        "replanted": false,
+        "full": false,
+        "fell": true,
+        "ticks": 258,
+        "active_motor_clip_fraction": 0.036875,
+        "first_difference_tick": {
+          "observation": 83,
+          "teacher_action": 83,
+          "ctrl": 83,
+          "qpos": 83,
+          "qvel": 83
+        },
+        "max_abs_error": {
+          "observation": 7.404199123382568,
+          "teacher_action": 2.0,
+          "ctrl": 0.6000000000000001,
+          "qpos": 0.48310642205029186,
+          "qvel": 7.4041992036869075
+        },
+        "first_motor_clip_tick": 106,
+        "clipped_motor_commands": 59
+      },
+      "corrected": {
+        "seed": 2707,
+        "replanted": true,
+        "full": false,
+        "fell": false,
+        "ticks": 306,
+        "active_motor_clip_fraction": 0.0,
+        "first_difference_tick": {
+          "observation": null,
+          "teacher_action": null,
+          "ctrl": null,
+          "qpos": null,
+          "qvel": null
+        },
+        "max_abs_error": {
+          "observation": 0.0,
+          "teacher_action": 0.0,
+          "ctrl": 0.0,
+          "qpos": 0.0,
+          "qvel": 0.0
+        },
+        "first_motor_clip_tick": null,
+        "clipped_motor_commands": 0
+      }
+    },
+    {
+      "seed": 2708,
+      "reference": {
+        "seed": 2708,
+        "replanted": true,
+        "full": false,
+        "fell": false,
+        "ticks": 309,
+        "active_motor_clip_fraction": 0.0
+      },
+      "literal": {
+        "seed": 2708,
+        "replanted": false,
+        "full": false,
+        "fell": true,
+        "ticks": 265,
+        "active_motor_clip_fraction": 0.0675,
+        "first_difference_tick": {
+          "observation": 86,
+          "teacher_action": 86,
+          "ctrl": 86,
+          "qpos": 86,
+          "qvel": 86
+        },
+        "max_abs_error": {
+          "observation": 10.180688858032227,
+          "teacher_action": 2.0,
+          "ctrl": 0.6000000000000001,
+          "qpos": 0.6138619256733173,
+          "qvel": 10.180688443726648
+        },
+        "first_motor_clip_tick": 88,
+        "clipped_motor_commands": 108
+      },
+      "corrected": {
+        "seed": 2708,
+        "replanted": true,
+        "full": false,
+        "fell": false,
+        "ticks": 309,
+        "active_motor_clip_fraction": 0.0,
+        "first_difference_tick": {
+          "observation": null,
+          "teacher_action": null,
+          "ctrl": null,
+          "qpos": null,
+          "qvel": null
+        },
+        "max_abs_error": {
+          "observation": 0.0,
+          "teacher_action": 0.0,
+          "ctrl": 0.0,
+          "qpos": 0.0,
+          "qvel": 0.0
+        },
+        "first_motor_clip_tick": null,
+        "clipped_motor_commands": 0
+      }
+    },
+    {
+      "seed": 2709,
+      "reference": {
+        "seed": 2709,
+        "replanted": true,
+        "full": false,
+        "fell": false,
+        "ticks": 311,
+        "active_motor_clip_fraction": 0.0
+      },
+      "literal": {
+        "seed": 2709,
+        "replanted": false,
+        "full": false,
+        "fell": true,
+        "ticks": 256,
+        "active_motor_clip_fraction": 0.05125,
+        "first_difference_tick": {
+          "observation": 88,
+          "teacher_action": 88,
+          "ctrl": 88,
+          "qpos": 88,
+          "qvel": 88
+        },
+        "max_abs_error": {
+          "observation": 10.709566116333008,
+          "teacher_action": 2.0,
+          "ctrl": 0.6002545246686425,
+          "qpos": 0.5239315693400224,
+          "qvel": 10.709566463064824
+        },
+        "first_motor_clip_tick": 111,
+        "clipped_motor_commands": 82
+      },
+      "corrected": {
+        "seed": 2709,
+        "replanted": true,
+        "full": false,
+        "fell": false,
+        "ticks": 311,
+        "active_motor_clip_fraction": 0.0,
+        "first_difference_tick": {
+          "observation": null,
+          "teacher_action": null,
+          "ctrl": null,
+          "qpos": null,
+          "qvel": null
+        },
+        "max_abs_error": {
+          "observation": 0.0,
+          "teacher_action": 0.0,
+          "ctrl": 0.0,
+          "qpos": 0.0,
+          "qvel": 0.0
+        },
+        "first_motor_clip_tick": null,
+        "clipped_motor_commands": 0
+      }
+    },
+    {
+      "seed": 2710,
+      "reference": {
+        "seed": 2710,
+        "replanted": false,
+        "full": false,
+        "fell": false,
+        "ticks": 318,
+        "active_motor_clip_fraction": 0.0
+      },
+      "literal": {
+        "seed": 2710,
+        "replanted": false,
+        "full": false,
+        "fell": true,
+        "ticks": 261,
+        "active_motor_clip_fraction": 0.065625,
+        "first_difference_tick": {
+          "observation": 95,
+          "teacher_action": 95,
+          "ctrl": 95,
+          "qpos": 95,
+          "qvel": 95
+        },
+        "max_abs_error": {
+          "observation": 8.003366470336914,
+          "teacher_action": 2.0,
+          "ctrl": 0.6000000000000001,
+          "qpos": 0.49458099431827535,
+          "qvel": 8.003366666198342
+        },
+        "first_motor_clip_tick": 99,
+        "clipped_motor_commands": 105
+      },
+      "corrected": {
+        "seed": 2710,
+        "replanted": false,
+        "full": false,
+        "fell": false,
+        "ticks": 318,
+        "active_motor_clip_fraction": 0.0,
+        "first_difference_tick": {
+          "observation": null,
+          "teacher_action": null,
+          "ctrl": null,
+          "qpos": null,
+          "qvel": null
+        },
+        "max_abs_error": {
+          "observation": 0.0,
+          "teacher_action": 0.0,
+          "ctrl": 0.0,
+          "qpos": 0.0,
+          "qvel": 0.0
+        },
+        "first_motor_clip_tick": null,
+        "clipped_motor_commands": 0
+      }
+    },
+    {
+      "seed": 2711,
+      "reference": {
+        "seed": 2711,
+        "replanted": true,
+        "full": false,
+        "fell": false,
+        "ticks": 317,
+        "active_motor_clip_fraction": 0.0
+      },
+      "literal": {
+        "seed": 2711,
+        "replanted": false,
+        "full": false,
+        "fell": true,
+        "ticks": 230,
+        "active_motor_clip_fraction": 0.233125,
+        "first_difference_tick": {
+          "observation": 94,
+          "teacher_action": 94,
+          "ctrl": 94,
+          "qpos": 94,
+          "qvel": 94
+        },
+        "max_abs_error": {
+          "observation": 9.695268630981445,
+          "teacher_action": 2.0,
+          "ctrl": 0.9630609932006338,
+          "qpos": 0.6480092005789673,
+          "qvel": 9.204675697330556
+        },
+        "first_motor_clip_tick": 96,
+        "clipped_motor_commands": 373
+      },
+      "corrected": {
+        "seed": 2711,
+        "replanted": true,
+        "full": false,
+        "fell": false,
+        "ticks": 317,
+        "active_motor_clip_fraction": 0.0,
+        "first_difference_tick": {
+          "observation": null,
+          "teacher_action": null,
+          "ctrl": null,
+          "qpos": null,
+          "qvel": null
+        },
+        "max_abs_error": {
+          "observation": 0.0,
+          "teacher_action": 0.0,
+          "ctrl": 0.0,
+          "qpos": 0.0,
+          "qvel": 0.0
+        },
+        "first_motor_clip_tick": null,
+        "clipped_motor_commands": 0
+      }
+    },
+    {
+      "seed": 2712,
+      "reference": {
+        "seed": 2712,
+        "replanted": true,
+        "full": true,
+        "fell": false,
+        "ticks": 318,
+        "active_motor_clip_fraction": 0.0
+      },
+      "literal": {
+        "seed": 2712,
+        "replanted": false,
+        "full": false,
+        "fell": true,
+        "ticks": 281,
+        "active_motor_clip_fraction": 0.053125,
+        "first_difference_tick": {
+          "observation": 95,
+          "teacher_action": 95,
+          "ctrl": 95,
+          "qpos": 95,
+          "qvel": 95
+        },
+        "max_abs_error": {
+          "observation": 9.0,
+          "teacher_action": 2.0,
+          "ctrl": 0.6000000000000001,
+          "qpos": 0.536281263285237,
+          "qvel": 8.595659737342105
+        },
+        "first_motor_clip_tick": 97,
+        "clipped_motor_commands": 85
+      },
+      "corrected": {
+        "seed": 2712,
+        "replanted": true,
+        "full": true,
+        "fell": false,
+        "ticks": 318,
+        "active_motor_clip_fraction": 0.0,
+        "first_difference_tick": {
+          "observation": null,
+          "teacher_action": null,
+          "ctrl": null,
+          "qpos": null,
+          "qvel": null
+        },
+        "max_abs_error": {
+          "observation": 0.0,
+          "teacher_action": 0.0,
+          "ctrl": 0.0,
+          "qpos": 0.0,
+          "qvel": 0.0
+        },
+        "first_motor_clip_tick": null,
+        "clipped_motor_commands": 0
+      }
+    }
+  ]
+}

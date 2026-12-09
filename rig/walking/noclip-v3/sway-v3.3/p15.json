@@ -1,0 +1,23 @@
+{
+ "orbit_drive": 15.0,
+ "nominal": {
+  "pass": false,
+  "fell": false,
+  "end_s": 60.00000000002736,
+  "kick_m_s": [
+   0.0,
+   0.0
+  ],
+  "amplitude_mm": 24.098967321598426,
+  "cap_min_N": 170.6608952507636,
+  "peak_share": 0.7409046860337053,
+  "feet_min_N": [
+   125.94995073023995,
+   143.4830985672744
+  ],
+  "phase_lag_deg": 129.73857038213606,
+  "cap_drift_mm": 4.197540153652307,
+  "shoe_local_drift_mm": 10.589205970169944,
+  "max_actuator_clip_rad": 0.0
+ }
+}

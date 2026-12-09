@@ -1,0 +1,385 @@
+{
+  "provenance": {
+    "policy_sha256": "956a026312bd213529b77d25c593fb1346e88952097b95cb5dbb483f64499f94",
+    "bias_sha256": "464d79c1c8994f74a6d39f42007654f7d51fbe6778db1f05f58c01524d19666c",
+    "shoe_gap_ticks": 1,
+    "goal_dwell": true
+  },
+  "hold_goal_s": 0.3,
+  "timing": {
+    "window_s": 1.2,
+    "place_deadline_s": 0.84,
+    "recovery_s": 1.5
+  },
+  "cases": [
+    {
+      "profile": "nominal",
+      "seed": 2701,
+      "longest_clear_cap_s": 0.264,
+      "clean_seated_hold_s": 0.216,
+      "full": false,
+      "fell": false,
+      "reference_release_start_s": null,
+      "transitions": [
+        {
+          "phase": "approach",
+          "window_s": -0.9772623258948334,
+          "cap_N": 458.4138060185143,
+          "pull_N": 0.0
+        },
+        {
+          "phase": "lift",
+          "window_s": 0.006737674105166569,
+          "cap_N": 131.76008376588794,
+          "pull_N": 1.6456128258390434
+        },
+        {
+          "phase": "hold",
+          "window_s": 0.06673767410516662,
+          "cap_N": 0.0,
+          "pull_N": 7.630716692064176
+        },
+        {
+          "phase": "place",
+          "window_s": 0.3187376741051666,
+          "cap_N": 154.51084324923346,
+          "pull_N": 22.914356840182144
+        },
+        {
+          "phase": "recovery",
+          "window_s": 1.2067376741051667,
+          "cap_N": 312.67182571414713,
+          "pull_N": 0.0
+        }
+      ]
+    },
+    {
+      "profile": "nominal",
+      "seed": 2706,
+      "longest_clear_cap_s": 0.252,
+      "clean_seated_hold_s": 0.20400000000000001,
+      "full": false,
+      "fell": false,
+      "reference_release_start_s": null,
+      "transitions": [
+        {
+          "phase": "approach",
+          "window_s": -0.9772623258948334,
+          "cap_N": 457.9717928720899,
+          "pull_N": 0.0
+        },
+        {
+          "phase": "lift",
+          "window_s": 0.006737674105166569,
+          "cap_N": 133.94422348483872,
+          "pull_N": 1.6461039751449862
+        },
+        {
+          "phase": "hold",
+          "window_s": 0.06673767410516662,
+          "cap_N": 0.0,
+          "pull_N": 7.630716692064176
+        },
+        {
+          "phase": "place",
+          "window_s": 0.3067376741051666,
+          "cap_N": 134.60030517758324,
+          "pull_N": 18.069689473229797
+        },
+        {
+          "phase": "recovery",
+          "window_s": 1.2067376741051667,
+          "cap_N": 243.61892078697235,
+          "pull_N": 0.0
+        }
+      ]
+    },
+    {
+      "profile": "nominal",
+      "seed": 2734,
+      "longest_clear_cap_s": 0.264,
+      "clean_seated_hold_s": 0.216,
+      "full": false,
+      "fell": false,
+      "reference_release_start_s": null,
+      "transitions": [
+        {
+          "phase": "approach",
+          "window_s": -0.9772623258948334,
+          "cap_N": 445.76985104424597,
+          "pull_N": 0.0
+        },
+        {
+          "phase": "lift",
+          "window_s": 0.006737674105166569,
+          "cap_N": 136.42968697768367,
+          "pull_N": 1.6435160182273287
+        },
+        {
+          "phase": "hold",
+          "window_s": 0.06673767410516662,
+          "cap_N": 0.0,
+          "pull_N": 7.630716692064176
+        },
+        {
+          "phase": "place",
+          "window_s": 0.3187376741051666,
+          "cap_N": 157.1187804837474,
+          "pull_N": 28.862145322280114
+        },
+        {
+          "phase": "recovery",
+          "window_s": 1.2067376741051667,
+          "cap_N": 350.5595836375342,
+          "pull_N": 0.0
+        }
+      ]
+    },
+    {
+      "profile": "v9 finalist 2",
+      "seed": 2701,
+      "longest_clear_cap_s": 0.252,
+      "clean_seated_hold_s": 0.20400000000000001,
+      "full": false,
+      "fell": false,
+      "reference_release_start_s": null,
+      "transitions": [
+        {
+          "phase": "approach",
+          "window_s": -0.9772623258948334,
+          "cap_N": 458.4138060185143,
+          "pull_N": 0.0
+        },
+        {
+          "phase": "lift",
+          "window_s": 0.006737674105166569,
+          "cap_N": 136.9629359427073,
+          "pull_N": 1.6470995290666246
+        },
+        {
+          "phase": "hold",
+          "window_s": 0.06673767410516662,
+          "cap_N": 0.0,
+          "pull_N": 7.630716692064176
+        },
+        {
+          "phase": "place",
+          "window_s": 0.3067376741051666,
+          "cap_N": 283.8072825676002,
+          "pull_N": 20.501825658874985
+        },
+        {
+          "phase": "recovery",
+          "window_s": 1.2067376741051667,
+          "cap_N": 384.3550900520987,
+          "pull_N": 0.0
+        }
+      ]
+    },
+    {
+      "profile": "v9 finalist 2",
+      "seed": 2706,
+      "longest_clear_cap_s": 0.252,
+      "clean_seated_hold_s": 0.20400000000000001,
+      "full": false,
+      "fell": false,
+      "reference_release_start_s": null,
+      "transitions": [
+        {
+          "phase": "approach",
+          "window_s": -0.9772623258948334,
+          "cap_N": 457.9717928720899,
+          "pull_N": 0.0
+        },
+        {
+          "phase": "lift",
+          "window_s": 0.006737674105166569,
+          "cap_N": 138.8182982019103,
+          "pull_N": 1.6426246015507606
+        },
+        {
+          "phase": "hold",
+          "window_s": 0.06673767410516662,
+          "cap_N": 0.0,
+          "pull_N": 7.630716692064176
+        },
+        {
+          "phase": "place",
+          "window_s": 0.3067376741051666,
+          "cap_N": 250.6613953663499,
+          "pull_N": 21.01146646899349
+        },
+        {
+          "phase": "recovery",
+          "window_s": 1.2067376741051667,
+          "cap_N": 406.07412443759904,
+          "pull_N": 0.0
+        }
+      ]
+    },
+    {
+      "profile": "v9 finalist 2",
+      "seed": 2734,
+      "longest_clear_cap_s": 0.264,
+      "clean_seated_hold_s": 0.168,
+      "full": false,
+      "fell": false,
+      "reference_release_start_s": null,
+      "transitions": [
+        {
+          "phase": "approach",
+          "window_s": -0.9772623258948334,
+          "cap_N": 445.76985104424597,
+          "pull_N": 0.0
+        },
+        {
+          "phase": "lift",
+          "window_s": 0.006737674105166569,
+          "cap_N": 139.1260007406065,
+          "pull_N": 1.6443404148495893
+        },
+        {
+          "phase": "hold",
+          "window_s": 0.06673767410516662,
+          "cap_N": 0.0,
+          "pull_N": 7.630716692064176
+        },
+        {
+          "phase": "place",
+          "window_s": 0.3187376741051666,
+          "cap_N": 162.51344510987843,
+          "pull_N": 21.067063697729072
+        },
+        {
+          "phase": "recovery",
+          "window_s": 1.2067376741051667,
+          "cap_N": 416.12778364339,
+          "pull_N": 0.0
+        }
+      ]
+    },
+    {
+      "profile": "v9b dwell",
+      "seed": 2701,
+      "longest_clear_cap_s": 0.252,
+      "clean_seated_hold_s": 0.20400000000000001,
+      "full": false,
+      "fell": false,
+      "reference_release_start_s": 0.4287376741051666,
+      "transitions": [
+        {
+          "phase": "approach",
+          "window_s": -0.9772623258948334,
+          "cap_N": 458.4138060185143,
+          "pull_N": 0.0
+        },
+        {
+          "phase": "lift",
+          "window_s": 0.006737674105166569,
+          "cap_N": 136.9629359427073,
+          "pull_N": 1.6470995290666246
+        },
+        {
+          "phase": "hold",
+          "window_s": 0.06673767410516662,
+          "cap_N": 0.0,
+          "pull_N": 7.630716692064176
+        },
+        {
+          "phase": "place",
+          "window_s": 0.3067376741051666,
+          "cap_N": 291.62429277872906,
+          "pull_N": 26.726353242380682
+        },
+        {
+          "phase": "recovery",
+          "window_s": 1.2067376741051667,
+          "cap_N": 393.7783150234048,
+          "pull_N": 0.0
+        }
+      ]
+    },
+    {
+      "profile": "v9b dwell",
+      "seed": 2706,
+      "longest_clear_cap_s": 0.252,
+      "clean_seated_hold_s": 0.20400000000000001,
+      "full": false,
+      "fell": false,
+      "reference_release_start_s": 0.4287376741051666,
+      "transitions": [
+        {
+          "phase": "approach",
+          "window_s": -0.9772623258948334,
+          "cap_N": 457.9717928720899,
+          "pull_N": 0.0
+        },
+        {
+          "phase": "lift",
+          "window_s": 0.006737674105166569,
+          "cap_N": 138.8182982019103,
+          "pull_N": 1.6426246015507606
+        },
+        {
+          "phase": "hold",
+          "window_s": 0.06673767410516662,
+          "cap_N": 0.0,
+          "pull_N": 7.630716692064176
+        },
+        {
+          "phase": "place",
+          "window_s": 0.3067376741051666,
+          "cap_N": 224.51700847647825,
+          "pull_N": 27.527040158683608
+        },
+        {
+          "phase": "recovery",
+          "window_s": 1.2067376741051667,
+          "cap_N": 404.62354286106927,
+          "pull_N": 0.0
+        }
+      ]
+    },
+    {
+      "profile": "v9b dwell",
+      "seed": 2734,
+      "longest_clear_cap_s": 0.264,
+      "clean_seated_hold_s": 0.168,
+      "full": false,
+      "fell": false,
+      "reference_release_start_s": 0.4287376741051666,
+      "transitions": [
+        {
+          "phase": "approach",
+          "window_s": -0.9772623258948334,
+          "cap_N": 445.76985104424597,
+          "pull_N": 0.0
+        },
+        {
+          "phase": "lift",
+          "window_s": 0.006737674105166569,
+          "cap_N": 139.1260007406065,
+          "pull_N": 1.6443404148495893
+        },
+        {
+          "phase": "hold",
+          "window_s": 0.06673767410516662,
+          "cap_N": 0.0,
+          "pull_N": 7.630716692064176
+        },
+        {
+          "phase": "place",
+          "window_s": 0.3187376741051666,
+          "cap_N": 153.65865388606258,
+          "pull_N": 32.412947940122805
+        },
+        {
+          "phase": "recovery",
+          "window_s": 1.2067376741051667,
+          "cap_N": 475.5970377078378,
+          "pull_N": 0.0
+        }
+      ]
+    }
+  ]
+}

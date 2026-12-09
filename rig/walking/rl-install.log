@@ -1,0 +1,149 @@
+Looking in indexes: https://download.pytorch.org/whl/cu126
+Collecting torch
+  Downloading https://download-r2.pytorch.org/whl/cu126/torch-2.14.1%2Bcu126-cp313-cp313-win_amd64.whl.metadata (37 kB)
+Collecting filelock (from torch)
+  Downloading filelock-4.2.4-py3-none-any.whl.metadata (2.0 kB)
+Collecting typing-extensions>=4.10.0 (from torch)
+  Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting setuptools>=77.0.3 (from torch)
+  Using cached https://download.pytorch.org/whl/setuptools-78.1.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting sympy>=1.13.3 (from torch)
+  Using cached sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Collecting networkx>=2.5.1 (from torch)
+  Using cached networkx-3.7-py3-none-any.whl.metadata (6.7 kB)
+Collecting jinja2 (from torch)
+  Using cached https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting fsspec>=0.8.5 (from torch)
+  Using cached fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch)
+  Using cached mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Collecting MarkupSafe>=2.0 (from jinja2->torch)
+  Using cached https://download.pytorch.org/whl/markupsafe-3.0.3-cp313-cp313-win_amd64.whl.metadata (2.8 kB)
+Downloading https://download-r2.pytorch.org/whl/cu126/torch-2.14.1%2Bcu126-cp313-cp313-win_amd64.whl (2602.8 MB)
+   ---------------------------------------- 2.6/2.6 GB 8.9 MB/s eta 0:00:00
+Using cached fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Using cached networkx-3.7-py3-none-any.whl (2.1 MB)
+Using cached https://download.pytorch.org/whl/setuptools-78.1.0-py3-none-any.whl (1.3 MB)
+Using cached sympy-1.14.0-py3-none-any.whl (6.3 MB)
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading filelock-4.2.4-py3-none-any.whl (162 kB)
+Using cached https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl (134 kB)
+Using cached https://download.pytorch.org/whl/markupsafe-3.0.3-cp313-cp313-win_amd64.whl (15 kB)
+Using cached mpmath-1.3.0-py3-none-any.whl (536 kB)
+Installing collected packages: mpmath, typing-extensions, sympy, setuptools, networkx, MarkupSafe, fsspec, filelock, jinja2, torch
+Successfully installed MarkupSafe-3.0.3 filelock-4.2.4 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.7 setuptools-78.1.0 sympy-1.14.0 torch-2.14.1+cu126 typing-extensions-4.16.0
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\fsspec already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\fsspec-2026.9.0.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\typing_extensions-4.16.0.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\typing_extensions.py already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\bin already exists. Specify --upgrade to force replacement.
+Collecting numpy==2.5.5
+  Using cached numpy-2.5.5-cp313-cp313-win_amd64.whl.metadata (6.6 kB)
+Collecting gymnasium
+  Using cached gymnasium-1.4.0-py3-none-any.whl.metadata (9.0 kB)
+Collecting stable-baselines3
+  Downloading stable_baselines3-2.9.2-py3-none-any.whl.metadata (4.9 kB)
+Collecting tensorboard
+  Downloading tensorboard-2.22.0-py3-none-any.whl.metadata (1.8 kB)
+Collecting cloudpickle>=1.2.0 (from gymnasium)
+  Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+Collecting typing-extensions>=4.12.0 (from gymnasium)
+  Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting farama-notifications>=0.0.1 (from gymnasium)
+  Using cached farama_notifications-0.0.6-py3-none-any.whl.metadata (729 bytes)
+Collecting torch<3.0,>=2.8 (from stable-baselines3)
+  Downloading torch-2.15.0-cp313-cp313-win_amd64.whl.metadata (36 kB)
+Collecting absl-py>=0.4 (from tensorboard)
+  Using cached absl_py-2.5.1-py3-none-any.whl.metadata (3.3 kB)
+Collecting grpcio<2.0,>=1.74.0 (from tensorboard)
+  Downloading grpcio-1.86.0-cp313-cp313-win_amd64.whl.metadata (3.9 kB)
+Collecting markdown>=2.6.8 (from tensorboard)
+  Downloading markdown-3.11.4-py3-none-any.whl.metadata (5.1 kB)
+Collecting packaging (from tensorboard)
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pillow (from tensorboard)
+  Using cached pillow-13.0.0-cp313-cp313-win_amd64.whl.metadata (9.3 kB)
+Collecting protobuf<8.0.0,>=6.31.1 (from tensorboard)
+  Using cached protobuf-7.36.2-cp310-abi3-win_amd64.whl.metadata (595 bytes)
+Collecting setuptools>=41.0.0 (from tensorboard)
+  Using cached setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+Collecting tensorboard-data-server<0.8.0,>=0.7.0 (from tensorboard)
+  Downloading tensorboard_data_server-0.7.2-py3-none-any.whl.metadata (1.1 kB)
+Collecting werkzeug>=1.0.1 (from tensorboard)
+  Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+Collecting filelock (from torch<3.0,>=2.8->stable-baselines3)
+  Using cached filelock-4.3.3-py3-none-any.whl.metadata (2.3 kB)
+Collecting sympy>=1.13.3 (from torch<3.0,>=2.8->stable-baselines3)
+  Using cached sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Collecting networkx>=2.5.1 (from torch<3.0,>=2.8->stable-baselines3)
+  Using cached networkx-3.7-py3-none-any.whl.metadata (6.7 kB)
+Collecting jinja2 (from torch<3.0,>=2.8->stable-baselines3)
+  Using cached jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting fsspec>=0.8.5 (from torch<3.0,>=2.8->stable-baselines3)
+  Using cached fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+Collecting markupsafe>=2.1.1 (from werkzeug>=1.0.1->tensorboard)
+  Using cached markupsafe-3.0.4-cp313-cp313-win_amd64.whl.metadata (2.8 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch<3.0,>=2.8->stable-baselines3)
+  Using cached mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Using cached numpy-2.5.5-cp313-cp313-win_amd64.whl (12.6 MB)
+Using cached gymnasium-1.4.0-py3-none-any.whl (476 kB)
+Downloading stable_baselines3-2.9.2-py3-none-any.whl (188 kB)
+Downloading tensorboard-2.22.0-py3-none-any.whl (5.6 MB)
+   ---------------------------------------- 5.6/5.6 MB 11.1 MB/s eta 0:00:00
+Using cached absl_py-2.5.1-py3-none-any.whl (137 kB)
+Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Using cached farama_notifications-0.0.6-py3-none-any.whl (2.9 kB)
+Downloading grpcio-1.86.0-cp313-cp313-win_amd64.whl (5.4 MB)
+   ---------------------------------------- 5.4/5.4 MB 10.0 MB/s eta 0:00:00
+Downloading markdown-3.11.4-py3-none-any.whl (119 kB)
+Using cached protobuf-7.36.2-cp310-abi3-win_amd64.whl (456 kB)
+Using cached setuptools-84.2.1-py3-none-any.whl (876 kB)
+Downloading tensorboard_data_server-0.7.2-py3-none-any.whl (2.4 kB)
+Downloading torch-2.15.0-cp313-cp313-win_amd64.whl (126.7 MB)
+   ---------------------------------------- 126.7/126.7 MB 8.1 MB/s eta 0:00:00
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pillow-13.0.0-cp313-cp313-win_amd64.whl (7.3 MB)
+Using cached fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Using cached markupsafe-3.0.4-cp313-cp313-win_amd64.whl (14 kB)
+Using cached networkx-3.7-py3-none-any.whl (2.1 MB)
+Using cached sympy-1.14.0-py3-none-any.whl (6.3 MB)
+Using cached filelock-4.3.3-py3-none-any.whl (245 kB)
+Using cached jinja2-3.1.6-py3-none-any.whl (134 kB)
+Using cached mpmath-1.3.0-py3-none-any.whl (536 kB)
+Installing collected packages: mpmath, farama-notifications, typing-extensions, tensorboard-data-server, sympy, setuptools, protobuf, pillow, packaging, numpy, networkx, markupsafe, markdown, fsspec, filelock, cloudpickle, absl-py, werkzeug, jinja2, gymnasium, grpcio, torch, tensorboard, stable-baselines3
+Successfully installed absl-py-2.5.1 cloudpickle-3.1.3 farama-notifications-0.0.6 filelock-4.3.3 fsspec-2026.9.0 grpcio-1.86.0 gymnasium-1.4.0 jinja2-3.1.6 markdown-3.11.4 markupsafe-3.0.4 mpmath-1.3.0 networkx-3.7 numpy-2.5.5 packaging-26.4 pillow-13.0.0 protobuf-7.36.2 setuptools-84.2.1 stable-baselines3-2.9.2 sympy-1.14.0 tensorboard-2.22.0 tensorboard-data-server-0.7.2 torch-2.15.0 typing-extensions-4.16.0 werkzeug-3.1.9
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\absl already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\absl_py-2.5.1.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\distutils-precedence.pth already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\filelock already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\fsspec already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\fsspec-2026.9.0.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\functorch already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\isympy.py already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\jinja2 already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\jinja2-3.1.6.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\markupsafe already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\mpmath already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\mpmath-1.3.0.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\networkx already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\networkx-3.7.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\numpy already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\numpy-2.5.5.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\numpy.libs already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\setuptools already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\sympy already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\sympy-1.14.0.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\torch already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\torchgen already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\typing_extensions-4.16.0.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\typing_extensions.py already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\_distutils_hack already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\__pycache__ already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\bin already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\LENOVO\Specializations\RAS\TakeumaTag\.runtime\share already exists. Specify --upgrade to force replacement.
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: C:\Python313\python.exe -m pip install --upgrade pip
+exit 0

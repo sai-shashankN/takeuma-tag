@@ -1,0 +1,25 @@
+seed recorded: 300 ticks from 8.004 s; checkpoint events {'liftoff_command': 8.304, 'flight': 8.34, 'contact': 8.52, 'landing_gain': 8.532, 'settled': 8.988, 'release': 8.988, 'done': 10.992}
+flight window ticks [26]..[30] (8.316 s)
+seed open-loop replay cost 918.8330; max qpos gap to the recorded run 0.00e+00
+  accepted 1: cost 574.96450 (-343.86851), alpha 0.25, mu 3.3e-03, 36 s
+  accepted 2: cost 338.39969 (-236.56482), alpha 0.25, mu 1.1e-03, 35 s
+  accepted 3: cost 198.81195 (-139.58774), alpha 0.25, mu 3.7e-04, 35 s
+  accepted 4: cost 130.62971 (-68.18224), alpha 0.25, mu 1.2e-04, 37 s
+  accepted 5: cost 86.75531 (-43.87440), alpha 0.25, mu 4.1e-05, 36 s
+  accepted 6: cost 40.58411 (-46.17120), alpha 1.0, mu 1.4e-05, 35 s
+  accepted 7: cost 34.21080 (-6.37330), alpha 0.25, mu 4.6e-06, 36 s
+  accepted 8: cost 27.59951 (-6.61129), alpha 0.1, mu 1.5e-06, 35 s
+  accepted 9: cost 21.45491 (-6.14460), alpha 0.25, mu 1.0e-06, 36 s
+  accepted 10: cost 18.20188 (-3.25303), alpha 0.25, mu 1.0e-06, 35 s
+  accepted 11: cost 16.47596 (-1.72592), alpha 0.25, mu 1.0e-06, 35 s
+  accepted 12: cost 15.31699 (-1.15897), alpha 0.25, mu 1.0e-06, 37 s
+  accepted 13: cost 14.23182 (-1.08517), alpha 0.1, mu 1.0e-06, 36 s
+  accepted 14: cost 13.79919 (-0.43263), alpha 0.25, mu 1.0e-06, 36 s
+  accepted 15: cost 13.61524 (-0.18396), alpha 0.05, mu 1.0e-06, 34 s
+  rejected (mu -> 1.0e-05)
+  rejected (mu -> 1.0e-04)
+  rejected (mu -> 1.0e-03)
+  rejected (mu -> 1.0e-02)
+  rejected (mu -> 1.0e-01)
+  accepted 16: cost 13.56588 (-0.04936), alpha 0.1, mu 3.3e-02, 35 s
+  rejected (mu -> 3.3e-01)

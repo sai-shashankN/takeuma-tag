@@ -1,0 +1,79 @@
+{
+  "policy": "rig\\walking\\rl-lift\\v8i-exact.zip",
+  "reference_profile": "rig\\walking\\rl-lift\\v9c-finalist-2.json",
+  "goal_dwell": true,
+  "rows": [
+    {
+      "set": "validation",
+      "goal": 0.15,
+      "sigma": 0.0,
+      "full": 94,
+      "replants": 114,
+      "falls": 0,
+      "n": 120
+    },
+    {
+      "set": "validation",
+      "goal": 0.15,
+      "sigma": 0.05,
+      "full": 86,
+      "replants": 108,
+      "falls": 1,
+      "n": 120
+    },
+    {
+      "set": "validation",
+      "goal": 0.17,
+      "sigma": 0.0,
+      "full": 83,
+      "replants": 116,
+      "falls": 0,
+      "n": 120
+    },
+    {
+      "set": "validation",
+      "goal": 0.17,
+      "sigma": 0.05,
+      "full": 74,
+      "replants": 103,
+      "falls": 6,
+      "n": 120
+    },
+    {
+      "set": "test",
+      "goal": 0.15,
+      "sigma": 0.0,
+      "full": 24,
+      "replants": 33,
+      "falls": 1,
+      "n": 36
+    },
+    {
+      "set": "test",
+      "goal": 0.15,
+      "sigma": 0.05,
+      "full": 24,
+      "replants": 32,
+      "falls": 1,
+      "n": 36
+    },
+    {
+      "set": "test",
+      "goal": 0.17,
+      "sigma": 0.0,
+      "full": 20,
+      "replants": 34,
+      "falls": 1,
+      "n": 36
+    },
+    {
+      "set": "test",
+      "goal": 0.17,
+      "sigma": 0.05,
+      "full": 19,
+      "replants": 34,
+      "falls": 1,
+      "n": 36
+    }
+  ]
+}

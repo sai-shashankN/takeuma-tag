@@ -1,0 +1,305 @@
+[
+  {
+    "setting": "h40-n4",
+    "case": "fore-neg",
+    "pass": false,
+    "fell": true,
+    "end_s": 9.71,
+    "wall_s": 53.289,
+    "clearance_ms": 156,
+    "seated": false,
+    "airborne_stretches": 2,
+    "left_tip_drift_mm": 11.9,
+    "share_end_range": null,
+    "events": {
+      "liftoff": 8.291999999999438,
+      "touchdown": 8.44799999999949,
+      "schedule_return": 8.951999999999659,
+      "return_left_share": 0.4459332233819398,
+      "return_theta_rad": -0.0
+    },
+    "first_departure": {
+      "time_s": 9.074,
+      "phase": "scheduled return",
+      "quantity": "right shoe below 1 N",
+      "post_return_pitch_warning": {
+        "time_s": 9.086,
+        "pitch_deg": -5.014419839365125
+      },
+      "recovery_pitch_warning": {
+        "time_s": 9.086,
+        "pitch_deg": -5.014419839365125,
+        "phase": "scheduled return"
+      }
+    }
+  },
+  {
+    "setting": "h40-n4",
+    "case": "fore-pos",
+    "pass": false,
+    "fell": true,
+    "end_s": 9.734,
+    "wall_s": 53.878,
+    "clearance_ms": 132,
+    "seated": false,
+    "airborne_stretches": 2,
+    "left_tip_drift_mm": 83.3,
+    "share_end_range": null,
+    "events": {
+      "liftoff": 8.291999999999438,
+      "touchdown": 8.423999999999483,
+      "schedule_return": 8.92799999999965,
+      "return_left_share": 0.5171784736464746,
+      "return_theta_rad": -0.011011842081073468
+    },
+    "first_departure": {
+      "time_s": 8.378,
+      "phase": "MPC flight",
+      "quantity": "right shoe below 1 N",
+      "post_return_pitch_warning": {
+        "time_s": 8.966,
+        "pitch_deg": 5.328837721983644
+      },
+      "recovery_pitch_warning": {
+        "time_s": 8.966,
+        "pitch_deg": 5.328837721983644,
+        "phase": "scheduled return"
+      }
+    }
+  },
+  {
+    "setting": "h40-n4",
+    "case": "nom",
+    "pass": false,
+    "fell": true,
+    "end_s": 12.362,
+    "wall_s": 54.247,
+    "clearance_ms": 144,
+    "seated": true,
+    "airborne_stretches": 4,
+    "left_tip_drift_mm": 38.7,
+    "share_end_range": null,
+    "events": {
+      "liftoff": 8.303999999999442,
+      "touchdown": 8.44799999999949,
+      "schedule_return": 8.951999999999659,
+      "return_left_share": 0.47534795727910845,
+      "return_theta_rad": -0.0
+    },
+    "first_departure": {
+      "time_s": 10.91,
+      "phase": "scheduled return",
+      "quantity": "second right-tip liftoff",
+      "post_return_pitch_warning": {
+        "time_s": 9.122,
+        "pitch_deg": 5.198797780904257
+      },
+      "recovery_pitch_warning": {
+        "time_s": 9.122,
+        "pitch_deg": 5.198797780904257,
+        "phase": "scheduled return"
+      }
+    }
+  },
+  {
+    "setting": "h40-n4-centred",
+    "case": "fore-neg",
+    "pass": false,
+    "fell": true,
+    "end_s": 10.97,
+    "wall_s": 122.637,
+    "clearance_ms": 156,
+    "seated": false,
+    "airborne_stretches": 4,
+    "left_tip_drift_mm": 222.9,
+    "share_end_range": null,
+    "events": {
+      "liftoff": 8.291999999999438,
+      "touchdown": 8.44799999999949,
+      "mpc_centered_reference": 8.951999999999659,
+      "schedule_return": 10.956000000000328,
+      "return_left_share": 0.2773232306546868,
+      "return_theta_rad": -0.0
+    },
+    "first_departure": {
+      "time_s": 9.722,
+      "phase": "MPC centred hold",
+      "quantity": "second right-tip liftoff",
+      "post_return_pitch_warning": {
+        "time_s": 10.958,
+        "pitch_deg": -32.2254887381276
+      },
+      "recovery_pitch_warning": {
+        "time_s": 9.398,
+        "pitch_deg": -5.403894925380725,
+        "phase": "MPC centred hold"
+      }
+    }
+  },
+  {
+    "setting": "h40-n4-centred",
+    "case": "fore-pos",
+    "pass": false,
+    "fell": true,
+    "end_s": 10.934,
+    "wall_s": 125.461,
+    "clearance_ms": 144,
+    "seated": false,
+    "airborne_stretches": 9,
+    "left_tip_drift_mm": 311.0,
+    "share_end_range": null,
+    "events": {
+      "liftoff": 8.291999999999438,
+      "touchdown": 8.423999999999483,
+      "mpc_centered_reference": 8.92799999999965,
+      "schedule_return": 10.93200000000032,
+      "return_left_share": 0.0,
+      "return_theta_rad": -0.0
+    },
+    "first_departure": {
+      "time_s": 8.378,
+      "phase": "MPC flight",
+      "quantity": "right shoe below 1 N",
+      "post_return_pitch_warning": null,
+      "recovery_pitch_warning": {
+        "time_s": 8.966,
+        "pitch_deg": 5.1700904634897045,
+        "phase": "MPC centred hold"
+      }
+    }
+  },
+  {
+    "setting": "h40-n4-centred",
+    "case": "nom",
+    "pass": false,
+    "fell": true,
+    "end_s": 11.258,
+    "wall_s": 123.43,
+    "clearance_ms": 144,
+    "seated": false,
+    "airborne_stretches": 4,
+    "left_tip_drift_mm": 34.5,
+    "share_end_range": null,
+    "events": {
+      "liftoff": 8.303999999999442,
+      "touchdown": 8.44799999999949,
+      "mpc_centered_reference": 8.951999999999659,
+      "schedule_return": 10.956000000000328,
+      "return_left_share": 0.0,
+      "return_theta_rad": -0.0
+    },
+    "first_departure": {
+      "time_s": 10.166,
+      "phase": "MPC centred hold",
+      "quantity": "second right-tip liftoff",
+      "post_return_pitch_warning": {
+        "time_s": 10.958,
+        "pitch_deg": 14.723268072508214
+      },
+      "recovery_pitch_warning": {
+        "time_s": 9.314,
+        "pitch_deg": 5.232198314760852,
+        "phase": "MPC centred hold"
+      }
+    }
+  },
+  {
+    "setting": "h60-n4-centred-i2",
+    "case": "fore-neg",
+    "pass": false,
+    "fell": true,
+    "end_s": 11.378,
+    "wall_s": 385.964,
+    "clearance_ms": 144,
+    "seated": false,
+    "airborne_stretches": 1,
+    "left_tip_drift_mm": 5.8,
+    "share_end_range": null,
+    "events": {
+      "liftoff": 8.291999999999438,
+      "touchdown": 8.435999999999487,
+      "mpc_centered_reference": 8.939999999999655,
+      "schedule_return": 10.944000000000324,
+      "return_left_share": 0.5099964110778833,
+      "return_theta_rad": -0.006407955819155952
+    },
+    "first_departure": {
+      "time_s": 11.126,
+      "phase": "scheduled return",
+      "quantity": "right shoe below 1 N",
+      "post_return_pitch_warning": {
+        "time_s": 10.946,
+        "pitch_deg": -6.066879197685303
+      },
+      "recovery_pitch_warning": {
+        "time_s": 10.766,
+        "pitch_deg": -5.190394368607538,
+        "phase": "MPC centred hold"
+      }
+    }
+  },
+  {
+    "setting": "h60-n4-centred-i2",
+    "case": "fore-pos",
+    "pass": false,
+    "fell": true,
+    "end_s": 10.658,
+    "wall_s": 363.724,
+    "clearance_ms": 132,
+    "seated": true,
+    "airborne_stretches": 5,
+    "left_tip_drift_mm": 34.7,
+    "share_end_range": null,
+    "events": {
+      "liftoff": 8.291999999999438,
+      "touchdown": 8.423999999999483,
+      "mpc_centered_reference": 8.92799999999965
+    },
+    "first_departure": {
+      "time_s": 8.294,
+      "phase": "MPC flight",
+      "quantity": "second right-tip liftoff",
+      "post_return_pitch_warning": null,
+      "recovery_pitch_warning": {
+        "time_s": 8.438,
+        "pitch_deg": 5.567204227222629,
+        "phase": "MPC replant recovery"
+      }
+    }
+  },
+  {
+    "setting": "h60-n4-centred-i2",
+    "case": "nom",
+    "pass": false,
+    "fell": true,
+    "end_s": 11.21,
+    "wall_s": 385.567,
+    "clearance_ms": 132,
+    "seated": true,
+    "airborne_stretches": 2,
+    "left_tip_drift_mm": 16.1,
+    "share_end_range": null,
+    "events": {
+      "liftoff": 8.303999999999442,
+      "touchdown": 8.435999999999487,
+      "mpc_centered_reference": 8.939999999999655,
+      "schedule_return": 10.944000000000324,
+      "return_left_share": 0.5373834421159817,
+      "return_theta_rad": -0.02396374494614207
+    },
+    "first_departure": {
+      "time_s": 11.114,
+      "phase": "scheduled return",
+      "quantity": "second right-tip liftoff",
+      "post_return_pitch_warning": {
+        "time_s": 10.946,
+        "pitch_deg": 13.919275791836444
+      },
+      "recovery_pitch_warning": {
+        "time_s": 9.026,
+        "pitch_deg": 5.224487004324445,
+        "phase": "MPC centred hold"
+      }
+    }
+  }
+]

@@ -1,0 +1,18 @@
+seed recorded: 300 ticks from 8.004 s; checkpoint events {'liftoff_command': 8.304, 'flight': 8.34, 'contact': 8.52, 'landing_gain': 8.532, 'settled': 8.988, 'release': 8.988, 'done': 10.992}
+clearance term: weight 2000, target 6.0 mm above loaded rest
+flight window ticks [26]..[30] (8.316 s)
+seed open-loop replay cost 1065.2789; max qpos gap to the recorded run 0.00e+00
+  accepted 1: cost 413.52208 (-651.75678), alpha 0.5, mu 3.3e-03, 36 s
+  accepted 2: cost 236.94822 (-176.57386), alpha 0.25, mu 1.1e-03, 37 s
+  accepted 3: cost 73.67180 (-163.27642), alpha 0.5, mu 3.7e-04, 36 s
+  accepted 4: cost 51.17680 (-22.49500), alpha 0.25, mu 1.2e-04, 36 s
+  accepted 5: cost 50.88380 (-0.29300), alpha 0.05, mu 4.1e-05, 37 s
+  accepted 6: cost 49.68917 (-1.19464), alpha 0.1, mu 1.4e-05, 37 s
+  accepted 7: cost 26.57685 (-23.11231), alpha 0.5, mu 4.6e-06, 36 s
+  accepted 8: cost 19.56632 (-7.01054), alpha 0.25, mu 1.5e-06, 38 s
+  accepted 9: cost 19.07470 (-0.49162), alpha 0.02, mu 1.0e-06, 40 s
+  accepted 10: cost 16.93229 (-2.14241), alpha 0.5, mu 1.0e-06, 33 s
+  accepted 11: cost 16.20286 (-0.72943), alpha 0.02, mu 1.0e-06, 61 s
+  rejected (mu -> 1.0e-05)
+  rejected (mu -> 1.0e-04)
+  rejected (mu -> 1.0e-03)

@@ -1,0 +1,44 @@
+{
+  "id": "ilqr-lift-replant-01",
+  "status": "PASSED lift gate (nominal, lateral +-0.03 m/s, plan timing +-2 ticks; seated = no dropout >=2 ticks, none in descent/150 ms after touchdown). FAILS diagonal kicks (0.02,0.02) m/s.",
+  "created": "2026-12-07T09:38:32+00:00",
+  "command": "python rig/ilqr_lift.py play --plan rig/walking/pole-lift/ilqr-lift-replant-01.pkl --report rig/walking/pole-lift/ilqr-lift-replant-01.json --gif rig/walking/pole-lift/ilqr-lift-replant-01.gif  (plan = ilqr_lift.py optimize --flight 5 --clear-weight 2000 --clear-target 0.006, accepted iteration 5)",
+  "working_directory": "C:\\Users\\LENOVO\\Specializations\\RAS\\TakeumaTag",
+  "seed": "deterministic",
+  "python": "3.13.3",
+  "mujoco": "3.17.0",
+  "numpy": "2.5.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "timestep_s": 0.002,
+  "control_period_s": 0.012,
+  "grip": {
+    "stiffness": 20.0,
+    "damping": 1.0,
+    "cap": 8.0,
+    "tilt_stiffness": 60.0,
+    "tilt_damping": 4.0,
+    "tilt_cap": 15.0
+  },
+  "scripts": {
+    "standing_reset.py": "a4f10f782e6c8c7f5a98ea0fed9e3ecfa7a3a49ff485a2e90829e267a46e3fc6",
+    "standing_lqr.py": "7ba5231461afe55d81161ef91d767caa8a32e097e6992823c0a5f064155c5f17",
+    "grip.py": "407b1abb2e8e3f4bd57bc3d76a18f67a5be9f11878349bad23790d7643bda904",
+    "weight_transfer.py": "08c7a9c0ad8513f77e2fef1aaf0afb3f8e578b2708aa6f3771466abc75b6848c",
+    "pole_lift.py": "a2750f9ee8c15bd056881598df2756313b17f0a58861da81de29d5818aa45095",
+    "tvlqr_lift.py": "fef40418a3fd36c841d8f3ecf5a67e2902eda48ed99563a3cbfd200d5eb63568",
+    "single_support.py": "7bd40aa12cda7d5173966bfff362e23e36b43fb36879086b4d9a2d2984c67b91",
+    "one_stilt.py": "66baf17bbf6f2be0d2439cbad05f5c222a0bea1edd1d1c173fdf06e3650184cd",
+    "ilqr_lift.py": "c43ac60f20cfc43b3ade3127bc39147505249c35a72a025f55fc0f1d60211487",
+    "takeuma_standing.xml": "b109c8de194d4bae02a7a4ea686b90ae5bcb0772d1b76d9d1063d3adb6b0d747"
+  },
+  "inputs": {
+    "rig/walking/standing-lqr-grip3/lqr-controller.json": "e1a70c4becabb7e1caa86cef1b662a90c2a86cff0979c178e76cd82f1e16ae75",
+    "rig/walking/weight-transfer/schedule-left-grip3-fine.json": "265fce889cdfb2b502beeea2652ef0b9240cb287c13488220c6eaa961ea9ba50",
+    "rig/walking/pole-lift/ilqr-lift-replant-01.pkl": "41c0704446c003387d1c23c6a75ef9d1100a97edaa6154207ae4da861ca74445"
+  },
+  "outputs": {
+    "rig/walking/pole-lift/ilqr-lift-replant-01.json": "0b4f335a7bf9bf4858d96aec769ed7e9464ff90c30fc266b6693c5e6ff896a35",
+    "rig/walking/pole-lift/ilqr-lift-replant-01.gif": "0ce221e1e2d9eef92dd3bc5b1a9c4c1a63dccb4667fdb90d1dd9a9f4839e5f43"
+  },
+  "git_commit": null
+}

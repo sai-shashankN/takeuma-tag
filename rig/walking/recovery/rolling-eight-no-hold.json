@@ -1,0 +1,50 @@
+{
+  "prefix": "seventh-verified.json",
+  "prefix_passed": true,
+  "seed": 911019,
+  "settings": {
+    "rounds": 3,
+    "population": 16,
+    "elites": 4,
+    "adaptive_end": false,
+    "minimum_rounds": 0,
+    "require_settled": true,
+    "lookahead": 0
+  },
+  "requested_extra_steps": 2,
+  "completed_extra_steps": 0,
+  "end_s": 15.66,
+  "halt": "no sufficiently stable next swing within search budget",
+  "steps": [
+    {
+      "step": 8,
+      "template": "eighth-reseat-prefix",
+      "planning_s": 12.4,
+      "attempts": 54,
+      "forecast": {
+        "start_s": 15.66,
+        "duration_s": 0.98,
+        "fell": true,
+        "advance_m": 0.445,
+        "lift_m": 0.1237,
+        "drift_m": 0.0049,
+        "single_support_s": 0.55,
+        "final_mounted_s": 0.0,
+        "longest_late_mounted_s": 0.0,
+        "capture_distance_m": 0.4558,
+        "com_velocity_m_s": [
+          0.9311,
+          -0.4844
+        ],
+        "handoff_ready": false,
+        "strict": false,
+        "relaxed": false,
+        "score": 5.235814,
+        "swing_shoe_alignment_m": 0.0979,
+        "stance_width_m": 0.2991,
+        "swing_lead_m": 0.558
+      },
+      "live": null
+    }
+  ]
+}

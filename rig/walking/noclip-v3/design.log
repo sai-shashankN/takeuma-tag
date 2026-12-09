@@ -1,0 +1,33 @@
+{
+  "created": "2026-12-07T15:20:51+00:00",
+  "source_checkpoint": "rig/walking/standing-reset/standing-g001160.json",
+  "source_generation": 1160,
+  "equilibrium_time_s": 0.41,
+  "equilibrium_com_offset_mm": 2.45,
+  "effort_weight": 100.0,
+  "tilt_weight": 1500.0,
+  "integral_weight": 100.0,
+  "correction_limit_rad": 0.3,
+  "reference_ramp_s": 1.0,
+  "ignore_pole_velocity": true,
+  "slew_rad_s": 0.0,
+  "velocity_filter_s": 0.045,
+  "arm_effort_weight": null,
+  "use_lead_in": true,
+  "twist_grip": {
+    "stiffness": 20.0,
+    "damping": 1.0,
+    "cap": 8.0,
+    "tilt_stiffness": 60.0,
+    "tilt_damping": 4.0,
+    "tilt_cap": 15.0
+  },
+  "control_period_s": 0.012,
+  "riccati_iterations": 19149,
+  "open_loop_unstable": [
+    1.03227,
+    1.00384,
+    1.0004
+  ],
+  "closed_loop_max_eigenvalue": 1.0
+}

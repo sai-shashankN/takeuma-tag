@@ -1,0 +1,3 @@
+  knot at 0.000 rad: settled after 5 s, max joint speed 0.000
+  knot at 0.013 rad: fell at 5.31 s, schedule stops
+1 knots saved to rig\walking\weight-transfer\schedule-left-foot100000.json

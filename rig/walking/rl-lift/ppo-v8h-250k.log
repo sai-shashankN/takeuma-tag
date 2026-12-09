@@ -1,0 +1,358 @@
+Using cpu device
+0 steps | validation 66/120 full, 2 falls, LCB 0.461 | test 21/36 full at 0.15s
+Logging to rig\walking\rl-lift\ppo-v8h-250k\tensorboard\PPO_1
+50,004 steps | validation 66/120 full, 2 falls, LCB 0.461 | test 21/36 full at 0.15s
+---------------------------------------------
+| eval/                         |           |
+|    anchor_loss                | 0         |
+|    approx_kl                  | 0         |
+|    clip_fraction              | 0         |
+|    explained_variance         | 0.345     |
+|    falls                      | 2         |
+|    grad_norm                  | 0.5       |
+|    mean_abs_raw_motor         | 2.34      |
+|    mean_pull_N                | 2.17      |
+|    raw_motor_outside_fraction | 0.871     |
+|    std/hand_pull              | 0.05      |
+|    std/left_ankle_pitch       | 0.05      |
+|    std/left_ankle_roll        | 0.05      |
+|    std/left_elbow             | 0.05      |
+|    std/left_hip_pitch         | 0.05      |
+|    std/left_hip_roll          | 0.05      |
+|    std/left_knee              | 0.05      |
+|    std/left_shoulder_pitch    | 0.05      |
+|    std/left_shoulder_roll     | 0.05      |
+|    std/right_ankle_pitch      | 0.05      |
+|    std/right_ankle_roll       | 0.05      |
+|    std/right_elbow            | 0.05      |
+|    std/right_hip_pitch        | 0.05      |
+|    std/right_hip_roll         | 0.05      |
+|    std/right_knee             | 0.05      |
+|    std/right_shoulder_pitch   | 0.05      |
+|    std/right_shoulder_roll    | 0.05      |
+|    successes                  | 66        |
+|    wilson_lcb                 | 0.461     |
+| lift/                         |           |
+|    fell                       | 0.0175    |
+|    mean_abs_pull_N            | 2.11      |
+|    target_replanted           | 0.533     |
+| reward_sums/                  |           |
+|    air_overrun                | -0.424    |
+|    approach                   | 0.227     |
+|    cap_up_timeout             | -0.664    |
+|    early_place                | -1.58     |
+|    effort                     | -0.438    |
+|    fall                       | -0.262    |
+|    friction_margin            | -0.45     |
+|    hold_proximity             | 1.14      |
+|    hold_tick                  | 3.32      |
+|    place_progress             | 0.613     |
+|    pull_slew                  | -0.0362   |
+|    replant                    | 8.34      |
+|    replant_ready              | -0.0125   |
+|    residual                   | -0.372    |
+|    residual_slew              | -0.289    |
+|    shoe_high                  | -0.382    |
+|    shoe_low                   | -0.729    |
+|    slip_speed                 | -10.9     |
+|    stance_cop                 | -3.5      |
+|    useful_pull                | -1.88e-05 |
+| rollout/                      |           |
+|    ep_len_mean                | 265       |
+|    ep_rew_mean                | -7.25     |
+|    success_rate               | 0.5       |
+| start/                        |           |
+|    full/fell                  | 0.0331    |
+|    full/replanted             | 0.463     |
+|    full/success               | 0.463     |
+|    lift-onset/fell            | 0         |
+|    lift-onset/replanted       | 0.568     |
+|    lift-onset/success         | 0.568     |
+|    mid-hold/fell              | 0         |
+|    mid-hold/replanted         | 0.641     |
+|    mid-hold/success           | 0.641     |
+| time/                         |           |
+|    fps                        | 1086      |
+|    iterations                 | 5         |
+|    time_elapsed               | 56        |
+|    total_timesteps            | 61440     |
+| train/                        |           |
+|    approx_kl                  | 0.0       |
+|    clip_fraction              | 0         |
+|    clip_range                 | 0.1       |
+|    entropy_loss               | 26.8      |
+|    explained_variance         | 0.345     |
+|    learning_rate              | 0.0001    |
+|    loss                       | 3.34      |
+|    n_updates                  | 20        |
+|    policy_gradient_loss       | -1.73e-09 |
+|    std                        | 0.05      |
+|    value_loss                 | 6.17      |
+---------------------------------------------
+Early stopping at step 0 due to reaching max kl: 0.06
+Early stopping at step 2 due to reaching max kl: 0.02
+100,008 steps | validation 67/120 full, 1 falls, LCB 0.469 | test 19/36 full at 0.15s
+-----------------------------------------------
+| eval/                         |             |
+|    anchor_loss                | 7.04e-06    |
+|    approx_kl                  | 0.0122      |
+|    clip_fraction              | 0.377       |
+|    explained_variance         | 0.56        |
+|    falls                      | 1           |
+|    grad_norm                  | 0.5         |
+|    mean_abs_raw_motor         | 2.34        |
+|    mean_pull_N                | 2.16        |
+|    raw_motor_outside_fraction | 0.871       |
+|    std/hand_pull              | 0.05        |
+|    std/left_ankle_pitch       | 0.05        |
+|    std/left_ankle_roll        | 0.05        |
+|    std/left_elbow             | 0.05        |
+|    std/left_hip_pitch         | 0.05        |
+|    std/left_hip_roll          | 0.05        |
+|    std/left_knee              | 0.05        |
+|    std/left_shoulder_pitch    | 0.05        |
+|    std/left_shoulder_roll     | 0.05        |
+|    std/right_ankle_pitch      | 0.05        |
+|    std/right_ankle_roll       | 0.05        |
+|    std/right_elbow            | 0.05        |
+|    std/right_hip_pitch        | 0.05        |
+|    std/right_hip_roll         | 0.05        |
+|    std/right_knee             | 0.05        |
+|    std/right_shoulder_pitch   | 0.05        |
+|    std/right_shoulder_roll    | 0.05        |
+|    successes                  | 67          |
+|    wilson_lcb                 | 0.469       |
+| lift/                         |             |
+|    fell                       | 0.00433     |
+|    mean_abs_pull_N            | 2.17        |
+|    target_replanted           | 0.55        |
+| reward_sums/                  |             |
+|    air_overrun                | -0.42       |
+|    approach                   | 0.227       |
+|    cap_up_timeout             | -0.346      |
+|    early_place                | -1.65       |
+|    effort                     | -0.436      |
+|    fall                       | -0.0649     |
+|    friction_margin            | -0.456      |
+|    hold_proximity             | 1.17        |
+|    hold_tick                  | 3.42        |
+|    place_progress             | 0.607       |
+|    pull_slew                  | -0.0369     |
+|    replant                    | 8.68        |
+|    replant_ready              | -0.0127     |
+|    residual                   | -0.366      |
+|    residual_slew              | -0.292      |
+|    shoe_high                  | -0.39       |
+|    shoe_low                   | -0.56       |
+|    slip_speed                 | -10.9       |
+|    stance_cop                 | -3.43       |
+|    useful_pull                | -2.14e-05   |
+| rollout/                      |             |
+|    ep_len_mean                | 263         |
+|    ep_rew_mean                | -4.77       |
+|    success_rate               | 0.58        |
+| start/                        |             |
+|    full/fell                  | 0           |
+|    full/replanted             | 0.569       |
+|    full/success               | 0.569       |
+|    lift-onset/fell            | 0           |
+|    lift-onset/replanted       | 0.508       |
+|    lift-onset/success         | 0.508       |
+|    mid-hold/fell              | 0.02        |
+|    mid-hold/replanted         | 0.56        |
+|    mid-hold/success           | 0.56        |
+| time/                         |             |
+|    fps                        | 1077        |
+|    iterations                 | 10          |
+|    time_elapsed               | 114         |
+|    total_timesteps            | 122880      |
+| train/                        |             |
+|    approx_kl                  | 0.013830346 |
+|    clip_fraction              | 0.375       |
+|    clip_range                 | 0.1         |
+|    entropy_loss               | 26.8        |
+|    explained_variance         | 0.389       |
+|    learning_rate              | 3e-05       |
+|    loss                       | 3.58        |
+|    n_updates                  | 39          |
+|    policy_gradient_loss       | -0.00231    |
+|    std                        | 0.05        |
+|    value_loss                 | 7.13        |
+-----------------------------------------------
+150,000 steps | validation 69/120 full, 2 falls, LCB 0.486 | test 21/36 full at 0.15s
+-----------------------------------------------
+| eval/                         |             |
+|    anchor_loss                | 6.39e-06    |
+|    approx_kl                  | 0.0121      |
+|    clip_fraction              | 0.369       |
+|    explained_variance         | 0.626       |
+|    falls                      | 2           |
+|    grad_norm                  | 0.5         |
+|    mean_abs_raw_motor         | 2.34        |
+|    mean_pull_N                | 2.16        |
+|    raw_motor_outside_fraction | 0.871       |
+|    std/hand_pull              | 0.05        |
+|    std/left_ankle_pitch       | 0.0499      |
+|    std/left_ankle_roll        | 0.05        |
+|    std/left_elbow             | 0.05        |
+|    std/left_hip_pitch         | 0.0501      |
+|    std/left_hip_roll          | 0.05        |
+|    std/left_knee              | 0.0499      |
+|    std/left_shoulder_pitch    | 0.05        |
+|    std/left_shoulder_roll     | 0.05        |
+|    std/right_ankle_pitch      | 0.05        |
+|    std/right_ankle_roll       | 0.05        |
+|    std/right_elbow            | 0.05        |
+|    std/right_hip_pitch        | 0.05        |
+|    std/right_hip_roll         | 0.05        |
+|    std/right_knee             | 0.05        |
+|    std/right_shoulder_pitch   | 0.0499      |
+|    std/right_shoulder_roll    | 0.05        |
+|    successes                  | 69          |
+|    wilson_lcb                 | 0.486       |
+| lift/                         |             |
+|    fell                       | 0.00426     |
+|    mean_abs_pull_N            | 2.14        |
+|    target_replanted           | 0.481       |
+| reward_sums/                  |             |
+|    air_overrun                | -0.428      |
+|    approach                   | 0.227       |
+|    cap_up_timeout             | -0.579      |
+|    early_place                | -1.76       |
+|    effort                     | -0.432      |
+|    fall                       | -0.0638     |
+|    friction_margin            | -0.46       |
+|    hold_proximity             | 1.14        |
+|    hold_tick                  | 3.33        |
+|    place_progress             | 0.567       |
+|    pull_slew                  | -0.0426     |
+|    replant                    | 7.61        |
+|    replant_ready              | -0.0125     |
+|    residual                   | -0.369      |
+|    residual_slew              | -0.291      |
+|    shoe_high                  | -0.399      |
+|    shoe_low                   | -0.665      |
+|    slip_speed                 | -10.9       |
+|    stance_cop                 | -3.56       |
+|    useful_pull                | -2.2e-05    |
+| rollout/                      |             |
+|    ep_len_mean                | 260         |
+|    ep_rew_mean                | -7.29       |
+|    success_rate               | 0.46        |
+| start/                        |             |
+|    full/fell                  | 0.00862     |
+|    full/replanted             | 0.474       |
+|    full/success               | 0.474       |
+|    lift-onset/fell            | 0           |
+|    lift-onset/replanted       | 0.581       |
+|    lift-onset/success         | 0.581       |
+|    mid-hold/fell              | 0           |
+|    mid-hold/replanted         | 0.386       |
+|    mid-hold/success           | 0.386       |
+| time/                         |             |
+|    fps                        | 1075        |
+|    iterations                 | 15          |
+|    time_elapsed               | 171         |
+|    total_timesteps            | 184320      |
+| train/                        |             |
+|    approx_kl                  | 0.012916628 |
+|    clip_fraction              | 0.364       |
+|    clip_range                 | 0.1         |
+|    entropy_loss               | 26.8        |
+|    explained_variance         | 0.296       |
+|    learning_rate              | 3e-05       |
+|    loss                       | 2.86        |
+|    n_updates                  | 64          |
+|    policy_gradient_loss       | -0.00415    |
+|    std                        | 0.05        |
+|    value_loss                 | 8.04        |
+-----------------------------------------------
+200,004 steps | validation 67/120 full, 1 falls, LCB 0.469 | test 20/36 full at 0.15s
+-----------------------------------------------
+| eval/                         |             |
+|    anchor_loss                | 3.18e-06    |
+|    approx_kl                  | 0.0119      |
+|    clip_fraction              | 0.395       |
+|    explained_variance         | 0.511       |
+|    falls                      | 1           |
+|    grad_norm                  | 0.5         |
+|    mean_abs_raw_motor         | 2.34        |
+|    mean_pull_N                | 2.19        |
+|    raw_motor_outside_fraction | 0.87        |
+|    std/hand_pull              | 0.0499      |
+|    std/left_ankle_pitch       | 0.0499      |
+|    std/left_ankle_roll        | 0.0501      |
+|    std/left_elbow             | 0.05        |
+|    std/left_hip_pitch         | 0.05        |
+|    std/left_hip_roll          | 0.05        |
+|    std/left_knee              | 0.0499      |
+|    std/left_shoulder_pitch    | 0.0501      |
+|    std/left_shoulder_roll     | 0.05        |
+|    std/right_ankle_pitch      | 0.05        |
+|    std/right_ankle_roll       | 0.05        |
+|    std/right_elbow            | 0.05        |
+|    std/right_hip_pitch        | 0.05        |
+|    std/right_hip_roll         | 0.05        |
+|    std/right_knee             | 0.05        |
+|    std/right_shoulder_pitch   | 0.0499      |
+|    std/right_shoulder_roll    | 0.05        |
+|    successes                  | 67          |
+|    wilson_lcb                 | 0.469       |
+| lift/                         |             |
+|    fell                       | 0.0172      |
+|    mean_abs_pull_N            | 2.15        |
+|    target_replanted           | 0.536       |
+| reward_sums/                  |             |
+|    air_overrun                | -0.389      |
+|    approach                   | 0.227       |
+|    cap_up_timeout             | -0.481      |
+|    early_place                | -1.38       |
+|    effort                     | -0.437      |
+|    fall                       | -0.258      |
+|    friction_margin            | -0.471      |
+|    hold_proximity             | 1.14        |
+|    hold_tick                  | 3.32        |
+|    place_progress             | 0.61        |
+|    pull_slew                  | -0.0423     |
+|    replant                    | 8.44        |
+|    replant_ready              | -0.0125     |
+|    residual                   | -0.365      |
+|    residual_slew              | -0.291      |
+|    shoe_high                  | -0.39       |
+|    shoe_low                   | -0.589      |
+|    slip_speed                 | -10.9       |
+|    stance_cop                 | -3.37       |
+|    useful_pull                | -2.07e-05   |
+| rollout/                      |             |
+|    ep_len_mean                | 262         |
+|    ep_rew_mean                | -4.34       |
+|    success_rate               | 0.58        |
+| start/                        |             |
+|    full/fell                  | 0.0175      |
+|    full/replanted             | 0.535       |
+|    full/success               | 0.535       |
+|    lift-onset/fell            | 0.0185      |
+|    lift-onset/replanted       | 0.407       |
+|    lift-onset/success         | 0.407       |
+|    mid-hold/fell              | 0.0154      |
+|    mid-hold/replanted         | 0.646       |
+|    mid-hold/success           | 0.646       |
+| time/                         |             |
+|    fps                        | 1063        |
+|    iterations                 | 20          |
+|    time_elapsed               | 231         |
+|    total_timesteps            | 245760      |
+| train/                        |             |
+|    approx_kl                  | 0.013738573 |
+|    clip_fraction              | 0.359       |
+|    clip_range                 | 0.1         |
+|    entropy_loss               | 26.8        |
+|    explained_variance         | 0.652       |
+|    learning_rate              | 3e-05       |
+|    loss                       | 1.69        |
+|    n_updates                  | 89          |
+|    policy_gradient_loss       | -0.00498    |
+|    std                        | 0.05        |
+|    value_loss                 | 3.52        |
+-----------------------------------------------
+250,008 steps | validation 61/120 full, 1 falls, LCB 0.420 | test 22/36 full at 0.15s

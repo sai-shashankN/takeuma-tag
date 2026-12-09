@@ -1,0 +1,47 @@
+{
+  "files": {
+    "walking/recovery/eighth-training-g0001.gif": {
+      "sha256": "e47d1f17a35beb22d6e3706f9d99d2e8b35a1cad1d0dec7e0769ca50aaceb31a",
+      "source_frame_index": 43
+    },
+    "walking/recovery/eighth-training-g0020.gif": {
+      "sha256": "f8e9b76b106f4b10230207eb47ec1e72dd07bcc946438bad85eadded26139a26",
+      "source_frame_index": 43
+    },
+    "walking/recovery/eighth-training-g0096.gif": {
+      "sha256": "18d3a2e362a709dd6c85da5f1f6a1bdea82b8a820033f3237f790e9ab41af6de",
+      "source_frame_index": 43
+    },
+    "walking/recovery/eighth-cycle-direct-seed-904617-g0001.json": {
+      "sha256": "2487a4f2962b8751b62366475cae436604e3530fad98d2bf290a6f774a03dcbc"
+    },
+    "walking/recovery/eighth-cycle-direct-seed-904617-g0020.json": {
+      "sha256": "1e7e4068174a5faaf4320ee385e60f536eb5636083f139e84931c217ecbc9e1b"
+    },
+    "walking/recovery/eighth-cycle-direct-seed-904617-g0040.json": {
+      "sha256": "afafe5b511c9e8b1c3193b57776ba350f636bcd4a0aa0194b71233c642c1871c"
+    },
+    "walking/recovery/eighth-cycle-direct-seed-904617-g0060.json": {
+      "sha256": "2fbf73a099255379dd926a5cb7872bf3e0e8ed02572a749d0971ea61e2b8ebcf"
+    },
+    "walking/recovery/eighth-cycle-direct-seed-904617-g0080.json": {
+      "sha256": "903cf53e2b6cc76475d18202cc6f83da6fd5b0e3b2e2566fe9e2dbba95607687"
+    },
+    "walking/recovery/eighth-cycle-direct-seed-904617-g0096.json": {
+      "sha256": "9049a39e5fec85cbf412f02aaff34ac87f6466863bda20fa60606d2c1b984d02"
+    },
+    "walking/recovery/eight-continuous-steps.gif": {
+      "sha256": "38227b7f601e4c70c7bb2907d595e399bba7349add3d9c8596659b37b2e6eeca",
+      "source_frame_index": 435
+    },
+    "walking/milestones/10-eight-steps.png": {
+      "sha256": "b0a9be031ee06963e4f4c82dbeb94140b545c0477e93930d800491ef87f7a61c"
+    },
+    "walking/milestones/eighth-training-contact-sheet.png": {
+      "sha256": "85b458a97c9aa39ce0d254adae05483eca1d68ca11b7c155648c2e9bbfc5a908"
+    },
+    "walking/recovery/eighth-continuous.json": {
+      "sha256": "619368bbd607c7e27e13e675b5fcf12529a78ed8308be67e102f67d675c7367c"
+    }
+  }
+}

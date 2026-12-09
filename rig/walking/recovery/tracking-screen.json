@@ -1,0 +1,3129 @@
+{
+  "seed": 870117,
+  "total": 12,
+  "passes_by_step": [
+    12,
+    9,
+    5,
+    2
+  ],
+  "nominal_model": false,
+  "draws": 25,
+  "refine": 7,
+  "attempts": [
+    948,
+    2772,
+    1008
+  ],
+  "cases": [
+    {
+      "start": {
+        "label": "nominal",
+        "velocity_x": 0.0,
+        "velocity_y": 0.0,
+        "timing_offset": 0.0,
+        "motor_scale": 1.0
+      },
+      "grip_scale": 1.0,
+      "first_two": {
+        "first_step": {
+          "score": 5.10513,
+          "fell": false,
+          "finite": true,
+          "time_s": 3.2,
+          "loaded_after_takeover_s": 1.62,
+          "last_mounted_s": 1.34,
+          "right_tip_advance_m": 0.107,
+          "max_left_tip_drift_m": 0.0098,
+          "passed_relaxed": false,
+          "passed_strict": false,
+          "prefix_tip_lift_m": 0.0371,
+          "prefix_left_only_s": 0.4,
+          "prefix_left_tip_drift_m": 0.0061,
+          "capture_distance_m": 0.0006,
+          "valid_prefix": true,
+          "at_second_launch": true
+        },
+        "second_step": {
+          "start_s": 3.2,
+          "tempo": 0.8891880068976263,
+          "roll_gain": 1.3390329924672373,
+          "swing_gain": 0.8060824955779643,
+          "settling_offsets_rad": [
+            -0.19161455821136641,
+            0.09083413893118389,
+            0.07754778520499137,
+            0.009588883260063996
+          ],
+          "fell": false,
+          "passed": true,
+          "seconds_after_launch": 2.25,
+          "second_tip_advance_m": 0.1167,
+          "second_tip_lift_m": 0.0329,
+          "support_drift_m": 0.0136,
+          "right_only_support_s": 0.55,
+          "final_mounted_s": 0.51,
+          "score": 12.48064,
+          "launch_features": [
+            1.0,
+            -0.17527733170520046,
+            0.3466309412323303,
+            -0.05847249271474758,
+            -0.01973060482523163,
+            0.43630991439093036,
+            0.014319150446639463,
+            0.017723876260858362
+          ],
+          "adapted_settings": {
+            "tempo": 0.8891880068976263,
+            "roll_gain": 1.3390329924672373,
+            "swing_gain": 0.8060824955779643,
+            "fore": -0.19161455821136641,
+            "lean": 0.09083413893118389,
+            "knee": 0.07754778520499137,
+            "elbow": 0.009588883260063996
+          },
+          "shove_impulse_n_s": 0.0,
+          "peak_motor_correction_rad": 0.0,
+          "capture_distance_m": 0.0006,
+          "com_velocity_m_s": [
+            -0.0157,
+            0.0728
+          ],
+          "ready_for_third": true
+        },
+        "passed": true
+      },
+      "later": [
+        {
+          "start_s": 5.45,
+          "duration_s": 1.73,
+          "fell": false,
+          "advance_m": 0.2119,
+          "lift_m": 0.0375,
+          "drift_m": 0.0082,
+          "single_support_s": 0.38,
+          "final_mounted_s": 0.43,
+          "longest_late_mounted_s": 0.91,
+          "capture_distance_m": 0.0003,
+          "com_velocity_m_s": [
+            0.0184,
+            -0.0152
+          ],
+          "handoff_ready": true,
+          "strict": true,
+          "relaxed": true,
+          "score": 14.974925
+        },
+        {
+          "start_s": 7.18,
+          "duration_s": 1.92,
+          "fell": false,
+          "advance_m": 0.2325,
+          "lift_m": 0.0991,
+          "drift_m": 0.0141,
+          "single_support_s": 0.55,
+          "final_mounted_s": 0.25,
+          "longest_late_mounted_s": 0.25,
+          "capture_distance_m": 0.8782,
+          "com_velocity_m_s": [
+            -1.3926,
+            0.3247
+          ],
+          "handoff_ready": false,
+          "strict": true,
+          "relaxed": true,
+          "score": 14.250145
+        }
+      ],
+      "route": [
+        {
+          "name": "third-compact-start",
+          "bridge": [
+            -0.06632739048028835,
+            -0.043367700403035433,
+            -0.17197617235053336,
+            -0.05657091032371911,
+            -0.03657500765726375,
+            -0.11659755277470599,
+            -0.1274086165126764,
+            0.044361330442121504,
+            0.2194620514817126,
+            0.09929658267758186,
+            -0.0440895519385278,
+            -0.05116355047306623,
+            -1.338517983006673,
+            -0.25310278382189116
+          ],
+          "feedback": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "launch": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "name": "third-ready-180",
+          "seconds": 1.73,
+          "values": [
+            1.0660085430609483,
+            0.5844625031995588,
+            1.2505805528061529,
+            0.09164555184367587,
+            0.06377607482153533,
+            -0.19893859365614538,
+            0.1429382366578239,
+            0.1116370073099544,
+            -0.3569919397088392,
+            -0.021854985917002804,
+            0.6100685142421933,
+            0.738588274023964,
+            0.5932813394457251,
+            0.054367741515403814,
+            0.09321420988588755,
+            -0.16480395317535979,
+            -0.1065202685469239,
+            -0.12499048088804858,
+            -0.18832639933747405,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "reference-fourth-nominal-4",
+          "reference": "reference-fourth-nominal-4",
+          "seconds": 1.92,
+          "values": [
+            0.98,
+            1.17,
+            1.2,
+            -0.12,
+            -0.03,
+            0.095,
+            0.03,
+            0.42,
+            -0.12,
+            0.0,
+            0.98,
+            0.58,
+            0.37,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.05,
+            -0.14,
+            0.15,
+            0.08
+          ],
+          "tracking": [
+            1.141814911600839,
+            0.5011046387516529,
+            0.2520924573526867,
+            0.0868710376498611,
+            0.1790849323257126,
+            0.06968430359193588,
+            0.20656555620673664,
+            0.28893058194626875
+          ]
+        }
+      ],
+      "attempts": [
+        79,
+        308,
+        48
+      ],
+      "planning_s": 185.938,
+      "failed_candidates": [
+        {
+          "start_s": 3.2,
+          "duration_s": 1.76,
+          "fell": true,
+          "advance_m": 0.2419,
+          "lift_m": 0.1381,
+          "drift_m": 0.0341,
+          "single_support_s": 0.71,
+          "final_mounted_s": 0.0,
+          "longest_late_mounted_s": 0.85,
+          "capture_distance_m": 0.9435,
+          "com_velocity_m_s": [
+            -1.0993,
+            1.0048
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": false,
+          "score": 9.318851
+        },
+        {
+          "start_s": 5.45,
+          "duration_s": 2.25,
+          "fell": false,
+          "advance_m": 0.0795,
+          "lift_m": 0.053,
+          "drift_m": 0.0158,
+          "single_support_s": 0.49,
+          "final_mounted_s": 0.75,
+          "longest_late_mounted_s": 0.89,
+          "capture_distance_m": 0.6638,
+          "com_velocity_m_s": [
+            -1.0528,
+            -0.3199
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": false,
+          "score": 13.784575
+        },
+        {
+          "start_s": 7.18,
+          "duration_s": 2.19,
+          "fell": true,
+          "advance_m": 0.3601,
+          "lift_m": 0.1183,
+          "drift_m": 0.0166,
+          "single_support_s": 1.26,
+          "final_mounted_s": 0.0,
+          "longest_late_mounted_s": 0.0,
+          "capture_distance_m": 0.8525,
+          "com_velocity_m_s": [
+            0.7032,
+            -1.1958
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": false,
+          "score": 10.527575
+        }
+      ]
+    },
+    {
+      "start": {
+        "label": "variation 1",
+        "velocity_x": 0.011032483624774127,
+        "velocity_y": -0.005599593989741186,
+        "timing_offset": 0.0,
+        "motor_scale": 0.9906597029747447
+      },
+      "grip_scale": 1.0198119801544268,
+      "first_two": {
+        "first_step": {
+          "score": 5.12434,
+          "fell": false,
+          "finite": true,
+          "time_s": 3.2,
+          "loaded_after_takeover_s": 1.62,
+          "last_mounted_s": 1.34,
+          "right_tip_advance_m": 0.1049,
+          "max_left_tip_drift_m": 0.0092,
+          "passed_relaxed": false,
+          "passed_strict": false,
+          "prefix_tip_lift_m": 0.0371,
+          "prefix_left_only_s": 0.4,
+          "prefix_left_tip_drift_m": 0.0061,
+          "capture_distance_m": 0.0032,
+          "valid_prefix": true,
+          "at_second_launch": true
+        },
+        "second_step": {
+          "start_s": 3.2,
+          "duration_s": 1.98,
+          "fell": false,
+          "advance_m": 0.1001,
+          "lift_m": 0.0173,
+          "drift_m": 0.0117,
+          "single_support_s": 0.46,
+          "final_mounted_s": 0.25,
+          "longest_late_mounted_s": 1.27,
+          "capture_distance_m": 0.2334,
+          "com_velocity_m_s": [
+            -0.3848,
+            0.1799
+          ],
+          "handoff_ready": false,
+          "strict": true,
+          "relaxed": true,
+          "score": 14.018434,
+          "passed": true,
+          "second_tip_advance_m": 0.1001,
+          "second_tip_lift_m": 0.0173,
+          "support_drift_m": 0.0117
+        },
+        "passed": true
+      },
+      "later": [],
+      "route": [
+        {
+          "name": "reference-fourth-balance-225-2",
+          "reference": "reference-fourth-balance-225-2",
+          "seconds": 1.98,
+          "values": [
+            0.98,
+            1.17,
+            1.2,
+            -0.12,
+            -0.03,
+            0.095,
+            0.03,
+            0.42,
+            -0.12,
+            0.0,
+            0.98,
+            0.58,
+            0.37,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.05,
+            -0.14,
+            0.15,
+            0.08
+          ],
+          "tracking": [
+            0.9477260088627892,
+            0.3446403184827742,
+            0.2739431325592507,
+            0.10360574021298402,
+            0.1358595401620507,
+            0.0658729517823102,
+            0.4170612274749811,
+            0.2970544972872169
+          ]
+        }
+      ],
+      "attempts": [
+        79,
+        308,
+        0
+      ],
+      "planning_s": 59.093,
+      "failed_candidates": [
+        {
+          "start_s": 3.2,
+          "duration_s": 2.33,
+          "fell": false,
+          "advance_m": 0.096,
+          "lift_m": 0.0233,
+          "drift_m": 0.0127,
+          "single_support_s": 0.49,
+          "final_mounted_s": 0.58,
+          "longest_late_mounted_s": 1.25,
+          "capture_distance_m": 0.7335,
+          "com_velocity_m_s": [
+            -1.21,
+            0.0804
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": false,
+          "score": 13.561093
+        },
+        {
+          "start_s": 5.18,
+          "duration_s": 0.49,
+          "fell": true,
+          "advance_m": 0.1467,
+          "lift_m": 0.1994,
+          "drift_m": 0.0204,
+          "single_support_s": 0.15,
+          "final_mounted_s": 0.0,
+          "longest_late_mounted_s": 0.0,
+          "capture_distance_m": 0.8745,
+          "com_velocity_m_s": [
+            -1.3977,
+            0.4748
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": false,
+          "score": 1.750531
+        },
+        null
+      ]
+    },
+    {
+      "start": {
+        "label": "variation 2",
+        "velocity_x": 0.006326681557835796,
+        "velocity_y": 0.00031805559547339567,
+        "timing_offset": -0.02,
+        "motor_scale": 0.9403350166212383
+      },
+      "grip_scale": 1.0008709244139427,
+      "first_two": {
+        "first_step": {
+          "score": 5.19128,
+          "fell": false,
+          "finite": true,
+          "time_s": 3.2,
+          "loaded_after_takeover_s": 1.66,
+          "last_mounted_s": 1.66,
+          "right_tip_advance_m": 0.1039,
+          "max_left_tip_drift_m": 0.0099,
+          "passed_relaxed": false,
+          "passed_strict": false,
+          "prefix_tip_lift_m": 0.0371,
+          "prefix_left_only_s": 0.38,
+          "prefix_left_tip_drift_m": 0.006,
+          "capture_distance_m": 0.0056,
+          "valid_prefix": true,
+          "at_second_launch": true
+        },
+        "second_step": {
+          "start_s": 3.2,
+          "tempo": 0.8891880068976263,
+          "roll_gain": 1.3390329924672373,
+          "swing_gain": 0.8060824955779643,
+          "settling_offsets_rad": [
+            -0.19161455821136641,
+            0.09083413893118389,
+            0.07754778520499137,
+            0.009588883260063996
+          ],
+          "fell": true,
+          "passed": false,
+          "seconds_after_launch": 2.04,
+          "second_tip_advance_m": 0.0048,
+          "second_tip_lift_m": 0.043,
+          "support_drift_m": 0.0137,
+          "right_only_support_s": 0.84,
+          "final_mounted_s": 0.0,
+          "score": 6.60278,
+          "launch_features": [
+            1.0,
+            -0.1731943844286596,
+            0.33589050775569856,
+            -0.13902317318824062,
+            -0.03289538092873182,
+            0.4436060159040779,
+            0.031246636478254198,
+            -0.07912917566835923
+          ],
+          "adapted_settings": {
+            "tempo": 0.8891880068976263,
+            "roll_gain": 1.3390329924672373,
+            "swing_gain": 0.8060824955779643,
+            "fore": -0.19161455821136641,
+            "lean": 0.09083413893118389,
+            "knee": 0.07754778520499137,
+            "elbow": 0.009588883260063996
+          },
+          "shove_impulse_n_s": 0.0,
+          "peak_motor_correction_rad": 0.0,
+          "capture_distance_m": 0.9567,
+          "com_velocity_m_s": [
+            -1.5075,
+            -0.2263
+          ],
+          "ready_for_third": false
+        },
+        "passed": false
+      },
+      "later": [],
+      "route": [],
+      "attempts": [
+        79,
+        0,
+        0
+      ],
+      "planning_s": 31.334,
+      "failed_candidates": [
+        {
+          "start_s": 3.2,
+          "duration_s": 1.88,
+          "fell": true,
+          "advance_m": 0.1407,
+          "lift_m": 0.1256,
+          "drift_m": 0.0281,
+          "single_support_s": 0.7,
+          "final_mounted_s": 0.0,
+          "longest_late_mounted_s": 1.15,
+          "capture_distance_m": 0.9451,
+          "com_velocity_m_s": [
+            -1.4342,
+            0.4223
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": false,
+          "score": 9.751417
+        },
+        null,
+        null
+      ]
+    },
+    {
+      "start": {
+        "label": "variation 3",
+        "velocity_x": -0.0035062849623853955,
+        "velocity_y": 0.0008521764828949823,
+        "timing_offset": -0.02,
+        "motor_scale": 0.9581980046453558
+      },
+      "grip_scale": 1.0153662217912665,
+      "first_two": {
+        "first_step": {
+          "score": 5.17882,
+          "fell": false,
+          "finite": true,
+          "time_s": 3.2,
+          "loaded_after_takeover_s": 1.66,
+          "last_mounted_s": 1.66,
+          "right_tip_advance_m": 0.1021,
+          "max_left_tip_drift_m": 0.01,
+          "passed_relaxed": false,
+          "passed_strict": false,
+          "prefix_tip_lift_m": 0.0371,
+          "prefix_left_only_s": 0.38,
+          "prefix_left_tip_drift_m": 0.006,
+          "capture_distance_m": 0.0029,
+          "valid_prefix": true,
+          "at_second_launch": true
+        },
+        "second_step": {
+          "start_s": 3.2,
+          "tempo": 0.8891880068976263,
+          "roll_gain": 1.3390329924672373,
+          "swing_gain": 0.8060824955779643,
+          "settling_offsets_rad": [
+            -0.19161455821136641,
+            0.09083413893118389,
+            0.07754778520499137,
+            0.009588883260063996
+          ],
+          "fell": true,
+          "passed": false,
+          "seconds_after_launch": 2.07,
+          "second_tip_advance_m": 0.002,
+          "second_tip_lift_m": 0.0381,
+          "support_drift_m": 0.0137,
+          "right_only_support_s": 0.87,
+          "final_mounted_s": 0.0,
+          "score": 6.681,
+          "launch_features": [
+            1.0,
+            -0.18257910784742468,
+            0.33269012946979765,
+            -0.10713386315943725,
+            -0.030705415760091153,
+            0.44126119138927505,
+            0.03203486299954313,
+            -0.12878470922197563
+          ],
+          "adapted_settings": {
+            "tempo": 0.8891880068976263,
+            "roll_gain": 1.3390329924672373,
+            "swing_gain": 0.8060824955779643,
+            "fore": -0.19161455821136641,
+            "lean": 0.09083413893118389,
+            "knee": 0.07754778520499137,
+            "elbow": 0.009588883260063996
+          },
+          "shove_impulse_n_s": 0.0,
+          "peak_motor_correction_rad": 0.0,
+          "capture_distance_m": 0.9547,
+          "com_velocity_m_s": [
+            -1.5186,
+            -0.1695
+          ],
+          "ready_for_third": false
+        },
+        "passed": false
+      },
+      "later": [],
+      "route": [],
+      "attempts": [
+        79,
+        0,
+        0
+      ],
+      "planning_s": 29.819,
+      "failed_candidates": [
+        {
+          "start_s": 3.2,
+          "duration_s": 1.86,
+          "fell": true,
+          "advance_m": 0.1711,
+          "lift_m": 0.1137,
+          "drift_m": 0.0283,
+          "single_support_s": 0.67,
+          "final_mounted_s": 0.0,
+          "longest_late_mounted_s": 1.12,
+          "capture_distance_m": 0.9362,
+          "com_velocity_m_s": [
+            -1.3314,
+            0.715
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": false,
+          "score": 9.850101
+        },
+        null,
+        null
+      ]
+    },
+    {
+      "start": {
+        "label": "variation 4",
+        "velocity_x": 0.008066577144215693,
+        "velocity_y": 0.002626079179222812,
+        "timing_offset": 0.02,
+        "motor_scale": 0.9786955019691777
+      },
+      "grip_scale": 1.0139851208038022,
+      "first_two": {
+        "first_step": {
+          "score": 5.08687,
+          "fell": false,
+          "finite": true,
+          "time_s": 3.2,
+          "loaded_after_takeover_s": 1.64,
+          "last_mounted_s": 1.64,
+          "right_tip_advance_m": 0.105,
+          "max_left_tip_drift_m": 0.0093,
+          "passed_relaxed": false,
+          "passed_strict": false,
+          "prefix_tip_lift_m": 0.0371,
+          "prefix_left_only_s": 0.42,
+          "prefix_left_tip_drift_m": 0.0062,
+          "capture_distance_m": 0.0001,
+          "valid_prefix": true,
+          "at_second_launch": true
+        },
+        "second_step": {
+          "start_s": 3.2,
+          "tempo": 0.9216260713538471,
+          "roll_gain": 1.3390329924672373,
+          "swing_gain": 0.8026072693363178,
+          "settling_offsets_rad": [
+            -0.19161455821136641,
+            0.09083413893118389,
+            0.07754778520499137,
+            0.009588883260063996
+          ],
+          "fell": false,
+          "passed": true,
+          "seconds_after_launch": 2.25,
+          "second_tip_advance_m": 0.1266,
+          "second_tip_lift_m": 0.039,
+          "support_drift_m": 0.0124,
+          "right_only_support_s": 0.51,
+          "final_mounted_s": 0.59,
+          "score": 12.53185,
+          "launch_features": [
+            1.0,
+            -0.17181534646280833,
+            0.4018088823120728,
+            -0.07616330630088992,
+            -0.015253396814342568,
+            0.4303672891918181,
+            0.014806906036699341,
+            -0.03423293506525569
+          ],
+          "adapted_settings": {
+            "tempo": 0.9216260713538471,
+            "roll_gain": 1.3390329924672373,
+            "swing_gain": 0.8026072693363178,
+            "fore": -0.19161455821136641,
+            "lean": 0.09083413893118389,
+            "knee": 0.07754778520499137,
+            "elbow": 0.009588883260063996
+          },
+          "shove_impulse_n_s": 0.0,
+          "peak_motor_correction_rad": 0.0,
+          "capture_distance_m": 0.0024,
+          "com_velocity_m_s": [
+            -0.0208,
+            -0.0738
+          ],
+          "ready_for_third": true
+        },
+        "passed": true
+      },
+      "later": [
+        {
+          "start_s": 5.45,
+          "duration_s": 1.61,
+          "fell": false,
+          "advance_m": 0.1797,
+          "lift_m": 0.0238,
+          "drift_m": 0.0106,
+          "single_support_s": 0.31,
+          "final_mounted_s": 0.39,
+          "longest_late_mounted_s": 0.91,
+          "capture_distance_m": 0.0017,
+          "com_velocity_m_s": [
+            0.0273,
+            -0.0477
+          ],
+          "handoff_ready": true,
+          "strict": true,
+          "relaxed": true,
+          "score": 13.931008
+        }
+      ],
+      "route": [
+        {
+          "name": "bridge-short",
+          "bridge": [
+            -0.6447114626436354,
+            -0.031845788549969015,
+            -0.4592411608275825,
+            -0.33635449028823394,
+            -0.1077217683567559,
+            0.22488923371054667,
+            -0.308647980470276,
+            0.2327445962463019,
+            -0.357071514497183,
+            0.781704074886469,
+            0.006513303905239661,
+            -0.08368864620203129,
+            -1.3630902575966415,
+            -0.04512580383297657
+          ],
+          "feedback": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "launch": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "name": "reference-fourth-nominal-3",
+          "reference": "reference-fourth-nominal-3",
+          "seconds": 1.61,
+          "values": [
+            0.98,
+            1.17,
+            1.2,
+            -0.12,
+            -0.03,
+            0.095,
+            0.03,
+            0.42,
+            -0.12,
+            0.0,
+            0.98,
+            0.58,
+            0.37,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.05,
+            -0.14,
+            0.15,
+            0.08
+          ],
+          "tracking": [
+            1.118711995777293,
+            0.13355884005809265,
+            0.16896097449789158,
+            0.04724046866435511,
+            0.020023870257941737,
+            0.17170576242223937,
+            0.40178309543334406,
+            0.18656850723410756
+          ]
+        }
+      ],
+      "attempts": [
+        79,
+        308,
+        304
+      ],
+      "planning_s": 204.53,
+      "failed_candidates": [
+        {
+          "start_s": 3.2,
+          "duration_s": 2.25,
+          "fell": false,
+          "advance_m": 0.0998,
+          "lift_m": 0.0217,
+          "drift_m": 0.0211,
+          "single_support_s": 0.43,
+          "final_mounted_s": 0.63,
+          "longest_late_mounted_s": 1.19,
+          "capture_distance_m": 0.8055,
+          "com_velocity_m_s": [
+            1.3071,
+            0.1028
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": false,
+          "score": 13.487288
+        },
+        {
+          "start_s": 5.45,
+          "duration_s": 2.07,
+          "fell": true,
+          "advance_m": 0.2853,
+          "lift_m": 0.0307,
+          "drift_m": 0.0157,
+          "single_support_s": 0.36,
+          "final_mounted_s": 0.0,
+          "longest_late_mounted_s": 1.01,
+          "capture_distance_m": 0.758,
+          "com_velocity_m_s": [
+            0.8381,
+            0.9387
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": false,
+          "score": 10.771099
+        },
+        {
+          "start_s": 7.06,
+          "duration_s": 1.7,
+          "fell": true,
+          "advance_m": 0.1555,
+          "lift_m": 0.2119,
+          "drift_m": 0.0123,
+          "single_support_s": 0.89,
+          "final_mounted_s": 0.0,
+          "longest_late_mounted_s": 0.8,
+          "capture_distance_m": 0.9394,
+          "com_velocity_m_s": [
+            -1.4879,
+            -0.1749
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": false,
+          "score": 9.324835
+        }
+      ]
+    },
+    {
+      "start": {
+        "label": "variation 5",
+        "velocity_x": -0.00982488908623339,
+        "velocity_y": 0.00896431818180015,
+        "timing_offset": -0.02,
+        "motor_scale": 0.9756985848326523
+      },
+      "grip_scale": 1.006498482607533,
+      "first_two": {
+        "first_step": {
+          "score": 5.1623,
+          "fell": false,
+          "finite": true,
+          "time_s": 3.2,
+          "loaded_after_takeover_s": 1.66,
+          "last_mounted_s": 1.66,
+          "right_tip_advance_m": 0.1008,
+          "max_left_tip_drift_m": 0.0103,
+          "passed_relaxed": false,
+          "passed_strict": false,
+          "prefix_tip_lift_m": 0.0371,
+          "prefix_left_only_s": 0.38,
+          "prefix_left_tip_drift_m": 0.006,
+          "capture_distance_m": 0.0018,
+          "valid_prefix": true,
+          "at_second_launch": true
+        },
+        "second_step": {
+          "start_s": 3.2,
+          "tempo": 0.8891880068976263,
+          "roll_gain": 1.3390329924672373,
+          "swing_gain": 0.8060824955779643,
+          "settling_offsets_rad": [
+            -0.19161455821136641,
+            0.09083413893118389,
+            0.07754778520499137,
+            0.009588883260063996
+          ],
+          "fell": true,
+          "passed": false,
+          "seconds_after_launch": 2.09,
+          "second_tip_advance_m": -0.0039,
+          "second_tip_lift_m": 0.0363,
+          "support_drift_m": 0.0137,
+          "right_only_support_s": 0.89,
+          "final_mounted_s": 0.0,
+          "score": 6.73258,
+          "launch_features": [
+            1.0,
+            -0.1844738790971713,
+            0.33480618963076575,
+            -0.09564178174982006,
+            -0.029176276912214163,
+            0.44093744494966647,
+            0.033355185817890216,
+            -0.16807027749497572
+          ],
+          "adapted_settings": {
+            "tempo": 0.8891880068976263,
+            "roll_gain": 1.3390329924672373,
+            "swing_gain": 0.8060824955779643,
+            "fore": -0.19161455821136641,
+            "lean": 0.09083413893118389,
+            "knee": 0.07754778520499137,
+            "elbow": 0.009588883260063996
+          },
+          "shove_impulse_n_s": 0.0,
+          "peak_motor_correction_rad": 0.0,
+          "capture_distance_m": 0.9584,
+          "com_velocity_m_s": [
+            -1.5246,
+            -0.1443
+          ],
+          "ready_for_third": false
+        },
+        "passed": false
+      },
+      "later": [],
+      "route": [],
+      "attempts": [
+        79,
+        0,
+        0
+      ],
+      "planning_s": 36.83,
+      "failed_candidates": [
+        {
+          "start_s": 3.2,
+          "duration_s": 1.87,
+          "fell": true,
+          "advance_m": 0.1698,
+          "lift_m": 0.1137,
+          "drift_m": 0.0283,
+          "single_support_s": 0.65,
+          "final_mounted_s": 0.0,
+          "longest_late_mounted_s": 1.12,
+          "capture_distance_m": 0.939,
+          "com_velocity_m_s": [
+            -1.3234,
+            0.7329
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": false,
+          "score": 9.887892
+        },
+        null,
+        null
+      ]
+    },
+    {
+      "start": {
+        "label": "variation 6",
+        "velocity_x": 0.008772722215301298,
+        "velocity_y": -0.004414574459478004,
+        "timing_offset": 0.02,
+        "motor_scale": 0.9445046527795596
+      },
+      "grip_scale": 1.0246920069175243,
+      "first_two": {
+        "first_step": {
+          "score": 5.08999,
+          "fell": false,
+          "finite": true,
+          "time_s": 3.2,
+          "loaded_after_takeover_s": 1.64,
+          "last_mounted_s": 1.64,
+          "right_tip_advance_m": 0.1055,
+          "max_left_tip_drift_m": 0.0092,
+          "passed_relaxed": false,
+          "passed_strict": false,
+          "prefix_tip_lift_m": 0.0371,
+          "prefix_left_only_s": 0.42,
+          "prefix_left_tip_drift_m": 0.0062,
+          "capture_distance_m": 0.0005,
+          "valid_prefix": true,
+          "at_second_launch": true
+        },
+        "second_step": {
+          "start_s": 3.2,
+          "tempo": 0.9302487922667354,
+          "roll_gain": 1.3390329924672373,
+          "swing_gain": 0.8167188548339458,
+          "settling_offsets_rad": [
+            -0.19161455821136641,
+            0.09083413893118389,
+            0.07754778520499137,
+            0.009588883260063996
+          ],
+          "fell": false,
+          "passed": true,
+          "seconds_after_launch": 2.25,
+          "second_tip_advance_m": 0.1297,
+          "second_tip_lift_m": 0.0321,
+          "support_drift_m": 0.0106,
+          "right_only_support_s": 0.47,
+          "final_mounted_s": 0.63,
+          "score": 12.56292,
+          "launch_features": [
+            1.0,
+            -0.17105543000290546,
+            0.3984890002199038,
+            -0.07000075150731927,
+            -0.014325543689648737,
+            0.430380499310053,
+            0.0146892175205196,
+            -0.019047207801484563
+          ],
+          "adapted_settings": {
+            "tempo": 0.9302487922667354,
+            "roll_gain": 1.3390329924672373,
+            "swing_gain": 0.8167188548339458,
+            "fore": -0.19161455821136641,
+            "lean": 0.09083413893118389,
+            "knee": 0.07754778520499137,
+            "elbow": 0.009588883260063996
+          },
+          "shove_impulse_n_s": 0.0,
+          "peak_motor_correction_rad": 0.0,
+          "capture_distance_m": 0.0127,
+          "com_velocity_m_s": [
+            -0.0062,
+            -0.0614
+          ],
+          "ready_for_third": true
+        },
+        "passed": true
+      },
+      "later": [
+        {
+          "start_s": 5.45,
+          "duration_s": 1.49,
+          "fell": false,
+          "advance_m": 0.2776,
+          "lift_m": 0.0317,
+          "drift_m": 0.0068,
+          "single_support_s": 0.34,
+          "final_mounted_s": 0.36,
+          "longest_late_mounted_s": 0.77,
+          "capture_distance_m": 0.0008,
+          "com_velocity_m_s": [
+            0.022,
+            0.0016
+          ],
+          "handoff_ready": true,
+          "strict": true,
+          "relaxed": true,
+          "score": 13.357216
+        }
+      ],
+      "route": [
+        {
+          "name": "bridge-short",
+          "bridge": [
+            -0.14820148251822127,
+            -0.03556808637388376,
+            -0.30928381556163753,
+            -0.35963545875018427,
+            -0.1122952341898955,
+            0.22646419390757405,
+            -0.021718332749126795,
+            0.10364133393339939,
+            -0.08073875310094827,
+            0.8179000274160386,
+            0.017386985504090374,
+            -0.1778175655132344,
+            -1.2692290290575932,
+            0.008797034329875664
+          ],
+          "feedback": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "launch": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "name": "reference-fourth-balance-180-3",
+          "reference": "reference-fourth-balance-180-3",
+          "seconds": 1.49,
+          "values": [
+            0.98,
+            1.17,
+            1.2,
+            -0.12,
+            -0.03,
+            0.095,
+            0.03,
+            0.42,
+            -0.12,
+            0.0,
+            0.98,
+            0.58,
+            0.37,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.05,
+            -0.14,
+            0.15,
+            0.08
+          ],
+          "tracking": [
+            1.1927873827945357,
+            0.4053121116443866,
+            0.05116720211224371,
+            0.06985236864093931,
+            0.2027169050140382,
+            0.1483052945730527,
+            0.2945042596852821,
+            0.03675274129708889
+          ]
+        }
+      ],
+      "attempts": [
+        79,
+        308,
+        304
+      ],
+      "planning_s": 231.68,
+      "failed_candidates": [
+        {
+          "start_s": 3.2,
+          "duration_s": 2.25,
+          "fell": false,
+          "advance_m": 0.102,
+          "lift_m": 0.0219,
+          "drift_m": 0.0224,
+          "single_support_s": 0.43,
+          "final_mounted_s": 0.63,
+          "longest_late_mounted_s": 1.19,
+          "capture_distance_m": 0.847,
+          "com_velocity_m_s": [
+            1.3652,
+            0.1028
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": true,
+          "score": 13.513795
+        },
+        {
+          "start_s": 5.45,
+          "duration_s": 1.97,
+          "fell": false,
+          "advance_m": 0.2493,
+          "lift_m": 0.0282,
+          "drift_m": 0.033,
+          "single_support_s": 0.3,
+          "final_mounted_s": 0.65,
+          "longest_late_mounted_s": 0.85,
+          "capture_distance_m": 0.6612,
+          "com_velocity_m_s": [
+            0.8436,
+            0.6981
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": true,
+          "score": 12.686116
+        },
+        {
+          "start_s": 7.09,
+          "duration_s": 1.78,
+          "fell": true,
+          "advance_m": 0.1634,
+          "lift_m": 0.149,
+          "drift_m": 0.0195,
+          "single_support_s": 0.46,
+          "final_mounted_s": 0.0,
+          "longest_late_mounted_s": 1.31,
+          "capture_distance_m": 0.8211,
+          "com_velocity_m_s": [
+            1.1224,
+            1.0363
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": false,
+          "score": 10.158009
+        }
+      ]
+    },
+    {
+      "start": {
+        "label": "variation 7",
+        "velocity_x": 0.010440122750644796,
+        "velocity_y": 0.0005598611087640603,
+        "timing_offset": 0.02,
+        "motor_scale": 0.985847732431564
+      },
+      "grip_scale": 1.0298852004656827,
+      "first_two": {
+        "first_step": {
+          "score": 5.09188,
+          "fell": false,
+          "finite": true,
+          "time_s": 3.2,
+          "loaded_after_takeover_s": 1.64,
+          "last_mounted_s": 1.64,
+          "right_tip_advance_m": 0.1039,
+          "max_left_tip_drift_m": 0.0091,
+          "passed_relaxed": false,
+          "passed_strict": false,
+          "prefix_tip_lift_m": 0.0371,
+          "prefix_left_only_s": 0.42,
+          "prefix_left_tip_drift_m": 0.0062,
+          "capture_distance_m": 0.0004,
+          "valid_prefix": true,
+          "at_second_launch": true
+        },
+        "second_step": {
+          "start_s": 3.2,
+          "duration_s": 2.14,
+          "fell": false,
+          "advance_m": 0.1133,
+          "lift_m": 0.0233,
+          "drift_m": 0.0107,
+          "single_support_s": 0.5,
+          "final_mounted_s": 0.6,
+          "longest_late_mounted_s": 1.04,
+          "capture_distance_m": 0.0038,
+          "com_velocity_m_s": [
+            -0.0137,
+            0.0022
+          ],
+          "handoff_ready": true,
+          "strict": true,
+          "relaxed": true,
+          "score": 15.615439,
+          "passed": true,
+          "second_tip_advance_m": 0.1133,
+          "second_tip_lift_m": 0.0233,
+          "support_drift_m": 0.0107
+        },
+        "passed": true
+      },
+      "later": [
+        {
+          "start_s": 5.34,
+          "duration_s": 2.25,
+          "fell": false,
+          "advance_m": 0.1727,
+          "lift_m": 0.0294,
+          "drift_m": 0.0115,
+          "single_support_s": 0.44,
+          "final_mounted_s": 0.61,
+          "longest_late_mounted_s": 1.2,
+          "capture_distance_m": 0.0102,
+          "com_velocity_m_s": [
+            0.035,
+            -0.0329
+          ],
+          "handoff_ready": true,
+          "strict": true,
+          "relaxed": true,
+          "score": 17.374212
+        },
+        {
+          "start_s": 7.59,
+          "duration_s": 1.73,
+          "fell": false,
+          "advance_m": 0.1116,
+          "lift_m": 0.0741,
+          "drift_m": 0.0129,
+          "single_support_s": 0.6,
+          "final_mounted_s": 0.25,
+          "longest_late_mounted_s": 0.31,
+          "capture_distance_m": 0.8593,
+          "com_velocity_m_s": [
+            1.3463,
+            0.3748
+          ],
+          "handoff_ready": false,
+          "strict": true,
+          "relaxed": true,
+          "score": 13.108064
+        }
+      ],
+      "route": [
+        {
+          "name": "reference-fourth-nominal-2",
+          "reference": "reference-fourth-nominal-2",
+          "seconds": 2.14,
+          "values": [
+            0.98,
+            1.17,
+            1.2,
+            -0.12,
+            -0.03,
+            0.095,
+            0.03,
+            0.42,
+            -0.12,
+            0.0,
+            0.98,
+            0.58,
+            0.37,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.05,
+            -0.14,
+            0.15,
+            0.08
+          ],
+          "tracking": [
+            1.17249806760071,
+            0.2756167256538337,
+            0.18241240100377032,
+            0.11533354897829956,
+            0.11117504781994078,
+            0.0649873001564022,
+            0.41579137039801334,
+            0.20667497438182897
+          ]
+        },
+        {
+          "name": "reference-fourth-nominal-3",
+          "reference": "reference-fourth-nominal-3",
+          "seconds": 2.25,
+          "values": [
+            0.98,
+            1.17,
+            1.2,
+            -0.12,
+            -0.03,
+            0.095,
+            0.03,
+            0.42,
+            -0.12,
+            0.0,
+            0.98,
+            0.58,
+            0.37,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.05,
+            -0.14,
+            0.15,
+            0.08
+          ],
+          "tracking": [
+            0.8272808705300128,
+            0.29966824382312396,
+            0.08283440364945732,
+            0.02993996837996868,
+            0.09246959854272158,
+            0.09897027029934186,
+            0.45327064336606904,
+            0.17101961637959073
+          ]
+        },
+        {
+          "name": "fourth-free-225",
+          "seconds": 1.73,
+          "values": [
+            0.667484343614184,
+            0.8284953301170768,
+            1.215894085028132,
+            -0.34120446847495783,
+            0.0641410719684495,
+            0.2918239740429974,
+            -0.04859309187100201,
+            0.4980153264786794,
+            0.0538257298525226,
+            0.18724170888168457,
+            0.5730691249361581,
+            0.974712803161988,
+            0.12287072192754422,
+            -0.15234094116884353,
+            0.21870559471279544,
+            -0.2163315396493941,
+            -0.23693758567614753,
+            0.011445642619835487,
+            -0.3127714377338414,
+            -0.06070928380762626,
+            -0.1582679191132126,
+            0.5684834872895514,
+            -0.20362287489464226
+          ],
+          "contact": [
+            0.6658033481420647,
+            0.5593148142438491,
+            0.1500066657707352,
+            0.43874399705646905,
+            0.9558285408477618,
+            0.009731083121007504,
+            0.27413386651737837,
+            0.5020890981678982,
+            -0.20594406141269977,
+            -0.14648092960127967,
+            0.19491871001537933
+          ]
+        }
+      ],
+      "attempts": [
+        79,
+        308,
+        48
+      ],
+      "planning_s": 178.522,
+      "failed_candidates": [
+        {
+          "start_s": 3.2,
+          "duration_s": 2.42,
+          "fell": false,
+          "advance_m": 0.0979,
+          "lift_m": 0.0168,
+          "drift_m": 0.0169,
+          "single_support_s": 0.4,
+          "final_mounted_s": 0.83,
+          "longest_late_mounted_s": 1.19,
+          "capture_distance_m": 0.5775,
+          "com_velocity_m_s": [
+            0.9472,
+            0.0177
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": false,
+          "score": 13.925055
+        },
+        {
+          "start_s": 5.19,
+          "duration_s": 2.15,
+          "fell": true,
+          "advance_m": 0.1747,
+          "lift_m": 0.0495,
+          "drift_m": 0.0167,
+          "single_support_s": 0.77,
+          "final_mounted_s": 0.12,
+          "longest_late_mounted_s": 1.0,
+          "capture_distance_m": 0.9215,
+          "com_velocity_m_s": [
+            0.4377,
+            1.3894
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": false,
+          "score": 12.776634
+        },
+        {
+          "start_s": 7.59,
+          "duration_s": 1.74,
+          "fell": true,
+          "advance_m": 0.2143,
+          "lift_m": 0.0747,
+          "drift_m": 0.0207,
+          "single_support_s": 0.48,
+          "final_mounted_s": 0.0,
+          "longest_late_mounted_s": 1.16,
+          "capture_distance_m": 0.8849,
+          "com_velocity_m_s": [
+            1.6003,
+            0.2938
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": false,
+          "score": 10.213754
+        }
+      ]
+    },
+    {
+      "start": {
+        "label": "variation 8",
+        "velocity_x": 0.0025521409713226226,
+        "velocity_y": -0.005906228576771393,
+        "timing_offset": 0.0,
+        "motor_scale": 0.9873105711282089
+      },
+      "grip_scale": 1.007771877040256,
+      "first_two": {
+        "first_step": {
+          "score": 5.11123,
+          "fell": false,
+          "finite": true,
+          "time_s": 3.2,
+          "loaded_after_takeover_s": 1.62,
+          "last_mounted_s": 1.34,
+          "right_tip_advance_m": 0.1057,
+          "max_left_tip_drift_m": 0.0095,
+          "passed_relaxed": false,
+          "passed_strict": false,
+          "prefix_tip_lift_m": 0.0371,
+          "prefix_left_only_s": 0.4,
+          "prefix_left_tip_drift_m": 0.0061,
+          "capture_distance_m": 0.0008,
+          "valid_prefix": true,
+          "at_second_launch": true
+        },
+        "second_step": {
+          "start_s": 3.2,
+          "tempo": 0.9288413030812713,
+          "roll_gain": 1.3390329924672373,
+          "swing_gain": 1.3288719906174356,
+          "settling_offsets_rad": [
+            -0.19161455821136641,
+            0.09083413893118389,
+            0.07754778520499137,
+            0.009588883260063996
+          ],
+          "fell": false,
+          "passed": true,
+          "seconds_after_launch": 2.25,
+          "second_tip_advance_m": 0.19,
+          "second_tip_lift_m": 0.059,
+          "support_drift_m": 0.0137,
+          "right_only_support_s": 0.56,
+          "final_mounted_s": 0.55,
+          "score": 12.7325,
+          "launch_features": [
+            1.0,
+            -0.1765536008584588,
+            0.35239333248383636,
+            -0.061317374798882524,
+            -0.019831739962225387,
+            0.4340690426876204,
+            0.015221964567474442,
+            -0.015219794574610517
+          ],
+          "adapted_settings": {
+            "tempo": 0.9288413030812713,
+            "roll_gain": 1.3390329924672373,
+            "swing_gain": 1.3288719906174356,
+            "fore": -0.19161455821136641,
+            "lean": 0.09083413893118389,
+            "knee": 0.07754778520499137,
+            "elbow": 0.009588883260063996
+          },
+          "shove_impulse_n_s": 0.0,
+          "peak_motor_correction_rad": 0.0,
+          "capture_distance_m": 0.0301,
+          "com_velocity_m_s": [
+            0.042,
+            0.0594
+          ],
+          "ready_for_third": true
+        },
+        "passed": true
+      },
+      "later": [],
+      "route": [
+        {
+          "name": "bridge-second",
+          "bridge": [
+            -0.2873377749948333,
+            -0.13143367742705955,
+            0.5485555324101621,
+            -0.18138083499512264,
+            -0.05275454220289323,
+            -0.2635097258426096,
+            -0.37916001919053655,
+            -0.03968310499724964,
+            -0.017957659989968025,
+            -0.05172999426376786,
+            0.1265793207262889,
+            0.2007327005361748,
+            0.0,
+            0.0
+          ],
+          "feedback": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "launch": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ],
+      "attempts": [
+        79,
+        308,
+        0
+      ],
+      "planning_s": 111.461,
+      "failed_candidates": [
+        {
+          "start_s": 3.2,
+          "duration_s": 2.25,
+          "fell": false,
+          "advance_m": 0.0984,
+          "lift_m": 0.0191,
+          "drift_m": 0.0167,
+          "single_support_s": 0.45,
+          "final_mounted_s": 0.53,
+          "longest_late_mounted_s": 1.27,
+          "capture_distance_m": 0.1765,
+          "com_velocity_m_s": [
+            0.2691,
+            0.112
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": false,
+          "score": 13.640557
+        },
+        {
+          "start_s": 5.45,
+          "duration_s": 1.31,
+          "fell": true,
+          "advance_m": 0.2455,
+          "lift_m": 0.0944,
+          "drift_m": 0.0147,
+          "single_support_s": 0.33,
+          "final_mounted_s": 0.0,
+          "longest_late_mounted_s": 0.89,
+          "capture_distance_m": 0.8809,
+          "com_velocity_m_s": [
+            1.4984,
+            0.2888
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": false,
+          "score": 8.078173
+        },
+        null
+      ]
+    },
+    {
+      "start": {
+        "label": "variation 9",
+        "velocity_x": 0.004073269420423024,
+        "velocity_y": -0.009928156556065876,
+        "timing_offset": 0.02,
+        "motor_scale": 0.9461974543999135
+      },
+      "grip_scale": 0.997170105417664,
+      "first_two": {
+        "first_step": {
+          "score": 5.06233,
+          "fell": false,
+          "finite": true,
+          "time_s": 3.2,
+          "loaded_after_takeover_s": 1.62,
+          "last_mounted_s": 1.32,
+          "right_tip_advance_m": 0.1098,
+          "max_left_tip_drift_m": 0.0096,
+          "passed_relaxed": false,
+          "passed_strict": false,
+          "prefix_tip_lift_m": 0.0371,
+          "prefix_left_only_s": 0.42,
+          "prefix_left_tip_drift_m": 0.0062,
+          "capture_distance_m": 0.0023,
+          "valid_prefix": true,
+          "at_second_launch": true
+        },
+        "second_step": {
+          "start_s": 3.2,
+          "tempo": 0.9302487922667354,
+          "roll_gain": 1.3390329924672373,
+          "swing_gain": 0.8167188548339458,
+          "settling_offsets_rad": [
+            -0.19161455821136641,
+            0.09083413893118389,
+            0.07754778520499137,
+            0.009588883260063996
+          ],
+          "fell": false,
+          "passed": true,
+          "seconds_after_launch": 2.25,
+          "second_tip_advance_m": 0.1419,
+          "second_tip_lift_m": 0.0323,
+          "support_drift_m": 0.0099,
+          "right_only_support_s": 0.48,
+          "final_mounted_s": 0.62,
+          "score": 12.61896,
+          "launch_features": [
+            1.0,
+            -0.16470981059063172,
+            0.3884379355502974,
+            -0.04621831237797311,
+            -0.00871462126002468,
+            0.4324839702466202,
+            0.010600492340914527,
+            0.10554261898849868
+          ],
+          "adapted_settings": {
+            "tempo": 0.9302487922667354,
+            "roll_gain": 1.3390329924672373,
+            "swing_gain": 0.8167188548339458,
+            "fore": -0.19161455821136641,
+            "lean": 0.09083413893118389,
+            "knee": 0.07754778520499137,
+            "elbow": 0.009588883260063996
+          },
+          "shove_impulse_n_s": 0.0,
+          "peak_motor_correction_rad": 0.0,
+          "capture_distance_m": 0.0324,
+          "com_velocity_m_s": [
+            0.0226,
+            -0.0589
+          ],
+          "ready_for_third": true
+        },
+        "passed": true
+      },
+      "later": [],
+      "route": [
+        {
+          "name": "bridge-short",
+          "bridge": [
+            -0.14820148251822127,
+            -0.03556808637388376,
+            -0.30928381556163753,
+            -0.35963545875018427,
+            -0.1122952341898955,
+            0.22646419390757405,
+            -0.021718332749126795,
+            0.10364133393339939,
+            -0.08073875310094827,
+            0.8179000274160386,
+            0.017386985504090374,
+            -0.1778175655132344,
+            -1.2692290290575932,
+            0.008797034329875664
+          ],
+          "feedback": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "launch": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ],
+      "attempts": [
+        79,
+        308,
+        0
+      ],
+      "planning_s": 79.067,
+      "failed_candidates": [
+        {
+          "start_s": 3.2,
+          "duration_s": 2.25,
+          "fell": false,
+          "advance_m": 0.0969,
+          "lift_m": 0.018,
+          "drift_m": 0.016,
+          "single_support_s": 0.36,
+          "final_mounted_s": 0.85,
+          "longest_late_mounted_s": 0.85,
+          "capture_distance_m": 0.6677,
+          "com_velocity_m_s": [
+            1.0945,
+            0.0616
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": false,
+          "score": 13.263815
+        },
+        {
+          "start_s": 5.45,
+          "duration_s": 1.28,
+          "fell": true,
+          "advance_m": 0.2155,
+          "lift_m": 0.1431,
+          "drift_m": 0.0162,
+          "single_support_s": 0.46,
+          "final_mounted_s": 0.0,
+          "longest_late_mounted_s": 0.8,
+          "capture_distance_m": 0.8689,
+          "com_velocity_m_s": [
+            1.5307,
+            0.0179
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": false,
+          "score": 7.771071
+        },
+        null
+      ]
+    },
+    {
+      "start": {
+        "label": "variation 10",
+        "velocity_x": -0.007141485253656003,
+        "velocity_y": 0.00030944206232471315,
+        "timing_offset": 0.0,
+        "motor_scale": 0.9742900817292158
+      },
+      "grip_scale": 0.9928793793088089,
+      "first_two": {
+        "first_step": {
+          "score": 5.08976,
+          "fell": false,
+          "finite": true,
+          "time_s": 3.2,
+          "loaded_after_takeover_s": 1.62,
+          "last_mounted_s": 1.34,
+          "right_tip_advance_m": 0.1071,
+          "max_left_tip_drift_m": 0.0102,
+          "passed_relaxed": false,
+          "passed_strict": false,
+          "prefix_tip_lift_m": 0.0371,
+          "prefix_left_only_s": 0.4,
+          "prefix_left_tip_drift_m": 0.0061,
+          "capture_distance_m": 0.0013,
+          "valid_prefix": true,
+          "at_second_launch": true
+        },
+        "second_step": {
+          "start_s": 3.2,
+          "duration_s": 2.28,
+          "fell": false,
+          "advance_m": 0.1209,
+          "lift_m": 0.0244,
+          "drift_m": 0.012,
+          "single_support_s": 0.52,
+          "final_mounted_s": 0.66,
+          "longest_late_mounted_s": 1.1,
+          "capture_distance_m": 0.0022,
+          "com_velocity_m_s": [
+            -0.0155,
+            -0.0005
+          ],
+          "handoff_ready": true,
+          "strict": true,
+          "relaxed": true,
+          "score": 16.681984,
+          "passed": true,
+          "second_tip_advance_m": 0.1209,
+          "second_tip_lift_m": 0.0244,
+          "support_drift_m": 0.012
+        },
+        "passed": true
+      },
+      "later": [
+        {
+          "start_s": 5.48,
+          "duration_s": 1.61,
+          "fell": false,
+          "advance_m": 0.2083,
+          "lift_m": 0.0308,
+          "drift_m": 0.0062,
+          "single_support_s": 0.33,
+          "final_mounted_s": 0.41,
+          "longest_late_mounted_s": 0.85,
+          "capture_distance_m": 0.0105,
+          "com_velocity_m_s": [
+            0.0198,
+            -0.0393
+          ],
+          "handoff_ready": true,
+          "strict": true,
+          "relaxed": true,
+          "score": 14.262024
+        }
+      ],
+      "route": [
+        {
+          "name": "reference-fourth-balance-180-2",
+          "reference": "reference-fourth-balance-180-2",
+          "seconds": 2.28,
+          "values": [
+            0.98,
+            1.17,
+            1.2,
+            -0.12,
+            -0.03,
+            0.095,
+            0.03,
+            0.42,
+            -0.12,
+            0.0,
+            0.98,
+            0.58,
+            0.37,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.05,
+            -0.14,
+            0.15,
+            0.08
+          ],
+          "tracking": [
+            1.0984570169316934,
+            0.46055288862560695,
+            0.24577137370775587,
+            0.14849003473899627,
+            0.05008453260777811,
+            0.19883977580115864,
+            0.3705278093283554,
+            0.1652368184644683
+          ]
+        },
+        {
+          "name": "reference-fourth-balance-180-3",
+          "reference": "reference-fourth-balance-180-3",
+          "seconds": 1.61,
+          "values": [
+            0.98,
+            1.17,
+            1.2,
+            -0.12,
+            -0.03,
+            0.095,
+            0.03,
+            0.42,
+            -0.12,
+            0.0,
+            0.98,
+            0.58,
+            0.37,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.05,
+            -0.14,
+            0.15,
+            0.08
+          ],
+          "tracking": [
+            1.0768729802715604,
+            0.06721078640878916,
+            0.06613300918834772,
+            0.05515581691932515,
+            0.22057825250622426,
+            0.07584525473601957,
+            0.42477421444240815,
+            0.1283918799362647
+          ]
+        }
+      ],
+      "attempts": [
+        79,
+        308,
+        304
+      ],
+      "planning_s": 172.601,
+      "failed_candidates": [
+        {
+          "start_s": 3.2,
+          "duration_s": 2.5,
+          "fell": false,
+          "advance_m": 0.1038,
+          "lift_m": 0.0234,
+          "drift_m": 0.0227,
+          "single_support_s": 0.46,
+          "final_mounted_s": 0.81,
+          "longest_late_mounted_s": 1.23,
+          "capture_distance_m": 0.887,
+          "com_velocity_m_s": [
+            1.416,
+            0.0404
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": true,
+          "score": 15.036963
+        },
+        {
+          "start_s": 5.05,
+          "duration_s": 2.16,
+          "fell": false,
+          "advance_m": 0.1746,
+          "lift_m": 0.1475,
+          "drift_m": 0.0195,
+          "single_support_s": 0.92,
+          "final_mounted_s": 0.0,
+          "longest_late_mounted_s": 1.2,
+          "capture_distance_m": 0.7275,
+          "com_velocity_m_s": [
+            -1.1805,
+            0.1445
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": false,
+          "score": 12.182416
+        },
+        {
+          "start_s": 7.09,
+          "duration_s": 1.44,
+          "fell": true,
+          "advance_m": 0.2061,
+          "lift_m": 0.1231,
+          "drift_m": 0.0198,
+          "single_support_s": 0.67,
+          "final_mounted_s": 0.0,
+          "longest_late_mounted_s": 0.25,
+          "capture_distance_m": 0.9036,
+          "com_velocity_m_s": [
+            -1.4201,
+            0.1468
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": false,
+          "score": 7.978717
+        }
+      ]
+    },
+    {
+      "start": {
+        "label": "variation 11",
+        "velocity_x": -7.723810379338739e-05,
+        "velocity_y": 0.006047577368600614,
+        "timing_offset": 0.02,
+        "motor_scale": 0.981474851588777
+      },
+      "grip_scale": 1.0240949007382214,
+      "first_two": {
+        "first_step": {
+          "score": 5.05483,
+          "fell": false,
+          "finite": true,
+          "time_s": 3.2,
+          "loaded_after_takeover_s": 1.62,
+          "last_mounted_s": 1.32,
+          "right_tip_advance_m": 0.1075,
+          "max_left_tip_drift_m": 0.0098,
+          "passed_relaxed": false,
+          "passed_strict": false,
+          "prefix_tip_lift_m": 0.0371,
+          "prefix_left_only_s": 0.42,
+          "prefix_left_tip_drift_m": 0.0062,
+          "capture_distance_m": 0.002,
+          "valid_prefix": true,
+          "at_second_launch": true
+        },
+        "second_step": {
+          "start_s": 3.2,
+          "tempo": 0.9302487922667354,
+          "roll_gain": 1.3390329924672373,
+          "swing_gain": 0.8167188548339458,
+          "settling_offsets_rad": [
+            -0.19161455821136641,
+            0.09083413893118389,
+            0.07754778520499137,
+            0.009588883260063996
+          ],
+          "fell": false,
+          "passed": true,
+          "seconds_after_launch": 2.25,
+          "second_tip_advance_m": 0.1387,
+          "second_tip_lift_m": 0.0323,
+          "support_drift_m": 0.0102,
+          "right_only_support_s": 0.47,
+          "final_mounted_s": 0.63,
+          "score": 12.60335,
+          "launch_features": [
+            1.0,
+            -0.16774664481606186,
+            0.39589650997480824,
+            -0.053044006458371935,
+            -0.011398956097969948,
+            0.43168391603866546,
+            0.012565101036148574,
+            0.040814396030228975
+          ],
+          "adapted_settings": {
+            "tempo": 0.9302487922667354,
+            "roll_gain": 1.3390329924672373,
+            "swing_gain": 0.8167188548339458,
+            "fore": -0.19161455821136641,
+            "lean": 0.09083413893118389,
+            "knee": 0.07754778520499137,
+            "elbow": 0.009588883260063996
+          },
+          "shove_impulse_n_s": 0.0,
+          "peak_motor_correction_rad": 0.0,
+          "capture_distance_m": 0.039,
+          "com_velocity_m_s": [
+            0.0333,
+            -0.062
+          ],
+          "ready_for_third": true
+        },
+        "passed": true
+      },
+      "later": [],
+      "route": [
+        {
+          "name": "bridge-short",
+          "bridge": [
+            -0.14820148251822127,
+            -0.03556808637388376,
+            -0.30928381556163753,
+            -0.35963545875018427,
+            -0.1122952341898955,
+            0.22646419390757405,
+            -0.021718332749126795,
+            0.10364133393339939,
+            -0.08073875310094827,
+            0.8179000274160386,
+            0.017386985504090374,
+            -0.1778175655132344,
+            -1.2692290290575932,
+            0.008797034329875664
+          ],
+          "feedback": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "launch": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ],
+      "attempts": [
+        79,
+        308,
+        0
+      ],
+      "planning_s": 71.97,
+      "failed_candidates": [
+        {
+          "start_s": 3.2,
+          "duration_s": 2.33,
+          "fell": false,
+          "advance_m": 0.0999,
+          "lift_m": 0.0188,
+          "drift_m": 0.0149,
+          "single_support_s": 0.38,
+          "final_mounted_s": 0.94,
+          "longest_late_mounted_s": 0.94,
+          "capture_distance_m": 0.6405,
+          "com_velocity_m_s": [
+            1.0523,
+            0.0093
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": false,
+          "score": 13.683557
+        },
+        {
+          "start_s": 5.45,
+          "duration_s": 1.19,
+          "fell": true,
+          "advance_m": 0.1903,
+          "lift_m": 0.0905,
+          "drift_m": 0.0116,
+          "single_support_s": 0.39,
+          "final_mounted_s": 0.0,
+          "longest_late_mounted_s": 0.79,
+          "capture_distance_m": 0.9175,
+          "com_velocity_m_s": [
+            1.5625,
+            0.3378
+          ],
+          "handoff_ready": false,
+          "strict": false,
+          "relaxed": false,
+          "score": 7.578858
+        },
+        null
+      ]
+    }
+  ]
+}

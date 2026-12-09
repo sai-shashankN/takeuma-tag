@@ -1,0 +1,140 @@
+{
+  "arm_b": {
+    "exact_ticks": 2460,
+    "cases": [
+      {
+        "seed": 2701,
+        "max_tilt_deg": 22.0921309252093,
+        "max_unloaded_tilt_deg": 3.816380823070145,
+        "legacy_pass": true,
+        "strict_pass": false,
+        "strict_hold_s": 0.14400000000000002,
+        "landing_error_m": 0.017545409815620062,
+        "stable_loaded_s": 0.564
+      },
+      {
+        "seed": 2702,
+        "max_tilt_deg": 10.773060092573107,
+        "max_unloaded_tilt_deg": 3.6559837929802477,
+        "legacy_pass": true,
+        "strict_pass": false,
+        "strict_hold_s": 0.14400000000000002,
+        "landing_error_m": 0.016930694107051343,
+        "stable_loaded_s": 0.468
+      },
+      {
+        "seed": 2703,
+        "max_tilt_deg": 10.680266168822792,
+        "max_unloaded_tilt_deg": 4.12743758864034,
+        "legacy_pass": false,
+        "strict_pass": false,
+        "strict_hold_s": 0.14400000000000002,
+        "landing_error_m": 0.016816332541592725,
+        "stable_loaded_s": 0.924
+      },
+      {
+        "seed": 2704,
+        "max_tilt_deg": 23.94727241127336,
+        "max_unloaded_tilt_deg": 3.6979838994056062,
+        "legacy_pass": true,
+        "strict_pass": false,
+        "strict_hold_s": 0.14400000000000002,
+        "landing_error_m": 0.015327210193627393,
+        "stable_loaded_s": 1.032
+      },
+      {
+        "seed": 2705,
+        "max_tilt_deg": 13.211219717525726,
+        "max_unloaded_tilt_deg": 4.153310911458208,
+        "legacy_pass": false,
+        "strict_pass": false,
+        "strict_hold_s": 0.14400000000000002,
+        "landing_error_m": 0.01704290600363361,
+        "stable_loaded_s": 0.924
+      },
+      {
+        "seed": 2706,
+        "max_tilt_deg": 13.13130024123529,
+        "max_unloaded_tilt_deg": 3.8268683396063397,
+        "legacy_pass": true,
+        "strict_pass": false,
+        "strict_hold_s": 0.096,
+        "landing_error_m": 0.01429424377236669,
+        "stable_loaded_s": 0.96
+      },
+      {
+        "seed": 2707,
+        "max_tilt_deg": 19.64014064215849,
+        "max_unloaded_tilt_deg": 3.6514128446073766,
+        "legacy_pass": true,
+        "strict_pass": false,
+        "strict_hold_s": 0.132,
+        "landing_error_m": 0.016175322588569928,
+        "stable_loaded_s": 0.552
+      },
+      {
+        "seed": 2708,
+        "max_tilt_deg": 15.58595618007533,
+        "max_unloaded_tilt_deg": 4.390876077056231,
+        "legacy_pass": true,
+        "strict_pass": false,
+        "strict_hold_s": 0.14400000000000002,
+        "landing_error_m": 0.018334556034535335,
+        "stable_loaded_s": 0.492
+      }
+    ]
+  },
+  "v6": [
+    {
+      "seed": 2701,
+      "max_tilt_deg": 24.778119206641822,
+      "max_unloaded_tilt_deg": 3.4896847982800963,
+      "legacy_pass": true
+    },
+    {
+      "seed": 2702,
+      "max_tilt_deg": 28.508117454310838,
+      "max_unloaded_tilt_deg": 3.4945782230933062,
+      "legacy_pass": true
+    },
+    {
+      "seed": 2703,
+      "max_tilt_deg": 27.113390023019658,
+      "max_unloaded_tilt_deg": 3.7312593432256933,
+      "legacy_pass": true
+    },
+    {
+      "seed": 2704,
+      "max_tilt_deg": 23.011200368416567,
+      "max_unloaded_tilt_deg": 3.4812922405375164,
+      "legacy_pass": true
+    },
+    {
+      "seed": 2705,
+      "max_tilt_deg": 18.441446523457714,
+      "max_unloaded_tilt_deg": 3.7708607174101907,
+      "legacy_pass": true
+    },
+    {
+      "seed": 2706,
+      "max_tilt_deg": 22.167616942779972,
+      "max_unloaded_tilt_deg": 3.481725524195918,
+      "legacy_pass": true
+    },
+    {
+      "seed": 2707,
+      "max_tilt_deg": 24.33429884306541,
+      "max_unloaded_tilt_deg": 3.787946426871154,
+      "legacy_pass": true
+    },
+    {
+      "seed": 2708,
+      "max_tilt_deg": 19.8838612116025,
+      "max_unloaded_tilt_deg": 4.235767079683537,
+      "legacy_pass": true
+    }
+  ],
+  "rsi_fixture_checked": true,
+  "train_rsi_rewards_reconciled": true,
+  "random_60mm_rewards_reconciled": true
+}

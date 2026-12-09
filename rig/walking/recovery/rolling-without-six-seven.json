@@ -1,0 +1,101 @@
+{
+  "prefix": "fifth-prefix.json",
+  "prefix_passed": true,
+  "seed": 904323,
+  "settings": {
+    "rounds": 12,
+    "population": 32,
+    "elites": 4,
+    "adaptive_end": true,
+    "minimum_rounds": 3,
+    "require_settled": false,
+    "lookahead": 10
+  },
+  "requested_extra_steps": 4,
+  "completed_extra_steps": 1,
+  "end_s": 13.99,
+  "halt": "no sufficiently stable next swing within search budget",
+  "steps": [
+    {
+      "step": 6,
+      "template": "fourth-balance-180",
+      "planning_s": 236.45,
+      "attempts": 402,
+      "forecast": {
+        "start_s": 11.72,
+        "duration_s": 2.27,
+        "fell": false,
+        "advance_m": 0.2655,
+        "lift_m": 0.1535,
+        "drift_m": 0.0174,
+        "single_support_s": 1.19,
+        "final_mounted_s": 0.25,
+        "longest_late_mounted_s": 0.25,
+        "capture_distance_m": 0.3246,
+        "com_velocity_m_s": [
+          -0.5521,
+          0.2855
+        ],
+        "handoff_ready": false,
+        "strict": true,
+        "relaxed": true,
+        "score": 16.051341,
+        "swing_shoe_alignment_m": 0.0992,
+        "stance_width_m": 0.3211,
+        "swing_lead_m": 0.3616
+      },
+      "live": {
+        "start_s": 11.72,
+        "duration_s": 2.27,
+        "fell": false,
+        "advance_m": 0.2655,
+        "lift_m": 0.1535,
+        "drift_m": 0.0174,
+        "single_support_s": 1.19,
+        "final_mounted_s": 0.25,
+        "longest_late_mounted_s": 0.25,
+        "capture_distance_m": 0.3246,
+        "com_velocity_m_s": [
+          -0.5521,
+          0.2855
+        ],
+        "handoff_ready": false,
+        "strict": true,
+        "relaxed": true,
+        "score": 16.051341,
+        "swing_shoe_alignment_m": 0.0992
+      },
+      "checkpoint": "rolling-without-six-seven-step-6.json"
+    },
+    {
+      "step": 7,
+      "template": "fourth-balance-180",
+      "planning_s": 31.955,
+      "attempts": 388,
+      "forecast": {
+        "start_s": 13.99,
+        "duration_s": 0.26,
+        "fell": true,
+        "advance_m": 0.2675,
+        "lift_m": 0.0405,
+        "drift_m": 0.0024,
+        "single_support_s": 0.12,
+        "final_mounted_s": 0.0,
+        "longest_late_mounted_s": 0.0,
+        "capture_distance_m": 0.7666,
+        "com_velocity_m_s": [
+          -1.0337,
+          0.6279
+        ],
+        "handoff_ready": false,
+        "strict": false,
+        "relaxed": false,
+        "score": 2.017371,
+        "swing_shoe_alignment_m": 0.0562,
+        "stance_width_m": 0.1897,
+        "swing_lead_m": -0.0953
+      },
+      "live": null
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+warm-started from rig\walking\rl-lift\ppo-v6-2m\ppo-1000000.zip
+BC epoch 1/12: weighted MSE 0.607790
+BC epoch 2/12: weighted MSE 0.058974
+BC epoch 3/12: weighted MSE 0.037331
+BC epoch 4/12: weighted MSE 0.029191
+BC epoch 5/12: weighted MSE 0.024693
+BC epoch 6/12: weighted MSE 0.021937
+BC epoch 7/12: weighted MSE 0.020059
+BC epoch 8/12: weighted MSE 0.018657
+BC epoch 9/12: weighted MSE 0.017519
+BC epoch 10/12: weighted MSE 0.016577
+BC epoch 11/12: weighted MSE 0.015780
+BC epoch 12/12: weighted MSE 0.015105
+Saved rig\walking\rl-lift\bc-v8.zip. Active motor labels clipped: 0.82%
+BC OK
+v6: 66/120 full, 107 replants, 2 falls, residual saturation 88.1%, mean |raw motor| 2.70
+v8: 0/120 full, 0 replants, 120 falls, residual saturation 27.9%, mean |raw motor| 0.66
+Zero-shot target missed. See rig\walking\rl-lift\zero-shot-v8-bc-vs-v6.json
+COMPARE OK
+exit 0

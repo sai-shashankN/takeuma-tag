@@ -1,0 +1,139 @@
+<mujoco model="Takeuma Tag mounted rider">
+  <compiler angle="radian"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic"/>
+  <visual>
+    <global offwidth="960" offheight="720"/>
+    <headlight ambient="0.36 0.36 0.36"/>
+  </visual>
+  <asset>
+    <texture name="court" type="2d" builtin="checker" rgb1="0.24 0.29 0.31"
+             rgb2="0.29 0.34 0.36" width="256" height="256"/>
+    <material name="court" texture="court" texrepeat="12 12" texuniform="true"/>
+  </asset>
+  <default>
+    <joint damping="3" armature="0.03"/>
+    <geom contype="4" conaffinity="1" friction="0.9 0.015 0.002"/>
+    <default class="left">
+      <geom rgba="0.16 0.68 0.59 1"/>
+    </default>
+    <default class="right">
+      <geom rgba="0.28 0.48 0.72 1"/>
+    </default>
+    <default class="shoe">
+      <geom contype="8" conaffinity="17" type="box" size="0.065 0.040 0.015"
+            pos="0.012 0 -0.025" mass="0.55" rgba="0.11 0.15 0.19 1"/>
+    </default>
+    <default class="pole">
+      <geom type="capsule" contype="0" conaffinity="0" size="0.017"
+            fromto="0 0 -0.54 0 0 0.13" mass="0.42" rgba="0.78 0.60 0.33 1"/>
+    </default>
+    <default class="tip">
+      <geom type="cylinder" pos="0 0 -0.575" size="0.025 0.015" mass="0.06"
+            contype="2" conaffinity="1" rgba="0.15 0.17 0.18 1"/>
+    </default>
+    <default class="peg">
+      <geom type="box" size="0.079 0.050 0.015"
+            mass="0.10" contype="16" conaffinity="8" rgba="0.85 0.70 0.44 1"/>
+    </default>
+    <default class="legmotor">
+      <position kp="240" kv="18" forcerange="-95 95" inheritrange="1"/>
+    </default>
+    <default class="armmotor">
+      <position kp="180" kv="12" forcerange="-65 65" inheritrange="1"/>
+    </default>
+  </default>
+  <worldbody>
+    <light pos="0 -2 4" dir="0 0 -1"/>
+    <geom name="floor" type="plane" size="3 3 0.1" contype="1" conaffinity="14" material="court"/>
+    <body name="rider" pos="0 0 0.80">
+      <freejoint name="base"/>
+      <geom name="torso" type="capsule" fromto="0 0 0.02 0 0 0.26" size="0.105"
+            mass="16" rgba="0.12 0.22 0.28 1"/>
+      <geom name="head" type="sphere" pos="0 0 0.40" size="0.082" mass="3.5" rgba="0.86 0.68 0.50 1"/>
+      <body name="left_thigh" pos="0 0.11 0">
+        <joint name="left_hip_roll" axis="1 0 0" range="-0.65 0.65"/>
+        <joint name="left_hip_pitch" axis="0 -1 0" range="-0.85 0.95"/>
+        <geom class="left" type="capsule" fromto="0 0 -0.03 0 0 -0.24" size="0.045" mass="3.5"/>
+        <body name="left_shin" pos="0 0 -0.27">
+          <joint name="left_knee" axis="0 -1 0" range="-1.65 0.08"/>
+          <geom class="left" type="capsule" fromto="0 0 -0.03 0 0 -0.24" size="0.036" mass="2"/>
+          <body name="left_foot" pos="0 0 -0.27">
+            <joint name="left_ankle_pitch" axis="0 -1 0" range="-0.65 0.75"/>
+            <joint name="left_ankle_roll" axis="1 0 0" range="-0.55 0.55"/>
+            <geom name="left_shoe" class="shoe"/>
+          </body>
+        </body>
+      </body>
+      <body name="right_thigh" pos="0 -0.11 0">
+        <joint name="right_hip_roll" axis="1 0 0" range="-0.65 0.65"/>
+        <joint name="right_hip_pitch" axis="0 -1 0" range="-0.85 0.95"/>
+        <geom class="right" type="capsule" fromto="0 0 -0.03 0 0 -0.24" size="0.045" mass="3.5"/>
+        <body name="right_shin" pos="0 0 -0.27">
+          <joint name="right_knee" axis="0 -1 0" range="-1.65 0.08"/>
+          <geom class="right" type="capsule" fromto="0 0 -0.03 0 0 -0.24" size="0.036" mass="2"/>
+          <body name="right_foot" pos="0 0 -0.27">
+            <joint name="right_ankle_pitch" axis="0 -1 0" range="-0.65 0.75"/>
+            <joint name="right_ankle_roll" axis="1 0 0" range="-0.55 0.55"/>
+            <geom name="right_shoe" class="shoe"/>
+          </body>
+        </body>
+      </body>
+      <body name="left_upper_arm" pos="0 0.17 0.23">
+        <joint name="left_shoulder_roll" axis="1 0 0" range="-0.8 0.8"/>
+        <joint name="left_shoulder_pitch" axis="0 -1 0" range="-0.9 1.15"/>
+        <geom class="left" type="capsule" fromto="0 0 -0.02 0 0 -0.20" size="0.032" mass="1.15"/>
+        <body name="left_forearm" pos="0 0 -0.22">
+          <joint name="left_elbow" axis="0 -1 0" range="-0.08 1.65"/>
+          <geom class="left" type="capsule" fromto="0 0 -0.02 0 0 -0.20" size="0.027" mass="0.8"/>
+          <body name="left_hand" pos="0 0 -0.22">
+            <joint name="left_wrist_pitch" axis="0 -1 0" range="-1.5 0.75"/>
+            <joint name="left_wrist_roll" axis="1 0 0" range="-0.75 0.75"/>
+            <geom class="left" type="sphere" size="0.026" mass="0.3"/>
+            <geom class="pole"/>
+            <geom name="left_tip" class="tip"/>
+            <geom name="left_peg" class="peg" pos="0.01 -0.055 -0.385"/>
+          </body>
+        </body>
+      </body>
+      <body name="right_upper_arm" pos="0 -0.17 0.23">
+        <joint name="right_shoulder_roll" axis="1 0 0" range="-0.8 0.8"/>
+        <joint name="right_shoulder_pitch" axis="0 -1 0" range="-0.9 1.15"/>
+        <geom class="right" type="capsule" fromto="0 0 -0.02 0 0 -0.20" size="0.032" mass="1.15"/>
+        <body name="right_forearm" pos="0 0 -0.22">
+          <joint name="right_elbow" axis="0 -1 0" range="-0.08 1.65"/>
+          <geom class="right" type="capsule" fromto="0 0 -0.02 0 0 -0.20" size="0.027" mass="0.8"/>
+          <body name="right_hand" pos="0 0 -0.22">
+            <joint name="right_wrist_pitch" axis="0 -1 0" range="-1.5 0.75"/>
+            <joint name="right_wrist_roll" axis="1 0 0" range="-0.75 0.75"/>
+            <geom class="right" type="sphere" size="0.026" mass="0.3"/>
+            <geom class="pole"/>
+            <geom name="right_tip" class="tip"/>
+            <geom name="right_peg" class="peg" pos="0.01 0.055 -0.385"/>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="left_hip_roll" joint="left_hip_roll" class="legmotor"/>
+    <position name="left_hip_pitch" joint="left_hip_pitch" class="legmotor"/>
+    <position name="left_knee" joint="left_knee" class="legmotor"/>
+    <position name="left_ankle_pitch" joint="left_ankle_pitch" class="legmotor"/>
+    <position name="left_ankle_roll" joint="left_ankle_roll" class="legmotor"/>
+    <position name="right_hip_roll" joint="right_hip_roll" class="legmotor"/>
+    <position name="right_hip_pitch" joint="right_hip_pitch" class="legmotor"/>
+    <position name="right_knee" joint="right_knee" class="legmotor"/>
+    <position name="right_ankle_pitch" joint="right_ankle_pitch" class="legmotor"/>
+    <position name="right_ankle_roll" joint="right_ankle_roll" class="legmotor"/>
+    <position name="left_shoulder_roll" joint="left_shoulder_roll" class="armmotor"/>
+    <position name="left_shoulder_pitch" joint="left_shoulder_pitch" class="armmotor"/>
+    <position name="left_elbow" joint="left_elbow" class="armmotor"/>
+    <position name="left_wrist_pitch" joint="left_wrist_pitch" class="armmotor"/>
+    <position name="left_wrist_roll" joint="left_wrist_roll" class="armmotor"/>
+    <position name="right_shoulder_roll" joint="right_shoulder_roll" class="armmotor"/>
+    <position name="right_shoulder_pitch" joint="right_shoulder_pitch" class="armmotor"/>
+    <position name="right_elbow" joint="right_elbow" class="armmotor"/>
+    <position name="right_wrist_pitch" joint="right_wrist_pitch" class="armmotor"/>
+    <position name="right_wrist_roll" joint="right_wrist_roll" class="armmotor"/>
+  </actuator>
+</mujoco>

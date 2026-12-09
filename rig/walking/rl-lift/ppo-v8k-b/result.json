@@ -1,0 +1,27 @@
+{
+  "steps": 100008,
+  "any_pass": false,
+  "best_step": 0,
+  "hold_goal_s": 0.15,
+  "stop_reason": "standard validation regressed below 94 full or above 3 falls",
+  "train_starts": {
+    "full": {
+      "starts": 259,
+      "start_fraction": 0.6888297872340425,
+      "completed": 250,
+      "mean_return": -2.776325685225427,
+      "full_rate": 0.716,
+      "replants_rate": 0.888,
+      "falls_rate": 0.008
+    },
+    "hard": {
+      "starts": 117,
+      "start_fraction": 0.31117021276595747,
+      "completed": 115,
+      "mean_return": -27.42269897124042,
+      "full_rate": 0.28695652173913044,
+      "replants_rate": 0.48695652173913045,
+      "falls_rate": 0.43478260869565216
+    }
+  }
+}

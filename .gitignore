@@ -1,0 +1,68 @@
+# Python runtime (Windows wheels, 4.3 GB) — rebuilt per machine (see rig/walking/rl-lift/linux-setup.sh)
+.runtime/
+.venv/
+__pycache__/
+*.pyc
+
+# Machine/version-specific or regenerable data
+*.pkl
+rig/walking/rl-lift/bc-v8*.npz
+tensorboard/
+
+# Local trainer outputs and logs
+ppo-[0-9]*.zip
+*.monitor.csv
+/rig/walking/rl-lift/*.log
+/rig/walking/step-v3.3/*.log
+/rig/walking/step-v3.3/ppo-v12-5m/
+
+# Snapshot archives over 20 MB
+/rig/walking/rl-lift/rsi-v10b.zip
+/rig/walking/rl-lift/v8kb-hard-pool.zip
+/rig/walking/rl-lift/v9c-finalist-2-pool.zip
+
+# Process files from running trainers
+*.lock
+*.request
+
+# Editor backups made during edits
+*.bak
+
+# Large GIFs (> 5 MB) kept locally only
+rig/walking/four-continuous-steps.gif
+rig/walking/noclip-v3/lift-v3.3/lift-cma1-best.gif
+rig/walking/noclip-v3/lift-v3.3/lift-cma3-best.gif
+rig/walking/noclip-v3/standing-v3.2/round2/standing-lqr-v3.2/standing-10s.gif
+rig/walking/noclip-v3/standing-v3.2/standing-v3.2-preview.gif
+rig/walking/noclip-v3/sway-v3.3/sway-26mm-0.5Hz.gif
+rig/walking/noclip-v3/v3-standing-first-try.gif
+rig/walking/noclip-v3/weight-transfer-v3.2/transfer-left-right-55/left-transfer.gif
+rig/walking/pole-lift/first-replant.gif
+rig/walking/pole-lift/gifs-status/best-forward-push-falls.gif
+rig/walking/pole-lift/gifs-status/best-nominal.gif
+rig/walking/pole-lift/ilqr-iter16.gif
+rig/walking/pole-lift/ilqr-lift-replant-01.gif
+rig/walking/pole-lift/replant-tiltgrip.gif
+rig/walking/recovery/eight-continuous-steps.gif
+rig/walking/recovery/five-continuous-steps.gif
+rig/walking/recovery/independent-four-steps.gif
+rig/walking/recovery/seven-steps.gif
+rig/walking/recovery/six-balanced-steps.gif
+rig/walking/rl-lift/ppo-v2-5m/lift-rl-703.gif
+rig/walking/rl-lift/ppo-v3-fixed-3m/lift-replant-2m.gif
+rig/walking/rl-lift/ppo-v4-3m/lift-v4-best.gif
+rig/walking/rl-lift/ppo-v6-2m/lift-v6-1m.gif
+rig/walking/standing-lqr/lqr-backward-push-10s.gif
+rig/walking/standing-lqr/lqr-forward-push-10s.gif
+rig/walking/standing-lqr/lqr-nominal-10s.gif
+rig/walking/standing-lqr/v1-unfiltered/lqr-forward-push-10s.gif
+rig/walking/standing-lqr/v1-unfiltered/lqr-nominal-10s.gif
+rig/walking/standing-lqr/v2-velocity-filter/lqr-backward-push-10s.gif
+rig/walking/standing-lqr/v2-velocity-filter/lqr-forward-push-10s.gif
+rig/walking/standing-lqr/v2-velocity-filter/lqr-nominal-10s.gif
+rig/walking/weight-transfer/weight-transfer-70pct.gif
+/rig/walking/step-v3.3/ppo-v12b-cont/
+/rig/walking/step-v3.3/ppo-v12c-1mm/
+/rig/walking/step-v3.3/ppo-v12d-3mm/
+rig/walking/step-v3.3/ppo-v12e-5mm/
+rig/walking/step-v3.3/ppo-v12f-strict/

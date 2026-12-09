@@ -1,0 +1,137 @@
+{
+  "checkpoint": "seventh-verified.json",
+  "rows": [
+    {
+      "requested_s": 1.54,
+      "start_s": 14.12,
+      "duration_s": 1.54,
+      "fell": false,
+      "advance_m": 0.1256,
+      "lift_m": 0.0689,
+      "drift_m": 0.0169,
+      "single_support_s": 0.27,
+      "final_mounted_s": 0.56,
+      "longest_late_mounted_s": 0.56,
+      "capture_distance_m": 0.0023,
+      "com_velocity_m_s": [
+        0.0155,
+        -0.0046
+      ],
+      "handoff_ready": true,
+      "strict": true,
+      "relaxed": true,
+      "score": 13.450852,
+      "swing_shoe_alignment_m": 0.119
+    },
+    {
+      "requested_s": 1.65,
+      "start_s": 14.12,
+      "duration_s": 1.65,
+      "fell": false,
+      "advance_m": 0.1256,
+      "lift_m": 0.0689,
+      "drift_m": 0.0169,
+      "single_support_s": 0.27,
+      "final_mounted_s": 0.67,
+      "longest_late_mounted_s": 0.67,
+      "capture_distance_m": 0.007,
+      "com_velocity_m_s": [
+        0.0261,
+        -0.0013
+      ],
+      "handoff_ready": true,
+      "strict": true,
+      "relaxed": true,
+      "score": 14.191873,
+      "swing_shoe_alignment_m": 0.1189
+    },
+    {
+      "requested_s": 1.85,
+      "start_s": 14.12,
+      "duration_s": 1.85,
+      "fell": false,
+      "advance_m": 0.1256,
+      "lift_m": 0.0689,
+      "drift_m": 0.0169,
+      "single_support_s": 0.27,
+      "final_mounted_s": 0.0,
+      "longest_late_mounted_s": 0.86,
+      "capture_distance_m": 0.0223,
+      "com_velocity_m_s": [
+        0.0658,
+        0.0323
+      ],
+      "handoff_ready": false,
+      "strict": false,
+      "relaxed": false,
+      "score": 10.392092,
+      "swing_shoe_alignment_m": 0.1184
+    },
+    {
+      "requested_s": 2.05,
+      "start_s": 14.12,
+      "duration_s": 2.05,
+      "fell": false,
+      "advance_m": 0.1273,
+      "lift_m": 0.0689,
+      "drift_m": 0.0169,
+      "single_support_s": 0.27,
+      "final_mounted_s": 0.0,
+      "longest_late_mounted_s": 0.86,
+      "capture_distance_m": 0.0607,
+      "com_velocity_m_s": [
+        0.1108,
+        -0.1007
+      ],
+      "handoff_ready": false,
+      "strict": false,
+      "relaxed": false,
+      "score": 11.140462,
+      "swing_shoe_alignment_m": 0.1152
+    },
+    {
+      "requested_s": 2.25,
+      "start_s": 14.12,
+      "duration_s": 2.25,
+      "fell": false,
+      "advance_m": 0.1302,
+      "lift_m": 0.0689,
+      "drift_m": 0.0169,
+      "single_support_s": 0.27,
+      "final_mounted_s": 0.0,
+      "longest_late_mounted_s": 0.86,
+      "capture_distance_m": 0.1306,
+      "com_velocity_m_s": [
+        0.2006,
+        -0.3233
+      ],
+      "handoff_ready": false,
+      "strict": false,
+      "relaxed": false,
+      "score": 11.775108,
+      "swing_shoe_alignment_m": 0.1325
+    },
+    {
+      "requested_s": 2.75,
+      "start_s": 14.12,
+      "duration_s": 2.62,
+      "fell": true,
+      "advance_m": 0.1342,
+      "lift_m": 0.0689,
+      "drift_m": 0.0175,
+      "single_support_s": 0.27,
+      "final_mounted_s": 0.0,
+      "longest_late_mounted_s": 0.86,
+      "capture_distance_m": 0.4722,
+      "com_velocity_m_s": [
+        0.8707,
+        -0.3584
+      ],
+      "handoff_ready": false,
+      "strict": false,
+      "relaxed": false,
+      "score": 12.935158,
+      "swing_shoe_alignment_m": 0.1881
+    }
+  ]
+}

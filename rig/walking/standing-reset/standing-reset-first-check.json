@@ -1,0 +1,117 @@
+{
+  "duration_s": 3.0,
+  "passed": 3,
+  "total": 5,
+  "cases": [
+    {
+      "start_velocity_m_s": [
+        0.0,
+        0.0
+      ],
+      "seconds": 3.0,
+      "passed": true,
+      "fell": false,
+      "feet_weight_fraction": 1.126,
+      "feet_n": [
+        364.5,
+        364.5
+      ],
+      "tips_n": [
+        336.7,
+        336.7
+      ],
+      "loaded_seconds": 2.976,
+      "torso_rms_deg": 3.13,
+      "torso_peak_deg": 4.36,
+      "tip_drift_m": 0.0051
+    },
+    {
+      "start_velocity_m_s": [
+        0.016,
+        0.0
+      ],
+      "seconds": 2.21,
+      "passed": false,
+      "fell": true,
+      "feet_weight_fraction": 1.083,
+      "feet_n": [
+        350.4,
+        350.4
+      ],
+      "tips_n": [
+        298.0,
+        298.0
+      ],
+      "loaded_seconds": 0.0,
+      "torso_rms_deg": 14.07,
+      "torso_peak_deg": 38.6,
+      "tip_drift_m": 0.0036
+    },
+    {
+      "start_velocity_m_s": [
+        -0.016,
+        0.0
+      ],
+      "seconds": 2.27,
+      "passed": false,
+      "fell": true,
+      "feet_weight_fraction": 0.964,
+      "feet_n": [
+        311.9,
+        311.9
+      ],
+      "tips_n": [
+        293.5,
+        293.5
+      ],
+      "loaded_seconds": 0.0,
+      "torso_rms_deg": 8.71,
+      "torso_peak_deg": 30.48,
+      "tip_drift_m": 0.0119
+    },
+    {
+      "start_velocity_m_s": [
+        0.0,
+        0.014
+      ],
+      "seconds": 3.0,
+      "passed": true,
+      "fell": false,
+      "feet_weight_fraction": 1.147,
+      "feet_n": [
+        402.1,
+        340.9
+      ],
+      "tips_n": [
+        373.1,
+        283.1
+      ],
+      "loaded_seconds": 2.976,
+      "torso_rms_deg": 8.1,
+      "torso_peak_deg": 21.92,
+      "tip_drift_m": 0.0038
+    },
+    {
+      "start_velocity_m_s": [
+        0.0,
+        -0.014
+      ],
+      "seconds": 3.0,
+      "passed": true,
+      "fell": false,
+      "feet_weight_fraction": 1.147,
+      "feet_n": [
+        340.9,
+        402.1
+      ],
+      "tips_n": [
+        283.1,
+        373.1
+      ],
+      "loaded_seconds": 2.976,
+      "torso_rms_deg": 8.1,
+      "torso_peak_deg": 21.92,
+      "tip_drift_m": 0.0038
+    }
+  ]
+}

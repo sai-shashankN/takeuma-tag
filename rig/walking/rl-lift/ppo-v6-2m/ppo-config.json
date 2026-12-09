@@ -1,0 +1,11 @@
+{
+  "learning_rate": 0.0003,
+  "final_learning_rate": 3e-05,
+  "target_kl": 0.015,
+  "n_steps": 1024,
+  "batch_size": 1024,
+  "n_epochs": 5,
+  "clip_range": 0.1,
+  "ent_coef": 0.0005,
+  "max_grad_norm": 0.5
+}

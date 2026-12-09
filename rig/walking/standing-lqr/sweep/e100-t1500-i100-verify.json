@@ -1,0 +1,779 @@
+{
+  "controller": "rig/walking/standing-lqr/sweep/e100-t1500-i100.json",
+  "stages": {
+    "3s": {
+      "held_out": {
+        "duration_s": 3.0,
+        "passed": 5,
+        "total": 5,
+        "cases": [
+          {
+            "start_velocity_m_s": [
+              0.0,
+              0.0
+            ],
+            "seconds": 3.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.04,
+            "feet_n": [
+              336.7,
+              336.7
+            ],
+            "tips_n": [
+              336.5,
+              336.5
+            ],
+            "loaded_seconds": 2.976,
+            "torso_rms_deg": 6.12,
+            "torso_peak_deg": 7.39,
+            "tip_drift_m": 0.0042
+          },
+          {
+            "start_velocity_m_s": [
+              0.016,
+              0.0
+            ],
+            "seconds": 3.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.024,
+            "feet_n": [
+              331.6,
+              331.6
+            ],
+            "tips_n": [
+              336.5,
+              336.5
+            ],
+            "loaded_seconds": 2.724,
+            "torso_rms_deg": 7.08,
+            "torso_peak_deg": 15.53,
+            "tip_drift_m": 0.014
+          },
+          {
+            "start_velocity_m_s": [
+              -0.016,
+              0.0
+            ],
+            "seconds": 3.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.007,
+            "feet_n": [
+              326.0,
+              326.0
+            ],
+            "tips_n": [
+              336.5,
+              336.5
+            ],
+            "loaded_seconds": 2.748,
+            "torso_rms_deg": 6.7,
+            "torso_peak_deg": 13.14,
+            "tip_drift_m": 0.0026
+          },
+          {
+            "start_velocity_m_s": [
+              0.0,
+              0.014
+            ],
+            "seconds": 3.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.04,
+            "feet_n": [
+              333.6,
+              340.0
+            ],
+            "tips_n": [
+              332.5,
+              340.5
+            ],
+            "loaded_seconds": 2.976,
+            "torso_rms_deg": 6.12,
+            "torso_peak_deg": 7.42,
+            "tip_drift_m": 0.0043
+          },
+          {
+            "start_velocity_m_s": [
+              0.0,
+              -0.014
+            ],
+            "seconds": 3.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.04,
+            "feet_n": [
+              340.0,
+              333.6
+            ],
+            "tips_n": [
+              340.5,
+              332.5
+            ],
+            "loaded_seconds": 2.976,
+            "torso_rms_deg": 6.12,
+            "torso_peak_deg": 7.42,
+            "tip_drift_m": 0.0043
+          }
+        ]
+      },
+      "stress": {
+        "duration_s": 3.0,
+        "passed": 4,
+        "total": 6,
+        "cases": [
+          {
+            "start_velocity_m_s": [
+              0.03,
+              0.0
+            ],
+            "seconds": 3.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.038,
+            "feet_n": [
+              335.9,
+              335.9
+            ],
+            "tips_n": [
+              336.5,
+              336.5
+            ],
+            "loaded_seconds": 2.976,
+            "torso_rms_deg": 5.96,
+            "torso_peak_deg": 7.22,
+            "tip_drift_m": 0.0132
+          },
+          {
+            "start_velocity_m_s": [
+              -0.03,
+              0.0
+            ],
+            "seconds": 3.0,
+            "passed": false,
+            "fell": false,
+            "feet_weight_fraction": 0.952,
+            "feet_n": [
+              308.3,
+              308.3
+            ],
+            "tips_n": [
+              336.5,
+              336.5
+            ],
+            "loaded_seconds": 2.148,
+            "torso_rms_deg": 11.49,
+            "torso_peak_deg": 22.7,
+            "tip_drift_m": 0.0036
+          },
+          {
+            "start_velocity_m_s": [
+              0.0,
+              0.03
+            ],
+            "seconds": 3.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.041,
+            "feet_n": [
+              330.2,
+              343.9
+            ],
+            "tips_n": [
+              327.7,
+              345.2
+            ],
+            "loaded_seconds": 2.976,
+            "torso_rms_deg": 6.13,
+            "torso_peak_deg": 7.51,
+            "tip_drift_m": 0.0043
+          },
+          {
+            "start_velocity_m_s": [
+              0.0,
+              -0.03
+            ],
+            "seconds": 3.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.041,
+            "feet_n": [
+              343.9,
+              330.2
+            ],
+            "tips_n": [
+              345.2,
+              327.7
+            ],
+            "loaded_seconds": 2.976,
+            "torso_rms_deg": 6.13,
+            "torso_peak_deg": 7.51,
+            "tip_drift_m": 0.0043
+          },
+          {
+            "start_velocity_m_s": [
+              0.02,
+              0.02
+            ],
+            "seconds": 3.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.026,
+            "feet_n": [
+              333.2,
+              331.4
+            ],
+            "tips_n": [
+              336.5,
+              336.5
+            ],
+            "loaded_seconds": 2.976,
+            "torso_rms_deg": 6.53,
+            "torso_peak_deg": 9.43,
+            "tip_drift_m": 0.0135
+          },
+          {
+            "start_velocity_m_s": [
+              -0.02,
+              -0.02
+            ],
+            "seconds": 1.01,
+            "passed": false,
+            "fell": true,
+            "feet_weight_fraction": 0.316,
+            "feet_n": [
+              101.6,
+              103.3
+            ],
+            "tips_n": [
+              347.4,
+              347.6
+            ],
+            "loaded_seconds": 0.0,
+            "torso_rms_deg": 17.42,
+            "torso_peak_deg": 38.58,
+            "tip_drift_m": 0.0192
+          }
+        ]
+      }
+    },
+    "6s": {
+      "held_out": {
+        "duration_s": 6.0,
+        "passed": 5,
+        "total": 5,
+        "cases": [
+          {
+            "start_velocity_m_s": [
+              0.0,
+              0.0
+            ],
+            "seconds": 6.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.045,
+            "feet_n": [
+              338.4,
+              338.4
+            ],
+            "tips_n": [
+              336.5,
+              336.5
+            ],
+            "loaded_seconds": 5.976,
+            "torso_rms_deg": 5.28,
+            "torso_peak_deg": 7.39,
+            "tip_drift_m": 0.0049
+          },
+          {
+            "start_velocity_m_s": [
+              0.016,
+              0.0
+            ],
+            "seconds": 6.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.033,
+            "feet_n": [
+              334.5,
+              334.5
+            ],
+            "tips_n": [
+              336.5,
+              336.5
+            ],
+            "loaded_seconds": 5.724,
+            "torso_rms_deg": 6.01,
+            "torso_peak_deg": 15.53,
+            "tip_drift_m": 0.0141
+          },
+          {
+            "start_velocity_m_s": [
+              -0.016,
+              0.0
+            ],
+            "seconds": 6.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.017,
+            "feet_n": [
+              329.2,
+              329.2
+            ],
+            "tips_n": [
+              336.5,
+              336.5
+            ],
+            "loaded_seconds": 5.748,
+            "torso_rms_deg": 5.72,
+            "torso_peak_deg": 13.14,
+            "tip_drift_m": 0.0046
+          },
+          {
+            "start_velocity_m_s": [
+              0.0,
+              0.014
+            ],
+            "seconds": 6.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.045,
+            "feet_n": [
+              339.7,
+              337.2
+            ],
+            "tips_n": [
+              337.2,
+              335.8
+            ],
+            "loaded_seconds": 5.976,
+            "torso_rms_deg": 5.27,
+            "torso_peak_deg": 7.42,
+            "tip_drift_m": 0.005
+          },
+          {
+            "start_velocity_m_s": [
+              0.0,
+              -0.014
+            ],
+            "seconds": 6.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.045,
+            "feet_n": [
+              337.2,
+              339.7
+            ],
+            "tips_n": [
+              335.8,
+              337.2
+            ],
+            "loaded_seconds": 5.976,
+            "torso_rms_deg": 5.27,
+            "torso_peak_deg": 7.42,
+            "tip_drift_m": 0.005
+          }
+        ]
+      },
+      "stress": {
+        "duration_s": 6.0,
+        "passed": 4,
+        "total": 6,
+        "cases": [
+          {
+            "start_velocity_m_s": [
+              0.03,
+              0.0
+            ],
+            "seconds": 6.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.042,
+            "feet_n": [
+              337.4,
+              337.4
+            ],
+            "tips_n": [
+              336.5,
+              336.5
+            ],
+            "loaded_seconds": 5.976,
+            "torso_rms_deg": 5.1,
+            "torso_peak_deg": 7.22,
+            "tip_drift_m": 0.0135
+          },
+          {
+            "start_velocity_m_s": [
+              -0.03,
+              0.0
+            ],
+            "seconds": 6.0,
+            "passed": false,
+            "fell": false,
+            "feet_weight_fraction": 0.979,
+            "feet_n": [
+              316.9,
+              316.9
+            ],
+            "tips_n": [
+              336.5,
+              336.5
+            ],
+            "loaded_seconds": 5.148,
+            "torso_rms_deg": 9.36,
+            "torso_peak_deg": 22.7,
+            "tip_drift_m": 0.0074
+          },
+          {
+            "start_velocity_m_s": [
+              0.0,
+              0.03
+            ],
+            "seconds": 6.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.045,
+            "feet_n": [
+              341.3,
+              335.5
+            ],
+            "tips_n": [
+              338.2,
+              334.8
+            ],
+            "loaded_seconds": 5.976,
+            "torso_rms_deg": 5.25,
+            "torso_peak_deg": 7.51,
+            "tip_drift_m": 0.0051
+          },
+          {
+            "start_velocity_m_s": [
+              0.0,
+              -0.03
+            ],
+            "seconds": 6.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.045,
+            "feet_n": [
+              335.5,
+              341.3
+            ],
+            "tips_n": [
+              334.8,
+              338.2
+            ],
+            "loaded_seconds": 5.976,
+            "torso_rms_deg": 5.25,
+            "torso_peak_deg": 7.51,
+            "tip_drift_m": 0.0051
+          },
+          {
+            "start_velocity_m_s": [
+              0.02,
+              0.02
+            ],
+            "seconds": 6.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.034,
+            "feet_n": [
+              336.1,
+              333.4
+            ],
+            "tips_n": [
+              336.9,
+              336.0
+            ],
+            "loaded_seconds": 5.976,
+            "torso_rms_deg": 5.57,
+            "torso_peak_deg": 9.43,
+            "tip_drift_m": 0.0141
+          },
+          {
+            "start_velocity_m_s": [
+              -0.02,
+              -0.02
+            ],
+            "seconds": 1.01,
+            "passed": false,
+            "fell": true,
+            "feet_weight_fraction": 0.316,
+            "feet_n": [
+              101.6,
+              103.3
+            ],
+            "tips_n": [
+              347.4,
+              347.6
+            ],
+            "loaded_seconds": 0.0,
+            "torso_rms_deg": 17.42,
+            "torso_peak_deg": 38.58,
+            "tip_drift_m": 0.0192
+          }
+        ]
+      }
+    },
+    "10s": {
+      "held_out": {
+        "duration_s": 10.0,
+        "passed": 5,
+        "total": 5,
+        "cases": [
+          {
+            "start_velocity_m_s": [
+              0.0,
+              0.0
+            ],
+            "seconds": 10.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.039,
+            "feet_n": [
+              336.4,
+              336.4
+            ],
+            "tips_n": [
+              336.5,
+              336.5
+            ],
+            "loaded_seconds": 9.984,
+            "torso_rms_deg": 4.39,
+            "torso_peak_deg": 7.39,
+            "tip_drift_m": 0.0058
+          },
+          {
+            "start_velocity_m_s": [
+              0.016,
+              0.0
+            ],
+            "seconds": 10.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.03,
+            "feet_n": [
+              333.3,
+              333.3
+            ],
+            "tips_n": [
+              336.5,
+              336.5
+            ],
+            "loaded_seconds": 9.732,
+            "torso_rms_deg": 4.97,
+            "torso_peak_deg": 15.53,
+            "tip_drift_m": 0.0149
+          },
+          {
+            "start_velocity_m_s": [
+              -0.016,
+              0.0
+            ],
+            "seconds": 10.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.016,
+            "feet_n": [
+              329.0,
+              329.0
+            ],
+            "tips_n": [
+              336.5,
+              336.5
+            ],
+            "loaded_seconds": 9.756,
+            "torso_rms_deg": 4.74,
+            "torso_peak_deg": 13.14,
+            "tip_drift_m": 0.0065
+          },
+          {
+            "start_velocity_m_s": [
+              0.0,
+              0.014
+            ],
+            "seconds": 10.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.039,
+            "feet_n": [
+              339.1,
+              333.7
+            ],
+            "tips_n": [
+              338.6,
+              334.4
+            ],
+            "loaded_seconds": 9.984,
+            "torso_rms_deg": 4.39,
+            "torso_peak_deg": 7.42,
+            "tip_drift_m": 0.006
+          },
+          {
+            "start_velocity_m_s": [
+              0.0,
+              -0.014
+            ],
+            "seconds": 10.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.039,
+            "feet_n": [
+              333.7,
+              339.1
+            ],
+            "tips_n": [
+              334.4,
+              338.6
+            ],
+            "loaded_seconds": 9.984,
+            "torso_rms_deg": 4.39,
+            "torso_peak_deg": 7.42,
+            "tip_drift_m": 0.006
+          }
+        ]
+      },
+      "stress": {
+        "duration_s": 10.0,
+        "passed": 5,
+        "total": 6,
+        "cases": [
+          {
+            "start_velocity_m_s": [
+              0.03,
+              0.0
+            ],
+            "seconds": 10.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.036,
+            "feet_n": [
+              335.4,
+              335.4
+            ],
+            "tips_n": [
+              336.5,
+              336.5
+            ],
+            "loaded_seconds": 9.984,
+            "torso_rms_deg": 4.24,
+            "torso_peak_deg": 7.22,
+            "tip_drift_m": 0.0139
+          },
+          {
+            "start_velocity_m_s": [
+              -0.03,
+              0.0
+            ],
+            "seconds": 10.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 0.99,
+            "feet_n": [
+              320.5,
+              320.5
+            ],
+            "tips_n": [
+              336.5,
+              336.5
+            ],
+            "loaded_seconds": 9.156,
+            "torso_rms_deg": 7.61,
+            "torso_peak_deg": 22.7,
+            "tip_drift_m": 0.0103
+          },
+          {
+            "start_velocity_m_s": [
+              0.0,
+              0.03
+            ],
+            "seconds": 10.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.039,
+            "feet_n": [
+              342.5,
+              330.2
+            ],
+            "tips_n": [
+              341.2,
+              331.8
+            ],
+            "loaded_seconds": 9.984,
+            "torso_rms_deg": 4.38,
+            "torso_peak_deg": 7.51,
+            "tip_drift_m": 0.0062
+          },
+          {
+            "start_velocity_m_s": [
+              0.0,
+              -0.03
+            ],
+            "seconds": 10.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.039,
+            "feet_n": [
+              330.2,
+              342.5
+            ],
+            "tips_n": [
+              331.8,
+              341.2
+            ],
+            "loaded_seconds": 9.984,
+            "torso_rms_deg": 4.38,
+            "torso_peak_deg": 7.51,
+            "tip_drift_m": 0.0062
+          },
+          {
+            "start_velocity_m_s": [
+              0.02,
+              0.02
+            ],
+            "seconds": 10.0,
+            "passed": true,
+            "fell": false,
+            "feet_weight_fraction": 1.03,
+            "feet_n": [
+              334.8,
+              331.9
+            ],
+            "tips_n": [
+              337.1,
+              335.8
+            ],
+            "loaded_seconds": 9.984,
+            "torso_rms_deg": 4.62,
+            "torso_peak_deg": 9.43,
+            "tip_drift_m": 0.0148
+          },
+          {
+            "start_velocity_m_s": [
+              -0.02,
+              -0.02
+            ],
+            "seconds": 1.01,
+            "passed": false,
+            "fell": true,
+            "feet_weight_fraction": 0.316,
+            "feet_n": [
+              101.6,
+              103.3
+            ],
+            "tips_n": [
+              347.4,
+              347.6
+            ],
+            "loaded_seconds": 0.0,
+            "torso_rms_deg": 17.42,
+            "torso_peak_deg": 38.58,
+            "tip_drift_m": 0.0192
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+   3 s  held-out 0/5  stress 0/6
+    (0.0, 0.0)     FAIL   3.00 s  tilt 13.1° rms  drift   21 mm  feet 117%
+    (0.016, 0.0)   FAIL   3.00 s  tilt 12.5° rms  drift   20 mm  feet 118%
+    (-0.016, 0.0)  FAIL   3.00 s  tilt 18.7° rms  drift   41 mm  feet 88%
+    (0.0, 0.014)   FAIL   3.00 s  tilt 13.1° rms  drift   21 mm  feet 117%
+    (0.0, -0.014)  FAIL   3.00 s  tilt 13.1° rms  drift   21 mm  feet 117%
+    (0.03, 0.0)    FAIL   3.00 s  tilt 16.6° rms  drift   27 mm  feet 121%
+    (-0.03, 0.0)   FAIL   3.00 s  tilt 18.1° rms  drift   43 mm  feet 87%
+    (0.0, 0.03)    FAIL   3.00 s  tilt 12.9° rms  drift   21 mm  feet 118%
+    (0.0, -0.03)   FAIL   3.00 s  tilt 12.9° rms  drift   21 mm  feet 118%
+    (0.02, 0.02)   FAIL   3.00 s  tilt 20.9° rms  drift   59 mm  feet 91%
+    (-0.02, -0.02) FAIL   3.00 s  tilt 19.5° rms  drift   54 mm  feet 94%
+   6 s  held-out 0/5  stress 0/6
+    (0.0, 0.0)     FAIL   6.00 s  tilt 10.3° rms  drift   35 mm  feet 113%
+    (0.016, 0.0)   FAIL   6.00 s  tilt  9.8° rms  drift   33 mm  feet 112%
+    (-0.016, 0.0)  FAIL   3.97 s  tilt 22.1° rms  drift   76 mm  feet 89%
+    (0.0, 0.014)   FAIL   6.00 s  tilt 10.3° rms  drift   35 mm  feet 113%
+    (0.0, -0.014)  FAIL   6.00 s  tilt 10.3° rms  drift   35 mm  feet 113%
+    (0.03, 0.0)    FAIL   6.00 s  tilt 12.1° rms  drift   39 mm  feet 114%
+    (-0.03, 0.0)   FAIL   3.88 s  tilt 21.3° rms  drift   75 mm  feet 92%
+    (0.0, 0.03)    FAIL   6.00 s  tilt 10.2° rms  drift   35 mm  feet 113%
+    (0.0, -0.03)   FAIL   6.00 s  tilt 10.2° rms  drift   35 mm  feet 113%
+    (0.02, 0.02)   FAIL   3.42 s  tilt 22.8° rms  drift   74 mm  feet 91%
+    (-0.02, -0.02) FAIL   3.51 s  tilt 21.9° rms  drift   72 mm  feet 91%
+  10 s  held-out 1/5  stress 0/6
+    (0.0, 0.0)     FAIL  10.00 s  tilt  9.2° rms  drift   56 mm  feet 115%
+    (0.016, 0.0)   pass  10.00 s  tilt  8.9° rms  drift   54 mm  feet 115%
+    (-0.016, 0.0)  FAIL   3.97 s  tilt 22.1° rms  drift   76 mm  feet 89%
+    (0.0, 0.014)   FAIL  10.00 s  tilt  9.2° rms  drift   56 mm  feet 115%
+    (0.0, -0.014)  FAIL  10.00 s  tilt  9.2° rms  drift   56 mm  feet 115%
+    (0.03, 0.0)    FAIL  10.00 s  tilt 10.4° rms  drift   61 mm  feet 114%
+    (-0.03, 0.0)   FAIL   3.88 s  tilt 21.3° rms  drift   75 mm  feet 92%
+    (0.0, 0.03)    FAIL  10.00 s  tilt  9.1° rms  drift   56 mm  feet 115%
+    (0.0, -0.03)   FAIL  10.00 s  tilt  9.1° rms  drift   56 mm  feet 115%
+    (0.02, 0.02)   FAIL   3.42 s  tilt 22.8° rms  drift   74 mm  feet 91%
+    (-0.02, -0.02) FAIL   3.51 s  tilt 21.9° rms  drift   72 mm  feet 91%

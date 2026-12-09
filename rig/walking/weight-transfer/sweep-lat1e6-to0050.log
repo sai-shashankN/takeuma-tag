@@ -1,0 +1,5 @@
+shift 0.090 rad: ok   right shoe max offset 21.6 mm; left tip share during hold 0.746 (min) 0.799 (mean), back to 0.107; right shoe min 0.081 of weight; CoM 98.9 mm; peak lean 29.5°; rms 7.89°
+shift 0.095 rad: FELL right shoe max offset 41.8 mm; left tip share during hold 0.758 (min) 0.824 (mean), back to None; right shoe min 0.09 of weight; CoM 107.1 mm; peak lean 38.8°; rms 10.41°
+shift 0.100 rad: FELL right shoe max offset 109.7 mm; left tip share during hold 0.769 (min) 0.846 (mean), back to None; right shoe min 0.061 of weight; CoM 115.5 mm; peak lean 32.2°; rms 11.29°
+shift 0.110 rad: FELL right shoe max offset 154.3 mm; left tip share during hold 0.791 (min) 0.896 (mean), back to None; right shoe min 0.0 of weight; CoM 144.2 mm; peak lean 29.8°; rms 8.21°
+shift 0.120 rad: FELL right shoe max offset 142.0 mm; left tip share during hold 0.731 (min) 0.893 (mean), back to None; right shoe min 0.0 of weight; CoM 242.1 mm; peak lean 28.2°; rms 8.36°

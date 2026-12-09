@@ -1,0 +1,152 @@
+{
+  "prefix": "fifth-prefix.json",
+  "prefix_passed": true,
+  "seed": 902901,
+  "settings": {
+    "rounds": 8,
+    "population": 24,
+    "elites": 4,
+    "adaptive_end": true,
+    "minimum_rounds": 2,
+    "require_settled": false,
+    "lookahead": 14
+  },
+  "requested_extra_steps": 7,
+  "completed_extra_steps": 2,
+  "end_s": 15.76,
+  "halt": "no sufficiently stable next swing within search budget",
+  "steps": [
+    {
+      "step": 6,
+      "template": "sixth-balanced",
+      "planning_s": 34.312,
+      "attempts": 97,
+      "forecast": {
+        "start_s": 11.72,
+        "duration_s": 2.4,
+        "fell": false,
+        "advance_m": 0.1469,
+        "lift_m": 0.0546,
+        "drift_m": 0.0185,
+        "single_support_s": 0.49,
+        "final_mounted_s": 0.48,
+        "longest_late_mounted_s": 0.48,
+        "capture_distance_m": 0.0034,
+        "com_velocity_m_s": [
+          0.0106,
+          -0.0376
+        ],
+        "handoff_ready": true,
+        "strict": true,
+        "relaxed": true,
+        "score": 15.158421,
+        "swing_shoe_alignment_m": 0.1255,
+        "stance_width_m": 0.6212,
+        "swing_lead_m": 0.2358
+      },
+      "live": {
+        "start_s": 11.72,
+        "duration_s": 2.4,
+        "fell": false,
+        "advance_m": 0.1469,
+        "lift_m": 0.0546,
+        "drift_m": 0.0185,
+        "single_support_s": 0.49,
+        "final_mounted_s": 0.48,
+        "longest_late_mounted_s": 0.48,
+        "capture_distance_m": 0.0034,
+        "com_velocity_m_s": [
+          0.0106,
+          -0.0376
+        ],
+        "handoff_ready": true,
+        "strict": true,
+        "relaxed": true,
+        "score": 15.158421,
+        "swing_shoe_alignment_m": 0.1255
+      },
+      "checkpoint": "rolling-five-lookahead-step-6.json"
+    },
+    {
+      "step": 7,
+      "template": "seventh-early-165",
+      "planning_s": 30.522,
+      "attempts": 97,
+      "forecast": {
+        "start_s": 14.12,
+        "duration_s": 1.64,
+        "fell": false,
+        "advance_m": 0.1263,
+        "lift_m": 0.0643,
+        "drift_m": 0.0194,
+        "single_support_s": 0.27,
+        "final_mounted_s": 0.54,
+        "longest_late_mounted_s": 0.65,
+        "capture_distance_m": 0.0007,
+        "com_velocity_m_s": [
+          0.0131,
+          -0.003
+        ],
+        "handoff_ready": true,
+        "strict": true,
+        "relaxed": true,
+        "score": 14.047902,
+        "swing_shoe_alignment_m": 0.1155,
+        "stance_width_m": 0.4399,
+        "swing_lead_m": -0.1127
+      },
+      "live": {
+        "start_s": 14.12,
+        "duration_s": 1.64,
+        "fell": false,
+        "advance_m": 0.1263,
+        "lift_m": 0.0643,
+        "drift_m": 0.0194,
+        "single_support_s": 0.27,
+        "final_mounted_s": 0.54,
+        "longest_late_mounted_s": 0.65,
+        "capture_distance_m": 0.0007,
+        "com_velocity_m_s": [
+          0.0131,
+          -0.003
+        ],
+        "handoff_ready": true,
+        "strict": true,
+        "relaxed": true,
+        "score": 14.047902,
+        "swing_shoe_alignment_m": 0.1155
+      },
+      "checkpoint": "rolling-five-lookahead-step-7.json"
+    },
+    {
+      "step": 8,
+      "template": "seventh-early-165",
+      "planning_s": 73.813,
+      "attempts": 199,
+      "forecast": {
+        "start_s": 15.76,
+        "duration_s": 1.3,
+        "fell": true,
+        "advance_m": 0.1562,
+        "lift_m": 0.0884,
+        "drift_m": 0.0159,
+        "single_support_s": 0.42,
+        "final_mounted_s": 0.0,
+        "longest_late_mounted_s": 0.68,
+        "capture_distance_m": 0.5039,
+        "com_velocity_m_s": [
+          0.9522,
+          -0.32
+        ],
+        "handoff_ready": false,
+        "strict": false,
+        "relaxed": false,
+        "score": 7.138676,
+        "swing_shoe_alignment_m": 0.1123,
+        "stance_width_m": 0.4382,
+        "swing_lead_m": 0.2604
+      },
+      "live": null
+    }
+  ]
+}

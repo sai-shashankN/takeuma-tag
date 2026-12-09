@@ -1,0 +1,166 @@
+{
+  "teacher_sha256": "5cfbfcbd9ff3bfc17ae6a3488817affaf4a204627ffa39f85f721564b2ca1635",
+  "bias_sha256": "464d79c1c8994f74a6d39f42007654f7d51fbe6778db1f05f58c01524d19666c",
+  "round2_sha256": "2cbfd8886002b31baedfd7ae3feac12b13408dc51ea2fbbd1af32f7742c96f79",
+  "ticks": 151833,
+  "active_ticks": 49971,
+  "compression_mask": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "saturation_floor": 0.99,
+  "eligible_joint_sse_share": 0.034832263164258345,
+  "rows": [
+    {
+      "action": "left_hip_roll",
+      "v6_saturated_active_fraction": 0.9915350903524044,
+      "raw_weighted_mse": 0.005376577047804728,
+      "bounded_weighted_mse": 0.005105104241030955,
+      "raw_weighted_sse_share": 0.013578801950841142,
+      "sse_on_v6_saturated_ticks_fraction": 0.7476781485461659
+    },
+    {
+      "action": "left_hip_pitch",
+      "v6_saturated_active_fraction": 0.943207060094855,
+      "raw_weighted_mse": 0.02269090136389637,
+      "bounded_weighted_mse": 0.02093354956176086,
+      "raw_weighted_sse_share": 0.05730695439996053,
+      "sse_on_v6_saturated_ticks_fraction": 0.6480351841167421
+    },
+    {
+      "action": "left_knee",
+      "v6_saturated_active_fraction": 0.9635788757479338,
+      "raw_weighted_mse": 0.016250879584401957,
+      "bounded_weighted_mse": 0.014639201090163239,
+      "raw_weighted_sse_share": 0.04104237202248612,
+      "sse_on_v6_saturated_ticks_fraction": 0.6252688139128062
+    },
+    {
+      "action": "left_ankle_pitch",
+      "v6_saturated_active_fraction": 0.7081707390286366,
+      "raw_weighted_mse": 0.04251685133029315,
+      "bounded_weighted_mse": 0.041166668912977045,
+      "raw_weighted_sse_share": 0.10737833730535529,
+      "sse_on_v6_saturated_ticks_fraction": 0.495741373628903
+    },
+    {
+      "action": "left_ankle_roll",
+      "v6_saturated_active_fraction": 0.9308799103480019,
+      "raw_weighted_mse": 0.02153566739246734,
+      "bounded_weighted_mse": 0.020118045726194776,
+      "raw_weighted_sse_share": 0.05438935586739167,
+      "sse_on_v6_saturated_ticks_fraction": 0.5794079490808494
+    },
+    {
+      "action": "left_shoulder_roll",
+      "v6_saturated_active_fraction": 0.9960777250805467,
+      "raw_weighted_mse": 0.00841538687729284,
+      "bounded_weighted_mse": 0.0076582056185200914,
+      "raw_weighted_sse_share": 0.021253461213417202,
+      "sse_on_v6_saturated_ticks_fraction": 0.8088713162603606
+    },
+    {
+      "action": "left_shoulder_pitch",
+      "v6_saturated_active_fraction": 0.8983410378019251,
+      "raw_weighted_mse": 0.014424513240603327,
+      "bounded_weighted_mse": 0.013728686198823618,
+      "raw_weighted_sse_share": 0.03642979665127493,
+      "sse_on_v6_saturated_ticks_fraction": 0.4500508449083028
+    },
+    {
+      "action": "left_elbow",
+      "v6_saturated_active_fraction": 0.9207540373416582,
+      "raw_weighted_mse": 0.02472951873589723,
+      "bounded_weighted_mse": 0.023369442404449266,
+      "raw_weighted_sse_share": 0.062455579873345414,
+      "sse_on_v6_saturated_ticks_fraction": 0.4958062645059833
+    },
+    {
+      "action": "right_hip_roll",
+      "v6_saturated_active_fraction": 0.9151107642432611,
+      "raw_weighted_mse": 0.02128367805455641,
+      "bounded_weighted_mse": 0.019304998483419964,
+      "raw_weighted_sse_share": 0.05375294476739391,
+      "sse_on_v6_saturated_ticks_fraction": 0.5556266052094512
+    },
+    {
+      "action": "right_hip_pitch",
+      "v6_saturated_active_fraction": 0.9429268976006083,
+      "raw_weighted_mse": 0.012904762073271406,
+      "bounded_weighted_mse": 0.011950814337536017,
+      "raw_weighted_sse_share": 0.03259159254255009,
+      "sse_on_v6_saturated_ticks_fraction": 0.5585498347289941
+    },
+    {
+      "action": "right_knee",
+      "v6_saturated_active_fraction": 0.2851653959296392,
+      "raw_weighted_mse": 0.042429315251558374,
+      "bounded_weighted_mse": 0.03973922243920695,
+      "raw_weighted_sse_share": 0.10715726076053425,
+      "sse_on_v6_saturated_ticks_fraction": 0.3461225251928943
+    },
+    {
+      "action": "right_ankle_pitch",
+      "v6_saturated_active_fraction": 0.35984871225310683,
+      "raw_weighted_mse": 0.03517879076938471,
+      "bounded_weighted_mse": 0.03347779801338084,
+      "raw_weighted_sse_share": 0.08884571512326676,
+      "sse_on_v6_saturated_ticks_fraction": 0.32377689954339406
+    },
+    {
+      "action": "right_ankle_roll",
+      "v6_saturated_active_fraction": 0.8101298753276901,
+      "raw_weighted_mse": 0.028674726813915627,
+      "bounded_weighted_mse": 0.027256847637798395,
+      "raw_weighted_sse_share": 0.07241939117372355,
+      "sse_on_v6_saturated_ticks_fraction": 0.4968919908058097
+    },
+    {
+      "action": "right_shoulder_roll",
+      "v6_saturated_active_fraction": 0.8967801324768365,
+      "raw_weighted_mse": 0.029508333866318875,
+      "bounded_weighted_mse": 0.027730722243550252,
+      "raw_weighted_sse_share": 0.07452470557148334,
+      "sse_on_v6_saturated_ticks_fraction": 0.604230881917027
+    },
+    {
+      "action": "right_shoulder_pitch",
+      "v6_saturated_active_fraction": 0.9817093914470393,
+      "raw_weighted_mse": 0.0075981877450688315,
+      "bounded_weighted_mse": 0.0070677287734770815,
+      "raw_weighted_sse_share": 0.01918958580119749,
+      "sse_on_v6_saturated_ticks_fraction": 0.6412616920223448
+    },
+    {
+      "action": "right_elbow",
+      "v6_saturated_active_fraction": 0.613355746332873,
+      "raw_weighted_mse": 0.03685885053559198,
+      "bounded_weighted_mse": 0.03520279643199545,
+      "raw_weighted_sse_share": 0.09308878624975972,
+      "sse_on_v6_saturated_ticks_fraction": 0.4819403497031575
+    },
+    {
+      "action": "hand_pull",
+      "v6_saturated_active_fraction": 0.4139600968561766,
+      "raw_weighted_mse": 0.025576772117183007,
+      "bounded_weighted_mse": 0.023750383014544796,
+      "raw_weighted_sse_share": 0.0645953587260185,
+      "sse_on_v6_saturated_ticks_fraction": 0.27493689081821865
+    }
+  ]
+}
