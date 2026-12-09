@@ -1,0 +1,114 @@
+{
+  "stages": [
+    {
+      "stage": "Mounted balance",
+      "replay": "stance-comparison.gif",
+      "source_frame_index": 160,
+      "still": "walking/milestones/01-mounted-balance.png",
+      "sha256": {
+        "stance-comparison.gif": "dfbf50b95736d63203ab0bc0b5be9dde9e40fa22e8a93ca7a8ab848bf5d11c58",
+        "walking/milestones/01-mounted-balance.png": "fac5f32114c8018ec738e75dcc495bdd19a5d5083fd356ff96a592d103198696",
+        "stance-policy.json": "6143f9e8b61282a3f75463f829cfeef9ff3b39732b990be01d1dd2e1f18c9822",
+        "stance-results.json": "e8d2a291c7de7880a8c608ca258c98ed936dae2094dadb7e42eaec25b9830245"
+      }
+    },
+    {
+      "stage": "One planted step",
+      "replay": "planted-comparison.gif",
+      "source_frame_index": 212,
+      "still": "walking/milestones/02-planted-step.png",
+      "sha256": {
+        "planted-comparison.gif": "5daa32e6018b4c23e21a2bc9795a4e7b945e3eb219e6b2c31550c8a01030bffc",
+        "walking/milestones/02-planted-step.png": "3a152c76d37ff4614394c1c3540c406382838204d2cd19f95ae30727e1d9e9c2",
+        "plant-policy.json": "353c2e08da03c56e9173859e7bdc63154618564952697c509d42e9040d649d67",
+        "plant-holdout.json": "7b3a6a532b5e9028ef9baf7f29ea40b9ad7f6af84a71e6f5ba549fa4516a571b"
+      }
+    },
+    {
+      "stage": "First continuous pair",
+      "replay": "chained-steps.gif",
+      "source_frame_index": 137,
+      "still": "walking/milestones/03-first-two-steps.png",
+      "sha256": {
+        "chained-steps.gif": "54568d75df798fe9759752af06de77b8bd990faa0bfd5fe50dcacd0511171bdb",
+        "walking/milestones/03-first-two-steps.png": "430bb3291354d68eebf270c7a3b75094992acc1e3eb5b40e75803730a89679e4",
+        "plant-profile.json": "7b400cf50646e0f2490012f4d2b5a8a85aa86156dfbd00cee73fb89cfdd9df41",
+        "chained-tune.json": "0bb5724e2788caf03ee17e2d5e4cc85d5acfb2c27114f73df6b92ecee0dd299e",
+        "chained-verification.json": "135c96f5031afea1ff43992c000539727bca6d643aac53f906fb852a40374e9f"
+      }
+    },
+    {
+      "stage": "Improved two steps",
+      "replay": "walking/two-step-recovery.gif",
+      "source_frame_index": 137,
+      "still": "walking/milestones/04-two-step-recovery.png",
+      "sha256": {
+        "walking/two-step-recovery.gif": "d03a3e364ff05cb713ca9bed5b36df3c60612f8c9cff6ba2b1679b57f2079d3c",
+        "walking/milestones/04-two-step-recovery.png": "f6c1b1b3c7f6529ccc44b697611826088d87fdaba9b8cfa8555f577db365cffa",
+        "walking/screen-bridge-second.json": "02bb92bd81accaa61db269a9287cfbf00c3af49ac475fc5e4e10d893be342f40",
+        "walking/walk-holdout.json": "4c5fc7c0f70c4bf3e511fc262c7e5d191dd4cb02f74f9713575a879ee4a1117c"
+      }
+    },
+    {
+      "stage": "Three steps",
+      "replay": "walking/three-continuous-steps.gif",
+      "source_frame_index": 193,
+      "still": "walking/milestones/05-three-steps.png",
+      "sha256": {
+        "walking/three-continuous-steps.gif": "a4a44ca4a3683d7f7d1fff0268ab8a3edf2bd79b5775a9adbb7a1dfaff4829c4",
+        "walking/milestones/05-three-steps.png": "0002947dd5492049b26f60008e033aabafb61d217f8599fe39155b633a72290e",
+        "walking/third-compact-nominal.json": "289465c01c54b4c2bc456348060a41cb8eb6ff8caadd4459b3a3f3b7334101d9",
+        "walking/third-pulse-holdout.json": "f5784382fdecc7740ae9710c026b2c3b251247390d953a5a2f0e84fb04cb0bc0"
+      }
+    },
+    {
+      "stage": "Four steps",
+      "replay": "walking/four-continuous-steps.gif",
+      "source_frame_index": 249,
+      "still": "walking/milestones/06-four-steps.png",
+      "sha256": {
+        "walking/four-continuous-steps.gif": "8a01cae170da487db0feb92584bef97710e75a852f6d571d7dd3fc6806027819",
+        "walking/milestones/06-four-steps.png": "d1cc239b11d861c887eb998610cb0675cc6ab0325c13b950218ada2019863f67",
+        "walking/fourth-nominal.json": "ea4dc91715d6cddf8c5976c7d2cf6cbd9df80d070f3c3c97f1abaa63f5eae6a0",
+        "walking/fourth-start-holdout.json": "27cc4e27788785df4c0c31986c5dd080c9ee03f875812e95cf472df948dc8184"
+      }
+    },
+    {
+      "stage": "Five steps",
+      "replay": "walking/recovery/five-continuous-steps.gif",
+      "source_frame_index": 294,
+      "still": "walking/milestones/07-five-steps.png",
+      "sha256": {
+        "walking/recovery/five-continuous-steps.gif": "9552e703bf5f02d2a9269d457ed171987f6ebbc0e6a3102813f82fb51678c74f",
+        "walking/milestones/07-five-steps.png": "9b6497451bee08998b815c51f6d53606f74c3bd5ce82be82a35a57e0b70af5ee",
+        "walking/recovery/fifth-prefix.json": "022cadc2a5f181766f370dd1e3be89ad2fd6fd290963ebf9e22d9b0457996359",
+        "walking/recovery/fifth-live.json": "e810c23c1201d97a3bedd7e1b816e84d37ad7c67cb61fe576c9f9a1cf0d92cc9"
+      }
+    },
+    {
+      "stage": "Six steps",
+      "replay": "walking/recovery/six-balanced-steps.gif",
+      "source_frame_index": 354,
+      "still": "walking/milestones/08-six-steps.png",
+      "sha256": {
+        "walking/recovery/six-balanced-steps.gif": "bb24502690c8792cf4cc9569b3e89d029da7e14cec118d69c883e534c204e3ee",
+        "walking/milestones/08-six-steps.png": "95f545f66d0c7212b461056c57ea8dedbf0147369b107a558b4938aeb6a76b02",
+        "walking/recovery/sixth-balanced.json": "9ede9994c7a94d5aaa461114fc55a042a07931ae28eb4dddf1d9349f5490b084",
+        "walking/recovery/sixth-balanced-live.json": "d99cbba34cc34c8a4811f2930fd5f34f74550f663ece00468b797820e371f8e0"
+      }
+    },
+    {
+      "stage": "Seven steps",
+      "replay": "walking/recovery/seven-steps.gif",
+      "source_frame_index": 392,
+      "still": "walking/milestones/09-seven-steps.png",
+      "sha256": {
+        "walking/recovery/seven-steps.gif": "a55bd05ee42a651b85b564de73491b691a9343188c1edac84072cd32ae25b5e9",
+        "walking/milestones/09-seven-steps.png": "2b548ccf03b0685e16fc46914d57d1b005dab079f571bff6d0eef400a6667b90",
+        "walking/recovery/seventh-verified.json": "326ec23e85c0857361757e9adc95eec62baa6d2ab7e1ab372a3ed55cb6820cd2",
+        "walking/recovery/seventh-23-3-verified.json": "dc05fc93bcba0f692fd38e35289d6f66cad94e20aecfb01851d1c2f17debad6b"
+      }
+    }
+  ],
+  "contact_sheet_sha256": "b16952fb5ef7029453a53113d04b75cc10aa9fb0e8678d23fc7951a3962721ec"
+}

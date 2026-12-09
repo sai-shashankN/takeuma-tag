@@ -1,0 +1,104 @@
+{
+  "shapes": {
+    "action": [
+      18
+    ],
+    "observation": [
+      97
+    ]
+  },
+  "interleaved_replay_determinism": "pass",
+  "randomized_episodes": 8,
+  "steps": 1922,
+  "single_env_physics_steps_s": 717.822888755686,
+  "outcomes": [
+    {
+      "right_cap_N": 322.109084212535,
+      "right_shoe_N": 0.0,
+      "stance_cop_mm": 139.91225267442778,
+      "clearance_mm": -5.1793318734334335,
+      "lift_window": false,
+      "unloaded_seated_s": 0.012,
+      "replanted": false,
+      "fell": true,
+      "is_success": false
+    },
+    {
+      "right_cap_N": 387.27249579025136,
+      "right_shoe_N": 366.1754127917202,
+      "stance_cop_mm": 0.0,
+      "clearance_mm": -7.332413064014824,
+      "lift_window": false,
+      "unloaded_seated_s": 0.0,
+      "replanted": false,
+      "fell": true,
+      "is_success": false
+    },
+    {
+      "right_cap_N": 292.4366432979331,
+      "right_shoe_N": 0.0,
+      "stance_cop_mm": 66.13772884838056,
+      "clearance_mm": -4.7707682875589885,
+      "lift_window": false,
+      "unloaded_seated_s": 0.012,
+      "replanted": false,
+      "fell": true,
+      "is_success": false
+    },
+    {
+      "right_cap_N": 255.52100044996462,
+      "right_shoe_N": 0.0,
+      "stance_cop_mm": 0.0,
+      "clearance_mm": -4.0422512331576534,
+      "lift_window": false,
+      "unloaded_seated_s": 0.012,
+      "replanted": false,
+      "fell": true,
+      "is_success": false
+    },
+    {
+      "right_cap_N": 0.0,
+      "right_shoe_N": 137.6765915907594,
+      "stance_cop_mm": 172.84036965201403,
+      "clearance_mm": 0.7932593881748458,
+      "lift_window": false,
+      "unloaded_seated_s": 0.012,
+      "replanted": false,
+      "fell": false,
+      "is_success": false
+    },
+    {
+      "right_cap_N": 332.1884098263868,
+      "right_shoe_N": 0.0,
+      "stance_cop_mm": 0.0,
+      "clearance_mm": -6.115825710355658,
+      "lift_window": false,
+      "unloaded_seated_s": 0.0,
+      "replanted": false,
+      "fell": true,
+      "is_success": false
+    },
+    {
+      "right_cap_N": 342.02311349765205,
+      "right_shoe_N": 0.0,
+      "stance_cop_mm": 0.0,
+      "clearance_mm": -4.317837961515605,
+      "lift_window": false,
+      "unloaded_seated_s": 0.0,
+      "replanted": false,
+      "fell": true,
+      "is_success": false
+    },
+    {
+      "right_cap_N": 306.8483027471677,
+      "right_shoe_N": 0.0,
+      "stance_cop_mm": 198.72429308471263,
+      "clearance_mm": -4.48363850246086,
+      "lift_window": false,
+      "unloaded_seated_s": 0.012,
+      "replanted": false,
+      "fell": false,
+      "is_success": false
+    }
+  ]
+}

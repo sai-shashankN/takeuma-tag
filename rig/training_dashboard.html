@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Training progress | Takeuma Tag</title>
+<link rel="icon" href="data:,">
+<style>
+  :root { color-scheme: dark; --bg:#141815; --surface:#1c221e; --ink:#eef2e9; --muted:#aebbb1; --line:#354238; --accent:#c4e18c; }
+  * { box-sizing:border-box; }
+  [hidden] { display:none !important; }
+  body { margin:0; min-height:100dvh; background:var(--bg); color:var(--ink); font:15px/1.5 "Segoe UI", system-ui, sans-serif; }
+  a { color:var(--accent); text-decoration-thickness:1px; text-underline-offset:4px; }
+  a:hover { color:var(--ink); }
+  :focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+  main { max-width:1140px; margin:auto; padding:28px clamp(18px, 5vw, 52px) 48px; }
+  header { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px 22px; padding-bottom:19px; border-bottom:1px solid var(--line); }
+  .brand { font-size:16px; font-weight:650; letter-spacing:.04em; }
+  .connection { color:var(--muted); font-size:.83rem; display:flex; align-items:center; gap:9px; }
+  .connection::before { content:""; height:8px; width:8px; flex:none; border-radius:50%; background:var(--muted); }
+  .connection[data-status=active]::before, .connection[data-status=verified]::before { background:var(--accent); }
+  h1 { margin:26px 0 5px; font-size:clamp(2rem, 5vw, 3.6rem); font-weight:600; letter-spacing:-.055em; line-height:1.04; }
+  h2 { margin:0; font-size:1.17rem; font-weight:650; letter-spacing:-.02em; }
+  p { margin:0; }
+  .lede { color:var(--muted); max-width:58ch; }
+  .metrics { margin:24px 0; display:grid; grid-template-columns:repeat(4, 1fr); border-block:1px solid var(--line); }
+  .metric { padding:15px 14px 13px; border-right:1px solid var(--line); }
+  .metric:first-child { padding-left:0; }
+  .metric:last-child { border-right:0; }
+  .metric span, .metric small { display:block; color:var(--muted); }
+  .metric strong { display:block; margin:2px 0; font:600 clamp(1.5rem, 4vw, 2.25rem)/1.1 "Segoe UI", sans-serif; font-variant-numeric:tabular-nums; letter-spacing:-.045em; }
+  .metric:first-child strong { color:var(--accent); }
+  .grid { display:grid; grid-template-columns:minmax(0, 1.75fr) minmax(250px, 1fr); gap:16px; align-items:start; }
+  .panel { background:var(--surface); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+  .chart, .archive { padding:17px 18px; }
+  .panel-top { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; }
+  .toggle { display:flex; gap:4px; background:var(--bg); padding:3px; border-radius:7px; }
+  button, select { font:inherit; color:var(--ink); }
+  button { border:0; border-radius:4px; padding:5px 9px; color:var(--muted); background:transparent; cursor:pointer; font-size:.82rem; }
+  button[aria-pressed=true] { background:#344631; color:var(--ink); }
+  button:active { transform:scale(.98); }
+  canvas { display:block; width:100%; height:211px; margin-top:8px; }
+  .foot { font-size:.82rem; color:var(--muted); margin-top:9px; }
+  .links { display:flex; flex-wrap:wrap; gap:9px 15px; margin-top:13px; font-size:.88rem; }
+  .archive label { display:block; color:var(--muted); margin:12px 0 4px; font-size:.86rem; }
+  select { width:100%; background:var(--bg); border:1px solid var(--line); border-radius:5px; padding:6px 7px; }
+  .archive .foot { margin-bottom:6px; }
+  .replays { margin-top:16px; display:grid; grid-template-columns:minmax(0, 1.75fr) minmax(250px, 1fr); gap:16px; }
+  .replay { display:grid; grid-template-columns:142px 1fr; }
+  .replay img { width:100%; height:100%; min-height:112px; object-fit:cover; object-position:50% 52%; background:var(--bg); }
+  .replay div, .notes { padding:14px 17px; }
+  @media (max-width:760px) {
+    .grid, .replays { grid-template-columns:1fr; }
+    .metrics { grid-template-columns:repeat(2, 1fr); }
+    .metric { padding-left:0; }
+    .metric:nth-child(odd) { border-right:1px solid var(--line); }
+    .metric:nth-child(even) { border-right:0; padding-left:14px; }
+    .metric:nth-child(-n+2) { border-bottom:1px solid var(--line); }
+  }
+  @media (max-width:385px) { .replay { grid-template-columns:1fr; } .replay img { max-height:150px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <span class="brand">Takeuma Tag</span>
+    <span class="connection" id="connection" aria-live="polite">Connecting to trainer…</span>
+  </header>
+  <h1>Training progress</h1>
+  <p class="lede" id="summary">Training steps eight and nine together, starting from the seventh landing.</p>
+  <section class="metrics" aria-label="Latest training measurements">
+    <div class="metric"><span id="verified-label">Verified steps</span><strong id="verified">—</strong><small id="verified-foot">Full nominal replay</small></div>
+    <div class="metric"><span>Generation</span><strong id="generation">—</strong><small id="run-label">Joint search</small></div>
+    <div class="metric"><span id="distance-label">Ninth-step advance</span><strong id="distance">—</strong><small id="distance-foot">Minimum 100 mm</small></div>
+    <div class="metric"><span id="load-label">Final loaded contact</span><strong id="load">—</strong><small id="load-foot">Minimum 0.25 s</small></div>
+  </section>
+  <div class="grid">
+    <section class="panel chart">
+      <div class="panel-top">
+        <h2 id="history-title">Ninth-step history</h2>
+        <div class="toggle" aria-label="Chart metric">
+          <button type="button" data-metric="1" aria-pressed="true">Advance</button>
+          <button type="button" data-metric="2" aria-pressed="false">Contact</button>
+        </div>
+      </div>
+      <canvas id="history" role="img" aria-label="Ninth-step history chart"></canvas>
+      <p class="foot" id="chart-note">Waiting for training measurements.</p>
+      <p class="foot" id="balance-note" hidden></p>
+    </section>
+    <section class="panel archive">
+      <h2>Saved checkpoints</h2>
+      <p class="foot" id="archive-note">Looking for saved swing pairs.</p>
+      <label for="archive">Generation</label>
+      <select id="archive" disabled><option>Loading…</option></select>
+      <div class="links" id="archive-links" hidden><a id="step8" download>Step 8 JSON</a><a id="step9" download>Step 9 JSON</a></div>
+    </section>
+  </div>
+  <div class="replays">
+    <section class="panel replay">
+      <img id="preview" src="/still.png" alt="Takeuma Tag rider balancing on stilts">
+      <div><h2>Replays</h2><div class="links"><a id="standing-replay" href="/standing-replay.gif" hidden>Rebuilt standing rider ↗</a><a href="/eight-steps.gif">Archived eight steps ↗</a><a href="/stages.png">Walking milestone sheet ↗</a></div></div>
+    </section>
+    <section class="panel notes"><h2>Experiment notes</h2><div class="links"><a id="standing-notes" href="/standing-notes.md" hidden>Standing reset and rig geometry</a><a href="/approach.md">Approach decisions</a><a href="/progress-notes.md">Walking progress notes</a><a href="/training.log">Raw training log</a></div></section>
+  </div>
+</main>
+<script>
+  const byId = (id) => document.getElementById(id);
+  const number = new Intl.NumberFormat();
+  const statuses = {active:'Training', verified:'Nine steps verified', paused:'Training paused', quiet:'No recent trainer updates', waiting:'Waiting for training'};
+  const formatTime = new Intl.DateTimeFormat(undefined, {hour:'numeric', minute:'2-digit', second:'2-digit'});
+  const archive = byId('archive');
+  const canvas = byId('history');
+  let history = [];
+  let metric = 1;
+  let checkpointList = '';
+  let followLatest = true;
+  let run = 'joint-training';
+
+  function changeMode(standing) {
+    const text = {
+      'verified-label': standing ? 'Verified standing' : 'Verified steps',
+      'verified-foot': standing ? 'Nominal plus four perturbed starts' : 'Full nominal replay',
+      'distance-label': standing ? 'Footrest load' : 'Ninth-step advance',
+      'distance-foot': standing ? 'Of rider body weight' : 'Minimum 100 mm',
+      'load-label': standing ? 'RMS torso tilt' : 'Final loaded contact',
+      'load-foot': standing ? 'Standing ceiling 9°' : 'Minimum 0.25 s',
+      'history-title': standing ? 'Standing history' : 'Ninth-step history',
+      step8: standing ? 'Download controller' : 'Step 8 JSON',
+    };
+    for (const [id, label] of Object.entries(text)) byId(id).textContent = label;
+    const [first, second] = document.querySelectorAll('[data-metric]');
+    first.textContent = standing ? 'Foot load' : 'Advance';
+    second.textContent = standing ? 'Torso tilt' : 'Contact';
+    byId('step9').hidden = standing;
+    byId('standing-replay').hidden = !standing;
+    byId('standing-notes').hidden = !standing;
+    byId('preview').src = standing ? '/standing-preview.png' : '/still.png';
+  }
+
+  function chart() {
+    const {width, height} = canvas.getBoundingClientRect();
+    if (!width || !height) return;
+    const ratio = window.devicePixelRatio || 1;
+    canvas.width = Math.round(width * ratio);
+    canvas.height = Math.round(height * ratio);
+    const ctx = canvas.getContext('2d');
+    ctx.scale(ratio, ratio);
+    ctx.font = '12px system-ui';
+    ctx.fillStyle = '#aebbb1';
+    if (!history.length) {
+      ctx.fillText('Waiting for training history', 0, 30);
+      return;
+    }
+    const left = 49, right = width - 10, top = 19, bottom = height - 28;
+    const first = history[0], last = history.at(-1);
+    const standing = run === 'standing-reset';
+    const target = metric === 1 ? (standing ? 80 : 100) : (standing ? 9 : .25);
+    const low = Math.min(0, ...history.map((point) => point[metric]));
+    const high = Math.max(target, ...history.map((point) => point[metric])) * 1.13;
+    const x = (gen) => left + (right - left) * (gen - first[0]) / Math.max(1, last[0] - first[0]);
+    const y = (value) => bottom - (bottom - top) * (value - low) / (high - low);
+    const units = metric === 1 ? (standing ? '%' : 'mm') : (standing ? '°' : 's');
+    ctx.strokeStyle = '#38463b';
+    ctx.beginPath(); ctx.moveTo(left, top); ctx.lineTo(left, bottom); ctx.lineTo(right, bottom); ctx.stroke();
+    ctx.fillText(`${target} ${units}`, 0, y(target) + 4);
+    ctx.fillText(`${low} ${units}`, 0, bottom + 4);
+    ctx.fillText(`Gen ${number.format(first[0])}`, left, height - 5);
+    if (first[0] !== last[0]) {
+      ctx.textAlign = 'right';
+      ctx.fillText(`Gen ${number.format(last[0])}`, right, height - 5);
+    }
+    ctx.setLineDash([4, 5]);
+    ctx.strokeStyle = '#87947f';
+    ctx.beginPath(); ctx.moveTo(left, y(target)); ctx.lineTo(right, y(target)); ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.strokeStyle = '#c4e18c';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    history.forEach((point, index) => {
+      if (index) ctx.lineTo(x(point[0]), y(history[index - 1][metric]));
+      ctx.lineTo(x(point[0]), y(point[metric]));
+    });
+    ctx.stroke();
+    ctx.fillStyle = '#c4e18c';
+    ctx.beginPath(); ctx.arc(x(last[0]), y(last[metric]), 3, 0, Math.PI * 2); ctx.fill();
+    const limit = standing && metric === 2 ? 'maximum' : 'minimum';
+    const label = metric === 1 ? (standing ? 'Foot load' : 'Advance') : (standing ? 'Torso tilt' : 'Loaded contact');
+    const note = `Best candidate at each generation. Dashed line marks the ${target} ${units} ${limit}.`;
+    byId('chart-note').textContent = note;
+    canvas.setAttribute('aria-label', `${label} through generation ${last[0]}. Latest ${last[metric]} ${units}. ${note}`);
+  }
+
+  function linkArchive() {
+    byId('archive-links').hidden = !archive.value;
+    if (!archive.value) return;
+    const label = String(archive.value).padStart(6, '0');
+    if (run === 'standing-reset') byId('step8').href = `/checkpoints/${run}/standing-g${label}.json`;
+    else for (const step of [8, 9]) byId(`step${step}`).href = `/checkpoints/${run}/joint-g${label}-step-${step}.json`;
+  }
+  archive.addEventListener('change', () => {
+    followLatest = archive.selectedIndex === 0;
+    linkArchive();
+  });
+  document.querySelectorAll('[data-metric]').forEach((button) => button.addEventListener('click', () => {
+    metric = Number(button.dataset.metric);
+    document.querySelectorAll('[data-metric]').forEach((item) => item.setAttribute('aria-pressed', item === button));
+    chart();
+  }));
+  new ResizeObserver(chart).observe(canvas);
+
+  function render(data) {
+    const connection = byId('connection');
+    const standing = data.run === 'standing-reset';
+    const status = standing && data.status === 'verified' ? '10 seconds verified' : statuses[data.status];
+    const message = `${status}${data.updated ? ` · Updated ${formatTime.format(data.updated * 1000)}` : ''}`;
+    if (connection.textContent !== message) connection.textContent = message;
+    connection.dataset.status = data.status;
+    if (run !== data.run && data.run) {
+      run = data.run;
+      followLatest = true;
+      checkpointList = '';
+      changeMode(standing);
+    }
+    const banking = run === 'landing-bank-balanced';
+    byId('summary').textContent = standing ? 'Learning to stay still on the rebuilt rig. Walking will follow standing balance.' : data.verified_checkpoint
+      ? 'Both trained swings passed a fresh replay from the start.'
+      : banking ? 'Training the ninth swing from several eighth landings.'
+        : 'Training steps eight and nine together, starting from the seventh landing.';
+    byId('verified').textContent = standing ? `${data.verified} s` : data.verified;
+    byId('generation').textContent = number.format(data.generation);
+    byId('run-label').textContent = standing ? `${[3, 6, 10][Math.min(2, data.stage)]} s standing stage`
+      : banking ? `${data.landings} retained eighth landings` : 'Joint search';
+    const ninth = data.metrics[1];
+    const stance = data.metrics[0];
+    byId('distance').textContent = standing ? `${Math.round(stance.feet_weight_fraction * 100)}%`
+      : ninth ? `${Math.round(ninth.advance_m * 1000)} mm` : '—';
+    byId('load').textContent = standing ? `${stance.torso_rms_deg.toFixed(1)}°`
+      : ninth ? `${ninth.final_mounted_s.toFixed(2)} s` : '—';
+    const balance = byId('balance-note');
+    balance.hidden = typeof ninth?.torso_lean_rms_deg !== 'number';
+    if (!balance.hidden) balance.textContent = `Torso tilt from vertical, RMS · Step 8 ${data.metrics[0].torso_lean_rms_deg.toFixed(1)}° · Step 9 ${ninth.torso_lean_rms_deg.toFixed(1)}°`;
+    history = data.history;
+    chart();
+    const list = data.archives.join(',');
+    byId('archive-note').textContent = data.archives.length ? `${number.format(data.archives.length)} ${standing ? 'controllers' : 'swing pairs'} saved` : 'No checkpoints saved yet.';
+    if (list !== checkpointList || archive.disabled) {
+      const previous = archive.value;
+      archive.replaceChildren(...data.archives.map((gen) => new Option(`Generation ${number.format(gen)}`, gen)));
+      if (!data.archives.length) archive.add(new Option('No checkpoints yet', ''));
+      if (!followLatest && data.archives.includes(Number(previous))) archive.value = previous;
+      archive.disabled = !data.archives.length;
+      checkpointList = list;
+      linkArchive();
+    }
+  }
+
+  async function refresh() {
+    try {
+      const response = await fetch('/api/progress', {cache:'no-store', signal:AbortSignal.timeout(5000)});
+      if (!response.ok) throw new Error(response.status);
+      render(await response.json());
+    } catch {
+      const connection = byId('connection');
+      connection.dataset.status = 'quiet';
+      connection.textContent = 'Dashboard disconnected · Retrying';
+    } finally {
+      setTimeout(refresh, 5000);
+    }
+  }
+  refresh();
+</script>
+</body>
+</html>

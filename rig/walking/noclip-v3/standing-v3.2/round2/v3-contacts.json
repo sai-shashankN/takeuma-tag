@@ -1,0 +1,236 @@
+{
+  "verify_cases": [
+    {
+      "kick_m_s": [
+        0.0,
+        0.0
+      ],
+      "kick_time_s": 0.0,
+      "kick_applied": true,
+      "end_s": 10.0,
+      "fell": false,
+      "peak_lean_deg": 3.124998504064609,
+      "leg_contacts": {}
+    },
+    {
+      "kick_m_s": [
+        0.016,
+        0.0
+      ],
+      "kick_time_s": 0.0,
+      "kick_applied": true,
+      "end_s": 10.0,
+      "fell": false,
+      "peak_lean_deg": 7.35207381193326,
+      "leg_contacts": {}
+    },
+    {
+      "kick_m_s": [
+        -0.016,
+        0.0
+      ],
+      "kick_time_s": 0.0,
+      "kick_applied": true,
+      "end_s": 10.0,
+      "fell": false,
+      "peak_lean_deg": 17.25241921886668,
+      "leg_contacts": {
+        "shaft-left_thigh": {
+          "first_s": 0.14,
+          "physics_ticks": 49
+        },
+        "shaft-right_thigh": {
+          "first_s": 0.14,
+          "physics_ticks": 49
+        }
+      },
+      "backward_metrics": {
+        "last_1s_shoe_N": 586.2195858942754,
+        "last_1s_shoe_fraction": 0.9054143667474058,
+        "last_1s_hand_support_N": 61.229642836468486,
+        "last_1s_com_x_from_caps_mm": -0.004682065181756854,
+        "min_thigh_clearance_mm": -8.757379211470656
+      }
+    },
+    {
+      "kick_m_s": [
+        0.0,
+        0.014
+      ],
+      "kick_time_s": 0.0,
+      "kick_applied": true,
+      "end_s": 10.0,
+      "fell": false,
+      "peak_lean_deg": 3.122340437707114,
+      "leg_contacts": {}
+    },
+    {
+      "kick_m_s": [
+        0.0,
+        -0.014
+      ],
+      "kick_time_s": 0.0,
+      "kick_applied": true,
+      "end_s": 10.0,
+      "fell": false,
+      "peak_lean_deg": 3.1223497123493615,
+      "leg_contacts": {}
+    },
+    {
+      "kick_m_s": [
+        0.03,
+        0.0
+      ],
+      "kick_time_s": 0.0,
+      "kick_applied": true,
+      "end_s": 10.0,
+      "fell": false,
+      "peak_lean_deg": 16.35659610250733,
+      "leg_contacts": {}
+    },
+    {
+      "kick_m_s": [
+        -0.03,
+        0.0
+      ],
+      "kick_time_s": 0.0,
+      "kick_applied": true,
+      "end_s": 2.558,
+      "fell": true,
+      "peak_lean_deg": 38.03218194867968,
+      "leg_contacts": {
+        "shaft-left_thigh": {
+          "first_s": 0.132,
+          "physics_ticks": 429
+        },
+        "shaft-right_thigh": {
+          "first_s": 0.132,
+          "physics_ticks": 429
+        }
+      },
+      "backward_metrics": {
+        "last_1s_shoe_N": 214.65943083729303,
+        "last_1s_shoe_fraction": 0.3315408377927486,
+        "last_1s_hand_support_N": 423.30571354028757,
+        "last_1s_com_x_from_caps_mm": -65.33378143819216,
+        "min_thigh_clearance_mm": -7.442193088574508
+      }
+    },
+    {
+      "kick_m_s": [
+        0.0,
+        0.03
+      ],
+      "kick_time_s": 0.0,
+      "kick_applied": true,
+      "end_s": 10.0,
+      "fell": false,
+      "peak_lean_deg": 3.1114241268344913,
+      "leg_contacts": {}
+    },
+    {
+      "kick_m_s": [
+        0.0,
+        -0.03
+      ],
+      "kick_time_s": 0.0,
+      "kick_applied": true,
+      "end_s": 10.0,
+      "fell": false,
+      "peak_lean_deg": 3.111445424253954,
+      "leg_contacts": {}
+    },
+    {
+      "kick_m_s": [
+        0.02,
+        0.02
+      ],
+      "kick_time_s": 0.0,
+      "kick_applied": true,
+      "end_s": 10.0,
+      "fell": false,
+      "peak_lean_deg": 9.486508537490124,
+      "leg_contacts": {}
+    },
+    {
+      "kick_m_s": [
+        -0.02,
+        -0.02
+      ],
+      "kick_time_s": 0.0,
+      "kick_applied": true,
+      "end_s": 10.0,
+      "fell": false,
+      "peak_lean_deg": 18.165093990263905,
+      "leg_contacts": {
+        "shaft-left_thigh": {
+          "first_s": 0.138,
+          "physics_ticks": 200
+        },
+        "shaft-right_thigh": {
+          "first_s": 0.138,
+          "physics_ticks": 200
+        }
+      }
+    }
+  ],
+  "late_kicks": [
+    {
+      "kick_m_s": [
+        -0.03,
+        0.0
+      ],
+      "kick_time_s": 8.004,
+      "kick_applied": true,
+      "end_s": 14.0,
+      "fell": false,
+      "peak_lean_deg": 17.51391870478504,
+      "leg_contacts": {
+        "shaft-left_thigh": {
+          "first_s": 8.206,
+          "physics_ticks": 115
+        },
+        "shaft-right_thigh": {
+          "first_s": 8.206,
+          "physics_ticks": 115
+        }
+      }
+    },
+    {
+      "kick_m_s": [
+        0.03,
+        0.0
+      ],
+      "kick_time_s": 8.004,
+      "kick_applied": true,
+      "end_s": 14.0,
+      "fell": false,
+      "peak_lean_deg": 23.239630637268185,
+      "leg_contacts": {}
+    },
+    {
+      "kick_m_s": [
+        0.0,
+        -0.03
+      ],
+      "kick_time_s": 8.004,
+      "kick_applied": true,
+      "end_s": 14.0,
+      "fell": false,
+      "peak_lean_deg": 3.124998504064609,
+      "leg_contacts": {}
+    },
+    {
+      "kick_m_s": [
+        0.0,
+        0.03
+      ],
+      "kick_time_s": 8.004,
+      "kick_applied": true,
+      "end_s": 14.0,
+      "fell": false,
+      "peak_lean_deg": 3.124998504064609,
+      "leg_contacts": {}
+    }
+  ]
+}

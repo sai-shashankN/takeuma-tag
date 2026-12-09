@@ -1,0 +1,20 @@
+{
+  "seed": 861231,
+  "passes": 0,
+  "total": 1,
+  "cases": [
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": null,
+      "duration_s": 1.26,
+      "passed": false,
+      "fell": true,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 1.24,
+      "final_loaded_s": 1.24,
+      "capture_gap_m": 0.6546,
+      "final_speed_m_s": 1.1869,
+      "score": 2.59536
+    }
+  ]
+}

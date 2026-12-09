@@ -1,0 +1,48 @@
+{
+  "controller": "C:/Users/LENOVO/Specializations/RAS/TakeumaTag/rig/walking/standing-lqr/lqr-controller.json",
+  "schedule": "C:/Users/LENOVO/Specializations/RAS/TakeumaTag/rig/walking/weight-transfer/schedule-left-sway1e6-fine.json",
+  "results": [
+    {
+      "events": {
+        "liftoff_command": 8.388,
+        "flight": 8.46,
+        "contact": 8.604,
+        "settled": 8.712,
+        "done": 9.012
+      },
+      "phase_end": "done",
+      "second_liftoff_s": 0.12,
+      "push_rad": 0.02,
+      "gate": 0.15,
+      "lift_triggered_s": 8.38799999999947,
+      "clearance_target_mm": 10.0,
+      "rise_s": 0.15,
+      "air_s": 0.06,
+      "fall_s": 0.2,
+      "seconds": 14.0,
+      "fell": false,
+      "share_before_lift": 0.703,
+      "right_tip_min_load_N": 0.0,
+      "airborne_s": 0.072,
+      "clear_10mm_longest_s": 0.0,
+      "max_clearance_mm": 3.8,
+      "right_shoe_min_N": 0.0,
+      "left_tip_min_N": 138.6,
+      "left_tip_drift_mm": 4.3,
+      "com_vs_left_tip_mm": [
+        -108.8,
+        -78.0
+      ],
+      "lean_peak_deg": 8.9,
+      "share_end": 0.499,
+      "share_end_range": [
+        0.466,
+        0.517
+      ],
+      "ctrl_clipped_max": 0.125,
+      "completed": true,
+      "replant_ok": false,
+      "success": false
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "controller": "C:\\Users\\LENOVO\\Specializations\\RAS\\TakeumaTag\\rig\\walking\\standing-lqr-grip3\\lqr-controller.json",
+  "schedule": "rig\\walking\\pole-lift\\fore-aft-04\\schedule-left-grip3-fa1000000-fine.json",
+  "cases": [
+    {
+      "mode": "shift",
+      "kick_x_m_s": 0.0,
+      "kick_tick": 667,
+      "kick_time_s": 8.004,
+      "survived": true,
+      "seconds": 14.0,
+      "lean_peak_deg": 5.13,
+      "hold_left_share_mean": 0.7059,
+      "final_left_share_mean": 0.4985,
+      "final_left_share_range": [
+        0.3821,
+        0.5056
+      ]
+    },
+    {
+      "mode": "shift",
+      "kick_x_m_s": -0.01,
+      "kick_tick": 667,
+      "kick_time_s": 8.004,
+      "survived": true,
+      "seconds": 14.0,
+      "lean_peak_deg": 6.11,
+      "hold_left_share_mean": 0.7041,
+      "final_left_share_mean": 0.4981,
+      "final_left_share_range": [
+        0.3752,
+        0.5025
+      ]
+    },
+    {
+      "mode": "shift",
+      "kick_x_m_s": 0.01,
+      "kick_tick": 667,
+      "kick_time_s": 8.004,
+      "survived": true,
+      "seconds": 14.0,
+      "lean_peak_deg": 12.36,
+      "hold_left_share_mean": 0.7036,
+      "final_left_share_mean": 0.4935,
+      "final_left_share_range": [
+        0.3839,
+        0.5036
+      ]
+    },
+    {
+      "mode": "shift",
+      "kick_x_m_s": -0.02,
+      "kick_tick": 667,
+      "kick_time_s": 8.004,
+      "survived": false,
+      "seconds": 9.326,
+      "lean_peak_deg": 38.09,
+      "hold_left_share_mean": 0.6801,
+      "final_left_share_mean": null,
+      "final_left_share_range": null
+    },
+    {
+      "mode": "shift",
+      "kick_x_m_s": 0.02,
+      "kick_tick": 667,
+      "kick_time_s": 8.004,
+      "survived": false,
+      "seconds": 9.422,
+      "lean_peak_deg": 38.23,
+      "hold_left_share_mean": 0.5658,
+      "final_left_share_mean": null,
+      "final_left_share_range": null
+    },
+    {
+      "mode": "shift",
+      "kick_x_m_s": -0.03,
+      "kick_tick": 667,
+      "kick_time_s": 8.004,
+      "survived": false,
+      "seconds": 8.738,
+      "lean_peak_deg": 38.36,
+      "hold_left_share_mean": 0.6333,
+      "final_left_share_mean": null,
+      "final_left_share_range": null
+    },
+    {
+      "mode": "shift",
+      "kick_x_m_s": 0.03,
+      "kick_tick": 667,
+      "kick_time_s": 8.004,
+      "survived": false,
+      "seconds": 9.386,
+      "lean_peak_deg": 38.01,
+      "hold_left_share_mean": 0.5845,
+      "final_left_share_mean": null,
+      "final_left_share_range": null
+    }
+  ]
+}

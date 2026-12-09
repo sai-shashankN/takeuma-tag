@@ -1,0 +1,71 @@
+{
+  "check_env": "not run",
+  "script": {
+    "cost": 11.399144650119826,
+    "fell": false,
+    "end_s": 3.72,
+    "cap_mean": 11.164521251227399,
+    "cap_min": 0.0,
+    "cap_below5_frac": 0.6666666666666666,
+    "unloaded_s": 0.07200000000000001,
+    "shoe_mean": 25.470611182536814,
+    "shoe_min": 0.0,
+    "cap_lift_mm": 2.589216118476411,
+    "final_caps": [
+      41.017649614048565,
+      471.9954948446131
+    ]
+  },
+  "zero_action": {
+    "fell": false,
+    "cap_mean": 11.164521251227399,
+    "shoe_mean": 25.470611182536814,
+    "unloaded_s": 0.07200000000000001,
+    "final_caps": [
+      41.017649614048565,
+      471.9954948446131
+    ],
+    "replanted": true,
+    "unloaded_seated_s": 0.048,
+    "peak_signed_clearance_mm": 1.9123848666154317
+  },
+  "zero_action_return": -33.98985548046356,
+  "reward_sums": {
+    "approach": 0.2262821648687521,
+    "hold_proximity": 0.0,
+    "hold_tick": 0.0,
+    "air_overrun": 0.0,
+    "place_progress": 0.0,
+    "replant": 0.0,
+    "early_place": -1.02,
+    "cap_up_timeout": 0.0,
+    "shoe_low": -1.4311807845815359,
+    "shoe_high": -1.1892696439447865,
+    "stance_cop": -21.168815774661017,
+    "slip_speed": -8.566811061547616,
+    "friction_margin": -0.45919007591428834,
+    "residual": 0.0,
+    "residual_slew": 0.0,
+    "effort": -0.33425229929514977,
+    "fall": 0.0,
+    "replant_ready": 0.0,
+    "pull_slew": -0.046618005387895095,
+    "useful_pull": 0.0
+  },
+  "mean_abs_pull_N": 8.586189107742053,
+  "phases": [
+    "approach",
+    "lift",
+    "hold",
+    "place",
+    "recovery"
+  ],
+  "hold_goal_s": 0.15,
+  "phase_checks": [
+    "time_table_and_single_envelope",
+    "actuator_and_joint_target_match",
+    "reference_velocity_matches_ramp",
+    "hold_mean_recenter_in_action_units",
+    "bias_inactive_outside_window"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "kick_m_s": 0.0,
+  "kick_x_m_s": 0.0,
+  "shift_ticks": -2,
+  "fell": true,
+  "seconds": 11.114,
+  "clear_3mm_longest_s": 0.12,
+  "airborne_stretches": 4,
+  "airborne_s": 0.204,
+  "max_clearance_mm": 20.0,
+  "shoes_min_N": [
+    0.0,
+    0.0
+  ],
+  "left_tip_drift_mm": 12.1,
+  "lean_peak_deg": 38.0,
+  "share_end_range": null,
+  "right_shoe_zero_ticks": 10,
+  "right_shoe_zero_times": [
+    10.946,
+    10.958,
+    10.97,
+    11.042,
+    11.054,
+    11.066
+  ],
+  "shoe_dropout_longest_ticks": 7,
+  "shoe_dropout_critical": false,
+  "seated": false,
+  "pass": false
+}

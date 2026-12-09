@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\Specializations\RAS\TakeumaTag\rig\joint_gait.py", line 173, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\LENOVO\Specializations\RAS\TakeumaTag\rig\joint_gait.py", line 169, in main
+    fit(args, folder, log)
+    ~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\Specializations\RAS\TakeumaTag\rig\joint_gait.py", line 143, in fit
+    write(state_path, state)
+    ~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\Specializations\RAS\TakeumaTag\rig\continuous_train.py", line 33, in write
+    temporary.replace(path)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Python313\Lib\pathlib\_local.py", line 780, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\LENOVO\\Specializations\\RAS\\TakeumaTag\\rig\\walking\\joint-training\\state.tmp' -> 'C:\\Users\\LENOVO\\Specializations\\RAS\\TakeumaTag\\rig\\walking\\joint-training\\state.json'

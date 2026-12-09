@@ -1,0 +1,65 @@
+{
+  "controller": "rig/walking/standing-lqr-grip3/lqr-controller.json",
+  "schedule": "rig/walking/weight-transfer/schedule-left-grip3-fine.json",
+  "results": [
+    {
+      "clear_3mm_longest_s": 0.024,
+      "events": {
+        "liftoff_command": 8.304,
+        "flight": 8.34,
+        "contact": 8.52,
+        "landing_gain": 8.532,
+        "settled": 8.988,
+        "release": 8.988,
+        "done": 10.992
+      },
+      "phase_end": "done",
+      "leg_bias": 0.0,
+      "load_target": 0.0,
+      "right_tip_load_after_contact_N": 133.0,
+      "contact_info": {
+        "rider_yaw_deg": -10.69,
+        "pole_tilt_deg": 5.16,
+        "right_shoe_N": 176.8
+      },
+      "descent_paused_s": 0.0,
+      "right_shoe_min_descent_N": null,
+      "right_shoe_min_after_contact_N": 90.2,
+      "release_s": 0.9,
+      "release_paused_s": 0.0,
+      "second_liftoff_s": 0.0,
+      "footrest_heading_max_deg": 3.5,
+      "push_rad": 0.02,
+      "gate": 0.15,
+      "lift_triggered_s": 8.303999999999442,
+      "clearance_target_mm": 10.0,
+      "rise_s": 0.15,
+      "air_s": 0.06,
+      "fall_s": 0.2,
+      "seconds": 14.0,
+      "fell": false,
+      "share_before_lift": 0.703,
+      "right_tip_min_load_N": 0.0,
+      "airborne_s": 0.024,
+      "clear_10mm_longest_s": 0.0,
+      "max_clearance_mm": 3.4,
+      "right_shoe_min_N": 84.6,
+      "left_tip_min_N": 352.7,
+      "left_tip_drift_mm": 1.7,
+      "com_vs_left_tip_mm": [
+        -128.2,
+        -82.0
+      ],
+      "lean_peak_deg": 14.6,
+      "share_end": 0.503,
+      "share_end_range": [
+        0.486,
+        0.518
+      ],
+      "ctrl_clipped_max": 0.125,
+      "completed": true,
+      "replant_ok": false,
+      "success": false
+    }
+  ]
+}

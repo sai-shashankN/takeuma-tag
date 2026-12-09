@@ -1,0 +1,2 @@
+rig/walking/standing-lqr-grip/lqr-controller.json: 24/24 passed, mean torso rms 4.61 deg
+rig/walking/standing-lqr-grip3/lqr-controller.json: 24/24 passed, mean torso rms 1.65 deg

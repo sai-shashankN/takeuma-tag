@@ -1,0 +1,181 @@
+<mujoco model="Takeuma Tag standing rider v3.3 (v3.2 + toe braced against the pole)">
+  <compiler angle="radian" autolimits="true"/>
+  <option timestep=".002" integrator="implicitfast" cone="elliptic" iterations="60"/>
+  <visual>
+    <global offwidth="960" offheight="720"/>
+    <headlight ambient=".39 .39 .39"/>
+  </visual>
+  <asset>
+    <texture name="floor_pattern" type="2d" builtin="checker" rgb1=".18 .24 .22" rgb2=".22 .29 .25" width="256" height="256"/>
+    <material name="floor_material" texture="floor_pattern" texrepeat="9 9" texuniform="true"/>
+  </asset>
+  <default>
+    <joint damping="3" armature=".035"/>
+    <geom type="capsule" contype="4" conaffinity="1" friction=".88 .02 .002"/>
+    <default class="teal"><geom rgba=".21 .58 .49 1"/></default>
+    <default class="blue"><geom rgba=".31 .46 .59 1"/></default>
+    <default class="shoe">
+      <!-- shoe: ordinary contact with the floor and with the shafts (toe stop). Its grip on the footrest block comes from
+           the explicit shoe-block <pair>s below, so the block is excluded from the bitmask (conaffinity 1 = floor only). -->
+      <geom type="box" size=".110 .046 .029" pos=".053 0 -.038"
+            mass="1" contype="8" conaffinity="1" friction=".6 .01 .0005" rgba=".13 .17 .19 1"/>
+    </default>
+    <default class="legmotor"><position kp="380" kv="27" forcerange="-190 190" inheritrange="1"/></default>
+    <default class="armmotor"><position kp="240" kv="19" forcerange="-95 95" inheritrange="1"/></default>
+  </default>
+  <worldbody>
+    <light pos="0 -3 5" dir="0 .4 -1"/>
+    <geom name="floor" type="plane" size="4 4 .1" contype="1" conaffinity="14" material="floor_material"/>
+    <camera name="profile" pos="2.7 -4.2 2.1" xyaxes=".84 .54 0 -.12 .18 .98"/>
+    <body name="rider" pos="0 0 1.35">
+      <freejoint name="rider_base"/>
+      <geom name="pelvis" type="ellipsoid" pos="0 0 .017" size=".123 .160 .090" mass="9" rgba=".19 .27 .31 1"/>
+      <geom name="abdomen" fromto="0 0 .068 0 0 .243" size=".115" mass="8" rgba=".25 .34 .36 1"/>
+      <geom name="chest" type="ellipsoid" pos="0 0 .343" size=".128 .184 .128" mass="14" rgba=".28 .37 .38 1"/>
+      <geom name="head" type="ellipsoid" pos=".013 0 .553" size=".087 .084 .113" mass="5" rgba=".80 .60 .45 1"/>
+      <body name="left_thigh" pos="0 0.127 0">
+        <joint name="left_hip_roll" axis="1 0 0" range="-.55 .55"/>
+        <joint name="left_hip_pitch" axis="0 -1 0" range="-1 1"/>
+        <geom class="teal" fromto="0 0 -.038 0 0 -.36" size=".066" mass="7"/>
+        <body name="left_shin" pos="0 0 -.405">
+          <joint name="left_knee" axis="0 -1 0" range="-1.8 .08"/>
+          <geom class="teal" fromto="0 0 -.035 0 0 -.355" size=".047" mass="3.2"/>
+          <body name="left_foot" pos="0 0 -.400">
+            <joint name="left_ankle_pitch" axis="0 -1 0" range="-.75 .75"/>
+            <joint name="left_ankle_roll" axis="1 0 0" range="-.55 .55"/>
+            <geom name="left_shoe" class="shoe"/>
+          </body>
+        </body>
+      </body>
+      <body name="left_upper_arm" pos="0 0.174 .405">
+        <joint name="left_shoulder_roll" axis="1 0 0" range="-.75 .75"/>
+        <joint name="left_shoulder_pitch" axis="0 -1 0" range="-1.25 1.45"/>
+        <geom class="teal" fromto="0 0 -.022 0 0 -.256" size=".037" mass="2"/>
+        <body name="left_forearm" pos="0 0 -.285">
+          <joint name="left_elbow" axis="0 -1 0" range="-.06 2.55"/>
+          <geom class="teal" fromto="0 0 -.025 0 0 -.236" size=".031" mass="1.3"/>
+          <body name="left_hand" pos="0 0 -.265">
+            <geom type="sphere" size=".038" mass=".5" rgba=".80 .60 .45 1"/>
+            <site name="left_palm" size=".009" rgba=".17 .21 .18 1"/>
+          </body>
+        </body>
+      </body>
+      <body name="right_thigh" pos="0 -0.127 0">
+        <joint name="right_hip_roll" axis="1 0 0" range="-.55 .55"/>
+        <joint name="right_hip_pitch" axis="0 -1 0" range="-1 1"/>
+        <geom class="blue" fromto="0 0 -.038 0 0 -.36" size=".066" mass="7"/>
+        <body name="right_shin" pos="0 0 -.405">
+          <joint name="right_knee" axis="0 -1 0" range="-1.8 .08"/>
+          <geom class="blue" fromto="0 0 -.035 0 0 -.355" size=".047" mass="3.2"/>
+          <body name="right_foot" pos="0 0 -.400">
+            <joint name="right_ankle_pitch" axis="0 -1 0" range="-.75 .75"/>
+            <joint name="right_ankle_roll" axis="1 0 0" range="-.55 .55"/>
+            <geom name="right_shoe" class="shoe"/>
+          </body>
+        </body>
+      </body>
+      <body name="right_upper_arm" pos="0 -0.174 .405">
+        <joint name="right_shoulder_roll" axis="1 0 0" range="-.75 .75"/>
+        <joint name="right_shoulder_pitch" axis="0 -1 0" range="-1.25 1.45"/>
+        <geom class="blue" fromto="0 0 -.022 0 0 -.256" size=".037" mass="2"/>
+        <body name="right_forearm" pos="0 0 -.285">
+          <joint name="right_elbow" axis="0 -1 0" range="-.06 2.55"/>
+          <geom class="blue" fromto="0 0 -.025 0 0 -.236" size=".031" mass="1.3"/>
+          <body name="right_hand" pos="0 0 -.265">
+            <geom type="sphere" size=".038" mass=".5" rgba=".80 .60 .45 1"/>
+            <site name="right_palm" size=".009" rgba=".17 .21 .18 1"/>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="left_pole" pos=".227 0.174 1.62">
+      <freejoint name="left_pole_base"/>
+      <geom name="left_shaft" type="capsule" fromto="0 0 -1.457 0 0 .182" size=".020" mass=".93"
+            contype="32" conaffinity="36" friction=".5 .005 .0001" rgba=".82 .64 .33 1"/>
+      <!-- thick non-slip dense-rubber cap (modern takeuma), 52 mm wide, 40 mm tall; flattened-ellipsoid contact so the
+           broad bottom still rolls smoothly when the pole tilts. Its floor contact is the explicit cap-floor <pair> below
+           (grip first, dense, slight conformity). The bitmask lets it hit the rider, shoes, shafts, blocks and the other
+           cap, but not the floor (no duplicate contact). -->
+      <geom name="left_tip" type="ellipsoid" pos="0 0 -1.486" size=".026 .026 .012" mass=".12"
+            contype="64" conaffinity="44" friction=".8 .01 .0005" rgba=".08 .08 .08 1"/>
+      <geom type="cylinder" fromto="0 0 -1.486 0 0 -1.446" size=".026" mass=".03"
+            contype="0" conaffinity="0" rgba=".08 .08 .08 1"/>
+      <!-- footrest block (modern DIY takeuma), 250 x 110 x 40 mm with a rubber tread: the pole passes through it 55 mm
+           behind its front end, the rest extends back toward the rider. The ball and arch of the foot stand on it
+           (toe 20 mm clear of the pole, which is only a backup toe stop), the heel overhangs. Collides with floor,
+           rider, shafts, caps and the other block; its grip with the shoes comes from the explicit pairs. -->
+      <geom name="left_peg" type="box" pos="-.0691 0 -1.1773" euler="0 -.1595 0" size=".125 .055 .020"
+            mass=".32" contype="16" conaffinity="117" friction=".6 .01 .0005" rgba=".72 .51 .24 1"/>
+      <site name="left_grip" size=".010" rgba=".95 .77 .4 1"/>
+    </body>
+    <body name="right_pole" pos=".227 -0.174 1.62">
+      <freejoint name="right_pole_base"/>
+      <geom name="right_shaft" type="capsule" fromto="0 0 -1.457 0 0 .182" size=".020" mass=".93"
+            contype="32" conaffinity="36" friction=".5 .005 .0001" rgba=".82 .64 .33 1"/>
+      <!-- thick non-slip dense-rubber cap (modern takeuma), 52 mm wide, 40 mm tall; flattened-ellipsoid contact so the
+           broad bottom still rolls smoothly when the pole tilts. Its floor contact is the explicit cap-floor <pair> below
+           (grip first, dense, slight conformity). The bitmask lets it hit the rider, shoes, shafts, blocks and the other
+           cap, but not the floor (no duplicate contact). -->
+      <geom name="right_tip" type="ellipsoid" pos="0 0 -1.486" size=".026 .026 .012" mass=".12"
+            contype="64" conaffinity="44" friction=".8 .01 .0005" rgba=".08 .08 .08 1"/>
+      <geom type="cylinder" fromto="0 0 -1.486 0 0 -1.446" size=".026" mass=".03"
+            contype="0" conaffinity="0" rgba=".08 .08 .08 1"/>
+      <!-- footrest block (modern DIY takeuma), 250 x 110 x 40 mm with a rubber tread: the pole passes through it 55 mm
+           behind its front end, the rest extends back toward the rider. The ball and arch of the foot stand on it
+           (toe 20 mm clear of the pole, which is only a backup toe stop), the heel overhangs. Collides with floor,
+           rider, shafts, caps and the other block; its grip with the shoes comes from the explicit pairs. -->
+      <geom name="right_peg" type="box" pos="-.0691 0 -1.1773" euler="0 -.1595 0" size=".125 .055 .020"
+            mass=".32" contype="16" conaffinity="117" friction=".6 .01 .0005" rgba=".72 .51 .24 1"/>
+      <site name="right_grip" size=".010" rgba=".95 .77 .4 1"/>
+    </body>
+  </worldbody>
+  <contact>
+    <!-- v3.1 contact sets (bitmask: floor 1/14, rider 4/1, shoe 8/1, block 16/117, shaft 32/44, cap 64/44):
+         shafts collide with legs, torso, shoes and each other; the gripping hand and forearm are excluded. -->
+    <exclude body1="left_pole" body2="left_hand"/>
+    <exclude body1="left_pole" body2="left_forearm"/>
+    <exclude body1="right_pole" body2="right_hand"/>
+    <exclude body1="right_pole" body2="right_forearm"/>
+    <!-- dense non-slip rubber cap on the floor (tuned with noclip-v3/footblock/cap_test.py): grip first (sliding 1.5,
+         twist .03, roll .0015 m), critically damped; compresses about 0.5 mm under half the body weight (solref .015,
+         solimp .8 .9 3 mm). Separately stiff friction (solreffriction .004) keeps grip creep small: a 300 N sideways
+         push at the top moves the cap 0.3 mm, and a 3 N m twist creeps about 3 deg. -->
+    <pair geom1="left_tip" geom2="floor" condim="6" friction="1.5 1.5 .03 .0015 .0015" solref=".015 1" solreffriction=".004 1" solimp=".8 .9 .003"/>
+    <pair geom1="right_tip" geom2="floor" condim="6" friction="1.5 1.5 .03 .0015 .0015" solref=".015 1" solreffriction=".004 1" solimp=".8 .9 .003"/>
+    <!-- rubber sole on the rubber-treaded footrest: sliding 1.3, torsion .05 (condim 4) so the foot neither slides nor
+         yaws when the hands pull the pole up and the foot presses down -->
+    <!-- v3.3 foot brace: the shoe's toe rests against its own pole's shaft. Soft and low-friction: it is an
+         incidental fore-aft stop, not a hard brace or a twist lock. The shafts no
+         longer take shoes through the bitmask (conaffinity 44 -> 36) so these pairs set the grip. -->
+    <pair geom1="left_shoe" geom2="left_shaft" condim="3" friction=".6 .6 .005 .0001 .0001" solref=".02 1" solimp=".6 .9 .004"/>
+    <pair geom1="right_shoe" geom2="right_shaft" condim="3" friction=".6 .6 .005 .0001 .0001" solref=".02 1" solimp=".6 .9 .004"/>
+    <pair geom1="left_shoe" geom2="right_shaft" condim="3" friction=".6 .6 .005 .0001 .0001"/>
+    <pair geom1="right_shoe" geom2="left_shaft" condim="3" friction=".6 .6 .005 .0001 .0001"/>
+    <pair geom1="left_shoe" geom2="left_peg" condim="4" friction="1.3 1.3 .05 .0001 .0001"/>
+    <pair geom1="right_shoe" geom2="right_peg" condim="4" friction="1.3 1.3 .05 .0001 .0001"/>
+    <pair geom1="left_shoe" geom2="right_peg" condim="4" friction="1.3 1.3 .05 .0001 .0001"/>
+    <pair geom1="right_shoe" geom2="left_peg" condim="4" friction="1.3 1.3 .05 .0001 .0001"/>
+  </contact>
+  <equality>
+    <connect name="left_grasp" site1="left_palm" site2="left_grip" solref=".009 1" solimp=".94 .995 .002"/>
+    <connect name="right_grasp" site1="right_palm" site2="right_grip" solref=".009 1" solimp=".94 .995 .002"/>
+  </equality>
+  <actuator>
+    <position name="left_hip_roll" joint="left_hip_roll" class="legmotor"/>
+    <position name="left_hip_pitch" joint="left_hip_pitch" class="legmotor"/>
+    <position name="left_knee" joint="left_knee" class="legmotor"/>
+    <position name="left_ankle_pitch" joint="left_ankle_pitch" class="legmotor"/>
+    <position name="left_ankle_roll" joint="left_ankle_roll" class="legmotor"/>
+    <position name="left_shoulder_roll" joint="left_shoulder_roll" class="armmotor"/>
+    <position name="left_shoulder_pitch" joint="left_shoulder_pitch" class="armmotor"/>
+    <position name="left_elbow" joint="left_elbow" class="armmotor"/>
+    <position name="right_hip_roll" joint="right_hip_roll" class="legmotor"/>
+    <position name="right_hip_pitch" joint="right_hip_pitch" class="legmotor"/>
+    <position name="right_knee" joint="right_knee" class="legmotor"/>
+    <position name="right_ankle_pitch" joint="right_ankle_pitch" class="legmotor"/>
+    <position name="right_ankle_roll" joint="right_ankle_roll" class="legmotor"/>
+    <position name="right_shoulder_roll" joint="right_shoulder_roll" class="armmotor"/>
+    <position name="right_shoulder_pitch" joint="right_shoulder_pitch" class="armmotor"/>
+    <position name="right_elbow" joint="right_elbow" class="armmotor"/>
+  </actuator>
+</mujoco>

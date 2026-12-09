@@ -1,0 +1,26 @@
+{
+  "policy": "rig\\walking\\rl-lift\\ppo-v6-2m\\ppo-1000000.zip",
+  "bias_profile": "rig\\walking\\rl-lift\\lift-bias-v8-raw.json",
+  "episodes": 144,
+  "ticks": 44116,
+  "weighted_mse": [
+    [
+      0.594479753842287,
+      0.08257422313002603,
+      0.06061853481118359,
+      0.05132522163820611,
+      0.04562062038648636,
+      0.04160000667506615,
+      0.03839556529482301,
+      0.035800061753984536,
+      0.033656852644562425,
+      0.03183451894529198,
+      0.030319994371533,
+      0.02897775076221283
+    ]
+  ],
+  "legacy_linear_clip_fraction": 0.008200493158296867,
+  "legacy_linear_max_excess": 1.0000000000000013,
+  "dagger_rounds": 0,
+  "dataset": "rig\\walking\\rl-lift\\bc-v8-bounded.npz"
+}

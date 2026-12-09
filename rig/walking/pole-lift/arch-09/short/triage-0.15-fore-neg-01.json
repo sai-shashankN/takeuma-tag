@@ -1,0 +1,20 @@
+{
+  "pass": false,
+  "fell": true,
+  "seconds": 12.686,
+  "wall_seconds": 1.474,
+  "touchdown_s": 8.414,
+  "handoff_s": 8.58,
+  "handoff_left_share": 0.7196643896553792,
+  "handoff_theta_rad": -0.134790243534612,
+  "clear_3mm_longest_s": 0.108,
+  "airborne_stretches": 2,
+  "left_tip_drift_mm": 2.049,
+  "shoe_dropout_longest_ticks": 14,
+  "shoe_dropout_critical": false,
+  "share_end_range": null,
+  "lean_peak_deg": 38.055,
+  "kick_x_m_s": -0.01,
+  "kick_m_s": 0.0,
+  "shift_ticks": 0
+}

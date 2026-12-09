@@ -1,0 +1,70 @@
+rig\walking\rl-lift\bc-v8-dagger2.zip
+sigma 0.00: 32/120 full, 102 replants, 7 falls
+sigma 0.01: 34/120 full, 100 replants, 6 falls
+sigma 0.02: 20/120 full, 94 replants, 8 falls
+sigma 0.05: 1/120 full, 53 replants, 38 falls
+sigma 0.10: 0/120 full, 22 replants, 77 falls
+rig\walking\rl-lift\ppo-v8e-1m\best.zip
+sigma 0.00: 37/120 full, 102 replants, 2 falls
+sigma 0.01: 37/120 full, 105 replants, 3 falls
+sigma 0.02: 35/120 full, 102 replants, 9 falls
+sigma 0.05: 2/120 full, 75 replants, 35 falls
+sigma 0.10: 0/120 full, 23 replants, 76 falls
+sweep8 0
+rig\walking\rl-lift\ppo-v6-2m\ppo-1000000.zip
+sigma 0.00: 66/120 full, 107 replants, 2 falls
+sigma 0.01: 65/120 full, 107 replants, 2 falls
+sigma 0.02: 64/120 full, 105 replants, 3 falls
+sigma 0.05: 53/120 full, 105 replants, 3 falls
+sigma 0.10: 44/120 full, 99 replants, 6 falls
+sweep6 0
+round 1/5, teacher-execution probability 0.800
+collected 50/250 episodes
+collected 100/250 episodes
+collected 150/250 episodes
+collected 200/250 episodes
+collected 250/250 episodes
+BC epoch 1/4: weighted MSE 0.010717
+BC epoch 2/4: weighted MSE 0.010271
+BC epoch 3/4: weighted MSE 0.010015
+BC epoch 4/4: weighted MSE 0.009825
+sigma 0.00: 25/120 full, 106 replants, 8 falls
+sigma 0.05: 2/120 full, 49 replants, 59 falls
+round 2/5, teacher-execution probability 0.625
+collected 50/250 episodes
+collected 100/250 episodes
+collected 150/250 episodes
+collected 200/250 episodes
+collected 250/250 episodes
+BC epoch 1/4: weighted MSE 0.009786
+BC epoch 2/4: weighted MSE 0.009597
+BC epoch 3/4: weighted MSE 0.009462
+BC epoch 4/4: weighted MSE 0.009360
+sigma 0.00: 42/120 full, 113 replants, 1 falls
+sigma 0.05: 3/120 full, 62 replants, 43 falls
+round 3/5, teacher-execution probability 0.450
+collected 50/250 episodes
+collected 100/250 episodes
+collected 150/250 episodes
+collected 200/250 episodes
+collected 250/250 episodes
+BC epoch 1/4: weighted MSE 0.010020
+BC epoch 2/4: weighted MSE 0.009859
+BC epoch 3/4: weighted MSE 0.009744
+BC epoch 4/4: weighted MSE 0.009662
+sigma 0.00: 28/120 full, 109 replants, 3 falls
+sigma 0.05: 3/120 full, 69 replants, 39 falls
+round 4/5, teacher-execution probability 0.275
+collected 50/250 episodes
+collected 100/250 episodes
+collected 150/250 episodes
+collected 200/250 episodes
+collected 250/250 episodes
+BC epoch 1/4: weighted MSE 0.010041
+BC epoch 2/4: weighted MSE 0.009918
+BC epoch 3/4: weighted MSE 0.009818
+BC epoch 4/4: weighted MSE 0.009733
+sigma 0.00: 33/120 full, 111 replants, 4 falls
+sigma 0.05: 7/120 full, 85 replants, 25 falls
+validation full-success counts did not improve for two rounds. Best round 02 saved to rig\walking\rl-lift\dagger-v8f\best.zip
+dagger 0

@@ -1,0 +1,36 @@
+{
+  "target": 0.55,
+  "cases": [
+    {
+      "side": "left",
+      "kick": [
+        0.0,
+        0.0
+      ],
+      "target": 0.55,
+      "ramp_s": 2.0,
+      "pass": true,
+      "fell": false,
+      "end_s": 13.500000000001178,
+      "hold_share": 0.5491989209727048,
+      "returned_to_gate": true,
+      "final_stance_share": 0.5001420984361614,
+      "final_feet_fraction": 0.852907271066718,
+      "hold_caps_N": [
+        370.6449660200083,
+        304.25773736918114
+      ],
+      "hold_shoes_N": [
+        323.69215199396916,
+        256.6155146068054
+      ],
+      "min_shoes_N": [
+        274.08421256219276,
+        202.637394398706
+      ],
+      "first_shoe_unload_s": null,
+      "peak_lean_deg": 3.124998504064609,
+      "leg_shaft_contacts": {}
+    }
+  ]
+}

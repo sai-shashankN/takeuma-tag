@@ -1,0 +1,476 @@
+{
+  "seed": 734192,
+  "horizon_s": 8.5,
+  "velocity_range_m_s": 0.025,
+  "trials": 16,
+  "summary": {
+    "right_step": 16,
+    "left_step": 16
+  },
+  "cases": [
+    {
+      "case": {
+        "label": "nominal",
+        "velocity_x": 0.0,
+        "velocity_y": 0.0,
+        "timing_offset": 0.0,
+        "motor_scale": 1.0
+      },
+      "right_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1082,
+        "max_support_drift_m": 0.0149,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.39,
+        "final_mounted_s": 6.94
+      },
+      "left_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1082,
+        "max_support_drift_m": 0.0149,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.39,
+        "final_mounted_s": 6.94
+      }
+    },
+    {
+      "case": {
+        "label": "variation 1",
+        "velocity_x": 0.008681303830004941,
+        "velocity_y": -0.015548635327357447,
+        "timing_offset": -0.02,
+        "motor_scale": 0.9450225337690275
+      },
+      "right_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1146,
+        "max_support_drift_m": 0.0152,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.37,
+        "final_mounted_s": 6.96
+      },
+      "left_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1146,
+        "max_support_drift_m": 0.0152,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.37,
+        "final_mounted_s": 6.96
+      }
+    },
+    {
+      "case": {
+        "label": "variation 2",
+        "velocity_x": 0.024969702375906858,
+        "velocity_y": 0.009799885201601688,
+        "timing_offset": -0.02,
+        "motor_scale": 0.9995733834145465
+      },
+      "right_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1125,
+        "max_support_drift_m": 0.0155,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.37,
+        "final_mounted_s": 6.96
+      },
+      "left_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1125,
+        "max_support_drift_m": 0.0155,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.37,
+        "final_mounted_s": 6.96
+      }
+    },
+    {
+      "case": {
+        "label": "variation 3",
+        "velocity_x": -0.011576072612155193,
+        "velocity_y": 0.0036967130588769492,
+        "timing_offset": 0.0,
+        "motor_scale": 0.9872807276384921
+      },
+      "right_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.108,
+        "max_support_drift_m": 0.0151,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.39,
+        "final_mounted_s": 6.94
+      },
+      "left_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.108,
+        "max_support_drift_m": 0.0151,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.39,
+        "final_mounted_s": 6.94
+      }
+    },
+    {
+      "case": {
+        "label": "variation 4",
+        "velocity_x": -0.015072564695277436,
+        "velocity_y": -0.018016676437256615,
+        "timing_offset": 0.02,
+        "motor_scale": 0.9639671065549114
+      },
+      "right_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1096,
+        "max_support_drift_m": 0.016,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.41,
+        "final_mounted_s": 6.94
+      },
+      "left_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1096,
+        "max_support_drift_m": 0.016,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.41,
+        "final_mounted_s": 6.94
+      }
+    },
+    {
+      "case": {
+        "label": "variation 5",
+        "velocity_x": 0.00029577559371882223,
+        "velocity_y": 0.006299319800067038,
+        "timing_offset": 0.02,
+        "motor_scale": 0.981591975610038
+      },
+      "right_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1088,
+        "max_support_drift_m": 0.0156,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.41,
+        "final_mounted_s": 6.94
+      },
+      "left_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1088,
+        "max_support_drift_m": 0.0156,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.41,
+        "final_mounted_s": 6.94
+      }
+    },
+    {
+      "case": {
+        "label": "variation 6",
+        "velocity_x": -0.021847022614487663,
+        "velocity_y": -0.018492077699364673,
+        "timing_offset": 0.0,
+        "motor_scale": 0.9864322199950165
+      },
+      "right_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1074,
+        "max_support_drift_m": 0.0151,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.39,
+        "final_mounted_s": 6.94
+      },
+      "left_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1074,
+        "max_support_drift_m": 0.0151,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.39,
+        "final_mounted_s": 6.94
+      }
+    },
+    {
+      "case": {
+        "label": "variation 7",
+        "velocity_x": 0.0123781736029498,
+        "velocity_y": 0.0035358381092244207,
+        "timing_offset": 0.0,
+        "motor_scale": 0.9688728508496476
+      },
+      "right_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1102,
+        "max_support_drift_m": 0.0149,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.39,
+        "final_mounted_s": 6.94
+      },
+      "left_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1102,
+        "max_support_drift_m": 0.0149,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.39,
+        "final_mounted_s": 6.94
+      }
+    },
+    {
+      "case": {
+        "label": "variation 8",
+        "velocity_x": -0.016932845789797438,
+        "velocity_y": -0.005804938916267682,
+        "timing_offset": 0.02,
+        "motor_scale": 0.9488321041811284
+      },
+      "right_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1091,
+        "max_support_drift_m": 0.016,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.41,
+        "final_mounted_s": 6.94
+      },
+      "left_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1091,
+        "max_support_drift_m": 0.016,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.41,
+        "final_mounted_s": 6.94
+      }
+    },
+    {
+      "case": {
+        "label": "variation 9",
+        "velocity_x": -0.019901160309896266,
+        "velocity_y": 0.010803875883778118,
+        "timing_offset": 0.0,
+        "motor_scale": 0.9505861964446698
+      },
+      "right_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1051,
+        "max_support_drift_m": 0.0153,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.39,
+        "final_mounted_s": 6.94
+      },
+      "left_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1051,
+        "max_support_drift_m": 0.0153,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.39,
+        "final_mounted_s": 6.94
+      }
+    },
+    {
+      "case": {
+        "label": "variation 10",
+        "velocity_x": -0.015023375907816328,
+        "velocity_y": 0.014721853564844095,
+        "timing_offset": -0.02,
+        "motor_scale": 0.9925341725164893
+      },
+      "right_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1065,
+        "max_support_drift_m": 0.0156,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.37,
+        "final_mounted_s": 6.96
+      },
+      "left_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1065,
+        "max_support_drift_m": 0.0156,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.37,
+        "final_mounted_s": 6.96
+      }
+    },
+    {
+      "case": {
+        "label": "variation 11",
+        "velocity_x": -0.010752323035407614,
+        "velocity_y": -0.017744500482693822,
+        "timing_offset": 0.0,
+        "motor_scale": 0.9649899555366648
+      },
+      "right_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1092,
+        "max_support_drift_m": 0.0148,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.39,
+        "final_mounted_s": 6.94
+      },
+      "left_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1092,
+        "max_support_drift_m": 0.0148,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.39,
+        "final_mounted_s": 6.94
+      }
+    },
+    {
+      "case": {
+        "label": "variation 12",
+        "velocity_x": -0.014898512629406047,
+        "velocity_y": -0.009508665690230478,
+        "timing_offset": 0.0,
+        "motor_scale": 0.9455516705261316
+      },
+      "right_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.109,
+        "max_support_drift_m": 0.015,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.39,
+        "final_mounted_s": 6.94
+      },
+      "left_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.109,
+        "max_support_drift_m": 0.015,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.39,
+        "final_mounted_s": 6.94
+      }
+    },
+    {
+      "case": {
+        "label": "variation 13",
+        "velocity_x": -0.015842086018036994,
+        "velocity_y": -0.005122851761838486,
+        "timing_offset": -0.02,
+        "motor_scale": 0.993010282197172
+      },
+      "right_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.111,
+        "max_support_drift_m": 0.0156,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.37,
+        "final_mounted_s": 6.96
+      },
+      "left_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.111,
+        "max_support_drift_m": 0.0156,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.37,
+        "final_mounted_s": 6.96
+      }
+    },
+    {
+      "case": {
+        "label": "variation 14",
+        "velocity_x": -0.017436736060306386,
+        "velocity_y": 0.019388249898591177,
+        "timing_offset": 0.02,
+        "motor_scale": 0.9748397368776232
+      },
+      "right_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1047,
+        "max_support_drift_m": 0.0158,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.41,
+        "final_mounted_s": 6.94
+      },
+      "left_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1047,
+        "max_support_drift_m": 0.0158,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.41,
+        "final_mounted_s": 6.94
+      }
+    },
+    {
+      "case": {
+        "label": "variation 15",
+        "velocity_x": 0.011788028473579515,
+        "velocity_y": -0.01965356532630034,
+        "timing_offset": 0.0,
+        "motor_scale": 0.9519534300855925
+      },
+      "right_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1102,
+        "max_support_drift_m": 0.0143,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.39,
+        "final_mounted_s": 6.94
+      },
+      "left_step": {
+        "passed": true,
+        "fell": false,
+        "elapsed_s": 8.5,
+        "tip_advance_m": 0.1102,
+        "max_support_drift_m": 0.0143,
+        "tip_lift_m": 0.0371,
+        "single_support_s": 0.39,
+        "final_mounted_s": 6.94
+      }
+    }
+  ]
+}

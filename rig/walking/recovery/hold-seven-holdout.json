@@ -1,0 +1,411 @@
+{
+  "seed": 902857,
+  "passes": 5,
+  "total": 24,
+  "cases": [
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": null,
+      "duration_s": 3.0,
+      "passed": true,
+      "fell": false,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 2.46,
+      "final_loaded_s": 2.08,
+      "capture_gap_m": 0.0246,
+      "final_speed_m_s": 0.0664,
+      "score": 9.549284
+    },
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": [
+        0.64,
+        0,
+        -1.7770275952587147
+      ],
+      "duration_s": 2.54,
+      "passed": false,
+      "fell": true,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 1.04,
+      "final_loaded_s": 0.0,
+      "capture_gap_m": 0.6106,
+      "final_speed_m_s": 1.126,
+      "score": 4.036926
+    },
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": [
+        0.3,
+        1,
+        -2.434398808791041
+      ],
+      "duration_s": 2.48,
+      "passed": false,
+      "fell": true,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 1.92,
+      "final_loaded_s": 1.54,
+      "capture_gap_m": 0.599,
+      "final_speed_m_s": 1.1474,
+      "score": 6.078926
+    },
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": [
+        1.35,
+        0,
+        -1.7513268012657872
+      ],
+      "duration_s": 3.0,
+      "passed": false,
+      "fell": false,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 1.7,
+      "final_loaded_s": 0.0,
+      "capture_gap_m": 0.281,
+      "final_speed_m_s": 0.5296,
+      "score": 5.754926
+    },
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": [
+        0.93,
+        0,
+        1.5235768105636511
+      ],
+      "duration_s": 2.86,
+      "passed": false,
+      "fell": true,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 2.3,
+      "final_loaded_s": 1.92,
+      "capture_gap_m": 0.6158,
+      "final_speed_m_s": 1.1756,
+      "score": 7.332926
+    },
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": [
+        0.93,
+        1,
+        1.2874741743280782
+      ],
+      "duration_s": 3.0,
+      "passed": false,
+      "fell": false,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 1.78,
+      "final_loaded_s": 0.0,
+      "capture_gap_m": 0.2179,
+      "final_speed_m_s": 0.408,
+      "score": 6.203077
+    },
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": [
+        0.93,
+        1,
+        -1.6576666245005116
+      ],
+      "duration_s": 3.0,
+      "passed": true,
+      "fell": false,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 2.46,
+      "final_loaded_s": 2.08,
+      "capture_gap_m": 0.3266,
+      "final_speed_m_s": 0.6293,
+      "score": 7.814926
+    },
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": [
+        0.93,
+        0,
+        1.6529376562087705
+      ],
+      "duration_s": 2.84,
+      "passed": false,
+      "fell": true,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 2.28,
+      "final_loaded_s": 1.9,
+      "capture_gap_m": 0.6196,
+      "final_speed_m_s": 1.1823,
+      "score": 7.266926
+    },
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": [
+        0.93,
+        1,
+        2.022987028002769
+      ],
+      "duration_s": 3.0,
+      "passed": false,
+      "fell": false,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 1.62,
+      "final_loaded_s": 0.0,
+      "capture_gap_m": 0.3521,
+      "final_speed_m_s": 0.6641,
+      "score": 5.674926
+    },
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": [
+        1.35,
+        0,
+        2.2846773807750838
+      ],
+      "duration_s": 3.0,
+      "passed": true,
+      "fell": false,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 2.46,
+      "final_loaded_s": 2.08,
+      "capture_gap_m": 0.4033,
+      "final_speed_m_s": 0.7779,
+      "score": 7.814926
+    },
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": [
+        0.93,
+        0,
+        -2.262875469174919
+      ],
+      "duration_s": 2.74,
+      "passed": false,
+      "fell": true,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 1.22,
+      "final_loaded_s": 0.0,
+      "capture_gap_m": 0.5919,
+      "final_speed_m_s": 1.0941,
+      "score": 4.676926
+    },
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": [
+        0.3,
+        1,
+        -1.7207941814078325
+      ],
+      "duration_s": 2.58,
+      "passed": false,
+      "fell": true,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 2.04,
+      "final_loaded_s": 1.64,
+      "capture_gap_m": 0.5978,
+      "final_speed_m_s": 1.1446,
+      "score": 6.428926
+    },
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": [
+        0.3,
+        0,
+        -2.244144695141977
+      ],
+      "duration_s": 2.14,
+      "passed": false,
+      "fell": true,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 0.54,
+      "final_loaded_s": 0.0,
+      "capture_gap_m": 0.6132,
+      "final_speed_m_s": 1.1299,
+      "score": 2.616926
+    },
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": [
+        1.35,
+        0,
+        -2.211072865976433
+      ],
+      "duration_s": 3.0,
+      "passed": false,
+      "fell": false,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 1.62,
+      "final_loaded_s": 0.0,
+      "capture_gap_m": 0.357,
+      "final_speed_m_s": 0.6733,
+      "score": 5.674926
+    },
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": [
+        0.64,
+        1,
+        2.3495876554017907
+      ],
+      "duration_s": 2.84,
+      "passed": false,
+      "fell": true,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 1.32,
+      "final_loaded_s": 0.0,
+      "capture_gap_m": 0.6012,
+      "final_speed_m_s": 1.1098,
+      "score": 5.006926
+    },
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": [
+        1.35,
+        1,
+        -2.3099319607287416
+      ],
+      "duration_s": 3.0,
+      "passed": true,
+      "fell": false,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 2.46,
+      "final_loaded_s": 2.08,
+      "capture_gap_m": 0.1264,
+      "final_speed_m_s": 0.2563,
+      "score": 8.789923
+    },
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": [
+        0.93,
+        1,
+        1.8138913832748658
+      ],
+      "duration_s": 3.0,
+      "passed": false,
+      "fell": false,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 1.66,
+      "final_loaded_s": 0.0,
+      "capture_gap_m": 0.3154,
+      "final_speed_m_s": 0.5951,
+      "score": 5.714926
+    },
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": [
+        0.93,
+        0,
+        1.7903429148128194
+      ],
+      "duration_s": 2.8,
+      "passed": false,
+      "fell": true,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 2.24,
+      "final_loaded_s": 1.86,
+      "capture_gap_m": 0.5926,
+      "final_speed_m_s": 1.1344,
+      "score": 7.134926
+    },
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": [
+        1.35,
+        1,
+        1.3953654985743436
+      ],
+      "duration_s": 3.0,
+      "passed": false,
+      "fell": false,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 2.3,
+      "final_loaded_s": 0.0,
+      "capture_gap_m": 0.0376,
+      "final_speed_m_s": 0.0612,
+      "score": 8.110318
+    },
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": [
+        1.35,
+        1,
+        1.2724726738095997
+      ],
+      "duration_s": 3.0,
+      "passed": false,
+      "fell": false,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 2.34,
+      "final_loaded_s": 0.0,
+      "capture_gap_m": 0.0331,
+      "final_speed_m_s": 0.0527,
+      "score": 8.184124
+    },
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": [
+        0.64,
+        1,
+        1.963333907287289
+      ],
+      "duration_s": 2.9,
+      "passed": false,
+      "fell": true,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 1.36,
+      "final_loaded_s": 0.0,
+      "capture_gap_m": 0.6126,
+      "final_speed_m_s": 1.1289,
+      "score": 5.184926
+    },
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": [
+        0.3,
+        0,
+        -1.6923038490456936
+      ],
+      "duration_s": 2.22,
+      "passed": false,
+      "fell": true,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 0.62,
+      "final_loaded_s": 0.0,
+      "capture_gap_m": 0.6124,
+      "final_speed_m_s": 1.1286,
+      "score": 2.880926
+    },
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": [
+        0.93,
+        1,
+        1.968586486087811
+      ],
+      "duration_s": 3.0,
+      "passed": false,
+      "fell": false,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 1.66,
+      "final_loaded_s": 0.0,
+      "capture_gap_m": 0.3427,
+      "final_speed_m_s": 0.6466,
+      "score": 5.714926
+    },
+    {
+      "prefix": "seventh-verified.json",
+      "pulse": [
+        1.35,
+        0,
+        2.2668378672636322
+      ],
+      "duration_s": 3.0,
+      "passed": true,
+      "fell": false,
+      "max_tip_drift_m": 0.0169,
+      "loaded_s": 2.46,
+      "final_loaded_s": 2.08,
+      "capture_gap_m": 0.4006,
+      "final_speed_m_s": 0.7729,
+      "score": 7.814926
+    }
+  ]
+}

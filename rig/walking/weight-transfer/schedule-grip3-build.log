@@ -1,0 +1,10 @@
+  knot at 0.000 rad: settled after 5 s, max joint speed 0.001
+  knot at 0.025 rad: settled, left tip share 53.9%, max joint speed 0.002
+  knot at 0.050 rad: settled, left tip share 58.2%, max joint speed 0.011
+  knot at 0.075 rad: settled, left tip share 61.9%, max joint speed 0.005
+  knot at 0.100 rad: settled, left tip share 66.2%, max joint speed 0.010
+  knot at 0.125 rad: settled, left tip share 70.4%, max joint speed 0.014
+6 knots saved to rig\walking\weight-transfer\schedule-left-grip3.json
+  knot at 0.138 rad: settled, left tip share 72.4%, max joint speed 0.012
+  knot at 0.150 rad: not settled (max joint speed 0.101), schedule stops
+7 knots saved to rig\walking\weight-transfer\schedule-left-grip3-fine.json

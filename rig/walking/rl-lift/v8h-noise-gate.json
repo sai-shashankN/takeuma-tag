@@ -1,0 +1,34 @@
+[
+  {
+    "policy": "rig\\walking\\rl-lift\\ppo-v8h-250k\\best.zip",
+    "sigma": 0.0,
+    "successes": 69,
+    "falls": 2,
+    "replants": 110,
+    "raw_motor_outside_fraction": 0.8707442672721634
+  },
+  {
+    "policy": "rig\\walking\\rl-lift\\ppo-v8h-250k\\best.zip",
+    "sigma": 0.05,
+    "successes": 54,
+    "falls": 3,
+    "replants": 103,
+    "raw_motor_outside_fraction": 0.8679394911356186
+  },
+  {
+    "policy": "rig\\walking\\rl-lift\\ppo-v8h-250k\\ppo-0200000.zip",
+    "sigma": 0.0,
+    "successes": 67,
+    "falls": 1,
+    "replants": 106,
+    "raw_motor_outside_fraction": 0.8704072981333205
+  },
+  {
+    "policy": "rig\\walking\\rl-lift\\ppo-v8h-250k\\ppo-0200000.zip",
+    "sigma": 0.05,
+    "successes": 53,
+    "falls": 4,
+    "replants": 104,
+    "raw_motor_outside_fraction": 0.867893085181926
+  }
+]

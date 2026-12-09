@@ -1,0 +1,48 @@
+{
+  "base_contacts": [
+    {
+      "geoms": [
+        "floor",
+        "left_tip"
+      ],
+      "dim": 6,
+      "count": 1
+    },
+    {
+      "geoms": [
+        "floor",
+        "right_tip"
+      ],
+      "dim": 6,
+      "count": 1
+    },
+    {
+      "geoms": [
+        "left_shoe",
+        "left_peg"
+      ],
+      "dim": 4,
+      "count": 4
+    },
+    {
+      "geoms": [
+        "right_shoe",
+        "right_peg"
+      ],
+      "dim": 4,
+      "count": 4
+    }
+  ],
+  "perturbed_contact_changes": {
+    "1e-06": [],
+    "5e-07": []
+  },
+  "A_halved": {
+    "relative_frobenius": 6.311971729576696e-08,
+    "max_absolute": 6.27823860099852e-06
+  },
+  "B_halved": {
+    "relative_frobenius": 2.7926374784399326e-08,
+    "max_absolute": 2.3127324417712702e-07
+  }
+}

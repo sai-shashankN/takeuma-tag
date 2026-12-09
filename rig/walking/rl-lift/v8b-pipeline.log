@@ -1,0 +1,8 @@
+Measured 81/160 successful training seeds. Saved rig\walking\rl-lift\lift-bias-v8-raw.json
+BIAS OK
+warm-started from rig\walking\rl-lift\ppo-v6-2m\ppo-1000000.zip
+v6: 66/120 full, 107 replants, 2 falls, residual saturation 88.1%, mean |raw motor| 2.70
+v8: 0/120 full, 0 replants, 120 falls, residual saturation 79.9%, mean |raw motor| 2.85
+Zero-shot target missed. See rig\walking\rl-lift\zero-shot-v8-raw-vs-v6.json
+COMPARE OK
+exit 0

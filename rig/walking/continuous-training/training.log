@@ -1,0 +1,2853 @@
+Round 1 (reach): step-009-round-000001-reach.json, starting from ninth-after-pair-seed-912913-g0058.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 5.552
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 5.552
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 5.552
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 5.552
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 5.728
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 5.728
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 5.728
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 5.840
+Round 2 (settle): step-009-round-000002-settle.json, starting from ninth-short-reach-seed-913019-g0050.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 10.534
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 10.534
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 10.534
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 10.534
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 10.534
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 10.726
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 10.726
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 10.726
+Round 3 (middle): step-009-round-000003-middle.json, starting from ninth-short-reach-seed-913019-g0050.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 9.414
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 9.414
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 9.414
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.074
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.074
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.074
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.074
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.074
+Round 4 (reach): step-009-round-000004-reach.json, starting from step-009-round-000001-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 5.840
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 5.840
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 5.840
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 5.840
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 5.929
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 5.929
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 5.950
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 5.950
+Round 5 (settle): step-009-round-000005-settle.json, starting from step-009-round-000002-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 9.074
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 9.470
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 9.470
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 10.241
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 10.241
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 10.314
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.111
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.111
+Round 6 (middle): step-009-round-000006-middle.json, starting from step-009-round-000003-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 9.109
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 9.109
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 9.109
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 10.572
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 10.825
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 10.825
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.140
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.140
+Round 7 (reach): step-009-round-000007-reach.json, starting from step-009-round-000004-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 6.005
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 6.005
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 6.005
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 6.005
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 6.165
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 6.165
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 6.309
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 6.335
+Round 8 (settle): step-009-round-000008-settle.json, starting from step-009-round-000005-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 8.977
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 9.711
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 10.353
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 10.986
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.530
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.530
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.530
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.530
+Round 9 (middle): step-009-round-000009-middle.json, starting from step-009-round-000006-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.140
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.140
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.140
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.140
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.140
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.140
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.140
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.140
+Round 10 (reach): step-009-round-000010-reach.json, starting from step-009-round-000007-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 6.336
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 6.336
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 6.336
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 6.336
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 6.336
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 6.336
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 6.336
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 6.414
+Round 11 (settle): step-009-round-000011-settle.json, starting from step-009-round-000008-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.234
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.295
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.295
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.628
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.642
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.642
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.642
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.642
+Round 12 (middle): step-009-round-000012-middle.json, starting from step-009-round-000009-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.140
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.140
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.140
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.140
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.140
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.507
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.676
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.676
+Round 13 (reach): step-009-round-000013-reach.json, starting from step-009-round-000010-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 6.404
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 6.404
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 6.404
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 6.404
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 6.404
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 6.846
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 6.846
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 6.847
+Round 14 (settle): step-009-round-000014-settle.json, starting from step-009-round-000011-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.642
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.642
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.642
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.642
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.642
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.680
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.680
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.680
+Round 15 (middle): step-009-round-000015-middle.json, starting from step-009-round-000012-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.676
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.676
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.676
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.676
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.676
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.861
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.861
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.861
+Round 16 (reach): step-009-round-000016-reach.json, starting from step-009-round-000013-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 6.847
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 6.847
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 6.972
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 8.093
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 8.661
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 9.248
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 9.393
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 9.456
+Round 17 (settle): step-009-round-000017-settle.json, starting from step-009-round-000014-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.680
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.680
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.680
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.680
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.680
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.680
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.680
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.680
+Round 18 (middle): step-009-round-000018-middle.json, starting from step-009-round-000015-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.862
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.862
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.862
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.862
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.862
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.862
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.862
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.862
+Round 19 (reach): step-009-round-000019-reach.json, starting from step-009-round-000016-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 8.879
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 9.370
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 9.518
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 10.325
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.006
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.644
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.644
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.644
+Round 20 (settle): step-009-round-000020-settle.json, starting from step-009-round-000017-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.680
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.680
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.680
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.809
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.890
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.890
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.890
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.890
+Round 21 (middle): step-009-round-000021-middle.json, starting from step-009-round-000018-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.862
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.862
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.862
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.862
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.862
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.862
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.862
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.862
+Round 22 (reach): step-009-round-000022-reach.json, starting from step-009-round-000019-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 10.567
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 10.567
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 10.788
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 10.989
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.510
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.510
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.510
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.510
+Round 23 (settle): step-009-round-000023-settle.json, starting from step-009-round-000020-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 10.643
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 10.643
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.674
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.674
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.674
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.708
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.044
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.044
+Round 24 (middle): step-009-round-000024-middle.json, starting from step-009-round-000021-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.862
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.862
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.862
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.862
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.862
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.862
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.884
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.077
+Round 25 (reach): step-009-round-000025-reach.json, starting from step-009-round-000022-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.690
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.690
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.690
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.690
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.690
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.690
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.690
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.690
+Round 26 (settle): step-009-round-000026-settle.json, starting from step-009-round-000023-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 10.309
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 10.644
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.236
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.852
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.987
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.987
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.987
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.987
+Round 27 (middle): step-009-round-000027-middle.json, starting from step-009-round-000024-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.077
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.077
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.077
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.077
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.077
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.077
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.077
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.077
+Round 28 (reach): step-009-round-000028-reach.json, starting from step-009-round-000025-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.690
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.690
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.690
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.690
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.690
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.690
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.690
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.690
+Round 29 (settle): step-009-round-000029-settle.json, starting from step-009-round-000026-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.942
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.942
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.942
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.942
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.942
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.942
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.942
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.942
+Round 30 (middle): step-009-round-000030-middle.json, starting from step-009-round-000027-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.077
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.077
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.077
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.077
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.077
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.088
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.088
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.088
+Round 31 (reach): step-009-round-000031-reach.json, starting from step-009-round-000028-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.690
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.690
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.690
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.690
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.690
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.766
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.766
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.766
+Round 32 (settle): step-009-round-000032-settle.json, starting from step-009-round-000029-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.942
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.942
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.950
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.950
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.950
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.950
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.950
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.950
+Round 33 (middle): step-009-round-000033-middle.json, starting from step-009-round-000030-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.084
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.084
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.084
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.084
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.240
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.240
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.240
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.240
+Round 34 (reach): step-009-round-000034-reach.json, starting from step-009-round-000031-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.766
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.766
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.766
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.766
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.766
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.766
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.811
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.811
+Round 35 (settle): step-009-round-000035-settle.json, starting from step-009-round-000032-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 10.303
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 10.505
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.841
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.991
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.343
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.343
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.594
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.594
+Round 36 (middle): step-009-round-000036-middle.json, starting from step-009-round-000033-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.798
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.798
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.304
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.304
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.663
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.663
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.663
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.663
+Round 37 (reach): step-009-round-000037-reach.json, starting from step-009-round-000034-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.754
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.754
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.754
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.754
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.754
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.754
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.754
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.754
+Round 38 (settle): step-009-round-000038-settle.json, starting from step-009-round-000035-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 9.515
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 10.466
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 10.740
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.100
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.233
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.233
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.233
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.233
+Round 39 (middle): step-009-round-000039-middle.json, starting from step-009-round-000036-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.126
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.126
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.356
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.774
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.894
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.894
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.894
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.894
+Round 40 (reach): step-009-round-000040-reach.json, starting from step-009-round-000037-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.754
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.754
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.754
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.754
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.754
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.754
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.754
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.754
+Round 41 (settle): step-009-round-000041-settle.json, starting from step-009-round-000038-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.720
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.720
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.872
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.352
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.352
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.428
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.428
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.428
+Round 42 (middle): step-009-round-000042-middle.json, starting from step-009-round-000039-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.175
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.408
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.408
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.408
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.408
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.926
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.094
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.094
+Round 43 (reach): step-009-round-000043-reach.json, starting from step-009-round-000040-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.754
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.754
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.754
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.754
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.754
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.850
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.850
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.850
+Round 44 (settle): step-009-round-000044-settle.json, starting from step-009-round-000041-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 10.753
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 10.850
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.618
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.618
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.618
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.629
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.629
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.629
+Round 45 (middle): step-009-round-000045-middle.json, starting from step-009-round-000042-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.577
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.577
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.577
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.464
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.669
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.669
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.669
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.834
+Round 46 (reach): step-009-round-000046-reach.json, starting from step-009-round-000043-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.850
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.850
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.850
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.850
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.850
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.850
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.850
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.850
+Round 47 (settle): step-009-round-000047-settle.json, starting from step-009-round-000044-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 10.979
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.116
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.332
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.856
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.901
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.901
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.905
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.981
+Round 48 (middle): step-009-round-000048-middle.json, starting from step-009-round-000045-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.021
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.021
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.021
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.393
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.924
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.755
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.755
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.755
+Round 49 (reach): step-009-round-000049-reach.json, starting from step-009-round-000046-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.850
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.850
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.850
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.850
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.850
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.850
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.850
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.850
+Round 50 (settle): step-009-round-000050-settle.json, starting from step-009-round-000047-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.999
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.999
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.999
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.358
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.358
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.358
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.384
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.604
+Round 51 (middle): step-009-round-000051-middle.json, starting from step-009-round-000048-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.755
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.755
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.755
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.755
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.755
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.755
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.863
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.863
+Round 52 (reach): step-009-round-000052-reach.json, starting from step-009-round-000049-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.850
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.850
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.850
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.850
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.850
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.850
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.850
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.941
+Round 53 (settle): step-009-round-000053-settle.json, starting from step-009-round-000050-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.180
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.180
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.982
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.033
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.033
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.033
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.437
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.437
+Round 54 (middle): step-009-round-000054-middle.json, starting from step-009-round-000051-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.840
+Round 55 (reach): step-009-round-000055-reach.json, starting from step-009-round-000052-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.941
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.941
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.941
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.941
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.941
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.941
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.941
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.941
+Round 56 (settle): step-009-round-000056-settle.json, starting from step-009-round-000053-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 10.945
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 10.945
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.831
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.831
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.589
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.589
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.589
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.589
+Round 57 (middle): step-009-round-000057-middle.json, starting from step-009-round-000054-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.840
+Round 58 (reach): step-009-round-000058-reach.json, starting from step-009-round-000055-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.941
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.941
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.941
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.941
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.941
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.941
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.941
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.941
+Round 59 (settle): step-009-round-000059-settle.json, starting from step-009-round-000056-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.331
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.465
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.465
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.513
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.513
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.513
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.513
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.513
+Round 60 (middle): step-009-round-000060-middle.json, starting from step-009-round-000057-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.840
+Round 61 (reach): step-009-round-000061-reach.json, starting from step-009-round-000058-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.941
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.941
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.941
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.941
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.941
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.941
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.996
+Round 62 (settle): step-009-round-000062-settle.json, starting from step-009-round-000059-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.183
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.509
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.509
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.509
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.560
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.618
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.618
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.660
+Round 63 (middle): step-009-round-000063-middle.json, starting from step-009-round-000060-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.992
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.992
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.992
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.602
+Round 64 (reach): step-009-round-000064-reach.json, starting from step-009-round-000061-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.996
+Round 65 (settle): step-009-round-000065-settle.json, starting from step-009-round-000062-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.239
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.239
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.239
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.513
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.513
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.970
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.970
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.970
+Round 66 (middle): step-009-round-000066-middle.json, starting from step-009-round-000063-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.973
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.973
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.973
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.973
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.099
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.222
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.516
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.516
+Round 67 (reach): step-009-round-000067-reach.json, starting from step-009-round-000064-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.996
+Round 68 (settle): step-009-round-000068-settle.json, starting from step-009-round-000065-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.536
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.590
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.983
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.414
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.522
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.574
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.840
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.840
+Round 69 (middle): step-009-round-000069-middle.json, starting from step-009-round-000066-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.234
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.234
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.234
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.234
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.234
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.234
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.234
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.234
+Round 70 (reach): step-009-round-000070-reach.json, starting from step-009-round-000067-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.996
+Round 71 (settle): step-009-round-000071-settle.json, starting from step-009-round-000068-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.838
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.838
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.838
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.838
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.838
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.999
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.999
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.999
+Round 72 (middle): step-009-round-000072-middle.json, starting from step-009-round-000069-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.234
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.234
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.234
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.234
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.234
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.234
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.298
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.298
+Round 73 (reach): step-009-round-000073-reach.json, starting from step-009-round-000070-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.996
+Round 74 (settle): step-009-round-000074-settle.json, starting from step-009-round-000071-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.266
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.882
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.154
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.273
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.485
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.660
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.821
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.821
+Round 75 (middle): step-009-round-000075-middle.json, starting from step-009-round-000072-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.020
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.020
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.020
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.092
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.092
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.593
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.813
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.813
+Round 76 (reach): step-009-round-000076-reach.json, starting from step-009-round-000073-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.996
+Round 77 (settle): step-009-round-000077-settle.json, starting from step-009-round-000074-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 10.850
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.358
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.777
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.875
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.056
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.056
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.113
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.113
+Round 78 (middle): step-009-round-000078-middle.json, starting from step-009-round-000075-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.933
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.933
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.933
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.933
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.059
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.059
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.406
+Round 79 (reach): step-009-round-000079-reach.json, starting from step-009-round-000076-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.996
+Round 80 (settle): step-009-round-000080-settle.json, starting from step-009-round-000077-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.521
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.464
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.662
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.037
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.399
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.624
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.807
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.807
+Round 81 (middle): step-009-round-000081-middle.json, starting from step-009-round-000078-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.406
+Round 82 (reach): step-009-round-000082-reach.json, starting from step-009-round-000079-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.996
+Round 83 (settle): step-009-round-000083-settle.json, starting from step-009-round-000080-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.595
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.595
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.595
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.595
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.720
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.841
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.873
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.986
+Round 84 (middle): step-009-round-000084-middle.json, starting from step-009-round-000081-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.406
+Round 85 (reach): step-009-round-000085-reach.json, starting from step-009-round-000082-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.996
+Round 86 (settle): step-009-round-000086-settle.json, starting from step-009-round-000083-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.201
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.038
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.308
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.625
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.625
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.625
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.625
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 14.060
+Round 87 (middle): step-009-round-000087-middle.json, starting from step-009-round-000084-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.406
+Round 88 (reach): step-009-round-000088-reach.json, starting from step-009-round-000085-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.996
+Round 89 (settle): step-009-round-000089-settle.json, starting from step-009-round-000086-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.923
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.923
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.977
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 14.098
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 14.162
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 14.184
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 14.334
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 14.407
+Round 90 (middle): step-009-round-000090-middle.json, starting from step-009-round-000087-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.406
+Round 91 (reach): step-009-round-000091-reach.json, starting from step-009-round-000088-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.996
+Round 92 (settle): step-009-round-000092-settle.json, starting from step-009-round-000089-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.941
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.755
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.892
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 14.455
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 14.562
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 14.710
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 14.792
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 14.813
+Round 93 (middle): step-009-round-000093-middle.json, starting from step-009-round-000090-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.406
+Round 94 (reach): step-009-round-000094-reach.json, starting from step-009-round-000091-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.996
+Round 95 (settle): step-009-round-000095-settle.json, starting from step-009-round-000092-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 14.758
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 15.005
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 15.519
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 15.734
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 15.919
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 15.919
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 15.962
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 15.962
+Round 96 (middle): step-009-round-000096-middle.json, starting from step-009-round-000093-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.406
+Round 97 (reach): step-009-round-000097-reach.json, starting from step-009-round-000094-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.996
+Round 98 (settle): step-009-round-000098-settle.json, starting from step-009-round-000095-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 15.825
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 15.825
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 15.858
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 15.920
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 15.920
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.059
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.059
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.059
+Round 99 (middle): step-009-round-000099-middle.json, starting from step-009-round-000096-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.406
+Round 100 (reach): step-009-round-000100-reach.json, starting from step-009-round-000097-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.996
+Round 101 (settle): step-009-round-000101-settle.json, starting from step-009-round-000098-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.836
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 15.910
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.148
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.215
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.313
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.379
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.379
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.379
+Round 102 (middle): step-009-round-000102-middle.json, starting from step-009-round-000099-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.406
+Round 103 (reach): step-009-round-000103-reach.json, starting from step-009-round-000100-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.996
+Round 104 (settle): step-009-round-000104-settle.json, starting from step-009-round-000101-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.334
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.334
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.334
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.341
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.416
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.416
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.416
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.416
+Round 105 (middle): step-009-round-000105-middle.json, starting from step-009-round-000102-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.406
+Round 106 (reach): step-009-round-000106-reach.json, starting from step-009-round-000103-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.996
+Round 107 (settle): step-009-round-000107-settle.json, starting from step-009-round-000104-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.404
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.404
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.404
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.404
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.404
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.404
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.428
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.428
+Round 108 (middle): step-009-round-000108-middle.json, starting from step-009-round-000105-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.406
+Round 109 (reach): step-009-round-000109-reach.json, starting from step-009-round-000106-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.996
+Round 110 (settle): step-009-round-000110-settle.json, starting from step-009-round-000107-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.428
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.428
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.428
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.428
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.428
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.430
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.430
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.430
+Round 111 (middle): step-009-round-000111-middle.json, starting from step-009-round-000108-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.406
+Round 112 (reach): step-009-round-000112-reach.json, starting from step-009-round-000109-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.996
+Round 113 (settle): step-009-round-000113-settle.json, starting from step-009-round-000110-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.430
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.430
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.430
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.430
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.430
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.459
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.459
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.459
+Round 114 (middle): step-009-round-000114-middle.json, starting from step-009-round-000111-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.406
+Round 115 (reach): step-009-round-000115-reach.json, starting from step-009-round-000112-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 11.996
+Round 116 (settle): step-009-round-000116-settle.json, starting from step-009-round-000113-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.459
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.459
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.459
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.467
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.467
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.483
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.483
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.483
+Round 117 (middle): step-009-round-000117-middle.json, starting from step-009-round-000114-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.406
+Round 118 (reach): step-009-round-000118-reach.json, starting from step-009-round-000115-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 11.996
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 119 (settle): step-009-round-000119-settle.json, starting from step-009-round-000116-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.426
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.426
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.477
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.494
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.555
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.626
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.690
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.690
+Round 120 (middle): step-009-round-000120-middle.json, starting from step-009-round-000117-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.406
+Round 121 (reach): step-009-round-000121-reach.json, starting from step-009-round-000118-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 122 (settle): step-009-round-000122-settle.json, starting from step-009-round-000119-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.670
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.670
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.670
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.756
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.756
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.756
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.758
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.758
+Round 123 (middle): step-009-round-000123-middle.json, starting from step-009-round-000120-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.406
+Round 124 (reach): step-009-round-000124-reach.json, starting from step-009-round-000121-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 125 (settle): step-009-round-000125-settle.json, starting from step-009-round-000122-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.713
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.713
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.713
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.713
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.721
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.723
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.723
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.723
+Round 126 (middle): step-009-round-000126-middle.json, starting from step-009-round-000123-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.406
+Round 127 (reach): step-009-round-000127-reach.json, starting from step-009-round-000124-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 128 (settle): step-009-round-000128-settle.json, starting from step-009-round-000125-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.732
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.732
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.732
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.732
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.732
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.732
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.732
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.732
+Round 129 (middle): step-009-round-000129-middle.json, starting from step-009-round-000126-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.406
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 130 (reach): step-009-round-000130-reach.json, starting from step-009-round-000127-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 131 (settle): step-009-round-000131-settle.json, starting from step-009-round-000128-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.732
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.732
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.732
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.808
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.808
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.808
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.808
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.808
+Round 132 (middle): step-009-round-000132-middle.json, starting from step-009-round-000129-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 133 (reach): step-009-round-000133-reach.json, starting from step-009-round-000130-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 134 (settle): step-009-round-000134-settle.json, starting from step-009-round-000131-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 15.669
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.106
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.556
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.556
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.556
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.556
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.556
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.556
+Round 135 (middle): step-009-round-000135-middle.json, starting from step-009-round-000132-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 136 (reach): step-009-round-000136-reach.json, starting from step-009-round-000133-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 137 (settle): step-009-round-000137-settle.json, starting from step-009-round-000134-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 15.983
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.092
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.092
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.392
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.446
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.451
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.523
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.579
+Round 138 (middle): step-009-round-000138-middle.json, starting from step-009-round-000135-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 139 (reach): step-009-round-000139-reach.json, starting from step-009-round-000136-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 140 (settle): step-009-round-000140-settle.json, starting from step-009-round-000137-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.553
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.553
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.553
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.553
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.553
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.568
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.568
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.568
+Round 141 (middle): step-009-round-000141-middle.json, starting from step-009-round-000138-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 142 (reach): step-009-round-000142-reach.json, starting from step-009-round-000139-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 143 (settle): step-009-round-000143-settle.json, starting from step-009-round-000140-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.567
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.567
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.567
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.575
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.575
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.575
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.639
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.639
+Round 144 (middle): step-009-round-000144-middle.json, starting from step-009-round-000141-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 145 (reach): step-009-round-000145-reach.json, starting from step-009-round-000142-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 146 (settle): step-009-round-000146-settle.json, starting from step-009-round-000143-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.639
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.639
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.639
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.639
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.639
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.639
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.639
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.639
+Round 147 (middle): step-009-round-000147-middle.json, starting from step-009-round-000144-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 148 (reach): step-009-round-000148-reach.json, starting from step-009-round-000145-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 149 (settle): step-009-round-000149-settle.json, starting from step-009-round-000146-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.639
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.639
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.639
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.639
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.639
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.639
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.639
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.639
+Round 150 (middle): step-009-round-000150-middle.json, starting from step-009-round-000147-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 151 (reach): step-009-round-000151-reach.json, starting from step-009-round-000148-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 152 (settle): step-009-round-000152-settle.json, starting from step-009-round-000149-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.639
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.639
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.639
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.639
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.639
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.639
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.639
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.639
+Round 153 (middle): step-009-round-000153-middle.json, starting from step-009-round-000150-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 154 (reach): step-009-round-000154-reach.json, starting from step-009-round-000151-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 155 (settle): step-009-round-000155-settle.json, starting from step-009-round-000152-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.632
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.632
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.632
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.632
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.637
+Round 156 (middle): step-009-round-000156-middle.json, starting from step-009-round-000153-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 157 (reach): step-009-round-000157-reach.json, starting from step-009-round-000154-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 158 (settle): step-009-round-000158-settle.json, starting from step-009-round-000155-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.637
+Round 159 (middle): step-009-round-000159-middle.json, starting from step-009-round-000156-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 160 (reach): step-009-round-000160-reach.json, starting from step-009-round-000157-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 161 (settle): step-009-round-000161-settle.json, starting from step-009-round-000158-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.637
+Round 162 (middle): step-009-round-000162-middle.json, starting from step-009-round-000159-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 163 (reach): step-009-round-000163-reach.json, starting from step-009-round-000160-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 164 (settle): step-009-round-000164-settle.json, starting from step-009-round-000161-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.637
+Round 165 (middle): step-009-round-000165-middle.json, starting from step-009-round-000162-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 166 (reach): step-009-round-000166-reach.json, starting from step-009-round-000163-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 167 (settle): step-009-round-000167-settle.json, starting from step-009-round-000164-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.637
+Round 168 (middle): step-009-round-000168-middle.json, starting from step-009-round-000165-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 169 (reach): step-009-round-000169-reach.json, starting from step-009-round-000166-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 170 (settle): step-009-round-000170-settle.json, starting from step-009-round-000167-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.637
+Round 171 (middle): step-009-round-000171-middle.json, starting from step-009-round-000168-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 172 (reach): step-009-round-000172-reach.json, starting from step-009-round-000169-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 173 (settle): step-009-round-000173-settle.json, starting from step-009-round-000170-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.637
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.654
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.656
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.656
+Round 174 (middle): step-009-round-000174-middle.json, starting from step-009-round-000171-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 175 (reach): step-009-round-000175-reach.json, starting from step-009-round-000172-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 176 (settle): step-009-round-000176-settle.json, starting from step-009-round-000173-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.608
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.608
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.608
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.608
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.608
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.652
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.652
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.674
+Round 177 (middle): step-009-round-000177-middle.json, starting from step-009-round-000174-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 178 (reach): step-009-round-000178-reach.json, starting from step-009-round-000175-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 179 (settle): step-009-round-000179-settle.json, starting from step-009-round-000176-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.674
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.674
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.674
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.674
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.730
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.730
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.733
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.733
+Round 180 (middle): step-009-round-000180-middle.json, starting from step-009-round-000177-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 181 (reach): step-009-round-000181-reach.json, starting from step-009-round-000178-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 182 (settle): step-009-round-000182-settle.json, starting from step-009-round-000179-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.733
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.733
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.733
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.733
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.733
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.733
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.733
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.733
+Round 183 (middle): step-009-round-000183-middle.json, starting from step-009-round-000180-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 184 (reach): step-009-round-000184-reach.json, starting from step-009-round-000181-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 185 (settle): step-009-round-000185-settle.json, starting from step-009-round-000182-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.733
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.733
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.733
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.733
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.745
+Round 186 (middle): step-009-round-000186-middle.json, starting from step-009-round-000183-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 187 (reach): step-009-round-000187-reach.json, starting from step-009-round-000184-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 188 (settle): step-009-round-000188-settle.json, starting from step-009-round-000185-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.745
+Round 189 (middle): step-009-round-000189-middle.json, starting from step-009-round-000186-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 190 (reach): step-009-round-000190-reach.json, starting from step-009-round-000187-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 191 (settle): step-009-round-000191-settle.json, starting from step-009-round-000188-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.745
+Round 192 (middle): step-009-round-000192-middle.json, starting from step-009-round-000189-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 193 (reach): step-009-round-000193-reach.json, starting from step-009-round-000190-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 194 (settle): step-009-round-000194-settle.json, starting from step-009-round-000191-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.745
+Round 195 (middle): step-009-round-000195-middle.json, starting from step-009-round-000192-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 196 (reach): step-009-round-000196-reach.json, starting from step-009-round-000193-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 197 (settle): step-009-round-000197-settle.json, starting from step-009-round-000194-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.745
+Round 198 (middle): step-009-round-000198-middle.json, starting from step-009-round-000195-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 199 (reach): step-009-round-000199-reach.json, starting from step-009-round-000196-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 200 (settle): step-009-round-000200-settle.json, starting from step-009-round-000197-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.745
+Round 201 (middle): step-009-round-000201-middle.json, starting from step-009-round-000198-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 202 (reach): step-009-round-000202-reach.json, starting from step-009-round-000199-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 203 (settle): step-009-round-000203-settle.json, starting from step-009-round-000200-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.745
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.782
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.782
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.824
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.824
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.824
+Round 204 (middle): step-009-round-000204-middle.json, starting from step-009-round-000201-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 205 (reach): step-009-round-000205-reach.json, starting from step-009-round-000202-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 206 (settle): step-009-round-000206-settle.json, starting from step-009-round-000203-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.813
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.813
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.813
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.813
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.813
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.867
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.867
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.867
+Round 207 (middle): step-009-round-000207-middle.json, starting from step-009-round-000204-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 208 (reach): step-009-round-000208-reach.json, starting from step-009-round-000205-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 209 (settle): step-009-round-000209-settle.json, starting from step-009-round-000206-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.872
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.872
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.872
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.872
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.872
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.872
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.872
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.872
+Round 210 (middle): step-009-round-000210-middle.json, starting from step-009-round-000207-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 211 (reach): step-009-round-000211-reach.json, starting from step-009-round-000208-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 212 (settle): step-009-round-000212-settle.json, starting from step-009-round-000209-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.872
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.872
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.872
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.872
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.882
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.882
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.882
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.882
+Round 213 (middle): step-009-round-000213-middle.json, starting from step-009-round-000210-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 214 (reach): step-009-round-000214-reach.json, starting from step-009-round-000211-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 215 (settle): step-009-round-000215-settle.json, starting from step-009-round-000212-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.876
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.876
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.876
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.876
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.876
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.876
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.876
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.876
+Round 216 (middle): step-009-round-000216-middle.json, starting from step-009-round-000213-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 217 (reach): step-009-round-000217-reach.json, starting from step-009-round-000214-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 218 (settle): step-009-round-000218-settle.json, starting from step-009-round-000215-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.876
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.876
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.876
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.876
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.876
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.876
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.885
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.885
+Round 219 (middle): step-009-round-000219-middle.json, starting from step-009-round-000216-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 220 (reach): step-009-round-000220-reach.json, starting from step-009-round-000217-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 221 (settle): step-009-round-000221-settle.json, starting from step-009-round-000218-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.850
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.850
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.850
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.850
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.850
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.922
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.928
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.928
+Round 222 (middle): step-009-round-000222-middle.json, starting from step-009-round-000219-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 223 (reach): step-009-round-000223-reach.json, starting from step-009-round-000220-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.108
+Round 224 (settle): step-009-round-000224-settle.json, starting from step-009-round-000221-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.934
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.934
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.934
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.934
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.934
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.934
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.934
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.934
+Round 225 (middle): step-009-round-000225-middle.json, starting from step-009-round-000222-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 226 (reach): step-009-round-000226-reach.json, starting from step-009-round-000223-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.108
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.160
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.160
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.160
+Round 227 (settle): step-009-round-000227-settle.json, starting from step-009-round-000224-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.934
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.934
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.934
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.934
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.934
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.934
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.954
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.954
+Round 228 (middle): step-009-round-000228-middle.json, starting from step-009-round-000225-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 229 (reach): step-009-round-000229-reach.json, starting from step-009-round-000226-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.113
+Round 230 (settle): step-009-round-000230-settle.json, starting from step-009-round-000227-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 15.339
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 15.946
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.693
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.735
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.735
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.735
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.783
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.783
+Round 231 (middle): step-009-round-000231-middle.json, starting from step-009-round-000228-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 232 (reach): step-009-round-000232-reach.json, starting from step-009-round-000229-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.113
+Round 233 (settle): step-009-round-000233-settle.json, starting from step-009-round-000230-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.726
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.726
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.726
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.726
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.802
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.802
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.802
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.802
+Round 234 (middle): step-009-round-000234-middle.json, starting from step-009-round-000231-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 235 (reach): step-009-round-000235-reach.json, starting from step-009-round-000232-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.113
+Round 236 (settle): step-009-round-000236-settle.json, starting from step-009-round-000233-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.802
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.802
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.802
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.802
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.802
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.802
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.880
+Round 237 (middle): step-009-round-000237-middle.json, starting from step-009-round-000234-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 238 (reach): step-009-round-000238-reach.json, starting from step-009-round-000235-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.113
+Round 239 (settle): step-009-round-000239-settle.json, starting from step-009-round-000236-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.880
+Round 240 (middle): step-009-round-000240-middle.json, starting from step-009-round-000237-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 241 (reach): step-009-round-000241-reach.json, starting from step-009-round-000238-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.113
+Round 242 (settle): step-009-round-000242-settle.json, starting from step-009-round-000239-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.880
+Round 243 (middle): step-009-round-000243-middle.json, starting from step-009-round-000240-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 244 (reach): step-009-round-000244-reach.json, starting from step-009-round-000241-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.113
+Round 245 (settle): step-009-round-000245-settle.json, starting from step-009-round-000242-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.880
+Round 246 (middle): step-009-round-000246-middle.json, starting from step-009-round-000243-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 247 (reach): step-009-round-000247-reach.json, starting from step-009-round-000244-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.113
+Round 248 (settle): step-009-round-000248-settle.json, starting from step-009-round-000245-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.880
+Round 249 (middle): step-009-round-000249-middle.json, starting from step-009-round-000246-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 250 (reach): step-009-round-000250-reach.json, starting from step-009-round-000247-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.113
+Round 251 (settle): step-009-round-000251-settle.json, starting from step-009-round-000248-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.880
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.893
+Round 252 (middle): step-009-round-000252-middle.json, starting from step-009-round-000249-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 253 (reach): step-009-round-000253-reach.json, starting from step-009-round-000250-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.113
+Round 254 (settle): step-009-round-000254-settle.json, starting from step-009-round-000251-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.655
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.655
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.655
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.674
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.812
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.896
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.896
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.896
+Round 255 (middle): step-009-round-000255-middle.json, starting from step-009-round-000252-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 256 (reach): step-009-round-000256-reach.json, starting from step-009-round-000253-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.113
+Round 257 (settle): step-009-round-000257-settle.json, starting from step-009-round-000254-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.704
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.704
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.704
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.766
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.766
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.800
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.800
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.800
+Round 258 (middle): step-009-round-000258-middle.json, starting from step-009-round-000255-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 259 (reach): step-009-round-000259-reach.json, starting from step-009-round-000256-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.113
+Round 260 (settle): step-009-round-000260-settle.json, starting from step-009-round-000257-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.565
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.565
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.594
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.626
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.702
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.772
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.811
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.855
+Round 261 (middle): step-009-round-000261-middle.json, starting from step-009-round-000258-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 262 (reach): step-009-round-000262-reach.json, starting from step-009-round-000259-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.113
+Round 263 (settle): step-009-round-000263-settle.json, starting from step-009-round-000260-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.667
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.667
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.667
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.667
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.815
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.845
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.850
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.850
+Round 264 (middle): step-009-round-000264-middle.json, starting from step-009-round-000261-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 265 (reach): step-009-round-000265-reach.json, starting from step-009-round-000262-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.113
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.244
+Round 266 (settle): step-009-round-000266-settle.json, starting from step-009-round-000263-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.842
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.842
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.842
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.842
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.842
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.896
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.896
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.896
+Round 267 (middle): step-009-round-000267-middle.json, starting from step-009-round-000264-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 268 (reach): step-009-round-000268-reach.json, starting from step-009-round-000265-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.244
+Round 269 (settle): step-009-round-000269-settle.json, starting from step-009-round-000266-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.896
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.896
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.896
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.896
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.913
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.913
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.913
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.913
+Round 270 (middle): step-009-round-000270-middle.json, starting from step-009-round-000267-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 271 (reach): step-009-round-000271-reach.json, starting from step-009-round-000268-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.244
+Round 272 (settle): step-009-round-000272-settle.json, starting from step-009-round-000269-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.908
+Round 273 (middle): step-009-round-000273-middle.json, starting from step-009-round-000270-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 274 (reach): step-009-round-000274-reach.json, starting from step-009-round-000271-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.244
+Round 275 (settle): step-009-round-000275-settle.json, starting from step-009-round-000272-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.908
+Round 276 (middle): step-009-round-000276-middle.json, starting from step-009-round-000273-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 277 (reach): step-009-round-000277-reach.json, starting from step-009-round-000274-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.244
+Round 278 (settle): step-009-round-000278-settle.json, starting from step-009-round-000275-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.908
+Round 279 (middle): step-009-round-000279-middle.json, starting from step-009-round-000276-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 280 (reach): step-009-round-000280-reach.json, starting from step-009-round-000277-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.244
+Round 281 (settle): step-009-round-000281-settle.json, starting from step-009-round-000278-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.908
+Round 282 (middle): step-009-round-000282-middle.json, starting from step-009-round-000279-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 283 (reach): step-009-round-000283-reach.json, starting from step-009-round-000280-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.244
+Round 284 (settle): step-009-round-000284-settle.json, starting from step-009-round-000281-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.908
+Round 285 (middle): step-009-round-000285-middle.json, starting from step-009-round-000282-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 286 (reach): step-009-round-000286-reach.json, starting from step-009-round-000283-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.244
+Round 287 (settle): step-009-round-000287-settle.json, starting from step-009-round-000284-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.908
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.911
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.911
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.911
+Round 288 (middle): step-009-round-000288-middle.json, starting from step-009-round-000285-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 289 (reach): step-009-round-000289-reach.json, starting from step-009-round-000286-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.244
+Round 290 (settle): step-009-round-000290-settle.json, starting from step-009-round-000287-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.790
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.790
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.790
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.790
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.803
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.868
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.926
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.926
+Round 291 (middle): step-009-round-000291-middle.json, starting from step-009-round-000288-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 292 (reach): step-009-round-000292-reach.json, starting from step-009-round-000289-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.244
+Round 293 (settle): step-009-round-000293-settle.json, starting from step-009-round-000290-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.933
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.933
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.933
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.933
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.933
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.933
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.938
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.938
+Round 294 (middle): step-009-round-000294-middle.json, starting from step-009-round-000291-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 295 (reach): step-009-round-000295-reach.json, starting from step-009-round-000292-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.244
+Round 296 (settle): step-009-round-000296-settle.json, starting from step-009-round-000293-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.935
+Round 297 (middle): step-009-round-000297-middle.json, starting from step-009-round-000294-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 298 (reach): step-009-round-000298-reach.json, starting from step-009-round-000295-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.244
+Round 299 (settle): step-009-round-000299-settle.json, starting from step-009-round-000296-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.935
+Round 300 (middle): step-009-round-000300-middle.json, starting from step-009-round-000297-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 301 (reach): step-009-round-000301-reach.json, starting from step-009-round-000298-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.244
+Round 302 (settle): step-009-round-000302-settle.json, starting from step-009-round-000299-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.935
+Round 303 (middle): step-009-round-000303-middle.json, starting from step-009-round-000300-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 304 (reach): step-009-round-000304-reach.json, starting from step-009-round-000301-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.244
+Round 305 (settle): step-009-round-000305-settle.json, starting from step-009-round-000302-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.935
+Round 306 (middle): step-009-round-000306-middle.json, starting from step-009-round-000303-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 307 (reach): step-009-round-000307-reach.json, starting from step-009-round-000304-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.244
+Round 308 (settle): step-009-round-000308-settle.json, starting from step-009-round-000305-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.935
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.966
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.966
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.966
+Round 309 (middle): step-009-round-000309-middle.json, starting from step-009-round-000306-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 310 (reach): step-009-round-000310-reach.json, starting from step-009-round-000307-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.244
+Round 311 (settle): step-009-round-000311-settle.json, starting from step-009-round-000308-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.966
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.966
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.966
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.966
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.966
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.966
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.972
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.972
+Round 312 (middle): step-009-round-000312-middle.json, starting from step-009-round-000309-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 313 (reach): step-009-round-000313-reach.json, starting from step-009-round-000310-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.244
+Round 314 (settle): step-009-round-000314-settle.json, starting from step-009-round-000311-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.972
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.972
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.972
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.972
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.972
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.972
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.972
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.972
+Round 315 (middle): step-009-round-000315-middle.json, starting from step-009-round-000312-middle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 13.751
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 13.751
+Round 316 (reach): step-009-round-000316-reach.json, starting from step-009-round-000313-reach.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 12.244
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 12.244
+Round 317 (settle): step-009-round-000317-settle.json, starting from step-009-round-000314-settle.json
+Step 9 | generation 1/32 | strict 0 relaxed 0 | score 16.972
+Step 9 | generation 5/32 | strict 0 relaxed 0 | score 16.972
+Step 9 | generation 10/32 | strict 0 relaxed 0 | score 16.972
+Step 9 | generation 15/32 | strict 0 relaxed 0 | score 16.972
+Step 9 | generation 20/32 | strict 0 relaxed 0 | score 16.972
+Step 9 | generation 25/32 | strict 0 relaxed 0 | score 16.972
+Step 9 | generation 30/32 | strict 0 relaxed 0 | score 16.972
+Step 9 | generation 32/32 | strict 0 relaxed 0 | score 16.972

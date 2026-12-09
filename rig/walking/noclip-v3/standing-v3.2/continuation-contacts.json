@@ -1,0 +1,222 @@
+{
+  "verify_cases": [
+    {
+      "kick_m_s": [
+        0.0,
+        0.0
+      ],
+      "kick_time_s": 0.0,
+      "kick_applied": true,
+      "end_s": 10.0,
+      "fell": false,
+      "peak_lean_deg": 1.4005442907735524,
+      "leg_contacts": {}
+    },
+    {
+      "kick_m_s": [
+        0.016,
+        0.0
+      ],
+      "kick_time_s": 0.0,
+      "kick_applied": true,
+      "end_s": 10.0,
+      "fell": false,
+      "peak_lean_deg": 7.718458607610534,
+      "leg_contacts": {}
+    },
+    {
+      "kick_m_s": [
+        -0.016,
+        0.0
+      ],
+      "kick_time_s": 0.0,
+      "kick_applied": true,
+      "end_s": 10.0,
+      "fell": false,
+      "peak_lean_deg": 18.883642197676735,
+      "leg_contacts": {
+        "shaft-left_thigh": {
+          "first_s": 0.168,
+          "physics_ticks": 151
+        },
+        "shaft-right_thigh": {
+          "first_s": 0.168,
+          "physics_ticks": 151
+        }
+      }
+    },
+    {
+      "kick_m_s": [
+        0.0,
+        0.014
+      ],
+      "kick_time_s": 0.0,
+      "kick_applied": true,
+      "end_s": 10.0,
+      "fell": false,
+      "peak_lean_deg": 1.3993129047121737,
+      "leg_contacts": {}
+    },
+    {
+      "kick_m_s": [
+        0.0,
+        -0.014
+      ],
+      "kick_time_s": 0.0,
+      "kick_applied": true,
+      "end_s": 10.0,
+      "fell": false,
+      "peak_lean_deg": 1.3992678367139422,
+      "leg_contacts": {}
+    },
+    {
+      "kick_m_s": [
+        0.03,
+        0.0
+      ],
+      "kick_time_s": 0.0,
+      "kick_applied": true,
+      "end_s": 10.0,
+      "fell": false,
+      "peak_lean_deg": 17.529303470945198,
+      "leg_contacts": {}
+    },
+    {
+      "kick_m_s": [
+        -0.03,
+        0.0
+      ],
+      "kick_time_s": 0.0,
+      "kick_applied": true,
+      "end_s": 2.282,
+      "fell": true,
+      "peak_lean_deg": 38.227951845442405,
+      "leg_contacts": {
+        "shaft-left_thigh": {
+          "first_s": 0.148,
+          "physics_ticks": 846
+        },
+        "shaft-right_thigh": {
+          "first_s": 0.148,
+          "physics_ticks": 845
+        }
+      }
+    },
+    {
+      "kick_m_s": [
+        0.0,
+        0.03
+      ],
+      "kick_time_s": 0.0,
+      "kick_applied": true,
+      "end_s": 10.0,
+      "fell": false,
+      "peak_lean_deg": 1.3939088220631626,
+      "leg_contacts": {}
+    },
+    {
+      "kick_m_s": [
+        0.0,
+        -0.03
+      ],
+      "kick_time_s": 0.0,
+      "kick_applied": true,
+      "end_s": 10.0,
+      "fell": false,
+      "peak_lean_deg": 1.3938145235266766,
+      "leg_contacts": {}
+    },
+    {
+      "kick_m_s": [
+        0.02,
+        0.02
+      ],
+      "kick_time_s": 0.0,
+      "kick_applied": true,
+      "end_s": 10.0,
+      "fell": false,
+      "peak_lean_deg": 9.866762466015695,
+      "leg_contacts": {}
+    },
+    {
+      "kick_m_s": [
+        -0.02,
+        -0.02
+      ],
+      "kick_time_s": 0.0,
+      "kick_applied": true,
+      "end_s": 10.0,
+      "fell": false,
+      "peak_lean_deg": 18.932022402480708,
+      "leg_contacts": {
+        "shaft-left_thigh": {
+          "first_s": 0.148,
+          "physics_ticks": 362
+        },
+        "shaft-right_thigh": {
+          "first_s": 0.148,
+          "physics_ticks": 342
+        }
+      }
+    }
+  ],
+  "late_kicks": [
+    {
+      "kick_m_s": [
+        -0.03,
+        0.0
+      ],
+      "kick_time_s": 8.004,
+      "kick_applied": true,
+      "end_s": 14.0,
+      "fell": false,
+      "peak_lean_deg": 19.160435677580534,
+      "leg_contacts": {
+        "shaft-left_thigh": {
+          "first_s": 8.14,
+          "physics_ticks": 888
+        },
+        "shaft-right_thigh": {
+          "first_s": 8.14,
+          "physics_ticks": 888
+        }
+      }
+    },
+    {
+      "kick_m_s": [
+        0.03,
+        0.0
+      ],
+      "kick_time_s": 8.004,
+      "kick_applied": true,
+      "end_s": 14.0,
+      "fell": false,
+      "peak_lean_deg": 21.648063753681516,
+      "leg_contacts": {}
+    },
+    {
+      "kick_m_s": [
+        0.0,
+        -0.03
+      ],
+      "kick_time_s": 8.004,
+      "kick_applied": true,
+      "end_s": 14.0,
+      "fell": false,
+      "peak_lean_deg": 1.4005442907735524,
+      "leg_contacts": {}
+    },
+    {
+      "kick_m_s": [
+        0.0,
+        0.03
+      ],
+      "kick_time_s": 8.004,
+      "kick_applied": true,
+      "end_s": 14.0,
+      "fell": false,
+      "peak_lean_deg": 1.4005442907735524,
+      "leg_contacts": {}
+    }
+  ]
+}
