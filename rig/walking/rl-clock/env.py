@@ -38,13 +38,25 @@ REWARD_TERMS = ("speed_tracking", "swing_contact", "stance_slip", "alive", "upri
 M3_START_X = -3.6
 M3_EDGE_X = 3.8
 M3_EPISODE_STEPS = round(20 / POLICY_DT)
-M3_COMMAND_MIN = .2
-M3_COMMAND_SPAN = .4
+M3_COMMAND_MIN = float(os.environ.get("SPEED_MIN", ".2"))
+M3_COMMAND_SPAN = float(os.environ.get("SPEED_MAX", ".6")) - M3_COMMAND_MIN
+# Change speed (and with it step length) mid-run so the walker learns short and long steps.
+SPEED_CHANGE_S = float(os.environ.get("SPEED_CHANGE_S", "0"))  # mean seconds between speed changes; 0 = never
 M3_CLEARANCE_M = .08
 M3_MID_SWING_SIGMA = .07
 M4_MAX_YAW_RATE = .3
 M4_STRAIGHT_FRACTION = .25
 M4_CLEARANCE_WEIGHT = .22
+M4B_YAW_LEVELS = (.10, .15, .20, .25, .30)
+M4B_PITCH_LIMIT = .26
+M4B_HIP_YAW_LIMIT = .26
+M4B_PLACEMENT_ACTIONS = 3
+M4B_CLEARANCE_WEIGHT = .45
+M4B_YAW_FILTER = POLICY_DT / .4
+M4C_PLACEMENT_ACTIONS = M4B_PLACEMENT_ACTIONS + 1
+M4C_HIP_TURN_LIMITS = (.18, .36)
+M4C_STEP_ASSIST = .125
+M4C_YAW_WEIGHT = 3.5
 
 
 class Rig:
@@ -64,6 +76,7 @@ class Rig:
         self.rider = m.body("rider").id
         self.base_dof = int(m.joint("rider_base").dofadr[0])
         self.hip_pitch = [m.actuator(side + "_hip_pitch").id for side in ("left", "right")]
+        self.hip_yaw = [m.actuator(side + "_hip_yaw").id for side in ("left", "right")]
         self.floor = m.geom("floor").id
         self.tips = [m.geom(side + "_tip").id for side in ("left", "right")]
         self.poles = [int(m.geom_bodyid[tip]) for tip in self.tips]
@@ -105,9 +118,64 @@ def clock(steps):
     return torch.stack((phase, phase + .5), dim=1) % 1.
 
 
+# Step-through gait: each stilt must land clearly ahead of the other one, like walking down
+# stairs taking alternate steps (L 1 3 5 / R 2 4 6), not one stilt leading and the other only catching up to it.
+STEP_THROUGH_TARGET_M = .20
+STEP_THROUGH_SIGMA = .06
+STEP_THROUGH_WEIGHT = float(os.environ.get("STEP_THROUGH_WEIGHT", "1.0"))
+
+
+def step_through_term(steps, tip_xy, forward_xy, alive, command=None):
+    """Reward each tip, around its own touchdown time, for being ahead of the other tip along the heading."""
+    phase = clock(steps)
+    from_touchdown = (phase - SWING_RATIO + .5) % 1. - .5
+    window = torch.exp(-.5 * (from_touchdown / STEP_THROUGH_SIGMA).square())
+    forward = forward_xy / forward_xy.norm(dim=-1, keepdim=True).clamp_min(1e-6)
+    ahead = ((tip_xy[:, 0] - tip_xy[:, 1]) * forward).sum(dim=-1)
+    lead = torch.stack((ahead, -ahead), dim=1)
+    # Concave in the lead: the shorter of the two steps earns the most from growing, so evening the steps out pays.
+    target = STEP_THROUGH_TARGET_M
+    if command is not None:
+        # Step length follows the commanded speed: 20 cm lead at 0.4 m/s, shorter when slow, longer when fast.
+        target = (STEP_THROUGH_TARGET_M * command / .4).clamp(.08, .30)[:, None]
+    score = torch.where(lead > 0, torch.tanh(2. * lead / target), (lead / target).clamp_min(-1.))
+    return POLICY_DT * STEP_THROUGH_WEIGHT * (window * score).sum(dim=1) * alive
+
+
+# Narrow stance: the shoves taught a wide, splayed stance (tips ~70 cm apart vs 32 cm mounted).
+STANCE_WIDTH_FREE_M = .40
+STANCE_WIDTH_WEIGHT = float(os.environ.get("STANCE_WIDTH_WEIGHT", "0.5"))
+
+
+def stance_width_term(tip_xy, forward_xy, alive):
+    """Penalise the stilt tips spreading sideways beyond STANCE_WIDTH_FREE_M (measured across the heading)."""
+    forward = forward_xy / forward_xy.norm(dim=-1, keepdim=True).clamp_min(1e-6)
+    lateral = torch.stack((-forward[:, 1], forward[:, 0]), dim=-1)
+    width = ((tip_xy[:, 0] - tip_xy[:, 1]) * lateral).sum(dim=-1).abs()
+    excess = (width - STANCE_WIDTH_FREE_M).clamp_min(0.) / .10
+    return -POLICY_DT * STANCE_WIDTH_WEIGHT * excess.square().clamp(max=9.) * alive
+
+
+# Torso posture: the walker leaned back ~20 deg ("hip thrust") to brake; takeuma riders lean
+# slightly forward and let gravity carry them. Penalise backward lean beyond TORSO_BACK_FREE_DEG.
+TORSO_BACK_FREE_DEG = 2.
+STRAIGHT_HOLD_WEIGHT = float(os.environ.get("STRAIGHT_HOLD_WEIGHT", "0.5"))
+TORSO_LEAN_WEIGHT = float(os.environ.get("TORSO_LEAN_WEIGHT", "0.5"))
+
+
+def torso_lean_term(rotation, alive):
+    """rotation: rider xmat (B, 3, 3). Penalise the torso's up axis tilting backward along its own heading."""
+    up = rotation[..., :, 2]
+    forward = rotation[..., :2, 0]
+    forward = forward / forward.norm(dim=-1, keepdim=True).clamp_min(1e-6)
+    lean = torch.rad2deg(torch.atan2((up[..., :2] * forward).sum(dim=-1), up[..., 2]))  # + forward, - backward
+    back = (-lean - TORSO_BACK_FREE_DEG).clamp_min(0.) / 10.
+    return -POLICY_DT * TORSO_LEAN_WEIGHT * back.square().clamp(max=9.) * alive
+
+
 def reward_terms(steps, command, speed, load, tip_vxy, up_z, height_delta,
                  torque, joint_v, action_delta, alive, *, clearance=None,
-                 yaw_rate=None, yaw_command=None, heading_cos=None):
+                 yaw_rate=None, yaw_command=None, heading_cos=None, m4b=False, yaw_weight=None):
     phase = clock(steps)
     swing = torch.sigmoid(16 * (torch.cos(2 * torch.pi * (phase - SWING_RATIO / 2))
                                 - np.cos(np.pi * SWING_RATIO)))
@@ -126,12 +194,22 @@ def reward_terms(steps, command, speed, load, tip_vxy, up_z, height_delta,
         from_mid_swing = (phase - SWING_RATIO / 2 + .5) % 1. - .5
         mid_swing = torch.exp(-.5 * (from_mid_swing / M3_MID_SWING_SIGMA).square())
         height_score = (clearance / M3_CLEARANCE_M).clamp(0., 1.)
-        weight = M4_CLEARANCE_WEIGHT if yaw_command is not None else .15
-        terms += (weight * (mid_swing * height_score).sum(dim=1) * alive,)
+        if m4b:
+            shortfall = ((.05 - clearance.clamp_min(0.)) / .05).clamp_min(0.)
+            lift = M4B_CLEARANCE_WEIGHT * height_score - .30 * shortfall
+            terms += ((mid_swing * lift).sum(dim=1) * alive,)
+        else:
+            weight = M4_CLEARANCE_WEIGHT if yaw_command is not None else .15
+            terms += (weight * (mid_swing * height_score).sum(dim=1) * alive,)
     if yaw_command is not None:
-        rate_score = torch.exp(-((yaw_rate - yaw_command) / .25).square())
         heading_score = torch.exp(3. * (heading_cos.clamp(-1., 1.) - 1.))
-        terms += ((.45 * rate_score + .25 * heading_score) * alive,)
+        error_sq = (yaw_rate - yaw_command).square()
+        if yaw_weight is not None:
+            terms += ((yaw_weight * torch.exp(-error_sq / .10) + .65 * heading_score) * alive,)
+        elif m4b:
+            terms += ((2. * torch.exp(-error_sq / .25) + .45 * heading_score) * alive,)
+        else:
+            terms += ((.45 * torch.exp(-error_sq / .25 ** 2) + .25 * heading_score) * alive,)
     return POLICY_DT * torch.stack(terms, dim=1)
 
 
@@ -148,6 +226,136 @@ def heading_motion(rotation, base_velocity, reference):
     yaw_rate = (rotation[..., 2, 1:] * base_velocity[..., 4:6]).sum(dim=-1) / norm_sq
     heading_cos = (forward * reference).sum(dim=-1) / norm_sq.sqrt()
     return speed, yaw_rate, heading_cos
+
+
+def placement_offsets(steps, yaw_command, actions):
+    phase = clock(steps)
+    swing = torch.sin(torch.pi * (phase / SWING_RATIO).clamp(0., 1.)).square()
+    stance = torch.sin(torch.pi * ((phase - SWING_RATIO) / (1. - SWING_RATIO)).clamp(0., 1.)).square()
+    authority = (yaw_command.abs() / M4B_YAW_LEVELS[0]).clamp_max(1.)
+    pitch = M4B_PITCH_LIMIT * authority[:, None] * swing * actions[:, :2]
+    # Split hip yaw helped left turns in the probe. The same pairing caused right-turn falls.
+    yaw_assist = (yaw_command > 0.) * authority * actions[:, 2].clamp_min(0.)
+    hip_yaw = M4B_HIP_YAW_LIMIT * yaw_assist[:, None] * (swing - stance)
+    return pitch, hip_yaw
+
+
+def hip_turn_offsets(load, turn):
+    """React against the loaded hip while the free hip follows the heading."""
+    support = (load / .65).clamp(0., 1.)
+    return turn[:, None] * (.5 * (1. - support) - support)
+
+
+def walking_turn_offsets(steps, command, load, action):
+    phase = clock(steps)
+    swing = torch.sin(torch.pi * (phase / SWING_RATIO).clamp(0., 1.)).square()
+    turn = (command / M4B_YAW_LEVELS[0]).clamp(-1., 1.) * action
+    turn *= (steps * POLICY_DT / .1).clamp_max(1.)
+    pitch = M4C_STEP_ASSIST * turn[:, None] * torch.stack((-swing[:, 0], swing[:, 1]), dim=1)
+    limit = torch.where(command < 0., M4C_HIP_TURN_LIMITS[0], M4C_HIP_TURN_LIMITS[1])
+    return pitch, hip_turn_offsets(load, turn * limit)
+
+
+def heading_error_features(rotation, steps, yaw_command):
+    actual = torch.nn.functional.normalize(rotation[..., :2, 0], dim=-1)
+    target = heading_reference(steps, yaw_command)
+    sine = actual[..., 0] * target[..., 1] - actual[..., 1] * target[..., 0]
+    return torch.stack((sine, (actual * target).sum(dim=-1)), dim=-1)
+
+
+class TurnCurriculum:
+    def __init__(self, count, device):
+        self.level = 0
+        self.filtered_rate = torch.zeros(count, device=device)
+        self.rates = torch.zeros_like(self.filtered_rate)
+        self.level_at_reset = torch.zeros(count, dtype=torch.long, device=device)
+        self.attempts = torch.zeros(2, dtype=torch.long, device=device)
+        self.successes = torch.zeros_like(self.attempts)
+
+    @property
+    def limit(self):
+        return M4B_YAW_LEVELS[self.level]
+
+    def reset(self, mask):
+        self.filtered_rate.masked_fill_(mask, 0.)
+        self.rates.masked_fill_(mask, 0.)
+        self.level_at_reset.masked_fill_(mask, self.level)
+
+    def measure(self, yaw_rate):
+        yaw_rate = torch.nan_to_num(yaw_rate, nan=0., posinf=0., neginf=0.)
+        self.rates += yaw_rate
+        return self.filtered_rate.lerp_(yaw_rate, M4B_YAW_FILTER)
+
+    def current_level(self, command):
+        return self.level
+
+    def finish(self, steps, command, done, cause):
+        achieved = self.rates / steps.clamp_min(1)
+        eligible = done & (command != 0.) & (self.level_at_reset == self.current_level(command))
+        success = ((cause == 0) & (steps * POLICY_DT >= 4.)
+                   & ((achieved - command).abs() <= .45 * command.abs()))
+        turning = eligible[:, None] & torch.stack((command < 0., command > 0.), dim=1)
+        self.attempts += turning.sum(dim=0)
+        self.successes += (turning & success[:, None]).sum(dim=0)
+
+    def report(self):
+        attempts = self.attempts.tolist()
+        successes = self.successes.tolist()
+        fractions = [s / n if n else None for s, n in zip(successes, attempts, strict=True)]
+        old_limit = self.limit
+        if min(attempts) >= 256:
+            if min(fractions) >= .65 and self.level + 1 < len(M4B_YAW_LEVELS):
+                self.level += 1
+            self.attempts.zero_()
+            self.successes.zero_()
+        return dict(evaluated_limit_rad_s=old_limit, next_limit_rad_s=self.limit,
+                    attempts=dict(zip(("right", "left"), attempts, strict=True)),
+                    success_fraction=dict(zip(("right", "left"), fractions, strict=True)))
+
+
+def directional_yaw_weight(levels):
+    return M4C_YAW_WEIGHT if min(levels) == 0 else 2.
+
+
+class DirectionalTurnCurriculum(TurnCurriculum):
+    def __init__(self, count, device):
+        super().__init__(count, device)
+        self.levels = [0, 0]
+        self.level_by_direction = torch.zeros(2, dtype=torch.long, device=device)
+        self.limits = torch.full((2,), M4B_YAW_LEVELS[0], device=device)
+
+    def set_levels(self, levels):
+        self.levels[:] = levels
+        self.level_by_direction[:] = torch.tensor(levels, device=self.limits.device)
+        self.limits[:] = torch.tensor([M4B_YAW_LEVELS[i] for i in levels], device=self.limits.device)
+
+    def reset(self, mask, yaw):
+        self.filtered_rate.masked_fill_(mask, 0.)
+        self.rates.masked_fill_(mask, 0.)
+        level = self.level_by_direction[(yaw >= 0.).long()]
+        self.level_at_reset.copy_(torch.where(mask, level, self.level_at_reset))
+
+    def current_level(self, command):
+        return self.level_by_direction[(command >= 0.).long()]
+
+    def report(self):
+        attempts, successes = self.attempts.tolist(), self.successes.tolist()
+        fractions = [s / n if n else None for s, n in zip(successes, attempts, strict=True)]
+        before = self.levels.copy()
+        for side, (n, score) in enumerate(zip(attempts, fractions, strict=True)):
+            if n >= 256:
+                if score >= .65 and self.levels[side] + 1 < len(M4B_YAW_LEVELS):
+                    self.levels[side] += 1
+                self.attempts[side] = 0
+                self.successes[side] = 0
+        if before != self.levels:
+            self.set_levels(self.levels)
+        sides = ("right", "left")
+        return dict(evaluated_limits_rad_s=dict(zip(sides, (M4B_YAW_LEVELS[i] for i in before), strict=True)),
+                    next_limits_rad_s=dict(zip(sides, (M4B_YAW_LEVELS[i] for i in self.levels), strict=True)),
+                    attempts=dict(zip(sides, attempts, strict=True)),
+                    success_fraction=dict(zip(sides, fractions, strict=True)),
+                    yaw_weight=directional_yaw_weight(before))
 
 
 class PushSchedule:
@@ -194,10 +402,12 @@ def phase_summary(moments):
 class IterationMetrics:
     """Accumulate policy steps and completed episodes without synchronizing the device per step."""
 
-    def __init__(self, device, *, m3=False, m4=False):
+    def __init__(self, device, *, m3=False, m4=False, step_through=False):
         self.reward_names = (*REWARD_TERMS, "mid_swing_clearance") if m3 else REWARD_TERMS
         if m4:
             self.reward_names += ("heading_tracking",)
+        if step_through:
+            self.reward_names += ("step_through", "stance_width", "torso_lean", "straight_hold")
         self.termination_names = (*TERMINATIONS, "floor_end") if m3 else TERMINATIONS
         self.reward = torch.zeros(len(self.reward_names), device=device)
         self.counts = torch.zeros(len(self.termination_names), dtype=torch.long, device=device)
@@ -241,7 +451,8 @@ class Observation:
         self.neutral = torch.as_tensor(rig.q0[rig.qadr], dtype=torch.float32, device=device)
         self.tip_floor = torch.as_tensor(rig.radii + rig.floor_z, dtype=torch.float32, device=device)
 
-    def __call__(self, qpos, qvel, xpos, xmat, geom, last_action, steps, command, yaw_command=None):
+    def __call__(self, qpos, qvel, xpos, xmat, geom, last_action, steps, command, yaw_command=None, *,
+                 heading_feedback=False):
         r = self.rig
         rotation = xmat[:, r.rider]
         # Free-joint translation is world-frame and angular velocity is body-frame.
@@ -258,6 +469,8 @@ class Observation:
         )
         if yaw_command is not None:
             features += (yaw_command[:, None],)
+        if heading_feedback:
+            features += (heading_error_features(rotation, steps, yaw_command),)
         policy = torch.cat(features, dim=1)
         return TensorDict({"policy": policy}, batch_size=[qpos.shape[0]])
 
@@ -347,7 +560,8 @@ def record_phases(times: wp.array[float], xpos: wp.array2d[wp.vec3], loads: wp.a
 class ClockEnv(VecEnv):
     """Batched Warp physics with torch observations, rewards and masked resets."""
 
-    def __init__(self, num_envs, device, seed=0, log_iterations=False, *, m3=False, m4=False):
+    def __init__(self, num_envs, device, seed=0, log_iterations=False, *, m3=False, m4=False, m4b=False, m4c=False,
+                 step_through=False):
         # Keep generated kernels in this workspace by default.
         wp.config.kernel_cache_dir = os.environ.get("WARP_CACHE_PATH", str(HERE / "runs" / ".warp-cache"))
         wp.init()
@@ -356,13 +570,17 @@ class ClockEnv(VecEnv):
             self.device = torch.device("cuda", torch.cuda.current_device())
         self.wp_device = wp.get_device(str(self.device))
         self.num_envs = num_envs
+        self.m4c = m4c
+        self.step_through = step_through
+        self.m4b = m4b = m4b or m4c
+        m4 = m4 or m4b
         self.m3 = m3 = m3 or m4
         self.m4 = m4
         self.rig = r = Rig()
         self.observe = Observation(r, self.device)
         self.pole_ids = torch.as_tensor(r.poles, device=self.device)
         self.root_ids = torch.as_tensor(r.model.body_rootid[r.poles], dtype=torch.long, device=self.device)
-        self.num_actions = r.model.nu
+        self.num_actions = r.model.nu + (M4B_PLACEMENT_ACTIONS if m4b else 0) + int(m4c)
         self.max_episode_length = M3_EPISODE_STEPS if m3 else EPISODE_STEPS
         self.cfg = dict(period_s=PERIOD_S, swing_ratio=SWING_RATIO, action_scale=ACTION_SCALE,
                         policy_dt=POLICY_DT, episode_s=10)
@@ -372,6 +590,10 @@ class ClockEnv(VecEnv):
                             push_interval_s=(2, 4), mid_swing_clearance_m=M3_CLEARANCE_M)
         self.generator = torch.Generator(device=self.device).manual_seed(seed)
         self.yaw_command = None
+        if m4c:
+            self.curriculum = DirectionalTurnCurriculum(num_envs, self.device)
+        else:
+            self.curriculum = TurnCurriculum(num_envs, self.device) if m4b else None
         if m4:
             self.cfg.update(yaw_rate_rad_s=(-M4_MAX_YAW_RATE, M4_MAX_YAW_RATE),
                             straight_fraction=M4_STRAIGHT_FRACTION, clearance_weight=M4_CLEARANCE_WEIGHT)
@@ -379,11 +601,21 @@ class ClockEnv(VecEnv):
             self.yaw_command = torch.zeros(num_envs, device=self.device)
             self.floor_xy = self.tensor(r.floor_xy)
             self.floor_limits = self.tensor(r.floor_half_size)
+        if m4b:
+            self.hip_pitch = torch.as_tensor(r.hip_pitch, device=self.device)
+            self.hip_yaw = torch.as_tensor(r.hip_yaw, device=self.device)
+            self.cfg.update(yaw_curriculum_rad_s=M4B_YAW_LEVELS, clearance_weight=M4B_CLEARANCE_WEIGHT,
+                            pitch_offset_rad=M4B_PITCH_LIMIT, left_turn_hip_yaw_rad=M4B_HIP_YAW_LIMIT)
+        if m4c:
+            self.cfg.update(hip_turn_limits_rad=M4C_HIP_TURN_LIMITS, heading_feedback=True,
+                            independent_turn_curriculum=True, initial_yaw_weight=M4C_YAW_WEIGHT)
         self.pushes = PushSchedule(num_envs, self.device, seed + 1) if m3 else None
-        self.last_action = torch.zeros((num_envs, self.num_actions), device=self.device)
+        self.last_action = torch.zeros((num_envs, r.model.nu), device=self.device)
         self.episode_length_buf = torch.zeros(num_envs, dtype=torch.long, device=self.device)
         self.command = torch.zeros(num_envs, device=self.device)
-        self.metrics = IterationMetrics(self.device, m3=m3, m4=m4) if log_iterations else None
+        if step_through:
+            self.cfg.update(step_through_target_m=STEP_THROUGH_TARGET_M, step_through_weight=STEP_THROUGH_WEIGHT)
+        self.metrics = IterationMetrics(self.device, m3=m3, m4=m4, step_through=step_through) if log_iterations else None
         self.ctrl0 = self.tensor(r.ctrl0)
         self.ctrl_lo, self.ctrl_hi = self.tensor(r.model.actuator_ctrlrange.T)
         with self.scope():
@@ -446,7 +678,18 @@ class ClockEnv(VecEnv):
         self.command.copy_(torch.where(mask, command, self.command))
         if self.m4:
             yaw, straight = torch.rand((2, self.num_envs), device=self.device, generator=self.yaw_rng)
-            yaw = torch.where(straight < M4_STRAIGHT_FRACTION, 0., (2 * yaw - 1.) * M4_MAX_YAW_RATE)
+            yaw = 2 * yaw - 1.
+            if self.m4b:
+                yaw = torch.where(yaw < 0., .5 * yaw - .5, .5 * yaw + .5)
+                if self.m4c:
+                    self.curriculum.reset(mask, yaw)
+                    yaw *= self.curriculum.limits[(yaw >= 0.).long()]
+                else:
+                    yaw *= self.curriculum.limit
+                    self.curriculum.reset(mask)
+            else:
+                yaw *= M4_MAX_YAW_RATE
+            yaw = torch.where(straight < M4_STRAIGHT_FRACTION, 0., yaw)
             self.yaw_command.copy_(torch.where(mask, yaw, self.yaw_command))
         if self.pushes is not None:
             self.pushes.reset(mask)
@@ -484,7 +727,8 @@ class ClockEnv(VecEnv):
     def get_observations(self):
         d = self.data
         return self.observe(*(wp.to_torch(a) for a in (d.qpos, d.qvel, d.xpos, d.xmat, d.geom_xpos)),
-                            self.last_action, self.episode_length_buf, self.command, self.yaw_command)
+                            self.last_action, self.episode_length_buf, self.command, self.yaw_command,
+                            heading_feedback=self.m4c)
 
     def rewards(self, action, cause):
         d, r = self.data, self.rig
@@ -503,24 +747,54 @@ class ClockEnv(VecEnv):
             reference = heading_reference(self.episode_length_buf, self.yaw_command)
             speed, yaw_rate, heading_cos = heading_motion(rotation[:, r.rider], v[:, r.base_dof:r.base_dof + 6],
                                                           reference)
-        return reward_terms(self.episode_length_buf, self.command, speed, load,
+        if self.m4b:
+            yaw_rate = self.curriculum.measure(yaw_rate)
+        terms = reward_terms(self.episode_length_buf, self.command, speed, load,
                             tip_v[..., :2], rotation[:, r.rider, 2, 2],
                             xpos[:, r.rider, 2] - r.floor_z - r.height, torque, joint_v,
                             action - self.last_action, (cause == 0).float(),
                             clearance=tip_pos[..., 2] - self.observe.tip_floor if self.m3 else None,
-                            yaw_rate=yaw_rate, yaw_command=self.yaw_command, heading_cos=heading_cos)
+                            yaw_rate=yaw_rate, yaw_command=self.yaw_command, heading_cos=heading_cos, m4b=self.m4b,
+                            yaw_weight=directional_yaw_weight(self.curriculum.levels) if self.m4c else None)
+        if self.step_through:
+            extra = step_through_term(self.episode_length_buf, tip_pos[..., :2], rotation[:, r.rider, :2, 0],
+                                      (cause == 0).float(), self.command)
+            narrow = stance_width_term(tip_pos[..., :2], rotation[:, r.rider, :2, 0], (cause == 0).float())
+            lean = torso_lean_term(rotation[:, r.rider], (cause == 0).float())
+            hold = torch.zeros_like(extra)
+            if self.m4:
+                # Going straight means holding the heading: penalise any turning when the turn command is zero.
+                straight = (self.yaw_command == 0.).float()
+                hold = -POLICY_DT * STRAIGHT_HOLD_WEIGHT * (yaw_rate / .05).square().clamp(max=9.) * straight * (cause == 0).float()
+            terms = torch.cat((terms, extra[:, None], narrow[:, None], lean[:, None], hold[:, None]), dim=1)
+        return terms
 
     def iteration_report(self, elapsed):
         phases = wp.to_torch(self.phase_moments).sum(dim=0).cpu().numpy()
         row = self.metrics.report(elapsed, phases)
-        self.metrics = IterationMetrics(self.device, m3=self.m3, m4=self.m4)
+        if self.m4b:
+            row["yaw_curriculum"] = self.curriculum.report()
+        self.metrics = IterationMetrics(self.device, m3=self.m3, m4=self.m4, step_through=self.step_through)
         with self.scope():
             self.phase_moments.zero_()
         return row
 
     def step(self, actions, *, auto_reset=True):
-        action = actions.clamp(-1, 1)
-        wp.to_torch(self.data.ctrl).copy_((self.ctrl0 + ACTION_SCALE * action).clamp(self.ctrl_lo, self.ctrl_hi))
+        action = actions[:, :self.rig.model.nu].clamp(-1, 1)
+        targets = self.ctrl0 + ACTION_SCALE * action
+        if self.m4b:
+            end = self.rig.model.nu + M4B_PLACEMENT_ACTIONS
+            pitch, hip_yaw = placement_offsets(self.episode_length_buf, self.yaw_command,
+                                               actions[:, self.rig.model.nu:end].clamp(-1, 1))
+            if self.m4c:
+                length, turn = walking_turn_offsets(self.episode_length_buf, self.yaw_command,
+                                                    wp.to_torch(self.loads) / self.rig.weight,
+                                                    actions[:, end].clamp(-1, 1))
+                pitch += length
+                hip_yaw += turn
+            targets[:, self.hip_pitch] += pitch
+            targets[:, self.hip_yaw] += hip_yaw
+        wp.to_torch(self.data.ctrl).copy_(targets.clamp(self.ctrl_lo, self.ctrl_hi))
         if self.pushes is not None:
             push, _ = self.pushes.step(self.episode_length_buf)
             wp.to_torch(self.data.xfrc_applied)[:, self.rig.rider, :2].copy_(push)
@@ -552,6 +826,12 @@ class ClockEnv(VecEnv):
             done |= floor_end
         if self.metrics is not None:
             self.metrics.add(terms, cause, timeout, self.episode_length_buf, floor_end)
+        if self.m4b:
+            self.curriculum.finish(self.episode_length_buf, self.yaw_command, done, cause)
+        if SPEED_CHANGE_S > 0 and self.m3:
+            change = torch.rand(self.num_envs, device=self.device, generator=self.generator) < POLICY_DT / SPEED_CHANGE_S
+            fresh = M3_COMMAND_MIN + M3_COMMAND_SPAN * torch.rand(self.num_envs, device=self.device, generator=self.generator)
+            self.command.copy_(torch.where(change & ~done, fresh, self.command))
         self.last_action.copy_(action)
         if auto_reset:
             self.reset(done)

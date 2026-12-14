@@ -12,17 +12,22 @@ from time import perf_counter
 import torch
 from rsl_rl.runners import OnPolicyRunner
 
-from env import ClockEnv, HERE
+from env import ClockEnv, DirectionalTurnCurriculum, HERE, M4C_PLACEMENT_ACTIONS
 from steering import load_steering_weights
 
 ROLLOUT_STEPS = 24
 
 
-def training_config(*, hips=None):
+def training_config(*, hips=None, m4b=False, m4c=False):
     model = dict(class_name="MLPModel", hidden_dims=[256, 128, 64], activation="elu",
                  obs_normalization=True)
     actor = dict(model, distribution_cfg=dict(class_name="GaussianDistribution", init_std=.3))
-    if hips is not None:
+    if m4c:
+        actor.update(class_name="steering:PlacementActor", m4c=True)
+        actor["distribution_cfg"]["class_name"] = "steering:PlacementGaussian"
+    elif m4b:
+        actor.update(class_name="steering:PlacementActor")
+    elif hips is not None:
         actor.update(class_name="steering:SteeringActor", hips=hips)
     return dict(
         num_steps_per_env=ROLLOUT_STEPS, save_interval=50, logger="tensorboard",
@@ -40,11 +45,16 @@ class TrainingStopped(Exception):
     """Stop the runner after its current PPO update finishes."""
 
 
-def save_update(runner, out, completed):
+def save_update(runner, out, completed, curriculum=None):
     path = out / f"updates_{completed}.pt"
     temporary = out / f".{path.name}.tmp"
     try:
-        runner.save(str(temporary), infos={"completed_updates": completed})
+        info = {"completed_updates": completed}
+        if isinstance(curriculum, DirectionalTurnCurriculum):
+            info["yaw_curriculum_levels"] = curriculum.levels.copy()
+        elif curriculum is not None:
+            info["yaw_curriculum_level"] = curriculum.level
+        runner.save(str(temporary), infos=info)
         with temporary.open("rb") as file:
             os.fsync(file.fileno())
         temporary.replace(path)
@@ -87,6 +97,10 @@ def main():
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("--m3", action="store_true", help="20 s robustness environment")
     modes.add_argument("--m4", action="store_true", help="20 s steering environment")
+    modes.add_argument("--m4b", action="store_true", help="swing placement and turn-command curriculum")
+    modes.add_argument("--m4c", action="store_true", help="loaded-hip turning with per-direction curriculum")
+    parser.add_argument("--step-through", action="store_true",
+                        help="reward each stilt for landing ahead of the other (alternate, stair-like steps)")
     checkpoints = parser.add_mutually_exclusive_group()
     checkpoints.add_argument("--resume", type=Path, help="warm-start the actor and critic from a checkpoint")
     checkpoints.add_argument("--continue-from", type=Path,
@@ -112,8 +126,9 @@ def main():
     torch.manual_seed(0)
     out = HERE / "runs" / args.name
     out.mkdir(parents=True, exist_ok=False)
-    env = ClockEnv(args.envs, args.device, log_iterations=True, m3=args.m3, m4=args.m4)
-    cfg = training_config(hips=env.rig.hip_pitch if args.m4 else None)
+    env = ClockEnv(args.envs, args.device, log_iterations=True, m3=args.m3, m4=args.m4, m4b=args.m4b, m4c=args.m4c,
+                   step_through=args.step_through)
+    cfg = training_config(hips=env.rig.hip_pitch if args.m4 else None, m4b=args.m4b, m4c=args.m4c)
     if env.m3:
         # Keep the runner's initial and final saves plus the exact update milestones below.
         cfg["save_interval"] = args.iters
@@ -121,14 +136,23 @@ def main():
     # The local library lives inside this checkout. Keep the run log scoped to training.
     runner.logger.git_status_repos.clear()
     if args.continue_from is not None:
-        runner.load(str(args.continue_from), map_location=str(env.device))
+        info = runner.load(str(args.continue_from), map_location=str(env.device)) or {}
+        if env.m4b:
+            if env.m4c:
+                env.curriculum.set_levels(info.get("yaw_curriculum_levels", [0, 0]))
+            else:
+                env.curriculum.level = info.get("yaw_curriculum_level", 0)
+            env.reset(torch.ones(env.num_envs, dtype=torch.bool, device=env.device))
         print(f"Continuing from {args.continue_from}", flush=True)
     elif args.resume is not None:
-        if args.m4:
+        if env.m4:
             saved = torch.load(args.resume, weights_only=True, map_location=env.device)
             load_steering_weights(runner.alg.actor, saved["actor_state_dict"])
             load_steering_weights(runner.alg.critic, saved["critic_state_dict"])
-            if "mlp.yaw_gain" not in saved["actor_state_dict"]:
+            if args.m4c and saved["actor_state_dict"]["distribution.std_param"].numel() < env.num_actions:
+                with torch.no_grad():
+                    runner.alg.actor.distribution.std_param[-M4C_PLACEMENT_ACTIONS:] = .25
+            if "mlp.0.weight" in saved["actor_state_dict"] and "mlp.yaw_gain" not in saved["actor_state_dict"]:
                 # M3 hip samples have std near 5, which buries the bounded steering adjustment.
                 with torch.no_grad():
                     runner.alg.actor.distribution.std_param[env.rig.hip_pitch] = .3
@@ -156,7 +180,7 @@ def main():
     def save_milestone(active_runner, iteration, _losses, _stats):
         completed = iteration + 1
         if completed % 100 == 0:
-            save_update(active_runner, out, completed)
+            save_update(active_runner, out, completed, env.curriculum)
         if stop_signal is not None:
             raise TrainingStopped
 
@@ -168,9 +192,11 @@ def main():
         pass
     if stop_signal is not None:
         completed = previous_updates + len(rows)
-        path = save_update(runner, out, completed)
+        path = save_update(runner, out, completed, env.curriculum)
         print(f"{stop_signal.name}: saved {path} after {completed} complete updates", flush=True)
         raise SystemExit(128 + int(stop_signal))
+    if env.m4b and (previous_updates + len(rows)) % 100:
+        save_update(runner, out, previous_updates + len(rows), env.curriculum)
     if env.device.type == "cuda":
         torch.cuda.synchronize(env.device)
     elapsed = perf_counter() - started

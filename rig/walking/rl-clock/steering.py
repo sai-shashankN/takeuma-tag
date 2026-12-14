@@ -5,9 +5,24 @@ import math
 import torch
 from rsl_rl.models import MLPModel
 from rsl_rl.modules import EmpiricalNormalization, MLP
+from rsl_rl.modules.distribution import GaussianDistribution
 from torch import nn
+from torch.distributions import Normal
 
-from env import M4_MAX_YAW_RATE, SWING_RATIO
+from env import M4_MAX_YAW_RATE, M4B_PLACEMENT_ACTIONS, M4C_PLACEMENT_ACTIONS, SWING_RATIO
+
+
+class PlacementGaussian(GaussianDistribution):
+    """Keep exploration for the bounded steering channels near their effective targets."""
+
+    def update(self, mlp_output):
+        split = -M4C_PLACEMENT_ACTIONS
+        gait, placement = mlp_output[..., :split], mlp_output[..., split:]
+        center = placement.clamp(-1., 1.).detach() + (placement - placement.detach())
+        gait_std = self.std_param[:split].clamp(*self.std_range)
+        placement_std = self.std_param[split:].clamp(.08, .45)
+        self._distribution = Normal(torch.cat((gait, center), dim=-1),
+                                    torch.cat((gait_std, placement_std), dim=-1))
 
 
 class SteeringNormalization(EmpiricalNormalization):
@@ -52,15 +67,62 @@ class SteeringActor(MLPModel):
         self.obs_normalizer = SteeringNormalization(self.obs_dim)
 
 
+class PlacementNetwork(nn.Module):
+    """Learn two swing-target offsets and a paired hip-yaw correction."""
+
+    def __init__(self, input_dim, output_dim, *, hidden_dims, activation, m4c=False, steering_history=0):
+        super().__init__()
+        self.heading_features = 2 if m4c else 0
+        self.gait_features = input_dim - 1 - self.heading_features - steering_history
+        steering_actions = steering_history or (M4B_PLACEMENT_ACTIONS + int(m4c))
+        self.gait = MLP(self.gait_features, output_dim - steering_actions, hidden_dims, activation)
+        self.placement = MLP(input_dim, steering_actions, [32], activation)
+        nn.init.zeros_(self.placement.output_layer.weight)
+        nn.init.zeros_(self.placement.output_layer.bias)
+
+    def forward(self, obs):
+        gait_obs = obs[..., :self.gait_features]
+        yaw = obs[..., self.gait_features:self.gait_features + 1]
+        heading = obs[..., self.gait_features + 1:]
+        steering_obs = torch.cat((gait_obs, 5. * yaw, heading), dim=-1)
+        return torch.cat((self.gait(gait_obs), self.placement(steering_obs)), dim=-1)
+
+
+class PlacementActor(MLPModel):
+    def __init__(self, *args, hidden_dims, activation, m4c=False, steering_history=0, **kwargs):
+        network = dict(class_name=PlacementNetwork, hidden_dims=hidden_dims, activation=activation, m4c=m4c,
+                       steering_history=steering_history)
+        super().__init__(*args, hidden_dims=hidden_dims, activation=activation, network_cfg=network, **kwargs)
+
+
 def load_steering_weights(model, state):
     """Load an M4 network or extend an M3 input with neutral yaw parameters."""
     target = model.state_dict()
     state = dict(state)
-    for key in ("obs_normalizer._mean", "obs_normalizer._var", "obs_normalizer._std", "mlp.0.weight"):
+    if "mlp.gait.0.weight" in target and "mlp.0.weight" in state:
+        if "mlp.yaw_gain" in state:
+            raise ValueError("Warm-start the placement actor from the M3 gait checkpoint")
+        for key in list(state):
+            if key.startswith("mlp."):
+                state[f"mlp.gait.{key[4:]}"] = state.pop(key)
+        for key in target:
+            if key.startswith("mlp.placement."):
+                state[key] = target[key]
+    for key in ("obs_normalizer._mean", "obs_normalizer._var", "obs_normalizer._std",
+                "mlp.0.weight", "mlp.placement.0.weight"):
+        if key not in target:
+            continue
         old, new = state[key], target[key]
-        if old.shape[:-1] == new.shape[:-1] and old.shape[-1] + 1 == new.shape[-1]:
-            state[key] = torch.cat((old, new[..., -1:] if key != "mlp.0.weight"
-                                    else torch.zeros_like(new[..., -1:])), dim=-1)
+        if old.shape[:-1] == new.shape[:-1] and 0 < new.shape[-1] - old.shape[-1] <= 3:
+            extension = new[..., old.shape[-1]:]
+            state[key] = torch.cat((old, torch.zeros_like(extension) if key.endswith("weight")
+                                    else extension), dim=-1)
+    for key in ("distribution.std_param", "mlp.placement.2.weight", "mlp.placement.2.bias"):
+        if key not in target:
+            continue
+        old, new = state[key], target[key]
+        if old.shape[1:] == new.shape[1:] and 0 < new.shape[0] - old.shape[0] <= 4:
+            state[key] = torch.cat((old, new[old.shape[0]:]), dim=0)
     if "mlp.yaw_gain" in target and "mlp.yaw_gain" not in state:
         state["mlp.yaw_gain"] = torch.zeros_like(target["mlp.yaw_gain"])
     model.load_state_dict(state)
