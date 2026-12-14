@@ -1,0 +1,7 @@
+{
+ "n": 5,
+ "run": "m3-baseline",
+ "checkpoint": "rl-clock/runs/m1-a/model_1500.pt",
+ "mean_catches": 40.75,
+ "mean_upright_s": 16.725000000000755
+}

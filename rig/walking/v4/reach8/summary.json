@@ -1,0 +1,142 @@
+{
+  "baseline": {
+    "seeds": 8,
+    "falls": 8,
+    "mean_catches": 5.125,
+    "max_catches": 6,
+    "mean_end_s": 3.2069999999998684,
+    "mean_peak_vx": 1.7311978380727369,
+    "max_peak_vx": 1.9084365568316461,
+    "shortfall_per_catch": [
+      {
+        "catch": 1,
+        "n": 8,
+        "median_mm": 71.99199729239734
+      },
+      {
+        "catch": 2,
+        "n": 8,
+        "median_mm": 117.89939382728065
+      },
+      {
+        "catch": 3,
+        "n": 8,
+        "median_mm": 75.23335003563281
+      },
+      {
+        "catch": 4,
+        "n": 7,
+        "median_mm": 199.84116749490232
+      },
+      {
+        "catch": 5,
+        "n": 5,
+        "median_mm": 400.8995316263003
+      },
+      {
+        "catch": 6,
+        "n": 5,
+        "median_mm": 926.5890232946477
+      }
+    ],
+    "reached": {
+      "4": 7,
+      "8": 0
+    },
+    "milestone": {
+      "4": 0,
+      "8": 0
+    },
+    "best_seed": 2,
+    "catch2_shortfall_mm": 117.89939382728065,
+    "catch2_height_shortfall_mm": 116.20018825303771,
+    "six_catch_seeds": 5,
+    "speed_pass_seeds": [],
+    "walking_speed_range": [
+      0.2173514094862981,
+      1.9084365568316461
+    ],
+    "pre_catch2_tilt_seeds": [],
+    "lift_margin_pass_seeds": [],
+    "second_lift_margin_pass_seeds": [],
+    "stalls": 0
+  },
+  "trial": {
+    "seeds": 8,
+    "falls": 8,
+    "mean_catches": 3.0,
+    "max_catches": 3,
+    "mean_end_s": 2.8769999999999047,
+    "mean_peak_vx": 1.2211378656861198,
+    "max_peak_vx": 1.5423566552246717,
+    "shortfall_per_catch": [
+      {
+        "catch": 1,
+        "n": 8,
+        "median_mm": 71.99199729239734
+      },
+      {
+        "catch": 2,
+        "n": 8,
+        "median_mm": 119.10449405654936
+      },
+      {
+        "catch": 3,
+        "n": 8,
+        "median_mm": 69.94707257633823
+      }
+    ],
+    "reached": {
+      "4": 0,
+      "8": 0
+    },
+    "milestone": {
+      "4": 0,
+      "8": 0
+    },
+    "best_seed": 2,
+    "catch2_shortfall_mm": 119.10449405654936,
+    "catch2_height_shortfall_mm": 117.12455744875055,
+    "six_catch_seeds": 0,
+    "speed_pass_seeds": [],
+    "walking_speed_range": [
+      0.20963912048459926,
+      1.5423566552246717
+    ],
+    "pre_catch2_tilt_seeds": [],
+    "lift_margin_pass_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "second_lift_margin_pass_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "stalls": 0
+  },
+  "gate": {
+    "mean_catches": false,
+    "catch2_shortfall": false,
+    "six_catch_seeds": false,
+    "walking_speed": false,
+    "lift_margin": true,
+    "no_pre_catch2_tilt": true
+  },
+  "passed": false,
+  "stop": {
+    "mean_catches": true,
+    "catch2_shortfall": true
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "baseline": {
+    "seeds": 8,
+    "falls": 8,
+    "mean_catches": 5.125,
+    "max_catches": 6,
+    "mean_end_s": 3.2069999999998684,
+    "mean_peak_vx": 1.7311978380727369,
+    "max_peak_vx": 1.9084365568316461,
+    "shortfall_per_catch": [
+      {
+        "catch": 1,
+        "n": 8,
+        "median_mm": 71.99199729239734
+      },
+      {
+        "catch": 2,
+        "n": 8,
+        "median_mm": 117.89939382728065
+      },
+      {
+        "catch": 3,
+        "n": 8,
+        "median_mm": 75.23335003563281
+      },
+      {
+        "catch": 4,
+        "n": 7,
+        "median_mm": 199.84116749490232
+      },
+      {
+        "catch": 5,
+        "n": 5,
+        "median_mm": 400.8995316263003
+      },
+      {
+        "catch": 6,
+        "n": 5,
+        "median_mm": 926.5890232946477
+      }
+    ],
+    "reached": {
+      "4": 7,
+      "8": 0
+    },
+    "milestone": {
+      "4": 0,
+      "8": 0
+    },
+    "best_seed": 2,
+    "catch2_shortfall_mm": 117.89939382728065,
+    "catch2_height_shortfall_mm": 116.20018825303771,
+    "six_catch_seeds": 5,
+    "speed_pass_seeds": [],
+    "walking_speed_range": [
+      0.2173514094862981,
+      1.9084365568316461
+    ],
+    "pre_catch2_tilt_seeds": []
+  },
+  "trial": {
+    "seeds": 8,
+    "falls": 8,
+    "mean_catches": 1.0,
+    "max_catches": 1,
+    "mean_end_s": 2.5799999999999375,
+    "mean_peak_vx": 1.601871887167686,
+    "max_peak_vx": 1.617369894835267,
+    "shortfall_per_catch": [
+      {
+        "catch": 1,
+        "n": 8,
+        "median_mm": 71.99199729239734
+      }
+    ],
+    "reached": {
+      "4": 0,
+      "8": 0
+    },
+    "milestone": {
+      "4": 0,
+      "8": 0
+    },
+    "best_seed": 2,
+    "catch2_shortfall_mm": null,
+    "catch2_height_shortfall_mm": null,
+    "six_catch_seeds": 0,
+    "speed_pass_seeds": [],
+    "walking_speed_range": [
+      0.2173514094862981,
+      1.617369894835267
+    ],
+    "pre_catch2_tilt_seeds": []
+  },
+  "gate": {
+    "mean_catches": false,
+    "catch2_shortfall": false,
+    "six_catch_seeds": false,
+    "walking_speed": false,
+    "no_pre_catch2_tilt": true
+  },
+  "passed": false,
+  "stop": {
+    "mean_catches": true,
+    "catch2_shortfall": false
+  }
+}

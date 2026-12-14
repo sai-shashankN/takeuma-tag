@@ -1,0 +1,1 @@
+Pole top carried forward (target None deg): seed 0 makes 4 catches, up 3.2 s.

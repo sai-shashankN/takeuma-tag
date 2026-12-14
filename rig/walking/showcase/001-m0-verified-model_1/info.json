@@ -1,0 +1,7 @@
+{
+ "n": 1,
+ "run": "m0-verified",
+ "checkpoint": "rl-clock/runs/m0-verified/model_1.pt",
+ "mean_catches": 0.0,
+ "mean_upright_s": 1.460000000000001
+}

@@ -1,0 +1,1 @@
+Seed 0 makes 4 catches at 1× swing drive with a 220 ms fallback.

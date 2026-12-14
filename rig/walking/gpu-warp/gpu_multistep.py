@@ -153,6 +153,7 @@ class MultiStepRollout(G.Rollout):
         for k, col in zip(MS_KEYS, P[:, n0:].unbind(1)):
             setattr(self, "p_" + k, col.clone())
         self.back_tilt = torch.full((N,), -90., **fo)
+        self.back_timer = torch.zeros((N, 2), **fo)
         self.catch_fix = self.p_catch_fix > .5
         self.short_start = self.p_short_start > .5
         self.soft_on = self.p_soft_s > 0.
@@ -679,7 +680,9 @@ class MultiStepRollout(G.Rollout):
         back = torch.rad2deg(torch.atan2(-ax[..., 0], ax[..., 2]))
         back = torch.where(grounded, back, torch.full_like(back, -90.))
         self.back_tilt = torch.where(active, torch.maximum(self.back_tilt, back.amax(1)), self.back_tilt)
-        fall = fall | (active & (back.amax(1) > self.p_back_tilt_max))
+        # relaxed rule (step_multistep.BACK_HOLD_*): up to back_tilt_max (6 deg) at touchdown, but not > 2 deg for > 150 ms
+        self.back_timer = torch.where(grounded & (back > 2.), self.back_timer + TICK, torch.zeros_like(self.back_timer))
+        fall = fall | (active & ((back.amax(1) > self.p_back_tilt_max) | (self.back_timer.amax(1) > .15)))
         self.fell = self.fell | fall
         self.post_tick(caps, active)
         stop = active & (fall | self.premature)

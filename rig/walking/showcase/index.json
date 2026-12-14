@@ -1,0 +1,64 @@
+{
+ "seen": [
+  "m0-mount:1797225435",
+  "m0-verified:1797225619",
+  "m0-gpu:1797225912",
+  "m0-39-logging:1797226239",
+  "m1-a-0:1797229182",
+  "m1-a-500:1797229260",
+  "m1-a-1000:1797229341",
+  "m1-a-1500:1797229422",
+  "m1-a-1999:1797229502",
+  "m3-m1-regression:1797229858",
+  "m3-baseline:1797229861",
+  "m3-baseline:1797229927"
+ ],
+ "entries": [
+  {
+   "n": 1,
+   "run": "m0-verified",
+   "checkpoint": "rl-clock/runs/m0-verified/model_1.pt",
+   "mean_catches": 0.0,
+   "mean_upright_s": 1.460000000000001
+  },
+  {
+   "n": 2,
+   "run": "m1-a-500",
+   "checkpoint": "rl-clock/runs/m1-a/model_500.pt",
+   "mean_catches": 22.0,
+   "mean_upright_s": 10.000000000000009
+  },
+  {
+   "n": 3,
+   "run": "m1-a-1000",
+   "checkpoint": "rl-clock/runs/m1-a/model_1000.pt",
+   "mean_catches": 23.5,
+   "mean_upright_s": 10.000000000000009
+  },
+  {
+   "n": 4,
+   "run": "m1-a-1500",
+   "checkpoint": "rl-clock/runs/m1-a/model_1500.pt",
+   "mean_catches": 24.75,
+   "mean_upright_s": 10.000000000000009
+  },
+  {
+   "n": 5,
+   "run": "m3-baseline",
+   "checkpoint": "rl-clock/runs/m1-a/model_1500.pt",
+   "mean_catches": 40.75,
+   "mean_upright_s": 16.725000000000755
+  },
+  {
+   "n": 6,
+   "run": "m3-baseline",
+   "checkpoint": "rl-clock/runs/m1-a/model_1500.pt",
+   "mean_catches": 40.875,
+   "mean_upright_s": 17.3475000000006
+  }
+ ],
+ "best_score": [
+  40.875,
+  17.3475000000006
+ ]
+}

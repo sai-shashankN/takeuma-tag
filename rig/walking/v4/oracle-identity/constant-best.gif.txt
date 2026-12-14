@@ -1,0 +1,1 @@
+The constant schedule matches the base walk with 6 catches and ends at 3.516 seconds on start 2.

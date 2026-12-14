@@ -21,10 +21,13 @@ import step_cp_plant as cp
 from step_capture import OMEGA
 
 OUT = event.HERE / "step-part9"
-P = dict(arc_clear=.03, arc_gain=1.4, soft_s=.10, soft_gap=.001, margin=.04, load_s=.02, load_share=.45, press=.004, hand_pull=60., min_swing_frac=.6, swing_s=.30, descent_s=.06, lift_m=.08, min_step=.10, max_step=.35, back_tilt_max=2.0,
+P = dict(arc_clear=.03, arc_gain=1.4, soft_s=.10, soft_gap=.001, margin=.04, load_s=.02, load_share=.45, press=.004, hand_pull=60., min_swing_frac=.6, swing_s=.30, descent_s=.06, lift_m=.08, min_step=.10, max_step=.35, back_tilt_max=6.0,
          land_pitch=-.17, knee_drop=.03, body_lean=1.0, lateral=.012,
          horizon_s=4.0, v_ref=.40, v_gain=.25, lean_gain=1.5, catch_fix=True, short_start=False, catch_gain=2., rear_soft=0., catch_cancel=2.,
          reach_lift_m=0., reach_descent_s=0.)
+
+
+BACK_HOLD_DEG, BACK_HOLD_S = 2.0, .15
 
 
 class MultiStep(cp.CapturePlant):
@@ -392,18 +395,23 @@ def run(ref, frozen, seed, p=None, record=False, *, controller=MultiStep):
     ctrl.max_back_tilt = 0.
     ctrl.tilt_fail = False
     tilt_limit = float(ctrl.p.get("back_tilt_max", P["back_tilt_max"]))
+    back_timer = np.zeros(2)
     def sample_slip(data,dt):
         if observe is not None:
             observe(data,dt)
-        # Owner's rule: a stilt on the ground must never lean back past vertical (tip ahead of the top); a rider
-        # behind his planted stilt can only recover with a reverse manoeuvre, so the run counts as a fall.
+        # Owner's rule (his own landing pose has the stilt ~3 deg back): a planted stilt may land
+        # leaning back up to BACK_TILT_MAX (6 deg) while the body vaults over it, but it is a fall if it leans back
+        # more than that, or stays more than BACK_HOLD_DEG (2 deg) back for longer than BACK_HOLD_S (150 ms).
         for side in range(2):
             if data.geom_xpos[ref.tip[side]][2] < .03:
                 ax = data.xmat[ref.pole[side]].reshape(3, 3)[:, 2]
                 back = float(np.degrees(np.arctan2(-ax[0], ax[2])))
                 ctrl.max_back_tilt = max(ctrl.max_back_tilt, back)
-                if back > tilt_limit:
+                back_timer[side] = back_timer[side] + dt if back > BACK_HOLD_DEG else 0.
+                if back > tilt_limit or back_timer[side] > BACK_HOLD_S:
                     ctrl.tilt_fail = True
+            else:
+                back_timer[side] = 0.
         if not ctrl.steps:
             return
         _,loads,_ = ref.rig.loads()

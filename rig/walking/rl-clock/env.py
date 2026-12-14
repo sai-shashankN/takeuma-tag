@@ -1,0 +1,501 @@
+"""Clock-conditioned environment for the mounted v4.2 rig."""
+
+import hashlib
+import json
+import os
+from contextlib import contextmanager
+from pathlib import Path
+
+import mujoco
+import mujoco_warp as mjw
+import numpy as np
+import torch
+import warp as wp
+from rsl_rl.env import VecEnv
+from tensordict import TensorDict
+
+HERE = Path(__file__).resolve().parent
+MODEL = HERE.parents[1] / "takeuma_v4.2.xml"
+DT = .002
+DECIMATION = 10
+POLICY_DT = DT * DECIMATION
+EPISODE_STEPS = round(10 / POLICY_DT)
+PERIOD_S = .8
+SWING_RATIO = .4
+ACTION_SCALE = .3
+HOLD_STEPS = round(.15 / DT)
+TILT_COS = 2 ** -.5
+BACK_ANGLE = float(np.deg2rad(6))
+BACK_HOLD_ANGLE = float(np.deg2rad(2))
+CONTACT_N = 1.
+LIFTOFF_CLEARANCE_M = .01
+PELVIS_HEIGHT_FRACTION = .75
+FALL_CAUSES = ("", "torso_tilt", "pelvis_height", "body_floor", "back_lean_angle",
+               "back_lean_hold", "physics_error")
+TERMINATIONS = ("timeout", *FALL_CAUSES[1:])
+REWARD_TERMS = ("speed_tracking", "swing_contact", "stance_slip", "alive", "upright",
+                "pelvis_height", "action_rate", "torque", "energy")
+M3_START_X = -3.6
+M3_EDGE_X = 3.8
+M3_EPISODE_STEPS = round(20 / POLICY_DT)
+M3_COMMAND_MIN = .2
+M3_COMMAND_SPAN = .4
+M3_CLEARANCE_M = .08
+M3_MID_SWING_SIGMA = .07
+
+
+class Rig:
+    def __init__(self):
+        self.model = mujoco.MjModel.from_xml_path(str(MODEL))
+        mount = json.loads((HERE.parent / "v4" / "mount-v4.2.json").read_text())
+        if hashlib.sha256(MODEL.read_bytes()).hexdigest() != mount["model_sha256"]:
+            raise ValueError("The mount pose was saved for a different rig")
+        m = self.model
+        if m.opt.timestep != DT or not np.all((m.actuator_gaintype == 0) & (m.actuator_biastype == 1)):
+            raise ValueError("Expected 2 ms physics and position servos")
+        self.q0 = np.asarray(mount["qpos"])
+        self.ctrl0 = np.asarray(mount["ctrl"])
+        joints = m.actuator_trnid[:, 0]
+        self.qadr = m.jnt_qposadr[joints]
+        self.dadr = m.jnt_dofadr[joints]
+        self.rider = m.body("rider").id
+        self.base_dof = int(m.joint("rider_base").dofadr[0])
+        self.floor = m.geom("floor").id
+        self.tips = [m.geom(side + "_tip").id for side in ("left", "right")]
+        self.poles = [int(m.geom_bodyid[tip]) for tip in self.tips]
+        self.radii = m.geom_size[self.tips, 0]
+        d = self.mounted_data()
+        self.floor_z = float(d.geom_xpos[self.floor, 2])
+        self.height = float(d.xpos[self.rider, 2] - self.floor_z)
+        self.weight = float(m.body_mass.sum() * abs(m.opt.gravity[2]))
+        self.minimum_height = self.floor_z + PELVIS_HEIGHT_FRACTION * self.height
+
+    def mounted_data(self):
+        d = mujoco.MjData(self.model)
+        d.qpos[:] = self.q0
+        d.ctrl[:] = self.ctrl0
+        mujoco.mj_forward(self.model, d)
+        return d
+
+    def reset_sample(self, generator, count, device, noisy=True, *, m3=False):
+        def uniform(shape):
+            return torch.rand(shape, generator=generator, device=device)
+
+        q = torch.as_tensor(self.q0, dtype=torch.float32, device=device).repeat(count, 1)
+        v = torch.zeros((count, self.model.nv), device=device)
+        if noisy:
+            q[:, self.qadr] += .01 * (2 * uniform((count, self.model.nu)) - 1)
+            v[:, self.dadr] = .05 * (2 * uniform((count, self.model.nu)) - 1)
+            v[:, self.base_dof] = .3 * uniform((count,))
+        if m3:
+            q[:, self.model.joint("rider_base").qposadr[0]] = M3_START_X
+        if m3:
+            return q, v, M3_COMMAND_MIN + M3_COMMAND_SPAN * uniform((count,))
+        return q, v, .2 + .3 * uniform((count,))
+
+
+def clock(steps):
+    phase = steps * (POLICY_DT / PERIOD_S)
+    return torch.stack((phase, phase + .5), dim=1) % 1.
+
+
+def reward_terms(steps, command, speed, load, tip_vxy, up_z, height_delta,
+                 torque, joint_v, action_delta, alive, *, clearance=None):
+    phase = clock(steps)
+    swing = torch.sigmoid(16 * (torch.cos(2 * torch.pi * (phase - SWING_RATIO / 2))
+                                - np.cos(np.pi * SWING_RATIO)))
+    terms = (
+        2. * torch.exp(-((speed - command) / .2).square()),
+        -.65 * (swing * load).sum(dim=1),
+        -.65 * ((1 - swing) * tip_vxy.square().sum(dim=-1)).sum(dim=1),
+        .3 * alive,
+        -.5 * (1 - up_z),
+        -4. * height_delta.square(),
+        -.05 * action_delta.square().mean(dim=1),
+        -1e-5 * torque.square().mean(dim=1),
+        -1e-4 * (torque * joint_v).abs().mean(dim=1),
+    )
+    if clearance is not None:
+        from_mid_swing = (phase - SWING_RATIO / 2 + .5) % 1. - .5
+        mid_swing = torch.exp(-.5 * (from_mid_swing / M3_MID_SWING_SIGMA).square())
+        height_score = (clearance / M3_CLEARANCE_M).clamp(0., 1.)
+        terms += (.15 * (mid_swing * height_score).sum(dim=1) * alive,)
+    return POLICY_DT * torch.stack(terms, dim=1)
+
+
+class PushSchedule:
+    """World-frame horizontal force at the rider COM, held for whole policy steps."""
+
+    def __init__(self, count, device, seed):
+        self.count = count
+        self.device = device
+        self.rng = torch.Generator(device=device).manual_seed(seed)
+        self.next_step = torch.zeros(count, device=device, dtype=torch.long)
+        self.end_step = torch.zeros_like(self.next_step)
+        self.force = torch.zeros((count, 2), device=device)
+
+    def reset(self, mask):
+        delay = torch.randint(100, 201, (self.count,), device=self.device, generator=self.rng)
+        self.next_step.copy_(torch.where(mask, delay, self.next_step))
+        self.end_step.masked_fill_(mask, 0)
+        self.force.masked_fill_(mask[:, None], 0.)
+
+    def step(self, steps):
+        start = steps == self.next_step
+        delay = torch.randint(100, 201, (self.count,), device=self.device, generator=self.rng)
+        duration = torch.randint(5, 11, (self.count,), device=self.device, generator=self.rng)
+        draws = torch.rand((2, self.count), device=self.device, generator=self.rng)
+        magnitude, angle = 30. + 30. * draws[0], 2 * torch.pi * draws[1]
+        force = magnitude[:, None] * torch.stack((angle.cos(), angle.sin()), dim=1)
+        self.next_step.copy_(torch.where(start, steps + delay, self.next_step))
+        self.end_step.copy_(torch.where(start, steps + duration, self.end_step))
+        self.force.copy_(torch.where(start[:, None], force, self.force))
+        return torch.where((steps < self.end_step)[:, None], self.force, 0.), start
+
+
+def phase_summary(moments):
+    events = {}
+    for kind, group in zip(("liftoff", "touchdown"), moments.reshape(2, 2, 3), strict=True):
+        events[kind] = {}
+        for side, (count, sine, cosine) in zip(("left", "right"), group, strict=True):
+            events[kind][side] = dict(
+                count=int(count), mean_phase_cycles=float(np.arctan2(sine, cosine) / (2 * np.pi) % 1)
+                if count and np.hypot(sine, cosine) > 1e-6 else None)
+    return events
+
+
+class IterationMetrics:
+    """Accumulate policy steps and completed episodes without synchronizing the device per step."""
+
+    def __init__(self, device, *, m3=False):
+        self.reward_names = (*REWARD_TERMS, "mid_swing_clearance") if m3 else REWARD_TERMS
+        self.termination_names = (*TERMINATIONS, "floor_end") if m3 else TERMINATIONS
+        self.reward = torch.zeros(len(self.reward_names), device=device)
+        self.counts = torch.zeros(len(self.termination_names), dtype=torch.long, device=device)
+        self.fall_reasons = torch.arange(1, len(TERMINATIONS), device=device)
+        self.episode_steps = torch.zeros((), dtype=torch.long, device=device)
+        self.nonfinite = torch.zeros((), dtype=torch.long, device=device)
+        self.steps = 0
+
+    def add(self, terms, cause, timeout, episode_steps, floor_end=None):
+        self.steps += len(cause)
+        finite = torch.isfinite(terms).all(dim=1) & torch.isfinite(terms.sum(dim=1))
+        self.nonfinite += (~finite).sum()
+        self.reward += torch.where(finite[:, None], terms, 0.).sum(dim=0)
+        done = timeout | (cause != 0)
+        if floor_end is not None:
+            done |= floor_end
+            self.counts[-1] += floor_end.sum()
+        self.episode_steps += (episode_steps * done).sum()
+        self.counts[0] += timeout.sum()
+        self.counts[1:len(TERMINATIONS)] += (cause[:, None] == self.fall_reasons).sum(dim=0)
+
+    def report(self, elapsed, phases):
+        counts = self.counts.tolist()
+        bad = int(self.nonfinite)
+        return dict(
+            env_steps=self.steps, env_steps_per_s=self.steps / elapsed,
+            mean_episode_length_s=float(self.episode_steps) * POLICY_DT / sum(counts) if sum(counts) else None,
+            termination_counts=dict(zip(self.termination_names, counts, strict=True)),
+            mean_reward_terms={
+                k: v / (self.steps - bad) if self.steps > bad else None
+                for k, v in zip(self.reward_names, self.reward.tolist(), strict=True)},
+            nonfinite_rewards=bad, clock_period_s=PERIOD_S, phases=phase_summary(phases))
+
+
+class Observation:
+    def __init__(self, rig, device):
+        self.rig = rig
+        self.qadr = torch.as_tensor(rig.qadr, dtype=torch.long, device=device)
+        self.dadr = torch.as_tensor(rig.dadr, dtype=torch.long, device=device)
+        self.tip_ids = torch.as_tensor(rig.tips, dtype=torch.long, device=device)
+        self.neutral = torch.as_tensor(rig.q0[rig.qadr], dtype=torch.float32, device=device)
+        self.tip_floor = torch.as_tensor(rig.radii + rig.floor_z, dtype=torch.float32, device=device)
+
+    def __call__(self, qpos, qvel, xpos, xmat, geom, last_action, steps, command):
+        r = self.rig
+        rotation = xmat[:, r.rider]
+        # Free-joint translation is world-frame and angular velocity is body-frame.
+        base = qvel[:, r.base_dof:r.base_dof + 6]
+        body_velocity = (rotation.transpose(-1, -2) @ base[:, :3, None]).squeeze(-1)
+        phase = 2 * torch.pi * clock(steps)
+        tips = geom.index_select(1, self.tip_ids)
+        policy = torch.cat((
+            -rotation[:, 2, :], base[:, 3:], body_velocity, qpos.index_select(1, self.qadr) - self.neutral,
+            qvel.index_select(1, self.dadr), last_action, phase.sin(), phase.cos(),
+            tips[..., 2] - self.tip_floor, tips[..., 0] - xpos[:, r.rider, 0:1],
+            command[:, None],
+        ), dim=1)
+        return TensorDict({"policy": policy}, batch_size=[qpos.shape[0]])
+
+
+@wp.kernel
+def floor_contacts(nacon: wp.array[int], pairs: wp.array[wp.vec2i], worlds: wp.array[int],
+                   address: wp.array2d[int], force: wp.array[wp.spatial_vector],
+                   floor: int, left: int, right: int,
+                   loads: wp.array2d[float], body_hit: wp.array[int]):
+    c = wp.tid()
+    if c < nacon[0] and address[c, 0] >= 0:
+        pair = pairs[c]
+        if pair[0] == floor or pair[1] == floor:
+            other = pair[1] if pair[0] == floor else pair[0]
+            w = worlds[c]
+            normal = force[c][0]
+            if other == left:
+                wp.atomic_add(loads, w, 0, normal)
+            elif other == right:
+                wp.atomic_add(loads, w, 1, normal)
+            elif normal > 0.0:
+                wp.atomic_max(body_hit, w, 1)
+
+
+@wp.kernel
+def detect_fall(xpos: wp.array2d[wp.vec3], xmat: wp.array2d[wp.mat33], loads: wp.array2d[float],
+                hit: wp.array[int], overflow: wp.array[int], rider: int, left: int, right: int,
+                minimum_height: float, tilt_cos: float, back_angle: float, hold_angle: float,
+                hold_steps: int, contact_n: float, dwell: wp.array2d[int], cause: wp.array[int]):
+    w = wp.tid()
+    reason = int(0)
+    for side in range(2):
+        pole = left if side == 0 else right
+        rotation = xmat[w, pole]
+        lean = wp.atan2(-rotation[0, 2], rotation[2, 2])
+        grounded = loads[w, side] >= contact_n
+        dwell[w, side] = dwell[w, side] + 1 if grounded and lean > hold_angle else 0
+        if grounded and lean > back_angle:
+            reason = 4
+        elif dwell[w, side] > hold_steps and reason == 0:
+            reason = 5
+    if xmat[w, rider][2, 2] < tilt_cos:
+        reason = 1
+    elif xpos[w, rider][2] < minimum_height:
+        reason = 2
+    elif hit[w] != 0:
+        reason = 3
+    if overflow[w] != 0:
+        reason = 6
+    if cause[w] == 0:
+        cause[w] = reason
+
+
+@wp.kernel
+def record_phases(times: wp.array[float], xpos: wp.array2d[wp.vec3], loads: wp.array2d[float],
+                  cause: wp.array[int], left: int, right: int, floor: float, left_r: float,
+                  right_r: float, dt: float, period: float, contact_n: float, clearance_m: float,
+                  state: wp.array2d[int], moments: wp.array3d[float]):
+    w, side = wp.tid()
+    if cause[w] != 0:
+        return
+    tip = left if side == 0 else right
+    radius = left_r if side == 0 else right_r
+    height = xpos[w, tip][2] - floor - radius
+    grounded = loads[w, side] >= contact_n
+    event = int(-1)
+    if grounded:
+        if state[w, side] == 2:
+            event = 2 + side
+        state[w, side] = 1
+    elif state[w, side] == 1 and height >= clearance_m:
+        state[w, side] = 2
+        event = side
+    if event >= 0:
+        angle = 6.283185307179586 * ((times[w] - dt) / period + float(side) * .5)
+        moments[w, event, 0] += 1.0
+        moments[w, event, 1] += wp.sin(angle)
+        moments[w, event, 2] += wp.cos(angle)
+
+
+class ClockEnv(VecEnv):
+    """Batched Warp physics with torch observations, rewards and masked resets."""
+
+    def __init__(self, num_envs, device, seed=0, log_iterations=False, *, m3=False):
+        # Keep generated kernels in this workspace by default.
+        wp.config.kernel_cache_dir = os.environ.get("WARP_CACHE_PATH", str(HERE / "runs" / ".warp-cache"))
+        wp.init()
+        self.device = torch.device(device)
+        if self.device.type == "cuda" and self.device.index is None:
+            self.device = torch.device("cuda", torch.cuda.current_device())
+        self.wp_device = wp.get_device(str(self.device))
+        self.num_envs = num_envs
+        self.m3 = m3
+        self.rig = r = Rig()
+        self.observe = Observation(r, self.device)
+        self.pole_ids = torch.as_tensor(r.poles, device=self.device)
+        self.root_ids = torch.as_tensor(r.model.body_rootid[r.poles], dtype=torch.long, device=self.device)
+        self.num_actions = r.model.nu
+        self.max_episode_length = M3_EPISODE_STEPS if m3 else EPISODE_STEPS
+        self.cfg = dict(period_s=PERIOD_S, swing_ratio=SWING_RATIO, action_scale=ACTION_SCALE,
+                        policy_dt=POLICY_DT, episode_s=10)
+        if m3:
+            self.cfg.update(episode_s=20, start_x=M3_START_X, floor_end_x=M3_EDGE_X,
+                            command_mps=(.2, .6), push_n=(30, 60), push_s=(.1, .2),
+                            push_interval_s=(2, 4), mid_swing_clearance_m=M3_CLEARANCE_M)
+        self.generator = torch.Generator(device=self.device).manual_seed(seed)
+        self.pushes = PushSchedule(num_envs, self.device, seed + 1) if m3 else None
+        self.last_action = torch.zeros((num_envs, self.num_actions), device=self.device)
+        self.episode_length_buf = torch.zeros(num_envs, dtype=torch.long, device=self.device)
+        self.command = torch.zeros(num_envs, device=self.device)
+        self.metrics = IterationMetrics(self.device, m3=m3) if log_iterations else None
+        self.ctrl0 = self.tensor(r.ctrl0)
+        self.ctrl_lo, self.ctrl_hi = self.tensor(r.model.actuator_ctrlrange.T)
+        with self.scope():
+            self.model = mjw.put_model(r.model)
+            self.data = mjw.put_data(r.model, r.mounted_data(), nworld=num_envs, nconmax=64, njmax=256)
+            n = self.data.naconmax
+            self.contact_ids = wp.from_torch(torch.arange(n, dtype=torch.int32, device=self.device))
+            self.contact_forces = wp.zeros(n, dtype=wp.spatial_vector)
+            self.loads = wp.zeros((num_envs, 2), dtype=float)
+            self.body_hit = wp.zeros(num_envs, dtype=int)
+            self.dwell = wp.zeros((num_envs, 2), dtype=int)
+            self.cause = wp.zeros(num_envs, dtype=int)
+            self.contact_state = wp.zeros((num_envs, 2), dtype=int)
+            self.phase_moments = wp.zeros((num_envs, 4, 3), dtype=float)
+            self.graph = None
+            mask = torch.ones(num_envs, dtype=torch.bool, device=self.device)
+            initial = r.reset_sample(self.generator, num_envs, self.device, m3=m3)
+            self.reset(mask, sample=initial)
+            if self.wp_device.is_cuda:
+                # Compile/load the same kernels before capturing them.
+                self.physics()
+                self.reset(mask, sample=initial)
+                self.phase_moments.zero_()
+                # Capture on Warp's own stream: torch's default (legacy) stream cannot be captured.
+                torch.cuda.synchronize(self.device)
+                self.capture_stream = wp.Stream(self.wp_device)
+                with wp.ScopedStream(self.capture_stream), wp.ScopedCapture() as capture:
+                    self.physics()
+                wp.synchronize_device(self.wp_device)
+                self.graph = capture.graph
+
+    @contextmanager
+    def scope(self):
+        with wp.ScopedDevice(self.wp_device):
+            if self.wp_device.is_cuda:
+                with wp.ScopedStream(wp.stream_from_torch(torch.cuda.current_stream(self.device))):
+                    yield
+            else:
+                yield
+
+    def tensor(self, value):
+        return torch.as_tensor(value, dtype=torch.float32, device=self.device)
+
+    def reset(self, mask, noisy=True, sample=None):
+        r, d = self.rig, self.data
+        q, v, command = (r.reset_sample(self.generator, self.num_envs, self.device, noisy, m3=self.m3)
+                         if sample is None else sample)
+        col = mask[:, None]
+        with self.scope():
+            mjw.reset_data(self.model, d, wp.from_torch(mask))
+            for array, values in ((d.qpos, q), (d.qvel, v), (d.ctrl, self.ctrl0)):
+                target = wp.to_torch(array)
+                target.copy_(torch.where(col, values, target))
+            wp.to_torch(self.dwell).masked_fill_(col, 0)
+            wp.to_torch(self.cause).masked_fill_(mask, 0)
+            wp.to_torch(self.contact_state).masked_fill_(col, 0)
+            mjw.kinematics(self.model, d)
+        self.last_action.masked_fill_(col, 0)
+        self.episode_length_buf.masked_fill_(mask, 0)
+        self.command.copy_(torch.where(mask, command, self.command))
+        if self.pushes is not None:
+            self.pushes.reset(mask)
+
+    def contacts(self):
+        d, r = self.data, self.rig
+        self.loads.zero_()
+        self.body_hit.zero_()
+        mjw.contact_force(self.model, d, self.contact_ids, False, self.contact_forces)
+        wp.launch(floor_contacts, d.naconmax, inputs=[
+            d.nacon, d.contact.geom, d.contact.worldid, d.contact.efc_address,
+            self.contact_forces, r.floor, *r.tips, self.loads, self.body_hit,
+        ])
+
+    def physics(self):
+        d, r = self.data, self.rig
+        self.cause.zero_()
+        for _ in range(DECIMATION):
+            mjw.step(self.model, d)
+            # Cached contacts and pose describe the start of this physics step.
+            self.contacts()
+            wp.launch(detect_fall, self.num_envs, inputs=[
+                d.xpos, d.xmat, self.loads, self.body_hit, d.overflow, r.rider, *r.poles,
+                r.minimum_height, TILT_COS, BACK_ANGLE, BACK_HOLD_ANGLE, HOLD_STEPS,
+                CONTACT_N, self.dwell, self.cause,
+            ])
+            if self.metrics is not None:
+                wp.launch(record_phases, (self.num_envs, 2), inputs=[
+                    d.time, d.geom_xpos, self.loads, self.cause, *r.tips, r.floor_z, *r.radii,
+                    DT, PERIOD_S, CONTACT_N, LIFTOFF_CLEARANCE_M, self.contact_state, self.phase_moments,
+                ])
+        mjw.forward(self.model, d)
+        self.contacts()
+
+    def get_observations(self):
+        d = self.data
+        return self.observe(*(wp.to_torch(a) for a in (d.qpos, d.qvel, d.xpos, d.xmat, d.geom_xpos)),
+                            self.last_action, self.episode_length_buf, self.command)
+
+    def rewards(self, action, cause):
+        d, r = self.data, self.rig
+        v = wp.to_torch(d.qvel)
+        xpos = wp.to_torch(d.xpos)
+        rotation = wp.to_torch(d.xmat)
+        load = wp.to_torch(self.loads) / r.weight
+        spatial = wp.to_torch(d.cvel).index_select(1, self.pole_ids)
+        tip_pos = wp.to_torch(d.geom_xpos).index_select(1, self.observe.tip_ids)
+        offset = tip_pos - wp.to_torch(d.subtree_com).index_select(1, self.root_ids)
+        tip_v = spatial[..., 3:] + torch.linalg.cross(spatial[..., :3], offset)
+        torque = wp.to_torch(d.actuator_force)
+        joint_v = v.index_select(1, self.observe.dadr)
+        return reward_terms(self.episode_length_buf, self.command, v[:, r.base_dof], load,
+                            tip_v[..., :2], rotation[:, r.rider, 2, 2],
+                            xpos[:, r.rider, 2] - r.floor_z - r.height, torque, joint_v,
+                            action - self.last_action, (cause == 0).float(),
+                            clearance=tip_pos[..., 2] - self.observe.tip_floor if self.m3 else None)
+
+    def iteration_report(self, elapsed):
+        phases = wp.to_torch(self.phase_moments).sum(dim=0).cpu().numpy()
+        row = self.metrics.report(elapsed, phases)
+        self.metrics = IterationMetrics(self.device, m3=self.m3)
+        with self.scope():
+            self.phase_moments.zero_()
+        return row
+
+    def step(self, actions, *, auto_reset=True):
+        action = actions.clamp(-1, 1)
+        wp.to_torch(self.data.ctrl).copy_((self.ctrl0 + ACTION_SCALE * action).clamp(self.ctrl_lo, self.ctrl_hi))
+        if self.pushes is not None:
+            push, _ = self.pushes.step(self.episode_length_buf)
+            wp.to_torch(self.data.xfrc_applied)[:, self.rig.rider, :2].copy_(push)
+        with self.scope():
+            if self.graph is None:
+                self.physics()
+            else:
+                wp.capture_launch(self.graph)
+        self.episode_length_buf += 1
+        cause = wp.to_torch(self.cause).clone()
+        valid = (torch.isfinite(wp.to_torch(self.data.qpos)).all(dim=1)
+                 & torch.isfinite(wp.to_torch(self.data.qvel)).all(dim=1))
+        cause.masked_fill_(~valid, 6)
+        terms = self.rewards(action, cause)
+        rewards = torch.nan_to_num(terms.sum(dim=1), nan=0., posinf=0., neginf=0.)
+        timeout = (self.episode_length_buf >= self.max_episode_length) & (cause == 0)
+        done = timeout | (cause != 0)
+        floor_end = None
+        if self.m3:
+            floor_end = (wp.to_torch(self.data.xpos)[:, self.rig.rider, 0] > M3_EDGE_X) & (cause == 0)
+            timeout &= ~floor_end
+            done |= floor_end
+        if self.metrics is not None:
+            self.metrics.add(terms, cause, timeout, self.episode_length_buf, floor_end)
+        self.last_action.copy_(action)
+        if auto_reset:
+            self.reset(done)
+        extras = {
+            "time_outs": timeout, "fall_cause": cause,
+            "reward_terms": terms,
+            "log": {"/falls": (cause != 0).float(), "/timeout": timeout.float()},
+        }
+        if floor_end is not None:
+            extras["floor_end"] = floor_end
+            extras["log"]["/floor_end"] = floor_end.float()
+        return self.get_observations(), rewards, done, extras

@@ -19,8 +19,8 @@ RIG = Path(__file__).resolve().parents[1]
 WALK = RIG / "walking"
 DEFAULT_MODEL = RIG / "takeuma_v4.1.xml"
 
-ctl = {"follow": True, "pause": False, "speed": 1.0, "step": 0, "restart": False, "source": "any"}
-SOURCES = ("any", "cpu", "gpu")
+ctl = {"follow": True, "pause": False, "speed": 1.0, "step": 0, "restart": False, "source": "rl"}
+SOURCES = ("rl", "any", "cpu", "gpu")
 
 
 def key(code):
@@ -38,7 +38,7 @@ def key(code):
         ctl["restart"] = True
     elif code == 70:
         ctl["follow"] = not ctl["follow"]
-    elif code == 83:                                   # S: newest of any -> CPU only -> GPU only
+    elif code == 83:                                   # S: RL best -> newest of all -> CPU only -> GPU only
         ctl["source"] = SOURCES[(SOURCES.index(ctl["source"]) + 1) % len(SOURCES)]
         ctl["switch"] = True
 
@@ -53,6 +53,9 @@ def newest():
         files = [f for f in files if not is_gpu(f)]
     elif ctl["source"] == "gpu":
         files = [f for f in files if is_gpu(f)]
+    elif ctl["source"] == "rl":
+        files = [WALK / "showcase" / "latest-best.qpos.npz"]
+        files = [f for f in files if f.exists()]
     return max(files, key=lambda p: p.stat().st_mtime) if files else None
 
 
@@ -68,6 +71,10 @@ def load(path):
 def source_of(path):
     """Which pipeline produced the recording, from where it was saved."""
     parts = Path(path).parts
+    if "showcase" in parts:
+        return "RL best so far (trained on GPU, replayed in CPU MuJoCo)"
+    if "rl-clock" in parts:
+        return "RL training replay"
     if "gpu-warp" in parts:
         return "GPU search (best candidate, replayed in CPU MuJoCo)"
     return "CPU"
@@ -76,7 +83,7 @@ def source_of(path):
 def overlay(v, path, cap, t_now, t_end):
     import textwrap
     rel = Path(path).relative_to(WALK) if Path(path).is_relative_to(WALK) else Path(path)
-    mode = {"any": "newest of CPU+GPU", "cpu": "CPU only", "gpu": "GPU only"}[ctl["source"]]
+    mode = {"rl": "RL best", "any": "newest of all", "cpu": "CPU only", "gpu": "GPU only"}[ctl["source"]]
     lines = [f"SOURCE: {source_of(path)}   [S] switch: {mode}", f"file: {rel}", f"time {t_now:4.2f} / {t_end:4.2f} s   speed x{ctl['speed']:g}"
              + ("   PAUSED" if ctl["pause"] else "")]
     lines += textwrap.wrap(cap, 90)[:4]

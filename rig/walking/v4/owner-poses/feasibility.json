@@ -1,0 +1,290 @@
+[
+ {
+  "pose": 1,
+  "note": "lift for step 1",
+  "top_torque": [
+   {
+    "joint": "right_hip_roll",
+    "peak_frac": 0.35,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "right_shoulder_roll",
+    "peak_frac": 0.25,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "left_hip_roll",
+    "peak_frac": 0.18,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "left_shoulder_roll",
+    "peak_frac": 0.17,
+    "saturated_time_frac": 0.0
+   }
+  ],
+  "over_limit": [],
+  "hold_0p6s": {
+   "fell_at_s": null,
+   "com_moved_m": [
+    0.053,
+    0.225,
+    -0.068
+   ],
+   "base_moved_m": 0.231
+  }
+ },
+ {
+  "pose": 3,
+  "note": "step 1 air",
+  "top_torque": [
+   {
+    "joint": "left_hip_roll",
+    "peak_frac": 0.35,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "left_shoulder_roll",
+    "peak_frac": 0.25,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "left_elbow",
+    "peak_frac": 0.12,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "left_ankle_roll",
+    "peak_frac": 0.11,
+    "saturated_time_frac": 0.0
+   }
+  ],
+  "over_limit": [],
+  "hold_0p6s": {
+   "fell_at_s": null,
+   "com_moved_m": [
+    0.062,
+    -0.236,
+    -0.082
+   ],
+   "base_moved_m": 0.24
+  }
+ },
+ {
+  "pose": 4,
+  "note": "step 1 land",
+  "top_torque": [
+   {
+    "joint": "left_hip_roll",
+    "peak_frac": 0.11,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "left_knee",
+    "peak_frac": 0.08,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "right_hip_roll",
+    "peak_frac": 0.08,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "right_shoulder_roll",
+    "peak_frac": 0.08,
+    "saturated_time_frac": 0.0
+   }
+  ],
+  "over_limit": [],
+  "hold_0p6s": {
+   "fell_at_s": null,
+   "com_moved_m": [
+    -0.027,
+    -0.085,
+    -0.017
+   ],
+   "base_moved_m": 0.084
+  }
+ },
+ {
+  "pose": 5,
+  "note": "step 1-2 transition",
+  "top_torque": [
+   {
+    "joint": "right_hip_roll",
+    "peak_frac": 0.27,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "right_knee",
+    "peak_frac": 0.26,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "right_shoulder_roll",
+    "peak_frac": 0.22,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "right_wrist_pitch",
+    "peak_frac": 0.19,
+    "saturated_time_frac": 0.0
+   }
+  ],
+  "over_limit": [],
+  "hold_0p6s": {
+   "fell_at_s": null,
+   "com_moved_m": [
+    0.078,
+    -0.055,
+    -0.028
+   ],
+   "base_moved_m": 0.099
+  }
+ },
+ {
+  "pose": 6,
+  "note": "step 2 air",
+  "top_torque": [
+   {
+    "joint": "right_hip_roll",
+    "peak_frac": 0.35,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "right_knee",
+    "peak_frac": 0.32,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "right_shoulder_roll",
+    "peak_frac": 0.29,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "right_wrist_pitch",
+    "peak_frac": 0.22,
+    "saturated_time_frac": 0.0
+   }
+  ],
+  "over_limit": [],
+  "hold_0p6s": {
+   "fell_at_s": null,
+   "com_moved_m": [
+    -0.051,
+    0.127,
+    -0.06
+   ],
+   "base_moved_m": 0.132
+  }
+ },
+ {
+  "pose": 7,
+  "note": "step 2 air rework (ignore previous iteration)",
+  "top_torque": [
+   {
+    "joint": "right_hip_roll",
+    "peak_frac": 0.38,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "right_shoulder_roll",
+    "peak_frac": 0.32,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "right_knee",
+    "peak_frac": 0.28,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "right_wrist_pitch",
+    "peak_frac": 0.2,
+    "saturated_time_frac": 0.0
+   }
+  ],
+  "over_limit": [],
+  "hold_0p6s": {
+   "fell_at_s": null,
+   "com_moved_m": [
+    -0.064,
+    0.126,
+    -0.061
+   ],
+   "base_moved_m": 0.138
+  }
+ },
+ {
+  "pose": 8,
+  "note": "step 2 landing but its  i think turning more now",
+  "top_torque": [
+   {
+    "joint": "right_knee",
+    "peak_frac": 0.32,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "right_wrist_pitch",
+    "peak_frac": 0.19,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "right_ankle_pitch",
+    "peak_frac": 0.19,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "right_hip_roll",
+    "peak_frac": 0.13,
+    "saturated_time_frac": 0.0
+   }
+  ],
+  "over_limit": [],
+  "hold_0p6s": {
+   "fell_at_s": null,
+   "com_moved_m": [
+    -0.125,
+    0.012,
+    -0.039
+   ],
+   "base_moved_m": 0.136
+  }
+ },
+ {
+  "pose": 9,
+  "note": "step 3 air",
+  "top_torque": [
+   {
+    "joint": "left_knee",
+    "peak_frac": 0.54,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "left_ankle_pitch",
+    "peak_frac": 0.31,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "left_hip_roll",
+    "peak_frac": 0.3,
+    "saturated_time_frac": 0.0
+   },
+   {
+    "joint": "right_knee",
+    "peak_frac": 0.28,
+    "saturated_time_frac": 0.0
+   }
+  ],
+  "over_limit": [],
+  "hold_0p6s": {
+   "fell_at_s": null,
+   "com_moved_m": [
+    -0.166,
+    -0.355,
+    -0.216
+   ],
+   "base_moved_m": 0.426
+  }
+ }
+]

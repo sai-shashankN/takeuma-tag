@@ -1,0 +1,157 @@
+[
+  {
+    "pole_pitch_deg": null,
+    "mean_catches": 3.375,
+    "catches_by_seed": [
+      4,
+      3,
+      3,
+      4,
+      3,
+      4,
+      3,
+      3
+    ],
+    "median_second_gap_m": 0.20176378098440026,
+    "median_repeat_gap_m": 0.15175985803701836,
+    "back_guard_trips": 0,
+    "max_grounded_back_lean_deg": 0.0,
+    "mean_stance_dv_mps": -0.03577307707320584,
+    "fall_causes": {
+      "body_fall_com_ahead_stance": {
+        "count": 3,
+        "seeds": [
+          1,
+          2,
+          3
+        ]
+      },
+      "forward_fall_before_next_plant": {
+        "count": 5,
+        "seeds": [
+          0,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    "mean_end_s": 3.1169999999998783
+  },
+  {
+    "pole_pitch_deg": 0.0,
+    "mean_catches": 2.875,
+    "catches_by_seed": [
+      3,
+      3,
+      2,
+      2,
+      3,
+      4,
+      3,
+      3
+    ],
+    "median_second_gap_m": 0.19979350586680258,
+    "median_repeat_gap_m": 0.1774080618707321,
+    "back_guard_trips": 0,
+    "max_grounded_back_lean_deg": 0.0,
+    "mean_stance_dv_mps": -0.013974700358044866,
+    "fall_causes": {
+      "forward_fall_before_next_plant": {
+        "count": 8,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    "mean_end_s": 3.1529999999998743
+  },
+  {
+    "pole_pitch_deg": 4.0,
+    "mean_catches": 2.875,
+    "catches_by_seed": [
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "median_second_gap_m": 0.1985623986041967,
+    "median_repeat_gap_m": 0.19378039767555227,
+    "back_guard_trips": 0,
+    "max_grounded_back_lean_deg": 0.0,
+    "mean_stance_dv_mps": -0.005855825023369045,
+    "fall_causes": {
+      "body_fall_com_ahead_stance": {
+        "count": 2,
+        "seeds": [
+          1,
+          2
+        ]
+      },
+      "forward_fall_before_next_plant": {
+        "count": 6,
+        "seeds": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    "mean_end_s": 3.1004999999998804
+  },
+  {
+    "pole_pitch_deg": 8.0,
+    "mean_catches": 3.0,
+    "catches_by_seed": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "median_second_gap_m": 0.1645065256909719,
+    "median_repeat_gap_m": 0.17903849634157296,
+    "back_guard_trips": 0,
+    "max_grounded_back_lean_deg": 0.0,
+    "mean_stance_dv_mps": -0.011317841853541599,
+    "fall_causes": {
+      "body_fall_com_ahead_stance": {
+        "count": 2,
+        "seeds": [
+          0,
+          5
+        ]
+      },
+      "forward_fall_before_next_plant": {
+        "count": 6,
+        "seeds": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ]
+      }
+    },
+    "mean_end_s": 2.8874999999999034
+  }
+]

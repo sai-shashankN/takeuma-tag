@@ -105,3 +105,15 @@ rig/walking/step-v3.3/ppo-v12f-strict/
 /rig/walking/v4/step-part4/wrist-ablation.json
 /rig/walking/v4/step-part5/base-panel.json
 /rig/walking/v4/step-part5/teacher-panel.json
+
+# Files over 5 MB (kept locally)
+/rig/walking/showcase/002-m1-a-500-model_500/m1-a-500.gif
+/rig/walking/showcase/004-m1-a-1500-model_1500/m1-a-1500.gif
+/rig/walking/showcase/005-m3-baseline-model_1500/m3-baseline.gif
+/rig/walking/v4/lead/lead-best.gif
+/rig/walking/v4/oracle-identity/constant-best.gif
+/rig/walking/v4/step-part35/baseline-best.gif
+/rig/walking/v4/step-part35/best.gif
+/rig/walking/v4/step-part37/best.gif
+/rig/walking/v4/vault-reach/bodytrack5.gif
+/rig/walking/v4/vault-reach/bodytrack6.gif

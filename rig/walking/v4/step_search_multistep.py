@@ -16,12 +16,13 @@ import step_event as event
 
 OUT = event.HERE / "step-part20"
 SPACE = {  # name: (low, high)
-    "margin": (0.0, 0.10), "swing_s": (0.18, 0.40), "arc_gain": (0.8, 2.0), "arc_clear": (0.01, 0.06),
-    "hand_pull": (0.0, 150.0), "load_share": (0.30, 0.80), "knee_drop": (0.0, 0.06), "body_lean": (0.5, 1.5),
+    "margin": (0.0, 0.22), "swing_s": (0.18, 0.40), "arc_gain": (0.8, 2.0), "arc_clear": (0.01, 0.06),
+    "hand_pull": (0.0, 150.0), "load_share": (0.30, 0.80), "knee_drop": (0.0, 0.08), "body_lean": (0.5, 1.5),
     "land_pitch": (-0.30, 0.0), "catch_gain": (0.0, 4.0), "rear_soft": (0.0, 1.0), "descent_s": (0.04, 0.12),
     "min_swing_frac": (0.4, 0.8),
     "v_ref": (0.30, 0.60), "v_gain": (0.0, 0.5), "lean_gain": (0.0, 3.0),
     "reach_lift_m": (0., .03), "reach_descent_s": (0., .06),
+    "max_step": (0.30, 0.55),           # vault test: allow planting well ahead of the capture point
 }
 import os
 HORIZON = float(os.environ.get("MS_HORIZON", "4.0"))     # workers are spawned processes: pass the horizon by environment

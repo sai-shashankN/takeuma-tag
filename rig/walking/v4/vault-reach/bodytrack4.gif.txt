@@ -1,0 +1,1 @@
+Seed 2 makes 3 catches with a 350 ms descent fallback.
