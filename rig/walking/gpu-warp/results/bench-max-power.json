@@ -1,0 +1,52 @@
+{
+  "tag": "max-power",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "iterations": 10,
+  "ls_iterations": 4,
+  "solver": "newton",
+  "no_nativeccd": true,
+  "nconmax": 32,
+  "njmax": 128,
+  "warp": [
+    {
+      "worlds": 1024,
+      "ticks": 150,
+      "seconds": 1.066357385000174,
+      "steps_per_s": 864250.5908090557,
+      "ticks_per_s": 144041.7651348426,
+      "nacon_last": 7984,
+      "naconmax": 32768,
+      "nefc_max_last": 43,
+      "njmax": 128,
+      "nan_worlds": 0,
+      "fallen_worlds": 0
+    },
+    {
+      "worlds": 4096,
+      "ticks": 150,
+      "seconds": 4.173476680000022,
+      "steps_per_s": 883292.3441661547,
+      "ticks_per_s": 147215.3906943591,
+      "nacon_last": 31870,
+      "naconmax": 131072,
+      "nefc_max_last": 43,
+      "njmax": 128,
+      "nan_worlds": 0,
+      "fallen_worlds": 0
+    },
+    {
+      "worlds": 8192,
+      "ticks": 150,
+      "seconds": 8.487725187999786,
+      "steps_per_s": 868642.6382446851,
+      "ticks_per_s": 144773.77304078086,
+      "nacon_last": 63766,
+      "naconmax": 262144,
+      "nefc_max_last": 43,
+      "njmax": 128,
+      "nan_worlds": 0,
+      "fallen_worlds": 0
+    }
+  ],
+  "cpu": []
+}

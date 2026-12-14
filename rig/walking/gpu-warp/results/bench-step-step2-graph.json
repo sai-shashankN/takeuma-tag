@@ -1,0 +1,34 @@
+[
+ {
+  "tag": "step2-graph",
+  "worlds": 4096,
+  "seconds": 20.57205171499845,
+  "ticks": 240,
+  "world_ticks_per_s": 47785.21917108033,
+  "active_world_ticks_per_s": 32326.090232174494,
+  "rollouts_per_s": 199.10507987950137,
+  "mean_end_s": 1.9482832031249782,
+  "gpu_util_pct": 100.0,
+  "power_W": 72.74809523809525,
+  "ik_passes_mean": 1.7133689860223162,
+  "ik_passes_max": 3,
+  "ik_failures": 0,
+  "peak_mem_GB": 0.342517248
+ },
+ {
+  "tag": "step2-graph",
+  "worlds": 8192,
+  "seconds": 38.401593729000524,
+  "ticks": 240,
+  "world_ticks_per_s": 51197.87511618912,
+  "active_world_ticks_per_s": 34695.07045468857,
+  "rollouts_per_s": 213.324479650788,
+  "mean_end_s": 1.951678710937478,
+  "gpu_util_pct": 100.0,
+  "power_W": 79.51631578947367,
+  "ik_passes_mean": 1.7125083083931822,
+  "ik_passes_max": 3,
+  "ik_failures": 0,
+  "peak_mem_GB": 0.621594112
+ }
+]

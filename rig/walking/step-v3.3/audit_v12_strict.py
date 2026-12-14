@@ -21,8 +21,8 @@ _tasks = {}
 
 
 class Probe(StepTaskV12):
-    def __init__(self):
-        super().__init__()
+    def __init__(self, **kwargs):
+        super().__init__(**kwargs)
         self.target_data = mujoco.MjData(self.m)
 
     def adjust_reference(self, offset, q_ref, v_ref, u_ref):
@@ -54,10 +54,11 @@ def init(checkpoint, use_numpy):
 
 
 def rollout(job):
-    seed, distance, strict = job
-    key = strict
+    seed, distance, strict, reach, reach_ticks = job
+    key = strict, reach, reach_ticks
     if key not in _tasks:
-        _tasks[key] = StepTaskV12(strict_step=True) if strict else Probe()
+        task_type = StepTaskV12 if strict else Probe
+        _tasks[key] = task_type(strict_step=strict, reach_by_touchdown=reach, reach_ticks=reach_ticks)
     task = _tasks[key]
     obs, _ = task.reset(np.random.default_rng(seed), {"distance_mm": distance})
     rows = []
@@ -87,8 +88,11 @@ def rollout(job):
 def summary(cases):
     accepted = [r for r in cases if r["step_success"]]
     median = lambda key: float(np.median([r[key] * 1000. for r in accepted])) if accepted else None
+    short = sum(r["forward_m"] < .0025 for r in cases)
     return dict(distance_mm=cases[0]["distance_mm"], successes=len(accepted), falls=sum(r["fell"] for r in cases),
                 count=len(cases), wilson_lcb=wilson_lcb(len(accepted), len(cases)),
+                median_final_dx_mm=float(np.median([r["forward_m"] for r in cases]) * 1000.),
+                final_dx_below_2p5_mm=short, final_dx_below_2p5_share=short / len(cases),
                 success_median_dx_mm=median("forward_m"), success_median_dy_mm=median("lateral_m"),
                 success_median_landing_dy_mm=median("landing_lateral_m"),
                 final_overshoots_gt_90_mm=sum(r["forward_m"] > .09 for r in cases))
@@ -102,16 +106,24 @@ def main():
     parser.add_argument("--workers", type=int, default=6)
     parser.add_argument("--numpy", action="store_true")
     parser.add_argument("--strict-step", action="store_true")
+    reach = parser.add_mutually_exclusive_group()
+    reach.add_argument("--reach-by-touchdown", action="store_true")
+    reach.add_argument("--reach-ticks", type=int)
     args = parser.parse_args()
+    if args.reach_ticks is not None and args.reach_ticks < 1:
+        parser.error("--reach-ticks must be positive")
     if args.workers < 1 or not all(0. <= d <= 60. for d in args.distances):
         parser.error("need positive workers and distances in [0, 60] mm")
-    jobs = [(seed, distance, args.strict_step) for distance in args.distances for seed in VALIDATION_SEEDS]
+    jobs = [(seed, distance, args.strict_step, args.reach_by_touchdown, args.reach_ticks)
+            for distance in args.distances for seed in VALIDATION_SEEDS]
     with ProcessPoolExecutor(max_workers=args.workers, mp_context=get_context("spawn"),
                              initializer=init, initargs=(args.checkpoint, args.numpy)) as pool:
         scores = list(pool.map(rollout, jobs, chunksize=2))
     cases = [row for row, _ in scores]
     summaries = [summary([row for row in cases if row["distance_mm"] == distance]) for distance in args.distances]
     write_json(args.out, {"checkpoint": str(args.checkpoint), "strict_step": args.strict_step,
+                          "reach_by_touchdown": args.reach_by_touchdown,
+                          "reach_ticks": args.reach_ticks,
                           "inference": "numpy" if args.numpy else "sb3", "summary": summaries, "cases": cases})
     if not args.strict_step:
         tails = [{"case": row, "ticks": ticks} for row, ticks in scores if row["forward_m"] > .09]

@@ -1,0 +1,1762 @@
+{
+ "model": "v4.2",
+ "precision": "fp32",
+ "horizon_s": 10.0,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "sets": [
+  {
+   "params_file": "/home/boop/Specializations/RAS/TakeumaTag/rig/walking/v4/step-part20/best.json",
+   "params": {
+    "margin": 0.07725609379769655,
+    "swing_s": 0.3063454821335032,
+    "arc_gain": 1.1700337081074375,
+    "arc_clear": 0.05470866699477552,
+    "hand_pull": 133.69953985839058,
+    "load_share": 0.45096944983950155,
+    "knee_drop": 0.01819301653058739,
+    "body_lean": 1.0680069760486262,
+    "land_pitch": -0.19235362778429377,
+    "catch_gain": 0.05550801505983414,
+    "rear_soft": 0.005231193480771959,
+    "descent_s": 0.11762741996195496,
+    "min_swing_frac": 0.49626827455377603,
+    "short_start": true,
+    "horizon_s": 10.0
+   },
+   "summary": {
+    "seeds": 8,
+    "catches_equal": 8,
+    "all_catches_match": 7,
+    "fell_equal": 8,
+    "end_within_1_tick": 7,
+    "max_abs_end_tick_diff": 3,
+    "catches_compared": 16,
+    "catch_ticks_within_1": 16,
+    "touchdown_x_within_3mm": 15,
+    "max_abs_catch_tick_diff": 0,
+    "max_abs_touchdown_x_diff_mm": 7.0,
+    "mean_score_reference": 18.205932658670918,
+    "mean_score_other": 18.18982239332516,
+    "cpu_seconds": 2.388839461000316,
+    "gpu_seconds": 9.67430747400067
+   },
+   "cpu_floor": {
+    "1e-06": {
+     "summary": {
+      "seeds": 8,
+      "catches_equal": 8,
+      "all_catches_match": 7,
+      "fell_equal": 8,
+      "end_within_1_tick": 6,
+      "max_abs_end_tick_diff": 24,
+      "catches_compared": 16,
+      "catch_ticks_within_1": 14,
+      "touchdown_x_within_3mm": 14,
+      "max_abs_catch_tick_diff": 3,
+      "max_abs_touchdown_x_diff_mm": 38.0,
+      "mean_score_reference": 18.205932658670918,
+      "mean_score_other": 18.160533622530902
+     },
+     "cases": [
+      {
+       "seed": 0,
+       "catch_tick_diff": [
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0
+       ],
+       "end_tick_diff": 0
+      },
+      {
+       "seed": 1,
+       "catch_tick_diff": [
+        0,
+        -3,
+        -3
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        -30.0,
+        38.0
+       ],
+       "end_tick_diff": -24
+      },
+      {
+       "seed": 2,
+       "catch_tick_diff": [
+        0,
+        0,
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        0.0,
+        -2.0
+       ],
+       "end_tick_diff": -3
+      },
+      {
+       "seed": 3,
+       "catch_tick_diff": [
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0
+       ],
+       "end_tick_diff": -1
+      },
+      {
+       "seed": 4,
+       "catch_tick_diff": [
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0
+       ],
+       "end_tick_diff": 1
+      },
+      {
+       "seed": 5,
+       "catch_tick_diff": [
+        0,
+        0,
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "end_tick_diff": 0
+      },
+      {
+       "seed": 6,
+       "catch_tick_diff": [
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0
+       ],
+       "end_tick_diff": 0
+      },
+      {
+       "seed": 7,
+       "catch_tick_diff": [
+        0,
+        0,
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "end_tick_diff": 0
+      }
+     ]
+    },
+    "1e-05": {
+     "summary": {
+      "seeds": 8,
+      "catches_equal": 8,
+      "all_catches_match": 6,
+      "fell_equal": 8,
+      "end_within_1_tick": 6,
+      "max_abs_end_tick_diff": 6,
+      "catches_compared": 16,
+      "catch_ticks_within_1": 14,
+      "touchdown_x_within_3mm": 13,
+      "max_abs_catch_tick_diff": 3,
+      "max_abs_touchdown_x_diff_mm": 37.0,
+      "mean_score_reference": 18.205932658670918,
+      "mean_score_other": 18.259378098362266
+     },
+     "cases": [
+      {
+       "seed": 0,
+       "catch_tick_diff": [
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0
+       ],
+       "end_tick_diff": 0
+      },
+      {
+       "seed": 1,
+       "catch_tick_diff": [
+        0,
+        -3,
+        -3
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        -30.0,
+        37.0
+       ],
+       "end_tick_diff": 6
+      },
+      {
+       "seed": 2,
+       "catch_tick_diff": [
+        0,
+        0,
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        0.0,
+        -2.0
+       ],
+       "end_tick_diff": -3
+      },
+      {
+       "seed": 3,
+       "catch_tick_diff": [
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0
+       ],
+       "end_tick_diff": -1
+      },
+      {
+       "seed": 4,
+       "catch_tick_diff": [
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0
+       ],
+       "end_tick_diff": 1
+      },
+      {
+       "seed": 5,
+       "catch_tick_diff": [
+        0,
+        0,
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        0.0,
+        -6.0
+       ],
+       "end_tick_diff": -1
+      },
+      {
+       "seed": 6,
+       "catch_tick_diff": [
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0
+       ],
+       "end_tick_diff": 0
+      },
+      {
+       "seed": 7,
+       "catch_tick_diff": [
+        0,
+        0,
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "end_tick_diff": 0
+      }
+     ]
+    }
+   },
+   "cases": [
+    {
+     "cpu_catches": 1,
+     "gpu_catches": 1,
+     "catches_equal": true,
+     "sides_equal": true,
+     "catch_tick_diff": [
+      0
+     ],
+     "touchdown_x_diff_mm": [
+      0.0
+     ],
+     "matched_prefix": 1,
+     "all_catches_match": true,
+     "cpu_fell": true,
+     "gpu_fell": true,
+     "fell_equal": true,
+     "cpu_end_s": 2.7599999999999176,
+     "gpu_end_s": 2.760000228881836,
+     "end_tick_diff": 0,
+     "cpu_peak_strap_N": 540.1971207676639,
+     "gpu_peak_strap_N": 540.281982421875,
+     "cpu_slip_mm": [
+      8.394350637847474,
+      11.992294487560738
+     ],
+     "gpu_slip_mm": [
+      8.402290344238281,
+      11.897428512573242
+     ],
+     "cpu_score": 10.475164314501981,
+     "gpu_score": 10.477272997438908,
+     "seed": 0,
+     "first_phase_diff_tick": null,
+     "max_q_diff_at_1s": 7.189797341711213e-06,
+     "max_q_diff_at_1_5s": 1.216216842236939e-05,
+     "cpu_steps": [
+      [
+       1.548,
+       1,
+       0.094,
+       -101
+      ]
+     ],
+     "gpu_steps": [
+      [
+       1.548,
+       1,
+       0.094,
+       -101
+      ]
+     ]
+    },
+    {
+     "cpu_catches": 3,
+     "gpu_catches": 3,
+     "catches_equal": true,
+     "sides_equal": true,
+     "catch_tick_diff": [
+      0,
+      0,
+      0
+     ],
+     "touchdown_x_diff_mm": [
+      0.0,
+      0.0,
+      2.0
+     ],
+     "matched_prefix": 3,
+     "all_catches_match": true,
+     "cpu_fell": true,
+     "gpu_fell": true,
+     "fell_equal": true,
+     "cpu_end_s": 2.8439999999999084,
+     "gpu_end_s": 2.8440001010894775,
+     "end_tick_diff": 0,
+     "cpu_peak_strap_N": 497.0437120601657,
+     "gpu_peak_strap_N": 494.3984680175781,
+     "cpu_slip_mm": [
+      11.774696968666124,
+      13.972209186590081
+     ],
+     "gpu_slip_mm": [
+      11.69983196258545,
+      14.38599681854248
+     ],
+     "cpu_score": 26.268259403098114,
+     "gpu_score": 26.30248437549919,
+     "seed": 1,
+     "first_phase_diff_tick": null,
+     "max_q_diff_at_1s": 1.663592446710105e-05,
+     "max_q_diff_at_1_5s": 0.00013845084034302957,
+     "cpu_steps": [
+      [
+       1.368,
+       1,
+       0.085,
+       -101
+      ],
+      [
+       1.716,
+       0,
+       0.23,
+       -272
+      ],
+      [
+       2.1,
+       1,
+       0.59,
+       -29
+      ]
+     ],
+     "gpu_steps": [
+      [
+       1.368,
+       1,
+       0.085,
+       -101
+      ],
+      [
+       1.716,
+       0,
+       0.23,
+       -272
+      ],
+      [
+       2.1,
+       1,
+       0.592,
+       -27
+      ]
+     ]
+    },
+    {
+     "cpu_catches": 3,
+     "gpu_catches": 3,
+     "catches_equal": true,
+     "sides_equal": true,
+     "catch_tick_diff": [
+      0,
+      0,
+      0
+     ],
+     "touchdown_x_diff_mm": [
+      0.0,
+      0.0,
+      -2.0
+     ],
+     "matched_prefix": 3,
+     "all_catches_match": true,
+     "cpu_fell": true,
+     "gpu_fell": true,
+     "fell_equal": true,
+     "cpu_end_s": 3.9599999999997855,
+     "gpu_end_s": 3.9240002632141113,
+     "end_tick_diff": -3,
+     "cpu_peak_strap_N": 538.7682674602747,
+     "gpu_peak_strap_N": 538.7403564453125,
+     "cpu_slip_mm": [
+      23.767992245640848,
+      23.715841329913193
+     ],
+     "gpu_slip_mm": [
+      22.93577766418457,
+      23.145505905151367
+     ],
+     "cpu_score": 25.206412711777087,
+     "gpu_score": 25.192149451136586,
+     "seed": 2,
+     "first_phase_diff_tick": null,
+     "max_q_diff_at_1s": 5.388310789333772e-06,
+     "max_q_diff_at_1_5s": 1.0183196019052099e-05,
+     "cpu_steps": [
+      [
+       1.716,
+       1,
+       0.095,
+       -96
+      ],
+      [
+       2.016,
+       0,
+       0.198,
+       -237
+      ],
+      [
+       2.352,
+       1,
+       0.487,
+       -97
+      ]
+     ],
+     "gpu_steps": [
+      [
+       1.716,
+       1,
+       0.095,
+       -96
+      ],
+      [
+       2.016,
+       0,
+       0.198,
+       -237
+      ],
+      [
+       2.352,
+       1,
+       0.485,
+       -99
+      ]
+     ]
+    },
+    {
+     "cpu_catches": 1,
+     "gpu_catches": 1,
+     "catches_equal": true,
+     "sides_equal": true,
+     "catch_tick_diff": [
+      0
+     ],
+     "touchdown_x_diff_mm": [
+      0.0
+     ],
+     "matched_prefix": 1,
+     "all_catches_match": true,
+     "cpu_fell": true,
+     "gpu_fell": true,
+     "fell_equal": true,
+     "cpu_end_s": 2.783999999999915,
+     "gpu_end_s": 2.7840001583099365,
+     "end_tick_diff": 0,
+     "cpu_peak_strap_N": 539.0085988577829,
+     "gpu_peak_strap_N": 538.6181030273438,
+     "cpu_slip_mm": [
+      8.380123991764588,
+      12.447121875928092
+     ],
+     "gpu_slip_mm": [
+      8.404879570007324,
+      12.540053367614746
+     ],
+     "cpu_score": 10.41659770740492,
+     "gpu_score": 10.428378338754177,
+     "seed": 3,
+     "first_phase_diff_tick": null,
+     "max_q_diff_at_1s": 2.287291688896076e-05,
+     "max_q_diff_at_1_5s": 1.6882467202189444e-05,
+     "cpu_steps": [
+      [
+       1.548,
+       1,
+       0.094,
+       -99
+      ]
+     ],
+     "gpu_steps": [
+      [
+       1.548,
+       1,
+       0.094,
+       -99
+      ]
+     ]
+    },
+    {
+     "cpu_catches": 1,
+     "gpu_catches": 1,
+     "catches_equal": true,
+     "sides_equal": true,
+     "catch_tick_diff": [
+      0
+     ],
+     "touchdown_x_diff_mm": [
+      0.0
+     ],
+     "matched_prefix": 1,
+     "all_catches_match": true,
+     "cpu_fell": true,
+     "gpu_fell": true,
+     "fell_equal": true,
+     "cpu_end_s": 2.7719999999999163,
+     "gpu_end_s": 2.7840001583099365,
+     "end_tick_diff": 1,
+     "cpu_peak_strap_N": 542.7547503202559,
+     "gpu_peak_strap_N": 542.779052734375,
+     "cpu_slip_mm": [
+      8.97991454177174,
+      12.539184296755218
+     ],
+     "gpu_slip_mm": [
+      8.979069709777832,
+      12.782750129699707
+     ],
+     "cpu_score": 10.176004042903315,
+     "gpu_score": 10.086176499962807,
+     "seed": 4,
+     "first_phase_diff_tick": null,
+     "max_q_diff_at_1s": 1.3480368677321053e-05,
+     "max_q_diff_at_1_5s": 3.0422103211497076e-05,
+     "cpu_steps": [
+      [
+       1.488,
+       1,
+       0.093,
+       -98
+      ]
+     ],
+     "gpu_steps": [
+      [
+       1.488,
+       1,
+       0.093,
+       -98
+      ]
+     ]
+    },
+    {
+     "cpu_catches": 3,
+     "gpu_catches": 3,
+     "catches_equal": true,
+     "sides_equal": true,
+     "catch_tick_diff": [
+      0,
+      0,
+      0
+     ],
+     "touchdown_x_diff_mm": [
+      0.0,
+      0.0,
+      -7.0
+     ],
+     "matched_prefix": 2,
+     "all_catches_match": false,
+     "cpu_fell": true,
+     "gpu_fell": true,
+     "fell_equal": true,
+     "cpu_end_s": 2.783999999999915,
+     "gpu_end_s": 2.7720000743865967,
+     "end_tick_diff": -1,
+     "cpu_peak_strap_N": 467.90091551394823,
+     "gpu_peak_strap_N": 480.9024963378906,
+     "cpu_slip_mm": [
+      12.076180338620112,
+      11.255762616952579
+     ],
+     "gpu_slip_mm": [
+      11.453842163085938,
+      11.73271656036377
+     ],
+     "cpu_score": 25.412340651967828,
+     "gpu_score": 25.316433847164735,
+     "seed": 5,
+     "first_phase_diff_tick": 199,
+     "max_q_diff_at_1s": 5.295195202759118e-06,
+     "max_q_diff_at_1_5s": 1.662763130830247e-05,
+     "cpu_steps": [
+      [
+       1.62,
+       1,
+       0.091,
+       -99
+      ],
+      [
+       1.932,
+       0,
+       0.203,
+       -283
+      ],
+      [
+       2.28,
+       1,
+       0.509,
+       -158
+      ]
+     ],
+     "gpu_steps": [
+      [
+       1.62,
+       1,
+       0.091,
+       -99
+      ],
+      [
+       1.932,
+       0,
+       0.203,
+       -283
+      ],
+      [
+       2.28,
+       1,
+       0.502,
+       -159
+      ]
+     ]
+    },
+    {
+     "cpu_catches": 1,
+     "gpu_catches": 1,
+     "catches_equal": true,
+     "sides_equal": true,
+     "catch_tick_diff": [
+      0
+     ],
+     "touchdown_x_diff_mm": [
+      0.0
+     ],
+     "matched_prefix": 1,
+     "all_catches_match": true,
+     "cpu_fell": true,
+     "gpu_fell": true,
+     "fell_equal": true,
+     "cpu_end_s": 2.603999999999935,
+     "gpu_end_s": 2.6040000915527344,
+     "end_tick_diff": 0,
+     "cpu_peak_strap_N": 584.9660062910247,
+     "gpu_peak_strap_N": 584.9110107421875,
+     "cpu_slip_mm": [
+      9.00563725338771,
+      12.657421958079336
+     ],
+     "gpu_slip_mm": [
+      9.0042142868042,
+      12.621432304382324
+     ],
+     "cpu_score": 9.222711023520564,
+     "gpu_score": 9.229701316475868,
+     "seed": 6,
+     "first_phase_diff_tick": null,
+     "max_q_diff_at_1s": 4.952871395902392e-06,
+     "max_q_diff_at_1_5s": 0.00015183653895012306,
+     "cpu_steps": [
+      [
+       1.284,
+       1,
+       0.087,
+       -102
+      ]
+     ],
+     "gpu_steps": [
+      [
+       1.284,
+       1,
+       0.087,
+       -102
+      ]
+     ]
+    },
+    {
+     "cpu_catches": 3,
+     "gpu_catches": 3,
+     "catches_equal": true,
+     "sides_equal": true,
+     "catch_tick_diff": [
+      0,
+      0,
+      0
+     ],
+     "touchdown_x_diff_mm": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "matched_prefix": 3,
+     "all_catches_match": true,
+     "cpu_fell": true,
+     "gpu_fell": true,
+     "fell_equal": true,
+     "cpu_end_s": 2.8079999999999123,
+     "gpu_end_s": 2.808000087738037,
+     "end_tick_diff": 0,
+     "cpu_peak_strap_N": 503.324608646961,
+     "gpu_peak_strap_N": 502.87091064453125,
+     "cpu_slip_mm": [
+      11.044695962438176,
+      11.726061746953683
+     ],
+     "gpu_slip_mm": [
+      10.979912757873535,
+      11.972587585449219
+     ],
+     "cpu_score": 28.46997141419353,
+     "gpu_score": 28.485982320168986,
+     "seed": 7,
+     "first_phase_diff_tick": null,
+     "max_q_diff_at_1s": 1.2209355357839513e-05,
+     "max_q_diff_at_1_5s": 1.8569750203090152e-05,
+     "cpu_steps": [
+      [
+       1.476,
+       1,
+       0.088,
+       -98
+      ],
+      [
+       1.836,
+       0,
+       0.221,
+       -278
+      ],
+      [
+       2.34,
+       1,
+       0.81,
+       184
+      ]
+     ],
+     "gpu_steps": [
+      [
+       1.476,
+       1,
+       0.088,
+       -98
+      ],
+      [
+       1.836,
+       0,
+       0.221,
+       -278
+      ],
+      [
+       2.34,
+       1,
+       0.811,
+       186
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "params_file": "/home/boop/Specializations/RAS/TakeumaTag/rig/walking/v4/step-part21/best.json",
+   "params": {
+    "margin": 0.08578049192441194,
+    "swing_s": 0.3911925261825516,
+    "arc_gain": 0.8721684948523775,
+    "arc_clear": 0.05222922037380409,
+    "hand_pull": 145.4737217796912,
+    "load_share": 0.5442978543661088,
+    "knee_drop": 0.01717362998557306,
+    "body_lean": 0.9417120287145277,
+    "land_pitch": -0.18353093691294878,
+    "catch_gain": 0.6688572810222367,
+    "rear_soft": 0.0,
+    "descent_s": 0.11553770113579856,
+    "min_swing_frac": 0.4245816404558091,
+    "v_ref": 0.3757151413478353,
+    "v_gain": 0.3928573143726159,
+    "lean_gain": 1.6758554417942408,
+    "short_start": true,
+    "horizon_s": 10.0
+   },
+   "summary": {
+    "seeds": 8,
+    "catches_equal": 8,
+    "all_catches_match": 8,
+    "fell_equal": 8,
+    "end_within_1_tick": 6,
+    "max_abs_end_tick_diff": 2,
+    "catches_compared": 24,
+    "catch_ticks_within_1": 24,
+    "touchdown_x_within_3mm": 24,
+    "max_abs_catch_tick_diff": 0,
+    "max_abs_touchdown_x_diff_mm": 3.0,
+    "mean_score_reference": 30.780773883358854,
+    "mean_score_other": 30.781942212465488,
+    "cpu_seconds": 4.535511018999387,
+    "gpu_seconds": 6.786885084999085
+   },
+   "cpu_floor": {
+    "1e-06": {
+     "summary": {
+      "seeds": 8,
+      "catches_equal": 8,
+      "all_catches_match": 8,
+      "fell_equal": 8,
+      "end_within_1_tick": 6,
+      "max_abs_end_tick_diff": 52,
+      "catches_compared": 24,
+      "catch_ticks_within_1": 24,
+      "touchdown_x_within_3mm": 24,
+      "max_abs_catch_tick_diff": 1,
+      "max_abs_touchdown_x_diff_mm": 3.0,
+      "mean_score_reference": 30.780773883358854,
+      "mean_score_other": 30.769593369708314
+     },
+     "cases": [
+      {
+       "seed": 0,
+       "catch_tick_diff": [
+        0,
+        0,
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        0.0,
+        3.0
+       ],
+       "end_tick_diff": -2
+      },
+      {
+       "seed": 1,
+       "catch_tick_diff": [
+        0,
+        0,
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        -1.0,
+        0.0
+       ],
+       "end_tick_diff": 0
+      },
+      {
+       "seed": 2,
+       "catch_tick_diff": [
+        0,
+        0,
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "end_tick_diff": -1
+      },
+      {
+       "seed": 3,
+       "catch_tick_diff": [
+        0,
+        0,
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "end_tick_diff": 0
+      },
+      {
+       "seed": 4,
+       "catch_tick_diff": [
+        0,
+        0,
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "end_tick_diff": 0
+      },
+      {
+       "seed": 5,
+       "catch_tick_diff": [
+        0,
+        0,
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "end_tick_diff": 1
+      },
+      {
+       "seed": 6,
+       "catch_tick_diff": [
+        0,
+        0,
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "end_tick_diff": 0
+      },
+      {
+       "seed": 7,
+       "catch_tick_diff": [
+        0,
+        0,
+        1
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        0.0,
+        1.0
+       ],
+       "end_tick_diff": -52
+      }
+     ]
+    },
+    "1e-05": {
+     "summary": {
+      "seeds": 8,
+      "catches_equal": 8,
+      "all_catches_match": 8,
+      "fell_equal": 8,
+      "end_within_1_tick": 7,
+      "max_abs_end_tick_diff": 52,
+      "catches_compared": 24,
+      "catch_ticks_within_1": 24,
+      "touchdown_x_within_3mm": 24,
+      "max_abs_catch_tick_diff": 1,
+      "max_abs_touchdown_x_diff_mm": 3.0,
+      "mean_score_reference": 30.780773883358854,
+      "mean_score_other": 30.773961678939536
+     },
+     "cases": [
+      {
+       "seed": 0,
+       "catch_tick_diff": [
+        0,
+        0,
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        0.0,
+        3.0
+       ],
+       "end_tick_diff": 0
+      },
+      {
+       "seed": 1,
+       "catch_tick_diff": [
+        0,
+        0,
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "end_tick_diff": 1
+      },
+      {
+       "seed": 2,
+       "catch_tick_diff": [
+        0,
+        0,
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "end_tick_diff": 0
+      },
+      {
+       "seed": 3,
+       "catch_tick_diff": [
+        0,
+        0,
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "end_tick_diff": 0
+      },
+      {
+       "seed": 4,
+       "catch_tick_diff": [
+        0,
+        0,
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "end_tick_diff": 0
+      },
+      {
+       "seed": 5,
+       "catch_tick_diff": [
+        0,
+        0,
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "end_tick_diff": 1
+      },
+      {
+       "seed": 6,
+       "catch_tick_diff": [
+        0,
+        0,
+        0
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "end_tick_diff": 0
+      },
+      {
+       "seed": 7,
+       "catch_tick_diff": [
+        0,
+        0,
+        1
+       ],
+       "touchdown_x_diff_mm": [
+        0.0,
+        0.0,
+        1.0
+       ],
+       "end_tick_diff": -52
+      }
+     ]
+    }
+   },
+   "cases": [
+    {
+     "cpu_catches": 3,
+     "gpu_catches": 3,
+     "catches_equal": true,
+     "sides_equal": true,
+     "catch_tick_diff": [
+      0,
+      0,
+      0
+     ],
+     "touchdown_x_diff_mm": [
+      0.0,
+      1.0,
+      3.0
+     ],
+     "matched_prefix": 3,
+     "all_catches_match": true,
+     "cpu_fell": true,
+     "gpu_fell": true,
+     "fell_equal": true,
+     "cpu_end_s": 4.1639999999997634,
+     "gpu_end_s": 4.140000343322754,
+     "end_tick_diff": -2,
+     "cpu_peak_strap_N": 523.900621812482,
+     "gpu_peak_strap_N": 523.8692626953125,
+     "cpu_slip_mm": [
+      15.744713924834956,
+      31.124891333643568
+     ],
+     "gpu_slip_mm": [
+      15.309499740600586,
+      28.31189727783203
+     ],
+     "cpu_score": 31.029574937651887,
+     "gpu_score": 31.059977071957896,
+     "seed": 0,
+     "first_phase_diff_tick": null,
+     "max_q_diff_at_1s": 1.1600541055090119e-05,
+     "max_q_diff_at_1_5s": 1.311584273877564e-05,
+     "cpu_steps": [
+      [
+       1.548,
+       1,
+       0.094,
+       -101
+      ],
+      [
+       1.86,
+       0,
+       0.228,
+       -333
+      ],
+      [
+       2.448,
+       1,
+       0.929,
+       280
+      ]
+     ],
+     "gpu_steps": [
+      [
+       1.548,
+       1,
+       0.094,
+       -101
+      ],
+      [
+       1.86,
+       0,
+       0.229,
+       -332
+      ],
+      [
+       2.448,
+       1,
+       0.932,
+       278
+      ]
+     ]
+    },
+    {
+     "cpu_catches": 3,
+     "gpu_catches": 3,
+     "catches_equal": true,
+     "sides_equal": true,
+     "catch_tick_diff": [
+      0,
+      0,
+      0
+     ],
+     "touchdown_x_diff_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "matched_prefix": 3,
+     "all_catches_match": true,
+     "cpu_fell": true,
+     "gpu_fell": true,
+     "fell_equal": true,
+     "cpu_end_s": 2.9879999999998925,
+     "gpu_end_s": 2.9880001544952393,
+     "end_tick_diff": 0,
+     "cpu_peak_strap_N": 587.1688932587999,
+     "gpu_peak_strap_N": 584.7918701171875,
+     "cpu_slip_mm": [
+      15.437566589595187,
+      14.422268100494216
+     ],
+     "gpu_slip_mm": [
+      15.407002449035645,
+      14.409358978271484
+     ],
+     "cpu_score": 30.353799869011265,
+     "gpu_score": 30.35379414172843,
+     "seed": 1,
+     "first_phase_diff_tick": null,
+     "max_q_diff_at_1s": 1.751871557154061e-05,
+     "max_q_diff_at_1_5s": 0.00016804654004798358,
+     "cpu_steps": [
+      [
+       1.368,
+       1,
+       0.085,
+       -101
+      ],
+      [
+       1.68,
+       0,
+       0.218,
+       -336
+      ],
+      [
+       2.292,
+       1,
+       0.944,
+       229
+      ]
+     ],
+     "gpu_steps": [
+      [
+       1.368,
+       1,
+       0.085,
+       -101
+      ],
+      [
+       1.68,
+       0,
+       0.218,
+       -336
+      ],
+      [
+       2.292,
+       1,
+       0.944,
+       229
+      ]
+     ]
+    },
+    {
+     "cpu_catches": 3,
+     "gpu_catches": 3,
+     "catches_equal": true,
+     "sides_equal": true,
+     "catch_tick_diff": [
+      0,
+      0,
+      0
+     ],
+     "touchdown_x_diff_mm": [
+      0.0,
+      0.0,
+      -2.0
+     ],
+     "matched_prefix": 3,
+     "all_catches_match": true,
+     "cpu_fell": true,
+     "gpu_fell": true,
+     "fell_equal": true,
+     "cpu_end_s": 3.4799999999998383,
+     "gpu_end_s": 3.4800002574920654,
+     "end_tick_diff": 0,
+     "cpu_peak_strap_N": 649.7671804213916,
+     "gpu_peak_strap_N": 620.606689453125,
+     "cpu_slip_mm": [
+      21.477930421297703,
+      26.85608882541055
+     ],
+     "gpu_slip_mm": [
+      20.95269012451172,
+      27.227813720703125
+     ],
+     "cpu_score": 31.060000000000002,
+     "gpu_score": 31.04,
+     "seed": 2,
+     "first_phase_diff_tick": 241,
+     "max_q_diff_at_1s": 3.650193536208768e-05,
+     "max_q_diff_at_1_5s": 7.756386395718629e-05,
+     "cpu_steps": [
+      [
+       1.716,
+       1,
+       0.095,
+       -96
+      ],
+      [
+       2.016,
+       0,
+       0.219,
+       -298
+      ],
+      [
+       2.58,
+       1,
+       0.892,
+       309
+      ]
+     ],
+     "gpu_steps": [
+      [
+       1.716,
+       1,
+       0.095,
+       -96
+      ],
+      [
+       2.016,
+       0,
+       0.219,
+       -298
+      ],
+      [
+       2.58,
+       1,
+       0.89,
+       308
+      ]
+     ]
+    },
+    {
+     "cpu_catches": 3,
+     "gpu_catches": 3,
+     "catches_equal": true,
+     "sides_equal": true,
+     "catch_tick_diff": [
+      0,
+      0,
+      0
+     ],
+     "touchdown_x_diff_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "matched_prefix": 3,
+     "all_catches_match": true,
+     "cpu_fell": true,
+     "gpu_fell": true,
+     "fell_equal": true,
+     "cpu_end_s": 3.275999999999861,
+     "gpu_end_s": 3.2760002613067627,
+     "end_tick_diff": 0,
+     "cpu_peak_strap_N": 656.506959719772,
+     "gpu_peak_strap_N": 672.35595703125,
+     "cpu_slip_mm": [
+      12.86610883508802,
+      19.954895055533548
+     ],
+     "gpu_slip_mm": [
+      12.917227745056152,
+      18.784156799316406
+     ],
+     "cpu_score": 30.96777794034948,
+     "gpu_score": 30.96777346156356,
+     "seed": 3,
+     "first_phase_diff_tick": null,
+     "max_q_diff_at_1s": 1.3693801593550603e-05,
+     "max_q_diff_at_1_5s": 8.481937579157828e-06,
+     "cpu_steps": [
+      [
+       1.548,
+       1,
+       0.094,
+       -99
+      ],
+      [
+       1.86,
+       0,
+       0.228,
+       -330
+      ],
+      [
+       2.436,
+       1,
+       0.926,
+       280
+      ]
+     ],
+     "gpu_steps": [
+      [
+       1.548,
+       1,
+       0.094,
+       -99
+      ],
+      [
+       1.86,
+       0,
+       0.228,
+       -329
+      ],
+      [
+       2.436,
+       1,
+       0.926,
+       280
+      ]
+     ]
+    },
+    {
+     "cpu_catches": 3,
+     "gpu_catches": 3,
+     "catches_equal": true,
+     "sides_equal": true,
+     "catch_tick_diff": [
+      0,
+      0,
+      0
+     ],
+     "touchdown_x_diff_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "matched_prefix": 3,
+     "all_catches_match": true,
+     "cpu_fell": true,
+     "gpu_fell": true,
+     "fell_equal": true,
+     "cpu_end_s": 3.1319999999998767,
+     "gpu_end_s": 3.132000207901001,
+     "end_tick_diff": 0,
+     "cpu_peak_strap_N": 534.598536501119,
+     "gpu_peak_strap_N": 536.50830078125,
+     "cpu_slip_mm": [
+      14.304145868023268,
+      13.650072291485314
+     ],
+     "gpu_slip_mm": [
+      14.240440368652344,
+      13.721881866455078
+     ],
+     "cpu_score": 30.5594035831027,
+     "gpu_score": 30.558956435713917,
+     "seed": 4,
+     "first_phase_diff_tick": null,
+     "max_q_diff_at_1s": 2.522767805124282e-05,
+     "max_q_diff_at_1_5s": 2.9078855321912345e-05,
+     "cpu_steps": [
+      [
+       1.488,
+       1,
+       0.093,
+       -98
+      ],
+      [
+       1.8,
+       0,
+       0.203,
+       -302
+      ],
+      [
+       2.4,
+       1,
+       0.918,
+       249
+      ]
+     ],
+     "gpu_steps": [
+      [
+       1.488,
+       1,
+       0.093,
+       -98
+      ],
+      [
+       1.8,
+       0,
+       0.203,
+       -303
+      ],
+      [
+       2.4,
+       1,
+       0.918,
+       246
+      ]
+     ]
+    },
+    {
+     "cpu_catches": 3,
+     "gpu_catches": 3,
+     "catches_equal": true,
+     "sides_equal": true,
+     "catch_tick_diff": [
+      0,
+      0,
+      0
+     ],
+     "touchdown_x_diff_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "matched_prefix": 3,
+     "all_catches_match": true,
+     "cpu_fell": true,
+     "gpu_fell": true,
+     "fell_equal": true,
+     "cpu_end_s": 3.3239999999998555,
+     "gpu_end_s": 3.3360002040863037,
+     "end_tick_diff": 1,
+     "cpu_peak_strap_N": 505.3936450461788,
+     "gpu_peak_strap_N": 506.31976318359375,
+     "cpu_slip_mm": [
+      17.71169088773574,
+      13.845893405389889
+     ],
+     "gpu_slip_mm": [
+      18.169342041015625,
+      13.808831214904785
+     ],
+     "cpu_score": 31.4963414185119,
+     "gpu_score": 31.496392085189,
+     "seed": 5,
+     "first_phase_diff_tick": null,
+     "max_q_diff_at_1s": 3.3504362542124966e-06,
+     "max_q_diff_at_1_5s": 1.837851774857957e-05,
+     "cpu_steps": [
+      [
+       1.62,
+       1,
+       0.091,
+       -99
+      ],
+      [
+       1.932,
+       0,
+       0.228,
+       -357
+      ],
+      [
+       2.52,
+       1,
+       0.957,
+       256
+      ]
+     ],
+     "gpu_steps": [
+      [
+       1.62,
+       1,
+       0.091,
+       -99
+      ],
+      [
+       1.932,
+       0,
+       0.228,
+       -358
+      ],
+      [
+       2.52,
+       1,
+       0.957,
+       256
+      ]
+     ]
+    },
+    {
+     "cpu_catches": 3,
+     "gpu_catches": 3,
+     "catches_equal": true,
+     "sides_equal": true,
+     "catch_tick_diff": [
+      0,
+      0,
+      0
+     ],
+     "touchdown_x_diff_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "matched_prefix": 3,
+     "all_catches_match": true,
+     "cpu_fell": true,
+     "gpu_fell": true,
+     "fell_equal": true,
+     "cpu_end_s": 3.1319999999998767,
+     "gpu_end_s": 3.132000207901001,
+     "end_tick_diff": 0,
+     "cpu_peak_strap_N": 527.0681401768362,
+     "gpu_peak_strap_N": 527.1798706054688,
+     "cpu_slip_mm": [
+      17.454491058178075,
+      20.609270730987014
+     ],
+     "gpu_slip_mm": [
+      17.423330307006836,
+      20.751981735229492
+     ],
+     "cpu_score": 30.188205177309698,
+     "gpu_score": 30.189823679044842,
+     "seed": 6,
+     "first_phase_diff_tick": null,
+     "max_q_diff_at_1s": 1.3195670875543186e-05,
+     "max_q_diff_at_1_5s": 0.00019554696602663846,
+     "cpu_steps": [
+      [
+       1.284,
+       1,
+       0.087,
+       -102
+      ],
+      [
+       1.596,
+       0,
+       0.2,
+       -320
+      ],
+      [
+       2.208,
+       1,
+       0.94,
+       213
+      ]
+     ],
+     "gpu_steps": [
+      [
+       1.284,
+       1,
+       0.087,
+       -102
+      ],
+      [
+       1.596,
+       0,
+       0.2,
+       -319
+      ],
+      [
+       2.208,
+       1,
+       0.94,
+       213
+      ]
+     ]
+    },
+    {
+     "cpu_catches": 3,
+     "gpu_catches": 3,
+     "catches_equal": true,
+     "sides_equal": true,
+     "catch_tick_diff": [
+      0,
+      0,
+      0
+     ],
+     "touchdown_x_diff_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "matched_prefix": 3,
+     "all_catches_match": true,
+     "cpu_fell": true,
+     "gpu_fell": true,
+     "fell_equal": true,
+     "cpu_end_s": 3.7439999999998093,
+     "gpu_end_s": 3.7200002670288086,
+     "end_tick_diff": -2,
+     "cpu_peak_strap_N": 471.1738946434741,
+     "gpu_peak_strap_N": 471.3616638183594,
+     "cpu_slip_mm": [
+      16.962362484202515,
+      19.46047242751143
+     ],
+     "gpu_slip_mm": [
+      16.78211212158203,
+      21.579605102539062
+     ],
+     "cpu_score": 30.59108814093389,
+     "gpu_score": 30.588820824526252,
+     "seed": 7,
+     "first_phase_diff_tick": null,
+     "max_q_diff_at_1s": 2.3534237865163732e-05,
+     "max_q_diff_at_1_5s": 1.1614356601574727e-05,
+     "cpu_steps": [
+      [
+       1.476,
+       1,
+       0.088,
+       -98
+      ],
+      [
+       1.8,
+       0,
+       0.234,
+       -349
+      ],
+      [
+       2.388,
+       1,
+       0.91,
+       264
+      ]
+     ],
+     "gpu_steps": [
+      [
+       1.476,
+       1,
+       0.088,
+       -98
+      ],
+      [
+       1.8,
+       0,
+       0.234,
+       -349
+      ],
+      [
+       2.388,
+       1,
+       0.91,
+       263
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

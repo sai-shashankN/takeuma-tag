@@ -1,0 +1,1 @@
+Multi-step with the owner's swing-arc fix: the trailing pole (tilted ~20 deg back) is lifted ~17 cm at mid-swing so its tip clears as it passes vertical. 3 steps, still falls at 2.5 s (body already too fast after step 1).

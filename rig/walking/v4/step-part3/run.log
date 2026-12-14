@@ -1,0 +1,5 @@
+baseline {'contacted': 12, 'survived_100ms': 12, 'retained_100ms': 12, 'max_relift_mm': 4.709906128741226, 'falls': 5, 'slow_hits': 0, 'gate': True}
+latched {'contacted': 12, 'survived_100ms': 12, 'retained_100ms': 12, 'max_relift_mm': 4.759606400099647, 'falls': 5, 'slow_hits': 0, 'gate': True}
+soft {'contacted': 11, 'survived_100ms': 11, 'retained_100ms': 11, 'max_relift_mm': 1.9505376655222229, 'falls': 10, 'slow_hits': 0, 'gate': False}
+preload {'contacted': 12, 'survived_100ms': 12, 'retained_100ms': 12, 'max_relift_mm': 1.9057060769964718, 'falls': 6, 'slow_hits': 0, 'gate': True}
+preload_latched {'contacted': 12, 'survived_100ms': 12, 'retained_100ms': 12, 'max_relift_mm': 3.833216617749269, 'falls': 6, 'slow_hits': 0, 'gate': True}

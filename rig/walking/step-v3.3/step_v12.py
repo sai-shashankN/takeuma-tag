@@ -27,6 +27,7 @@ PHASES = ("approach", "lift", "carry", "place", "transfer")
 STABLE_S = .150
 ZERO_CARRY_S = .100
 OBS_EXTRA = 3 + len(PHASES)
+CARRY_ACTUATORS = ("right_hip_pitch", "right_shoulder_pitch", "right_elbow")
 
 
 def sample_distance(rng, earned, probability, distances=DISTANCES):
@@ -59,7 +60,14 @@ class StepTaskV12(LiftTaskV10):
     bridge_ramp_s = LIFT_BRIDGE_RAMP_S
 
     def __init__(self, pull_tau_ms=0, continuous=True, residual_ema=0., action_rate_all=0., torso_rate=0.,
-                 near_lift_bridge=True, strict_step=False):
+                 near_lift_bridge=True, strict_step=False, reach_by_touchdown=False, reach_ticks=None,
+                 reach_reward=0., carry_authority=0.):
+        if reach_ticks is not None and (reach_ticks < 1 or reach_by_touchdown):
+            raise ValueError("reach_ticks must be positive and cannot be combined with reach_by_touchdown")
+        if not np.isfinite(reach_reward) or reach_reward < 0.:
+            raise ValueError("reach_reward must be finite and nonnegative")
+        if not np.isfinite(carry_authority) or carry_authority < 0.:
+            raise ValueError("carry_authority must be finite and nonnegative")
         super().__init__(pull_tau_ms=pull_tau_ms)
         if not np.isfinite([residual_ema, action_rate_all, torso_rate]).all() or not (
                 0. <= residual_ema <= 1. and min(action_rate_all, torso_rate) >= 0.):
@@ -70,6 +78,12 @@ class StepTaskV12(LiftTaskV10):
         self.action_rate_all = action_rate_all
         self.torso_rate = torso_rate
         self.strict_step = strict_step
+        self.reach_by_touchdown = reach_by_touchdown
+        self.reach_ticks = reach_ticks
+        self.reach_reward = reach_reward
+        self.carry_authority = carry_authority
+        self.carry_actuators = tuple(self.m.actuator(name).id for name in CARRY_ACTUATORS) if carry_authority else ()
+        self.policy_action_shape = (self.action_shape[0] + len(self.carry_actuators),)
         self.geometry = ForwardStep()
         self.geometry.d = self.d
         self.params = policy_defaults()
@@ -97,6 +111,10 @@ class StepTaskV12(LiftTaskV10):
         self.landing_error = None
         self.landing_displacement = None
         self.placement_potential = 0.
+        self.reach_potential = 0.
+        self.reach_landing_at = None
+        self.previous_forward = 0.
+        self.carry_delta = None
         self.consecutive_lean = 0
         self.previous_step_action = np.zeros(self.action_shape)
         self.step_sums = {}
@@ -128,7 +146,17 @@ class StepTaskV12(LiftTaskV10):
         support = self.support_distance_mm()
         if support == distance:
             return distance
-        release = 0. if self.bridge_release_s is None else smooth((t - self.bridge_release_s) / self.bridge_ramp_s)
+        if self.bridge_release_s is None:
+            return support
+        ramp_s = self.bridge_ramp_s
+        if self.reach_ticks is not None:
+            ramp_s = self.reach_ticks * self.period
+        elif self.reach_by_touchdown and self.start_carry is not None:
+            # The cap typically contacts in early descent, before the place phase ends.
+            early_descent_ticks = 3
+            deadline = self.start_carry + self.params.carry_s + early_descent_ticks * self.period
+            ramp_s = min(ramp_s, max(early_descent_ticks * self.period, deadline - self.bridge_release_s))
+        release = smooth((t - self.bridge_release_s) / ramp_s)
         return support + (distance - support) * release
 
     def observation(self):
@@ -171,7 +199,28 @@ class StepTaskV12(LiftTaskV10):
     def seated_sample(self, cap, shoe, gap, scuff):
         return cap < 5. and gap > .002 and not scuff and 20. <= shoe <= 40.
 
+    def commands(self, a, window_t, level, rate):
+        command = super().commands(a, window_t, level, rate)
+        if self.carry_delta is None:
+            return command
+        force, height, height_rate, residual, current = command
+        envelope = np.clip(min(window_t / .12, (self.window - window_t) / .12), 0., 1.)
+        actuators = list(self.carry_actuators)
+        added = envelope * self.carry_delta
+        residual[actuators] += added
+        normalized = added / self.residual_limit[actuators]
+        current[actuators] += normalized
+        if self.effective_motor_history is not None:
+            self.effective_motor_history[actuators] += normalized
+        return force, height, height_rate, residual, current
+
     def step(self, action):
+        action = np.asarray(action)
+        if action.shape not in (self.action_shape, self.policy_action_shape):
+            raise ValueError(f"expected legacy actions {self.action_shape} or policy actions {self.policy_action_shape}")
+        extra = action[self.action_shape[0]:]
+        action = action[:self.action_shape[0]]
+        self.carry_delta = None
         raw_action = action
         if self.residual_ema:
             raw_action = np.clip(np.asarray(action, dtype=np.float64), -1., 1.)
@@ -190,6 +239,10 @@ class StepTaskV12(LiftTaskV10):
             self.start_carry = t
             self.carry_origin = self.geometry.points(self.d)[1, :2]
         phase = self.step_phase = self.stage(t)
+        authority_active = bool(self.carry_authority and self.hold_met and phase == "carry"
+                                and self.caps[1] < 5. and gap > .002 and self.shoes[1] >= 20.)
+        if authority_active and np.any(extra):
+            self.carry_delta = self.carry_authority * np.clip(extra.astype(np.float64), -1., 1.)
         # Inspect the complete 12 ms tick, including contacts between policy observations.
         sample = [float("inf"), False]
         if ((self.distance_mm and phase == "carry")
@@ -242,6 +295,7 @@ class StepTaskV12(LiftTaskV10):
         ):
             self.landing_error = error
             self.landing_displacement = displacement.copy()
+            self.reach_landing_at = t
         tilt = float(np.degrees(np.arccos(np.clip(self.d.xmat[self.rig.body, 8], -1., 1.))))
         self.consecutive_lean = self.consecutive_lean + 1 if tilt > 8. else 0
         transfer = self.phase in ("place", "recovery") if self.native_gate else phase == "transfer"
@@ -252,6 +306,8 @@ class StepTaskV12(LiftTaskV10):
         info.update(distance_mm=self.distance_mm, step_phase=phase, forward_m=float(displacement[0]),
                     lateral_m=float(displacement[1]),
                     torso_actual_tilt_deg=tilt)
+        if self.carry_authority:
+            info["carry_authority_active"] = authority_active
         if self.zero_shaping and self.strength < 1.:
             reward += self.shape_inplace(info, tilt, stable, score_error, transfer, done)
         if self.distance_mm:
@@ -273,6 +329,8 @@ class StepTaskV12(LiftTaskV10):
             info.update(reward_components=terms, reward_sums=self.step_sums.copy())
         if self.action_rate_all or self.torso_rate:
             reward += self.smoothing_reward(raw_action, info)
+        if self.reach_reward and self.distance_mm:
+            reward += self.forward_reach_reward(t, phase, float(displacement[0]), bridge, shoe, done, info)
         if self.strict_step:
             overshoot_cost = self.terminal_overshoot(displacement, done or truncated)
             info["reward_components"]["overshoot"] = overshoot_cost
@@ -318,8 +376,31 @@ class StepTaskV12(LiftTaskV10):
         if self.landing_displacement is not None:
             forward = max(forward, float(self.landing_displacement[0]))
         excess = max(0., forward - self.placement_band[1])
-        bonus = 8. * self.strength + (1.5 * (1. - self.strength) if self.zero_shaping else 0.)
-        return -.75 * bonus * (excess / .050) ** 2
+        return -.75 * self.nominal_landing_bonus() * (excess / .050) ** 2
+
+    def nominal_landing_bonus(self):
+        return 8. * self.strength + (1.5 * (1. - self.strength) if self.zero_shaping else 0.)
+
+    def forward_reach_reward(self, t, phase, forward, airborne, shoe, terminal, info):
+        early_stance = self.reach_landing_at is not None and t - self.reach_landing_at < STABLE_S
+        advancing = self.reach_landing_at is None and phase in ("carry", "place")
+        lower, upper = self.placement_band[:2]
+        weight = self.reach_reward * self.nominal_landing_bonus()
+        potential = weight * float(np.clip(forward / lower, 0., 1.)) if (advancing or early_stance) and not terminal else 0.
+        speed_bonus = 0.
+        if (advancing and phase == "carry" and airborne and shoe >= 20. and not terminal
+                and self.previous_forward < lower and forward <= upper):
+            reach_s = .25
+            speed_ratio = (forward - self.previous_forward) / self.period / (self.distance / reach_s)
+            speed_bonus = .1 * weight * (self.period / reach_s) * max(0., 1. - abs(speed_ratio - 1.))
+        terms = {"forward_reach": GAMMA * potential - self.reach_potential, "forward_speed": speed_bonus}
+        self.reach_potential = potential
+        self.previous_forward = forward
+        for name, value in terms.items():
+            self.step_sums[name] = self.step_sums.get(name, 0.) + value
+            info["reward_sums"][name] = self.step_sums[name]
+        info["reward_components"].update(terms)
+        return sum(terms.values())
 
     def smoothing_reward(self, raw_action, info):
         terms = {}

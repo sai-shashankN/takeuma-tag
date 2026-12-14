@@ -1,0 +1,1 @@
+The walker with the solved swing timing makes 2 catches on seed 3 before the run ends at 2.68 seconds.

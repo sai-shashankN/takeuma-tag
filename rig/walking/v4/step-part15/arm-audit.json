@@ -1,0 +1,2514 @@
+{
+  "seed": 6,
+  "plant_s": 1.452,
+  "sample_near_100ms": {
+    "t": 1.5480000000000012,
+    "phase": "ms_load",
+    "front_side": 1,
+    "arm_joint_names": [
+      "right_shoulder_roll",
+      "right_shoulder_pitch",
+      "right_elbow",
+      "right_wrist_pitch",
+      "right_wrist_roll"
+    ],
+    "arm_torque_Nm": [
+      -22.846732308285016,
+      -88.93131230480753,
+      -94.99999999999997,
+      65.0,
+      1.5455921629977496
+    ],
+    "arm_torque_norm_Nm": 147.2519620940786,
+    "equivalent_palm_vertical_N": -325.8276715691886,
+    "palm_moment_arm_m": 0.2750916923409589,
+    "equivalent_moment_about_cap_Nm": 89.63248558348225,
+    "arm_added_front_cap_N": 337.787291164913,
+    "clone_front_cap_full_N": 634.0772051433189,
+    "clone_front_cap_zero_arm_N": 296.28991397840593,
+    "arm_added_signed_strap_N": 51.30220549582747,
+    "clone_strap_full_N": 37.74905495470973,
+    "clone_strap_zero_arm_N": -13.553150541117747,
+    "strap_signed_N": [
+      122.56780738707756,
+      24.264101208315676
+    ],
+    "front_cap_N": 571.6690937550534,
+    "rear_cap_N": 0.0,
+    "pitch_deg": 10.796602925431348,
+    "pitch_rate_rad_s": 0.7722287331189549,
+    "com_minus_tip_mm": -50.13082651087888
+  },
+  "largest_logged_front_tension": {
+    "t": 2.2079999999999784,
+    "phase": "ms_load",
+    "front_side": 1,
+    "arm_joint_names": [
+      "right_shoulder_roll",
+      "right_shoulder_pitch",
+      "right_elbow",
+      "right_wrist_pitch",
+      "right_wrist_roll"
+    ],
+    "arm_torque_Nm": [
+      7.5891270322495075,
+      -83.37412091400167,
+      -95.0,
+      53.459331961038785,
+      3.9134855835730145
+    ],
+    "arm_torque_norm_Nm": 137.5029251704398,
+    "equivalent_palm_vertical_N": -245.36446415999885,
+    "palm_moment_arm_m": 0.798206497666516,
+    "equivalent_moment_about_cap_Nm": 195.85150958897407,
+    "arm_added_front_cap_N": 92.09356377596741,
+    "clone_front_cap_full_N": 108.5607547337938,
+    "clone_front_cap_zero_arm_N": 16.46719095782639,
+    "arm_added_signed_strap_N": 91.80047279633243,
+    "clone_strap_full_N": 294.30099380051894,
+    "clone_strap_zero_arm_N": 202.5005210041865,
+    "strap_signed_N": [
+      2.301555327819303,
+      290.15560640007175
+    ],
+    "front_cap_N": 34.49592866247008,
+    "rear_cap_N": 443.0374030688459,
+    "pitch_deg": 34.74983555481447,
+    "pitch_rate_rad_s": 0.7150824716838511,
+    "com_minus_tip_mm": 243.07369445047877
+  },
+  "samples": [
+    {
+      "t": 1.452000000000001,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        8.5266492888086,
+        -89.18233009964817,
+        17.413122244809294,
+        41.997898990379475,
+        3.3206611842202705
+      ],
+      "arm_torque_norm_Nm": 100.51994273136117,
+      "equivalent_palm_vertical_N": -166.47338464127574,
+      "palm_moment_arm_m": 0.23005315212743324,
+      "equivalent_moment_about_cap_Nm": 38.29772688204812,
+      "arm_added_front_cap_N": 120.35616022686145,
+      "clone_front_cap_full_N": 1070.765533493402,
+      "clone_front_cap_zero_arm_N": 950.4093732665406,
+      "arm_added_signed_strap_N": 67.60815116393226,
+      "clone_strap_full_N": -211.54377069025284,
+      "clone_strap_zero_arm_N": -279.1519218541851,
+      "strap_signed_N": [
+        116.09844430429055,
+        -212.71523992438577
+      ],
+      "front_cap_N": 925.6642632587801,
+      "rear_cap_N": 528.4561055703616,
+      "pitch_deg": 9.011550526304694,
+      "pitch_rate_rad_s": 0.0,
+      "com_minus_tip_mm": -84.53999776193818
+    },
+    {
+      "t": 1.464000000000001,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        8.499342368684713,
+        -84.84807224670337,
+        6.170405482292235,
+        45.108741400730615,
+        4.075001207826801
+      ],
+      "arm_torque_norm_Nm": 96.75180760119986,
+      "equivalent_palm_vertical_N": -171.61508945092018,
+      "palm_moment_arm_m": 0.23530131145835295,
+      "equivalent_moment_about_cap_Nm": 40.38125561384407,
+      "arm_added_front_cap_N": 129.1107866202674,
+      "clone_front_cap_full_N": 1220.3600523243824,
+      "clone_front_cap_zero_arm_N": 1091.249265704115,
+      "arm_added_signed_strap_N": 49.21745411261924,
+      "clone_strap_full_N": -260.65071526745623,
+      "clone_strap_zero_arm_N": -309.86816938007547,
+      "strap_signed_N": [
+        153.7883553773914,
+        -229.48870078473107
+      ],
+      "front_cap_N": 1038.5256646149119,
+      "rear_cap_N": 149.8296085408779,
+      "pitch_deg": 9.21885773288078,
+      "pitch_rate_rad_s": 0.2639166993438547,
+      "com_minus_tip_mm": -79.92610846704085
+    },
+    {
+      "t": 1.476000000000001,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -3.7494332268132027,
+        -64.29716457563556,
+        -22.38401618857286,
+        44.699029938132604,
+        2.3447122579331356
+      ],
+      "arm_torque_norm_Nm": 81.56426151018327,
+      "equivalent_palm_vertical_N": -167.53663509323002,
+      "palm_moment_arm_m": 0.2376208170442801,
+      "equivalent_moment_about_cap_Nm": 39.810192115702726,
+      "arm_added_front_cap_N": 166.71124476263515,
+      "clone_front_cap_full_N": 727.6708091313302,
+      "clone_front_cap_zero_arm_N": 560.959564368695,
+      "arm_added_signed_strap_N": 33.447703742639455,
+      "clone_strap_full_N": -58.66530753810955,
+      "clone_strap_zero_arm_N": -92.113011280749,
+      "strap_signed_N": [
+        261.6861107560719,
+        -147.13205128308064
+      ],
+      "front_cap_N": 1009.5383593086187,
+      "rear_cap_N": 46.38486542681071,
+      "pitch_deg": 9.311154198319244,
+      "pitch_rate_rad_s": 0.13621237322687316,
+      "com_minus_tip_mm": -75.49482501737762
+    },
+    {
+      "t": 1.488000000000001,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -7.835872772357778,
+        -60.371546361128786,
+        -33.64396662783409,
+        44.98433986700871,
+        1.313780385503581
+      ],
+      "arm_torque_norm_Nm": 82.8453852351789,
+      "equivalent_palm_vertical_N": -177.04993907496996,
+      "palm_moment_arm_m": 0.23943480180187285,
+      "equivalent_moment_about_cap_Nm": 42.39191707144909,
+      "arm_added_front_cap_N": 192.78370461701707,
+      "clone_front_cap_full_N": 426.6561194671063,
+      "clone_front_cap_zero_arm_N": 233.87241485008923,
+      "arm_added_signed_strap_N": 69.8132429605506,
+      "clone_strap_full_N": 65.18516146518681,
+      "clone_strap_zero_arm_N": -4.628081495363789,
+      "strap_signed_N": [
+        210.5582768475987,
+        -59.42457716663424
+      ],
+      "front_cap_N": 673.1827054198975,
+      "rear_cap_N": 61.57523366282763,
+      "pitch_deg": 9.383651257387548,
+      "pitch_rate_rad_s": 0.1500369065521953,
+      "com_minus_tip_mm": -71.17298257237644
+    },
+    {
+      "t": 1.500000000000001,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -10.737991735300128,
+        -62.58110930431573,
+        -44.410784067197554,
+        47.94522613579679,
+        0.995901286385525
+      ],
+      "arm_torque_norm_Nm": 91.12493609498034,
+      "equivalent_palm_vertical_N": -199.55456638895396,
+      "palm_moment_arm_m": 0.24217317445773667,
+      "equivalent_moment_about_cap_Nm": 48.32676281995014,
+      "arm_added_front_cap_N": 214.16811060502155,
+      "clone_front_cap_full_N": 392.7608338543673,
+      "clone_front_cap_zero_arm_N": 178.59272324934577,
+      "arm_added_signed_strap_N": 72.07317042144359,
+      "clone_strap_full_N": 83.96730796336338,
+      "clone_strap_zero_arm_N": 11.894137541919797,
+      "strap_signed_N": [
+        167.67830263070425,
+        20.562024498400127
+      ],
+      "front_cap_N": 459.7492935885525,
+      "rear_cap_N": 67.25767144198808,
+      "pitch_deg": 9.492523687532502,
+      "pitch_rate_rad_s": 0.2153910096345453,
+      "com_minus_tip_mm": -66.88762954942831
+    },
+    {
+      "t": 1.5120000000000011,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -13.716742096815345,
+        -66.6060959868659,
+        -57.744731814116875,
+        52.18991187517228,
+        0.8351862735708977
+      ],
+      "arm_torque_norm_Nm": 103.36082200861325,
+      "equivalent_palm_vertical_N": -229.58649084673067,
+      "palm_moment_arm_m": 0.24663480924946604,
+      "equivalent_moment_about_cap_Nm": 56.6240203762377,
+      "arm_added_front_cap_N": 241.17787385365767,
+      "clone_front_cap_full_N": 432.0535876934449,
+      "clone_front_cap_zero_arm_N": 190.87571383978724,
+      "arm_added_signed_strap_N": 50.912885392843286,
+      "clone_strap_full_N": 83.02829149025769,
+      "clone_strap_zero_arm_N": 32.1154060974144,
+      "strap_signed_N": [
+        134.3369041318472,
+        63.19480616581918
+      ],
+      "front_cap_N": 426.30524840551556,
+      "rear_cap_N": 58.32443567515236,
+      "pitch_deg": 9.669340837681313,
+      "pitch_rate_rad_s": 0.3209808976996016,
+      "com_minus_tip_mm": -62.64586620364293
+    },
+    {
+      "t": 1.5240000000000011,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -16.811635709164076,
+        -72.38338927106011,
+        -72.8171202785583,
+        57.21337704507261,
+        0.8930305472221605
+      ],
+      "arm_torque_norm_Nm": 118.73705049269752,
+      "equivalent_palm_vertical_N": -264.89675272251935,
+      "palm_moment_arm_m": 0.25337177188472576,
+      "equivalent_moment_about_cap_Nm": 67.11735960381478,
+      "arm_added_front_cap_N": 278.0140887442483,
+      "clone_front_cap_full_N": 503.0976296235301,
+      "clone_front_cap_zero_arm_N": 225.0835408792818,
+      "arm_added_signed_strap_N": 44.54356628031219,
+      "clone_strap_full_N": 87.07145997173345,
+      "clone_strap_zero_arm_N": 42.527893691421255,
+      "strap_signed_N": [
+        119.26494990548733,
+        74.74900721219966
+      ],
+      "front_cap_N": 458.1014050526541,
+      "rear_cap_N": 48.663223135969204,
+      "pitch_deg": 9.936061804305368,
+      "pitch_rate_rad_s": 0.45276641371132154,
+      "com_minus_tip_mm": -58.44747451228371
+    },
+    {
+      "t": 1.5360000000000011,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -19.85948493388645,
+        -79.75573509399335,
+        -87.64646945022172,
+        62.666494277718336,
+        1.1871407490033477
+      ],
+      "arm_torque_norm_Nm": 135.52040007883832,
+      "equivalent_palm_vertical_N": -300.86203923916867,
+      "palm_moment_arm_m": 0.26276557309187143,
+      "equivalent_moment_about_cap_Nm": 79.05618616226927,
+      "arm_added_front_cap_N": 317.4343533987973,
+      "clone_front_cap_full_N": 580.8329084112354,
+      "clone_front_cap_zero_arm_N": 263.39855501243807,
+      "arm_added_signed_strap_N": 45.98735027390329,
+      "clone_strap_full_N": 75.11599476814538,
+      "clone_strap_zero_arm_N": 29.128644494242096,
+      "strap_signed_N": [
+        120.88263774712344,
+        64.63626198469508
+      ],
+      "front_cap_N": 515.4560109745552,
+      "rear_cap_N": 0.0,
+      "pitch_deg": 10.308031104554663,
+      "pitch_rate_rad_s": 0.6035326392120013,
+      "com_minus_tip_mm": -54.28413558060663
+    },
+    {
+      "t": 1.5480000000000012,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -22.846732308285016,
+        -88.93131230480753,
+        -94.99999999999997,
+        65.0,
+        1.5455921629977496
+      ],
+      "arm_torque_norm_Nm": 147.2519620940786,
+      "equivalent_palm_vertical_N": -325.8276715691886,
+      "palm_moment_arm_m": 0.2750916923409589,
+      "equivalent_moment_about_cap_Nm": 89.63248558348225,
+      "arm_added_front_cap_N": 337.787291164913,
+      "clone_front_cap_full_N": 634.0772051433189,
+      "clone_front_cap_zero_arm_N": 296.28991397840593,
+      "arm_added_signed_strap_N": 51.30220549582747,
+      "clone_strap_full_N": 37.74905495470973,
+      "clone_strap_zero_arm_N": -13.553150541117747,
+      "strap_signed_N": [
+        122.56780738707756,
+        24.264101208315676
+      ],
+      "front_cap_N": 571.6690937550534,
+      "rear_cap_N": 0.0,
+      "pitch_deg": 10.796602925431348,
+      "pitch_rate_rad_s": 0.7722287331189549,
+      "com_minus_tip_mm": -50.13082651087888
+    },
+    {
+      "t": 1.5600000000000012,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -25.63228292124849,
+        -95.0,
+        -95.0,
+        65.0,
+        1.7354386975887766
+      ],
+      "arm_torque_norm_Nm": 151.44314337475967,
+      "equivalent_palm_vertical_N": -329.7353190293285,
+      "palm_moment_arm_m": 0.2904584614647423,
+      "equivalent_moment_about_cap_Nm": 95.77441345584471,
+      "arm_added_front_cap_N": 343.7729029520606,
+      "clone_front_cap_full_N": 667.5461455008997,
+      "clone_front_cap_zero_arm_N": 323.7732425488391,
+      "arm_added_signed_strap_N": 72.96348359697545,
+      "clone_strap_full_N": 6.3445846145739475,
+      "clone_strap_zero_arm_N": -66.6188989824015,
+      "strap_signed_N": [
+        120.09767883476714,
+        -25.339239924939196
+      ],
+      "front_cap_N": 607.967001808747,
+      "rear_cap_N": 0.0,
+      "pitch_deg": 11.406699652627557,
+      "pitch_rate_rad_s": 0.9327459152752271,
+      "com_minus_tip_mm": -45.938891673393236
+    },
+    {
+      "t": 1.5720000000000012,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -27.576403919007547,
+        -95.0,
+        -95.0,
+        65.0,
+        1.8642649942610479
+      ],
+      "arm_torque_norm_Nm": 151.78581467671174,
+      "equivalent_palm_vertical_N": -318.8669727249314,
+      "palm_moment_arm_m": 0.3082572178801898,
+      "equivalent_moment_about_cap_Nm": 98.2930458860657,
+      "arm_added_front_cap_N": 343.1783846556271,
+      "clone_front_cap_full_N": 693.9257356435214,
+      "clone_front_cap_zero_arm_N": 350.7473509878943,
+      "arm_added_signed_strap_N": 76.19425922168196,
+      "clone_strap_full_N": -35.29392761401579,
+      "clone_strap_zero_arm_N": -111.48818683569775,
+      "strap_signed_N": [
+        118.19800874251395,
+        -60.11408490662702
+      ],
+      "front_cap_N": 628.3988472234535,
+      "rear_cap_N": 0.0,
+      "pitch_deg": 12.114911705047831,
+      "pitch_rate_rad_s": 1.055309084062958,
+      "com_minus_tip_mm": -41.73474789074452
+    },
+    {
+      "t": 1.5840000000000012,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -28.298477042297705,
+        -95.0,
+        -92.22692010206076,
+        65.0,
+        2.002304814215478
+      ],
+      "arm_torque_norm_Nm": 150.2019234863335,
+      "equivalent_palm_vertical_N": -303.3217676010426,
+      "palm_moment_arm_m": 0.32782854679844736,
+      "equivalent_moment_about_cap_Nm": 99.43753428498617,
+      "arm_added_front_cap_N": 333.25012992390384,
+      "clone_front_cap_full_N": 718.090938856535,
+      "clone_front_cap_zero_arm_N": 384.84080893263115,
+      "arm_added_signed_strap_N": 66.5804399313109,
+      "clone_strap_full_N": -75.87945359470501,
+      "clone_strap_zero_arm_N": -142.45989352601592,
+      "strap_signed_N": [
+        119.13842533969608,
+        -81.31504402360704
+      ],
+      "front_cap_N": 638.8348151193737,
+      "rear_cap_N": 0.0,
+      "pitch_deg": 12.895778857168098,
+      "pitch_rate_rad_s": 1.1460370501127788,
+      "com_minus_tip_mm": -37.528972460684265
+    },
+    {
+      "t": 1.5960000000000012,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -27.979547576232846,
+        -95.0,
+        -74.28893794200695,
+        65.0,
+        2.1688489117459118
+      ],
+      "arm_torque_norm_Nm": 139.84421793096783,
+      "equivalent_palm_vertical_N": -269.4637365817692,
+      "palm_moment_arm_m": 0.3484060532554274,
+      "equivalent_moment_about_cap_Nm": 93.88279695791434,
+      "arm_added_front_cap_N": 297.33954705092816,
+      "clone_front_cap_full_N": 701.1321340661868,
+      "clone_front_cap_zero_arm_N": 403.7925870152587,
+      "arm_added_signed_strap_N": 62.997603528010146,
+      "clone_strap_full_N": -100.07692762389904,
+      "clone_strap_zero_arm_N": -163.07453115190918,
+      "strap_signed_N": [
+        122.36838908538884,
+        -105.46942497344264
+      ],
+      "front_cap_N": 647.5870546045782,
+      "rear_cap_N": 0.0,
+      "pitch_deg": 13.71943741410398,
+      "pitch_rate_rad_s": 1.1951335393081297,
+      "com_minus_tip_mm": -33.33885964377459
+    },
+    {
+      "t": 1.6080000000000012,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -27.06076886308786,
+        -94.99999999999999,
+        -66.37708517565957,
+        65.0,
+        2.4266417311838073
+      ],
+      "arm_torque_norm_Nm": 135.62481792787688,
+      "equivalent_palm_vertical_N": -250.45108566456494,
+      "palm_moment_arm_m": 0.3687629069479695,
+      "equivalent_moment_about_cap_Nm": 92.35707039793989,
+      "arm_added_front_cap_N": 277.09789812541493,
+      "clone_front_cap_full_N": 685.7773022973258,
+      "clone_front_cap_zero_arm_N": 408.6794041719109,
+      "arm_added_signed_strap_N": 49.1600403358194,
+      "clone_strap_full_N": -98.44495947513256,
+      "clone_strap_zero_arm_N": -147.60499981095197,
+      "strap_signed_N": [
+        123.12246868200407,
+        -100.48193720509701
+      ],
+      "front_cap_N": 640.4519463971579,
+      "rear_cap_N": 0.0,
+      "pitch_deg": 14.537247890145824,
+      "pitch_rate_rad_s": 1.1634355075197564,
+      "com_minus_tip_mm": -29.125560904567276
+    },
+    {
+      "t": 1.6200000000000012,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -26.270119872124862,
+        -95.0,
+        -62.518030746387836,
+        65.0,
+        2.6356762099090787
+      ],
+      "arm_torque_norm_Nm": 133.62473631624343,
+      "equivalent_palm_vertical_N": -238.0056885747565,
+      "palm_moment_arm_m": 0.38817945336377657,
+      "equivalent_moment_about_cap_Nm": 92.38891808841822,
+      "arm_added_front_cap_N": 264.97771197061564,
+      "clone_front_cap_full_N": 674.5573765862289,
+      "clone_front_cap_zero_arm_N": 409.57966461561324,
+      "arm_added_signed_strap_N": 38.32805189749952,
+      "clone_strap_full_N": -94.91222408190937,
+      "clone_strap_zero_arm_N": -133.2402759794089,
+      "strap_signed_N": [
+        116.7982129415054,
+        -95.4026170366568
+      ],
+      "front_cap_N": 633.126065220041,
+      "rear_cap_N": 0.0,
+      "pitch_deg": 15.3203566671478,
+      "pitch_rate_rad_s": 1.108679568107029,
+      "com_minus_tip_mm": -24.90986053660299
+    },
+    {
+      "t": 1.6320000000000012,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -25.700275995907116,
+        -95.0,
+        -60.1815399675682,
+        65.0,
+        2.762755577518192
+      ],
+      "arm_torque_norm_Nm": 132.43849424361073,
+      "equivalent_palm_vertical_N": -228.65437613434486,
+      "palm_moment_arm_m": 0.40649529633162307,
+      "equivalent_moment_about_cap_Nm": 92.94692838425291,
+      "arm_added_front_cap_N": 256.81824328157757,
+      "clone_front_cap_full_N": 666.8789275894403,
+      "clone_front_cap_zero_arm_N": 410.06068430786274,
+      "arm_added_signed_strap_N": 31.868592873342806,
+      "clone_strap_full_N": -92.58804029236902,
+      "clone_strap_zero_arm_N": -124.45663316571182,
+      "strap_signed_N": [
+        118.33400545088061,
+        -92.30327175921481
+      ],
+      "front_cap_N": 628.5970177759183,
+      "rear_cap_N": 0.0,
+      "pitch_deg": 16.062101513740952,
+      "pitch_rate_rad_s": 1.0499593517979007,
+      "com_minus_tip_mm": -20.699731627253108
+    },
+    {
+      "t": 1.6440000000000012,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -25.36000589044656,
+        -95.0,
+        -58.524249001171256,
+        59.127541016784505,
+        2.801592209338139
+      ],
+      "arm_torque_norm_Nm": 128.82985929323036,
+      "equivalent_palm_vertical_N": -221.149359629173,
+      "palm_moment_arm_m": 0.42371499841342886,
+      "equivalent_moment_about_cap_Nm": 93.70430056440584,
+      "arm_added_front_cap_N": 240.71835008303452,
+      "clone_front_cap_full_N": 651.487166076068,
+      "clone_front_cap_zero_arm_N": 410.76881599303346,
+      "arm_added_signed_strap_N": 27.161555712655044,
+      "clone_strap_full_N": -91.7159424409025,
+      "clone_strap_zero_arm_N": -118.87749815355754,
+      "strap_signed_N": [
+        125.48769136219373,
+        -89.4608611652545
+      ],
+      "front_cap_N": 626.4064146163456,
+      "rear_cap_N": 0.0,
+      "pitch_deg": 16.762396921313748,
+      "pitch_rate_rad_s": 0.9924889830010492,
+      "com_minus_tip_mm": -16.497437583734868
+    },
+    {
+      "t": 1.6560000000000012,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -25.199164488066554,
+        -95.0,
+        -58.837754061912534,
+        53.505476226958606,
+        2.7596093505078585
+      ],
+      "arm_torque_norm_Nm": 126.4607869024536,
+      "equivalent_palm_vertical_N": -216.56120550202297,
+      "palm_moment_arm_m": 0.4398086110016366,
+      "equivalent_moment_about_cap_Nm": 95.2454829886847,
+      "arm_added_front_cap_N": 228.92344355085515,
+      "clone_front_cap_full_N": 641.5223661148868,
+      "clone_front_cap_zero_arm_N": 412.5989225640317,
+      "arm_added_signed_strap_N": 24.21016931528048,
+      "clone_strap_full_N": -91.74972389282138,
+      "clone_strap_zero_arm_N": -115.95989320810186,
+      "strap_signed_N": [
+        131.7879438320451,
+        -90.43919171492233
+      ],
+      "front_cap_N": 621.0686152316969,
+      "rear_cap_N": 0.0,
+      "pitch_deg": 17.419731359079332,
+      "pitch_rate_rad_s": 0.932097747616912,
+      "com_minus_tip_mm": -12.299328116097936
+    },
+    {
+      "t": 1.6680000000000013,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -25.312305464913255,
+        -95.0,
+        -59.89838409856148,
+        48.13572728016265,
+        2.602474439844613
+      ],
+      "arm_torque_norm_Nm": 124.80925582491115,
+      "equivalent_palm_vertical_N": -213.4114665739835,
+      "palm_moment_arm_m": 0.454819521000518,
+      "equivalent_moment_about_cap_Nm": 97.06370100319722,
+      "arm_added_front_cap_N": 219.1378142282794,
+      "clone_front_cap_full_N": 633.6921621715544,
+      "clone_front_cap_zero_arm_N": 414.554347943275,
+      "arm_added_signed_strap_N": 21.53310026740658,
+      "clone_strap_full_N": -92.61246745976213,
+      "clone_strap_zero_arm_N": -114.14556772716871,
+      "strap_signed_N": [
+        134.8399919596971,
+        -92.51323765834861
+      ],
+      "front_cap_N": 617.3345866479712,
+      "rear_cap_N": 0.0,
+      "pitch_deg": 18.035557909058245,
+      "pitch_rate_rad_s": 0.8753611592605762,
+      "com_minus_tip_mm": -8.109912709670542
+    },
+    {
+      "t": 1.6800000000000013,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -25.15592978048663,
+        -94.99999999999999,
+        -40.48791247283498,
+        42.908156857773875,
+        2.625257381172517
+      ],
+      "arm_torque_norm_Nm": 114.65205519648326,
+      "equivalent_palm_vertical_N": -191.90348583977695,
+      "palm_moment_arm_m": 0.46884239112257786,
+      "equivalent_moment_about_cap_Nm": 89.97248916587878,
+      "arm_added_front_cap_N": 181.36270261789758,
+      "clone_front_cap_full_N": 609.9680609913582,
+      "clone_front_cap_zero_arm_N": 428.60535837346066,
+      "arm_added_signed_strap_N": 22.760905631045375,
+      "clone_strap_full_N": -95.81930004643765,
+      "clone_strap_zero_arm_N": -118.58020567748302,
+      "strap_signed_N": [
+        135.31837714679983,
+        -95.14039415457225
+      ],
+      "front_cap_N": 614.526527089149,
+      "rear_cap_N": 0.0,
+      "pitch_deg": 18.61344548361863,
+      "pitch_rate_rad_s": 0.8237288655624456,
+      "com_minus_tip_mm": -3.929918813522365
+    },
+    {
+      "t": 1.6920000000000013,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -23.152836624378125,
+        -95.0,
+        -1.1106173241176691,
+        41.910320747016364,
+        3.57173181841533
+      ],
+      "arm_torque_norm_Nm": 106.44961046380699,
+      "equivalent_palm_vertical_N": -153.96140407073045,
+      "palm_moment_arm_m": 0.4813614200802406,
+      "equivalent_moment_about_cap_Nm": 74.11108010103455,
+      "arm_added_front_cap_N": 124.14647543684077,
+      "clone_front_cap_full_N": 581.8500020547966,
+      "clone_front_cap_zero_arm_N": 457.70352661795584,
+      "arm_added_signed_strap_N": 28.552032743715415,
+      "clone_strap_full_N": -85.11986089868037,
+      "clone_strap_zero_arm_N": -113.67189364239579,
+      "strap_signed_N": [
+        133.94957165078637,
+        -83.69639711540641
+      ],
+      "front_cap_N": 618.6662524379256,
+      "rear_cap_N": 0.0,
+      "pitch_deg": 19.131911998720632,
+      "pitch_rate_rad_s": 0.7334637026742533,
+      "com_minus_tip_mm": 0.26540425775051224
+    },
+    {
+      "t": 1.7040000000000013,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -22.3337309452819,
+        -95.0,
+        -25.37528497004584,
+        48.03841282874146,
+        3.791925793111971
+      ],
+      "arm_torque_norm_Nm": 111.75763255175164,
+      "equivalent_palm_vertical_N": -174.7275072174054,
+      "palm_moment_arm_m": 0.4915109655699345,
+      "equivalent_moment_about_cap_Nm": 85.88048578405463,
+      "arm_added_front_cap_N": 165.80077883133436,
+      "clone_front_cap_full_N": 643.9362209757173,
+      "clone_front_cap_zero_arm_N": 478.135442144383,
+      "arm_added_signed_strap_N": 23.700849602434374,
+      "clone_strap_full_N": -48.63867705850089,
+      "clone_strap_zero_arm_N": -72.33952666093526,
+      "strap_signed_N": [
+        133.10431989467983,
+        -49.27676687394122
+      ],
+      "front_cap_N": 631.789068450723,
+      "rear_cap_N": 0.0,
+      "pitch_deg": 19.554798515328795,
+      "pitch_rate_rad_s": 0.598970415882199,
+      "com_minus_tip_mm": 4.462329301960638
+    },
+    {
+      "t": 1.7160000000000013,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -22.546425805953405,
+        -95.0,
+        -21.581393146555868,
+        48.72969460938704,
+        3.5769680619888367
+      ],
+      "arm_torque_norm_Nm": 111.29454471810459,
+      "equivalent_palm_vertical_N": -170.56805116343077,
+      "palm_moment_arm_m": 0.5003543918668418,
+      "equivalent_moment_about_cap_Nm": 85.34447351179077,
+      "arm_added_front_cap_N": 162.1206799283447,
+      "clone_front_cap_full_N": 650.3960444151069,
+      "clone_front_cap_zero_arm_N": 488.27536448676216,
+      "arm_added_signed_strap_N": 23.85587169652522,
+      "clone_strap_full_N": -56.328513238296786,
+      "clone_strap_zero_arm_N": -80.184384934822,
+      "strap_signed_N": [
+        129.02186001940368,
+        -54.78106332086673
+      ],
+      "front_cap_N": 652.3343639645518,
+      "rear_cap_N": 0.0,
+      "pitch_deg": 19.92534937476997,
+      "pitch_rate_rad_s": 0.5453155288688664,
+      "com_minus_tip_mm": 8.599683062269492
+    },
+    {
+      "t": 1.7280000000000013,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -22.203923137940862,
+        -95.0,
+        -28.67315320409051,
+        49.89527549091815,
+        3.7306010971700374
+      ],
+      "arm_torque_norm_Nm": 113.32969521816273,
+      "equivalent_palm_vertical_N": -176.2872150005201,
+      "palm_moment_arm_m": 0.5082978689694281,
+      "equivalent_moment_about_cap_Nm": 89.60641571131976,
+      "arm_added_front_cap_N": 172.68398859013456,
+      "clone_front_cap_full_N": 666.4131501768575,
+      "clone_front_cap_zero_arm_N": 493.7291615867229,
+      "arm_added_signed_strap_N": 22.296415079295613,
+      "clone_strap_full_N": -59.16272117358602,
+      "clone_strap_zero_arm_N": -81.45913625288163,
+      "strap_signed_N": [
+        119.74566081364217,
+        -59.1309181077785
+      ],
+      "front_cap_N": 660.4478457650521,
+      "rear_cap_N": 0.0,
+      "pitch_deg": 20.260067569636025,
+      "pitch_rate_rad_s": 0.4980314466474975,
+      "com_minus_tip_mm": 12.738677188253694
+    },
+    {
+      "t": 1.7400000000000013,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -22.24636147377609,
+        -95.0,
+        -27.577263901312392,
+        49.44310139231912,
+        3.663452241717054
+      ],
+      "arm_torque_norm_Nm": 112.86472983498001,
+      "equivalent_palm_vertical_N": -174.92601162976587,
+      "palm_moment_arm_m": 0.5157075777712131,
+      "equivalent_moment_about_cap_Nm": 90.21066974676562,
+      "arm_added_front_cap_N": 170.33388761577976,
+      "clone_front_cap_full_N": 666.0433975267314,
+      "clone_front_cap_zero_arm_N": 495.7095099109516,
+      "arm_added_signed_strap_N": 21.911911502313345,
+      "clone_strap_full_N": -67.40933157600665,
+      "clone_strap_zero_arm_N": -89.32124307832,
+      "strap_signed_N": [
+        120.15300081690292,
+        -66.8203052435375
+      ],
+      "front_cap_N": 665.4824308729926,
+      "rear_cap_N": 0.0,
+      "pitch_deg": 20.57395549604125,
+      "pitch_rate_rad_s": 0.4739466193531941,
+      "com_minus_tip_mm": 16.872752368390557
+    },
+    {
+      "t": 1.7520000000000013,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -22.061598333324664,
+        -95.0,
+        -29.964828953004748,
+        49.12877119409344,
+        3.7300251054738
+      ],
+      "arm_torque_norm_Nm": 113.30116654974404,
+      "equivalent_palm_vertical_N": -176.7205425319358,
+      "palm_moment_arm_m": 0.5227134224852297,
+      "equivalent_moment_about_cap_Nm": 92.37419961031475,
+      "arm_added_front_cap_N": 172.3901126870046,
+      "clone_front_cap_full_N": 667.7457762566897,
+      "clone_front_cap_zero_arm_N": 495.35566356968513,
+      "arm_added_signed_strap_N": 21.118689601742673,
+      "clone_strap_full_N": -67.97388331287385,
+      "clone_strap_zero_arm_N": -89.09257291461653,
+      "strap_signed_N": [
+        120.44322010244886,
+        -68.2043320119956
+      ],
+      "front_cap_N": 665.0318062115268,
+      "rear_cap_N": 0.0,
+      "pitch_deg": 20.872327863810035,
+      "pitch_rate_rad_s": 0.45304800101170684,
+      "com_minus_tip_mm": 21.022026120875836
+    },
+    {
+      "t": 1.7640000000000013,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -21.9952889498152,
+        -95.0,
+        -29.04746909424839,
+        48.26721940969524,
+        3.717452539316412
+      ],
+      "arm_torque_norm_Nm": 112.67693694671021,
+      "equivalent_palm_vertical_N": -175.70949876406107,
+      "palm_moment_arm_m": 0.5294530820267439,
+      "equivalent_moment_about_cap_Nm": 93.02993566200648,
+      "arm_added_front_cap_N": 169.52709426283707,
+      "clone_front_cap_full_N": 663.2429095962634,
+      "clone_front_cap_zero_arm_N": 493.71581533342635,
+      "arm_added_signed_strap_N": 20.892702151109688,
+      "clone_strap_full_N": -66.57469850649107,
+      "clone_strap_zero_arm_N": -87.46740065760076,
+      "strap_signed_N": [
+        120.70186230731468,
+        -66.87494432750937
+      ],
+      "front_cap_N": 662.689903719068,
+      "rear_cap_N": 0.0,
+      "pitch_deg": 21.160865956679206,
+      "pitch_rate_rad_s": 0.4406516438694936,
+      "com_minus_tip_mm": 25.182569218214155
+    },
+    {
+      "t": 1.7760000000000014,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -21.828955635165322,
+        -94.99999999999999,
+        -30.393612747047626,
+        47.63789405200076,
+        3.7569485600048163
+      ],
+      "arm_torque_norm_Nm": 112.73313005559493,
+      "equivalent_palm_vertical_N": -176.72843793325572,
+      "palm_moment_arm_m": 0.5359806030189423,
+      "equivalent_moment_about_cap_Nm": 94.72301473406212,
+      "arm_added_front_cap_N": 169.75407696176723,
+      "clone_front_cap_full_N": 660.9528035462977,
+      "clone_front_cap_zero_arm_N": 491.19872658453045,
+      "arm_added_signed_strap_N": 20.418324794077066,
+      "clone_strap_full_N": -63.592985619750124,
+      "clone_strap_zero_arm_N": -84.01131041382719,
+      "strap_signed_N": [
+        121.05167083890468,
+        -64.06665329461671
+      ],
+      "front_cap_N": 658.824749791661,
+      "rear_cap_N": 0.0,
+      "pitch_deg": 21.441798746620048,
+      "pitch_rate_rad_s": 0.42946245781798975,
+      "com_minus_tip_mm": 29.36117386873971
+    },
+    {
+      "t": 1.7880000000000014,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -21.680309124868266,
+        -95.0,
+        -30.026827074868812,
+        46.696548312168325,
+        3.7803182392777472
+      ],
+      "arm_torque_norm_Nm": 112.21187360611536,
+      "equivalent_palm_vertical_N": -176.31362001868877,
+      "palm_moment_arm_m": 0.5423714687888572,
+      "equivalent_moment_about_cap_Nm": 95.62747705701669,
+      "arm_added_front_cap_N": 167.42375111140842,
+      "clone_front_cap_full_N": 652.4520900449218,
+      "clone_front_cap_zero_arm_N": 485.02833893351334,
+      "arm_added_signed_strap_N": 20.20868035041542,
+      "clone_strap_full_N": -60.42401741964868,
+      "clone_strap_zero_arm_N": -80.6326977700641,
+      "strap_signed_N": [
+        89.0945017389055,
+        -60.81252523220289
+      ],
+      "front_cap_N": 650.0921593456624,
+      "rear_cap_N": 39.88669625367222,
+      "pitch_deg": 21.71826373773658,
+      "pitch_rate_rad_s": 0.422534492519866,
+      "com_minus_tip_mm": 33.54802973858418
+    },
+    {
+      "t": 1.8000000000000014,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -20.98464355030655,
+        -94.99999999999999,
+        -32.338833133818675,
+        45.91588219985389,
+        4.126369159839314
+      ],
+      "arm_torque_norm_Nm": 112.41196801953305,
+      "equivalent_palm_vertical_N": -178.2714836987868,
+      "palm_moment_arm_m": 0.5486918666402993,
+      "equivalent_moment_about_cap_Nm": 97.81611315942303,
+      "arm_added_front_cap_N": 168.09563189588562,
+      "clone_front_cap_full_N": 648.2905417163859,
+      "clone_front_cap_zero_arm_N": 480.19490982050024,
+      "arm_added_signed_strap_N": 19.81500347483,
+      "clone_strap_full_N": -57.26908843479723,
+      "clone_strap_zero_arm_N": -77.08409190962723,
+      "strap_signed_N": [
+        113.48448225296139,
+        -58.34867246702187
+      ],
+      "front_cap_N": 643.0726431632592,
+      "rear_cap_N": 21.4054352879478,
+      "pitch_deg": 21.992994832760566,
+      "pitch_rate_rad_s": 0.4196726593662872,
+      "com_minus_tip_mm": 37.68951151434763
+    },
+    {
+      "t": 1.8120000000000014,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -20.975165031345842,
+        -94.99999999999999,
+        -30.775542953328372,
+        44.715034697263306,
+        3.998904596936782
+      ],
+      "arm_torque_norm_Nm": 111.47877447351676,
+      "equivalent_palm_vertical_N": -176.91369012002914,
+      "palm_moment_arm_m": 0.5550587449196687,
+      "equivalent_moment_about_cap_Nm": 98.19749079713057,
+      "arm_added_front_cap_N": 164.12289018171265,
+      "clone_front_cap_full_N": 638.7118435491752,
+      "clone_front_cap_zero_arm_N": 474.5889533674626,
+      "arm_added_signed_strap_N": 19.740113817782557,
+      "clone_strap_full_N": -58.728013097300945,
+      "clone_strap_zero_arm_N": -78.4681269150835,
+      "strap_signed_N": [
+        122.4729281824082,
+        -60.37314397334506
+      ],
+      "front_cap_N": 638.7996371238046,
+      "rear_cap_N": 20.038935807576177,
+      "pitch_deg": 22.271144559038586,
+      "pitch_rate_rad_s": 0.4277248912014784,
+      "com_minus_tip_mm": 41.8367715092795
+    },
+    {
+      "t": 1.8240000000000014,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -20.920953178112462,
+        -94.99999999999997,
+        -32.88580039204565,
+        43.974326837053695,
+        3.9607684343271927
+      ],
+      "arm_torque_norm_Nm": 111.77473442897829,
+      "equivalent_palm_vertical_N": -178.76309436117663,
+      "palm_moment_arm_m": 0.5614443583258572,
+      "equivalent_moment_about_cap_Nm": 100.36553080595546,
+      "arm_added_front_cap_N": 165.09531244254805,
+      "clone_front_cap_full_N": 633.8461489714131,
+      "clone_front_cap_zero_arm_N": 468.750836528865,
+      "arm_added_signed_strap_N": 19.242373474782,
+      "clone_strap_full_N": -57.303782466877905,
+      "clone_strap_zero_arm_N": -76.5461559416599,
+      "strap_signed_N": [
+        123.72537316971327,
+        -58.59484112088667
+      ],
+      "front_cap_N": 630.6887806382283,
+      "rear_cap_N": 24.60638546488389,
+      "pitch_deg": 22.55170736154107,
+      "pitch_rate_rad_s": 0.4299306159164413,
+      "com_minus_tip_mm": 46.01113981640403
+    },
+    {
+      "t": 1.8360000000000014,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -20.893285536729415,
+        -95.0,
+        -31.084285319633096,
+        42.82714017249084,
+        3.919814430099507
+      ],
+      "arm_torque_norm_Nm": 110.80293793429965,
+      "equivalent_palm_vertical_N": -177.28644583849018,
+      "palm_moment_arm_m": 0.5678595364049707,
+      "equivalent_moment_about_cap_Nm": 100.67379894472998,
+      "arm_added_front_cap_N": 160.751989401405,
+      "clone_front_cap_full_N": 622.4289497402975,
+      "clone_front_cap_zero_arm_N": 461.6769603388925,
+      "arm_added_signed_strap_N": 19.234294211479813,
+      "clone_strap_full_N": -58.40724351584216,
+      "clone_strap_zero_arm_N": -77.64153772732197,
+      "strap_signed_N": [
+        122.58392717870052,
+        -59.530058724022595
+      ],
+      "front_cap_N": 621.6293110178499,
+      "rear_cap_N": 30.45896063432803,
+      "pitch_deg": 22.835225745120116,
+      "pitch_rate_rad_s": 0.4341882466346349,
+      "com_minus_tip_mm": 50.220934849854295
+    },
+    {
+      "t": 1.8480000000000014,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -20.69824467600359,
+        -95.0,
+        -33.4328393594293,
+        42.18018759496267,
+        3.977278784124863
+      ],
+      "arm_torque_norm_Nm": 111.20323310216304,
+      "equivalent_palm_vertical_N": -179.42004894396862,
+      "palm_moment_arm_m": 0.57425803685472,
+      "equivalent_moment_about_cap_Nm": 103.0334050789412,
+      "arm_added_front_cap_N": 161.89192132511317,
+      "clone_front_cap_full_N": 615.9556465140244,
+      "clone_front_cap_zero_arm_N": 454.0637251889112,
+      "arm_added_signed_strap_N": 18.771179474603755,
+      "clone_strap_full_N": -54.923834528302635,
+      "clone_strap_zero_arm_N": -73.69501400290639,
+      "strap_signed_N": [
+        120.32692213856008,
+        -55.91542936203189
+      ],
+      "front_cap_N": 612.5570443039508,
+      "rear_cap_N": 36.71304200933844,
+      "pitch_deg": 23.11983749949436,
+      "pitch_rate_rad_s": 0.43416123850666505,
+      "com_minus_tip_mm": 54.48344302176245
+    },
+    {
+      "t": 1.8600000000000014,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -20.56318819361646,
+        -95.0,
+        -31.1579114643987,
+        41.06446717837663,
+        3.9941873942837702
+      ],
+      "arm_torque_norm_Nm": 110.09497787407935,
+      "equivalent_palm_vertical_N": -177.61475184754454,
+      "palm_moment_arm_m": 0.5806728120811222,
+      "equivalent_moment_about_cap_Nm": 103.13605742240438,
+      "arm_added_front_cap_N": 156.97485196260345,
+      "clone_front_cap_full_N": 602.7883026923505,
+      "clone_front_cap_zero_arm_N": 445.81345072974705,
+      "arm_added_signed_strap_N": 18.822546095908002,
+      "clone_strap_full_N": -54.92884038185526,
+      "clone_strap_zero_arm_N": -73.75138647776326,
+      "strap_signed_N": [
+        117.75663799843507,
+        -55.81975458852689
+      ],
+      "front_cap_N": 602.4859378590148,
+      "rear_cap_N": 43.14363381756551,
+      "pitch_deg": 23.407035695353763,
+      "pitch_rate_rad_s": 0.43777964984638135,
+      "com_minus_tip_mm": 58.80255017520708
+    },
+    {
+      "t": 1.8720000000000014,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -20.233880750245717,
+        -95.0,
+        -34.421469938489196,
+        40.54899758706799,
+        4.120749188503524
+      ],
+      "arm_torque_norm_Nm": 110.81718865831274,
+      "equivalent_palm_vertical_N": -180.6078978422233,
+      "palm_moment_arm_m": 0.5870635441900476,
+      "equivalent_moment_about_cap_Nm": 106.02831261596967,
+      "arm_added_front_cap_N": 159.1750443867847,
+      "clone_front_cap_full_N": 596.5049645289835,
+      "clone_front_cap_zero_arm_N": 437.3299201421988,
+      "arm_added_signed_strap_N": 18.319995605848206,
+      "clone_strap_full_N": -49.684954661772935,
+      "clone_strap_zero_arm_N": -68.00495026762114,
+      "strap_signed_N": [
+        115.3632649193635,
+        -50.54414826265339
+      ],
+      "front_cap_N": 592.7214516026878,
+      "rear_cap_N": 50.03986085134607,
+      "pitch_deg": 23.695216030383413,
+      "pitch_rate_rad_s": 0.43732841072865575,
+      "com_minus_tip_mm": 63.193753955800794
+    },
+    {
+      "t": 1.8840000000000015,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -20.028380796100702,
+        -95.0,
+        -30.81797047031681,
+        39.34494353376755,
+        4.169329241785405
+      ],
+      "arm_torque_norm_Nm": 109.2762152951167,
+      "equivalent_palm_vertical_N": -177.7300415748587,
+      "palm_moment_arm_m": 0.593485660112754,
+      "equivalent_moment_about_cap_Nm": 105.48023104592222,
+      "arm_added_front_cap_N": 152.59944035825458,
+      "clone_front_cap_full_N": 580.9046538269973,
+      "clone_front_cap_zero_arm_N": 428.30521346874275,
+      "arm_added_signed_strap_N": 18.53614464512941,
+      "clone_strap_full_N": -49.37603148006983,
+      "clone_strap_zero_arm_N": -67.91217612519924,
+      "strap_signed_N": [
+        113.21834772344145,
+        -50.06518307208494
+      ],
+      "front_cap_N": 581.7137009756349,
+      "rear_cap_N": 57.21042293117396,
+      "pitch_deg": 23.986855069789787,
+      "pitch_rate_rad_s": 0.4423853161117653,
+      "com_minus_tip_mm": 67.65700740597013
+    },
+    {
+      "t": 1.8960000000000015,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -19.538979272899752,
+        -95.0,
+        -36.35108749503986,
+        39.05025064640457,
+        4.377281881361341
+      ],
+      "arm_torque_norm_Nm": 110.78021459319694,
+      "equivalent_palm_vertical_N": -182.7470333503269,
+      "palm_moment_arm_m": 0.5998856631191799,
+      "equivalent_moment_about_cap_Nm": 109.62732528442373,
+      "arm_added_front_cap_N": 157.459912637223,
+      "clone_front_cap_full_N": 576.3778448473424,
+      "clone_front_cap_zero_arm_N": 418.91793221011943,
+      "arm_added_signed_strap_N": 17.893579724191447,
+      "clone_strap_full_N": -41.812479641081566,
+      "clone_strap_zero_arm_N": -59.70605936527301,
+      "strap_signed_N": [
+        111.39250078500318,
+        -42.76866053609321
+      ],
+      "front_cap_N": 571.2642008968893,
+      "rear_cap_N": 64.79602035971682,
+      "pitch_deg": 24.279808811528504,
+      "pitch_rate_rad_s": 0.4418632878867341,
+      "com_minus_tip_mm": 72.21044702848233
+    },
+    {
+      "t": 1.9080000000000015,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -19.345259093591565,
+        -95.0,
+        -29.184228379562782,
+        37.53703342993136,
+        4.410669898772426
+      ],
+      "arm_torque_norm_Nm": 108.07146303804899,
+      "equivalent_palm_vertical_N": -176.86283709093476,
+      "palm_moment_arm_m": 0.6063606072317711,
+      "equivalent_moment_about_cap_Nm": 107.24265729519301,
+      "arm_added_front_cap_N": 146.53770148805256,
+      "clone_front_cap_full_N": 555.6722957237939,
+      "clone_front_cap_zero_arm_N": 409.13459423574136,
+      "arm_added_signed_strap_N": 18.452902842664145,
+      "clone_strap_full_N": -44.12201664796806,
+      "clone_strap_zero_arm_N": -62.574919490632205,
+      "strap_signed_N": [
+        109.62343787709898,
+        -44.48243759633747
+      ],
+      "front_cap_N": 559.0297960576685,
+      "rear_cap_N": 73.06681088322937,
+      "pitch_deg": 24.57837121788064,
+      "pitch_rate_rad_s": 0.45052412690340726,
+      "com_minus_tip_mm": 76.84620540221532
+    },
+    {
+      "t": 1.9200000000000015,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -18.590662518412618,
+        -94.99999999999999,
+        -40.511616399698404,
+        37.72366927102494,
+        4.7543021295636265
+      ],
+      "arm_torque_norm_Nm": 111.61309245871949,
+      "equivalent_palm_vertical_N": -186.94950496525325,
+      "palm_moment_arm_m": 0.6128019295232369,
+      "equivalent_moment_about_cap_Nm": 114.56301736612114,
+      "arm_added_front_cap_N": 158.139011369586,
+      "clone_front_cap_full_N": 556.7440179037726,
+      "clone_front_cap_zero_arm_N": 398.6050065341866,
+      "arm_added_signed_strap_N": 17.38529820547688,
+      "clone_strap_full_N": -33.71773807012704,
+      "clone_strap_zero_arm_N": -51.10303627560392,
+      "strap_signed_N": [
+        108.01133165157962,
+        -35.30063058051939
+      ],
+      "front_cap_N": 547.5928089970172,
+      "rear_cap_N": 81.21595114621282,
+      "pitch_deg": 24.878075139192468,
+      "pitch_rate_rad_s": 0.44913628736059397,
+      "com_minus_tip_mm": 81.59305595283261
+    },
+    {
+      "t": 1.9320000000000015,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -18.5539495391128,
+        -95.0,
+        -22.322021549433742,
+        35.37273696551036,
+        4.690049584414396
+      ],
+      "arm_torque_norm_Nm": 105.54974549987686,
+      "equivalent_palm_vertical_N": -171.6105044212579,
+      "palm_moment_arm_m": 0.6193971833126192,
+      "equivalent_moment_about_cap_Nm": 106.29506306538492,
+      "arm_added_front_cap_N": 134.2548096351648,
+      "clone_front_cap_full_N": 522.5606984291633,
+      "clone_front_cap_zero_arm_N": 388.30588879399846,
+      "arm_added_signed_strap_N": 18.894304677903463,
+      "clone_strap_full_N": -40.30923621054001,
+      "clone_strap_zero_arm_N": -59.20354088844347,
+      "strap_signed_N": [
+        106.16232850580423,
+        -40.63827376820215
+      ],
+      "front_cap_N": 534.1998617020222,
+      "rear_cap_N": 91.00547098108224,
+      "pitch_deg": 25.187143315487774,
+      "pitch_rate_rad_s": 0.4645125760825031,
+      "com_minus_tip_mm": 86.424998169017
+    },
+    {
+      "t": 1.9440000000000015,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -17.329317560057355,
+        -94.99999999999999,
+        -53.77299201974287,
+        37.10903415055224,
+        5.275818169123042
+      ],
+      "arm_torque_norm_Nm": 116.71227266570187,
+      "equivalent_palm_vertical_N": -199.17786759775856,
+      "palm_moment_arm_m": 0.6258870708466081,
+      "equivalent_moment_about_cap_Nm": 124.66285212823465,
+      "arm_added_front_cap_N": 169.22234866579646,
+      "clone_front_cap_full_N": 546.2786182951419,
+      "clone_front_cap_zero_arm_N": 377.0562696293454,
+      "arm_added_signed_strap_N": 16.267152451043437,
+      "clone_strap_full_N": -19.20157156000093,
+      "clone_strap_zero_arm_N": -35.468724011044365,
+      "strap_signed_N": [
+        104.20851795865167,
+        -21.757862705680502
+      ],
+      "front_cap_N": 521.819356029,
+      "rear_cap_N": 101.43811037172841,
+      "pitch_deg": 25.49456809295557,
+      "pitch_rate_rad_s": 0.45693190168649017,
+      "com_minus_tip_mm": 91.39092612255378
+    },
+    {
+      "t": 1.9560000000000015,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -17.96612397038712,
+        -94.99999999999999,
+        3.1545591649780107,
+        31.80635952022626,
+        4.838700187268756
+      ],
+      "arm_torque_norm_Nm": 101.94503607080055,
+      "equivalent_palm_vertical_N": -150.36649458284302,
+      "palm_moment_arm_m": 0.6327434137560115,
+      "equivalent_moment_about_cap_Nm": 95.1434090968729,
+      "arm_added_front_cap_N": 100.62941523689375,
+      "clone_front_cap_full_N": 466.701168084469,
+      "clone_front_cap_zero_arm_N": 366.0717528475752,
+      "arm_added_signed_strap_N": 20.76686239041168,
+      "clone_strap_full_N": -43.48329738402004,
+      "clone_strap_zero_arm_N": -64.25015977443172,
+      "strap_signed_N": [
+        101.84818023982668,
+        -43.234611480802066
+      ],
+      "front_cap_N": 505.9579099914294,
+      "rear_cap_N": 110.79588202271047,
+      "pitch_deg": 25.820987520012835,
+      "pitch_rate_rad_s": 0.49052081916669804,
+      "com_minus_tip_mm": 96.43106723134431
+    },
+    {
+      "t": 1.9680000000000015,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -15.241601593827896,
+        -95.0,
+        -95.0,
+        38.976200220629075,
+        6.195329732721518
+      ],
+      "arm_torque_norm_Nm": 140.85394106407065,
+      "equivalent_palm_vertical_N": -235.93506217952185,
+      "palm_moment_arm_m": 0.6392155540623075,
+      "equivalent_moment_about_cap_Nm": 150.81336149380803,
+      "arm_added_front_cap_N": 212.27922846618821,
+      "clone_front_cap_full_N": 564.8264340894425,
+      "clone_front_cap_zero_arm_N": 352.5472056232543,
+      "arm_added_signed_strap_N": 13.443980569860992,
+      "clone_strap_full_N": 5.874108861736434,
+      "clone_strap_zero_arm_N": -7.569871708124558,
+      "strap_signed_N": [
+        99.13118972168202,
+        -0.867009170329084
+      ],
+      "front_cap_N": 492.13488776777655,
+      "rear_cap_N": 126.59194367974474,
+      "pitch_deg": 26.133943846740102,
+      "pitch_rate_rad_s": 0.4575323438715628,
+      "com_minus_tip_mm": 101.65563926809784
+    },
+    {
+      "t": 1.9800000000000015,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -18.934498140423756,
+        -95.0,
+        95.0,
+        23.74178919321915,
+        4.184872042519558
+      ],
+      "arm_torque_norm_Nm": 137.80312379600554,
+      "equivalent_palm_vertical_N": -71.66986022787499,
+      "palm_moment_arm_m": 0.6468104280543525,
+      "equivalent_moment_about_cap_Nm": 46.35681297258744,
+      "arm_added_front_cap_N": -6.177728196340695,
+      "clone_front_cap_full_N": 338.0443412899676,
+      "clone_front_cap_zero_arm_N": 344.22206948630827,
+      "arm_added_signed_strap_N": 25.290947871811383,
+      "clone_strap_full_N": -72.72599521414816,
+      "clone_strap_zero_arm_N": -98.01694308595954,
+      "strap_signed_N": [
+        95.18917093328889,
+        -68.25561855210502
+      ],
+      "front_cap_N": 470.9095906418896,
+      "rear_cap_N": 133.2488060870025,
+      "pitch_deg": 26.499458837851822,
+      "pitch_rate_rad_s": 0.5447691150983779,
+      "com_minus_tip_mm": 106.95526212036788
+    },
+    {
+      "t": 1.9920000000000015,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -13.396899861007917,
+        -95.0,
+        -95.0,
+        50.713728219202906,
+        6.595508035417225
+      ],
+      "arm_torque_norm_Nm": 144.37749091192262,
+      "equivalent_palm_vertical_N": -237.48914664736984,
+      "palm_moment_arm_m": 0.6526463100358458,
+      "equivalent_moment_about_cap_Nm": 154.9964152329678,
+      "arm_added_front_cap_N": 227.1785680219868,
+      "clone_front_cap_full_N": 573.9029730677429,
+      "clone_front_cap_zero_arm_N": 346.7244050457561,
+      "arm_added_signed_strap_N": 16.241550791906086,
+      "clone_strap_full_N": 34.70753371621995,
+      "clone_strap_zero_arm_N": 18.465982924313863,
+      "strap_signed_N": [
+        93.23105824738983,
+        17.070913128950366
+      ],
+      "front_cap_N": 455.6808310575704,
+      "rear_cap_N": 164.84371608670975,
+      "pitch_deg": 26.7913228425552,
+      "pitch_rate_rad_s": 0.4204261504416881,
+      "com_minus_tip_mm": 112.37647008428759
+    },
+    {
+      "t": 2.004000000000001,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -17.384328209555886,
+        -94.99999999999999,
+        77.98568463812722,
+        33.23140821669129,
+        5.08597723890962
+      ],
+      "arm_torque_norm_Nm": 128.60472593304678,
+      "equivalent_palm_vertical_N": -86.48881142916585,
+      "palm_moment_arm_m": 0.6595756914789612,
+      "equivalent_moment_about_cap_Nm": 57.04591760358555,
+      "arm_added_front_cap_N": 25.339221991843146,
+      "clone_front_cap_full_N": 334.90262345224494,
+      "clone_front_cap_zero_arm_N": 309.5634014604018,
+      "arm_added_signed_strap_N": 27.390861726169362,
+      "clone_strap_full_N": -74.71341095246031,
+      "clone_strap_zero_arm_N": -102.10427267862967,
+      "strap_signed_N": [
+        76.37981529475708,
+        -67.54950980927384
+      ],
+      "front_cap_N": 446.8604294209325,
+      "rear_cap_N": 158.25906640078503,
+      "pitch_deg": 27.134375251356108,
+      "pitch_rate_rad_s": 0.512263532617665,
+      "com_minus_tip_mm": 117.83432212583972
+    },
+    {
+      "t": 2.0159999999999996,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -12.286421803218829,
+        -95.0,
+        -95.0,
+        54.69233936610761,
+        7.208798369629918
+      ],
+      "arm_torque_norm_Nm": 145.75381614214453,
+      "equivalent_palm_vertical_N": -239.77531971866023,
+      "palm_moment_arm_m": 0.6653968699071767,
+      "equivalent_moment_about_cap_Nm": 159.54574722178907,
+      "arm_added_front_cap_N": 230.90796489571744,
+      "clone_front_cap_full_N": 545.9524532705213,
+      "clone_front_cap_zero_arm_N": 315.0444883748039,
+      "arm_added_signed_strap_N": 17.219186399832687,
+      "clone_strap_full_N": 68.34841085965068,
+      "clone_strap_zero_arm_N": 51.129224459818,
+      "strap_signed_N": [
+        95.56515446990302,
+        53.70956219186002
+      ],
+      "front_cap_N": 431.20751936951575,
+      "rear_cap_N": 173.99564436982638,
+      "pitch_deg": 27.432294822981603,
+      "pitch_rate_rad_s": 0.4172342566269558,
+      "com_minus_tip_mm": 123.67683556558934
+    },
+    {
+      "t": 2.0279999999999982,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -15.575338475821793,
+        -95.0,
+        64.18390567793318,
+        36.83838581123885,
+        6.231952696400984
+      ],
+      "arm_torque_norm_Nm": 121.58564397287248,
+      "equivalent_palm_vertical_N": -98.76472971242036,
+      "palm_moment_arm_m": 0.6723914188191272,
+      "equivalent_moment_about_cap_Nm": 66.40855674062193,
+      "arm_added_front_cap_N": 42.98903018686815,
+      "clone_front_cap_full_N": 317.3155673192582,
+      "clone_front_cap_zero_arm_N": 274.32653713239006,
+      "arm_added_signed_strap_N": 27.440586999138013,
+      "clone_strap_full_N": -54.36194200378264,
+      "clone_strap_zero_arm_N": -81.80252900292065,
+      "strap_signed_N": [
+        70.90962183265735,
+        -49.133868352209674
+      ],
+      "front_cap_N": 415.4638532016474,
+      "rear_cap_N": 173.28613796980926,
+      "pitch_deg": 27.785841450858147,
+      "pitch_rate_rad_s": 0.5235810605272184,
+      "com_minus_tip_mm": 129.4453441743504
+    },
+    {
+      "t": 2.039999999999997,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -11.766283044979412,
+        -95.0,
+        -95.0,
+        55.12278794194452,
+        7.161979182387897
+      ],
+      "arm_torque_norm_Nm": 145.87069998116866,
+      "equivalent_palm_vertical_N": -242.29021968286534,
+      "palm_moment_arm_m": 0.6785312572768656,
+      "equivalent_moment_about_cap_Nm": 164.40148738730258,
+      "arm_added_front_cap_N": 229.48100476983,
+      "clone_front_cap_full_N": 510.66954513392017,
+      "clone_front_cap_zero_arm_N": 281.18854036409016,
+      "arm_added_signed_strap_N": 17.092419050388024,
+      "clone_strap_full_N": 70.10764202356977,
+      "clone_strap_zero_arm_N": 53.01522297318174,
+      "strap_signed_N": [
+        92.47908443178672,
+        58.634500515027796
+      ],
+      "front_cap_N": 399.6999567365931,
+      "rear_cap_N": 188.8375979636772,
+      "pitch_deg": 28.1056991545016,
+      "pitch_rate_rad_s": 0.4468000879640435,
+      "com_minus_tip_mm": 135.60246448952458
+    },
+    {
+      "t": 2.0519999999999956,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -13.558957768088346,
+        -95.0,
+        54.79559828327463,
+        36.895394711146494,
+        7.219585872824396
+      ],
+      "arm_torque_norm_Nm": 116.7252993058711,
+      "equivalent_palm_vertical_N": -107.58527747239071,
+      "palm_moment_arm_m": 0.6860985526493213,
+      "equivalent_moment_about_cap_Nm": 73.8141031601829,
+      "arm_added_front_cap_N": 50.61264821678449,
+      "clone_front_cap_full_N": 288.97250397977865,
+      "clone_front_cap_zero_arm_N": 238.35985576299416,
+      "arm_added_signed_strap_N": 26.80201394749375,
+      "clone_strap_full_N": -16.488066771970256,
+      "clone_strap_zero_arm_N": -43.29008071946401,
+      "strap_signed_N": [
+        64.01227170623461,
+        -15.15633361097485
+      ],
+      "front_cap_N": 381.9374568721243,
+      "rear_cap_N": 193.23700099723146,
+      "pitch_deg": 28.493477379997827,
+      "pitch_rate_rad_s": 0.5498872964698287,
+      "com_minus_tip_mm": 141.81151778473682
+    },
+    {
+      "t": 2.0639999999999943,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -10.805221636069339,
+        -94.99999999999999,
+        -95.0,
+        53.5722488412826,
+        7.362318688873029
+      ],
+      "arm_torque_norm_Nm": 145.22720956140904,
+      "equivalent_palm_vertical_N": -244.85003539468553,
+      "palm_moment_arm_m": 0.6927640263026082,
+      "equivalent_moment_about_cap_Nm": 169.6232963603585,
+      "arm_added_front_cap_N": 224.20311951194228,
+      "clone_front_cap_full_N": 469.5547510277946,
+      "clone_front_cap_zero_arm_N": 245.35163151585235,
+      "arm_added_signed_strap_N": 17.535137478331748,
+      "clone_strap_full_N": 87.62592696681588,
+      "clone_strap_zero_arm_N": 70.09078948848413,
+      "strap_signed_N": [
+        86.77589551664052,
+        79.71664899203166
+      ],
+      "front_cap_N": 361.82417298652246,
+      "rear_cap_N": 210.85007393517282,
+      "pitch_deg": 28.84596400140073,
+      "pitch_rate_rad_s": 0.48793802573544093,
+      "com_minus_tip_mm": 148.31939171813335
+    },
+    {
+      "t": 2.075999999999993,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -10.337554988362086,
+        -95.0,
+        64.60480175004409,
+        35.732590031342674,
+        8.222840701152675
+      ],
+      "arm_torque_norm_Nm": 121.03750886334555,
+      "equivalent_palm_vertical_N": -99.27411390816059,
+      "palm_moment_arm_m": 0.7008793002648332,
+      "equivalent_moment_about_cap_Nm": 69.57917149036294,
+      "arm_added_front_cap_N": 37.32011410951205,
+      "clone_front_cap_full_N": 238.9827376865424,
+      "clone_front_cap_zero_arm_N": 201.66262357703036,
+      "arm_added_signed_strap_N": 29.18612790483278,
+      "clone_strap_full_N": 8.76456578813186,
+      "clone_strap_zero_arm_N": -20.421562116700922,
+      "strap_signed_N": [
+        55.6039340015981,
+        4.416744929847173
+      ],
+      "front_cap_N": 344.6248637895322,
+      "rear_cap_N": 218.14197513363771,
+      "pitch_deg": 29.268740922779372,
+      "pitch_rate_rad_s": 0.58691703266269,
+      "com_minus_tip_mm": 154.90691368832466
+    },
+    {
+      "t": 2.0879999999999916,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -7.971390004677767,
+        -95.0,
+        -95.0,
+        54.57855142607925,
+        6.969457654306467
+      ],
+      "arm_torque_norm_Nm": 145.399225150518,
+      "equivalent_palm_vertical_N": -247.66116468728268,
+      "palm_moment_arm_m": 0.7079078721442441,
+      "equivalent_moment_about_cap_Nm": 175.3212881065395,
+      "arm_added_front_cap_N": 222.97454256041942,
+      "clone_front_cap_full_N": 431.4717570844162,
+      "clone_front_cap_zero_arm_N": 208.49721452399677,
+      "arm_added_signed_strap_N": 22.004478168798656,
+      "clone_strap_full_N": 112.15066493346403,
+      "clone_strap_zero_arm_N": 90.14618676466537,
+      "strap_signed_N": [
+        77.59618438209128,
+        108.11136678425149
+      ],
+      "front_cap_N": 317.94642131287276,
+      "rear_cap_N": 242.16798956939607,
+      "pitch_deg": 29.6482749782211,
+      "pitch_rate_rad_s": 0.5196300413466565,
+      "com_minus_tip_mm": 161.81071617796428
+    },
+    {
+      "t": 2.0999999999999903,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -3.3959937748167284,
+        -95.0,
+        25.99229727642099,
+        36.47326401945117,
+        9.495985906469485
+      ],
+      "arm_torque_norm_Nm": 105.51116067977308,
+      "equivalent_palm_vertical_N": -136.1206091382588,
+      "palm_moment_arm_m": 0.716387470163818,
+      "equivalent_moment_about_cap_Nm": 97.5150988177151,
+      "arm_added_front_cap_N": 72.81879708771575,
+      "clone_front_cap_full_N": 229.51324004747337,
+      "clone_front_cap_zero_arm_N": 156.69444295975762,
+      "arm_added_signed_strap_N": 29.764915563412963,
+      "clone_strap_full_N": 39.85430406926548,
+      "clone_strap_zero_arm_N": 10.089388505852517,
+      "strap_signed_N": [
+        41.47390956507081,
+        30.41424789660078
+      ],
+      "front_cap_N": 301.5328885431632,
+      "rear_cap_N": 253.49674755104763,
+      "pitch_deg": 30.099374358156687,
+      "pitch_rate_rad_s": 0.6107236845727617,
+      "com_minus_tip_mm": 168.80313427808719
+    },
+    {
+      "t": 2.111999999999989,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -3.8304941441694202,
+        -95.0,
+        -95.0,
+        47.477193337257695,
+        6.913389192841693
+      ],
+      "arm_torque_norm_Nm": 142.71142744259677,
+      "equivalent_palm_vertical_N": -250.54288128298708,
+      "palm_moment_arm_m": 0.7243610852919294,
+      "equivalent_moment_about_cap_Nm": 181.48351339831154,
+      "arm_added_front_cap_N": 206.9275485685985,
+      "clone_front_cap_full_N": 365.2474947662893,
+      "clone_front_cap_zero_arm_N": 158.31994619769083,
+      "arm_added_signed_strap_N": 21.41193263223016,
+      "clone_strap_full_N": 109.01755954873612,
+      "clone_strap_zero_arm_N": 87.60562691650595,
+      "strap_signed_N": [
+        63.00198372560676,
+        109.5286174349853
+      ],
+      "front_cap_N": 269.2377017085347,
+      "rear_cap_N": 276.2467722586097,
+      "pitch_deg": 30.534145088855976,
+      "pitch_rate_rad_s": 0.5913205530729415,
+      "com_minus_tip_mm": 176.097795253153
+    },
+    {
+      "t": 2.1239999999999877,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -3.351160940501755,
+        -95.0,
+        93.45116705830625,
+        30.805334654043772,
+        7.559292538302146
+      ],
+      "arm_torque_norm_Nm": 137.0235835578528,
+      "equivalent_palm_vertical_N": -73.74449098762962,
+      "palm_moment_arm_m": 0.7334749979506913,
+      "equivalent_moment_about_cap_Nm": 54.089740376026405,
+      "arm_added_front_cap_N": 0.3938602270149687,
+      "clone_front_cap_full_N": 125.84927976717951,
+      "clone_front_cap_zero_arm_N": 125.45541954016454,
+      "arm_added_signed_strap_N": 30.5064063148446,
+      "clone_strap_full_N": 48.56356377945524,
+      "clone_strap_zero_arm_N": 18.057157464610636,
+      "strap_signed_N": [
+        27.460522425588138,
+        42.82480565135737
+      ],
+      "front_cap_N": 245.00253172713263,
+      "rear_cap_N": 292.6335166545534,
+      "pitch_deg": 31.027695229943557,
+      "pitch_rate_rad_s": 0.6631230013007229,
+      "com_minus_tip_mm": 183.48533293133497
+    },
+    {
+      "t": 2.1359999999999864,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -1.1621781416338548,
+        -92.39314266341603,
+        -95.0,
+        55.69025740526156,
+        6.149132890138814
+      ],
+      "arm_torque_norm_Nm": 143.88210477477773,
+      "equivalent_palm_vertical_N": -249.45888897537893,
+      "palm_moment_arm_m": 0.7412098643508466,
+      "equivalent_moment_about_cap_Nm": 184.9013892585535,
+      "arm_added_front_cap_N": 213.75209051691627,
+      "clone_front_cap_full_N": 320.33393031247607,
+      "clone_front_cap_zero_arm_N": 106.5818397955598,
+      "arm_added_signed_strap_N": 35.354509521562505,
+      "clone_strap_full_N": 165.28772550423676,
+      "clone_strap_zero_arm_N": 129.93321598267426,
+      "strap_signed_N": [
+        38.72625356069692,
+        162.77586641996047
+      ],
+      "front_cap_N": 212.31948041502886,
+      "rear_cap_N": 330.46409318787215,
+      "pitch_deg": 31.464716140146077,
+      "pitch_rate_rad_s": 0.5562027589098126,
+      "com_minus_tip_mm": 191.33332499570886
+    },
+    {
+      "t": 2.147999999999985,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        9.89558015683545,
+        -95.0,
+        -28.07608483862529,
+        37.5377967162876,
+        12.648698586022014
+      ],
+      "arm_torque_norm_Nm": 107.1459976141872,
+      "equivalent_palm_vertical_N": -191.66824400098258,
+      "palm_moment_arm_m": 0.750092298389186,
+      "equivalent_moment_about_cap_Nm": 143.76887367091635,
+      "arm_added_front_cap_N": 116.02778258512768,
+      "clone_front_cap_full_N": 164.54625361251797,
+      "clone_front_cap_zero_arm_N": 48.518471027390284,
+      "arm_added_signed_strap_N": 57.023405537093524,
+      "clone_strap_full_N": 121.06896016370965,
+      "clone_strap_zero_arm_N": 64.04555462661612,
+      "strap_signed_N": [
+        11.532766831679286,
+        89.94483777574796
+      ],
+      "front_cap_N": 186.2554425371756,
+      "rear_cap_N": 333.8224377983743,
+      "pitch_deg": 31.961951754885572,
+      "pitch_rate_rad_s": 0.6427034434771357,
+      "com_minus_tip_mm": 199.19055721373135
+    },
+    {
+      "t": 2.1599999999999837,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        7.093028275536074,
+        -95.0,
+        -95.0,
+        37.548501937526694,
+        8.65685888267182
+      ],
+      "arm_torque_norm_Nm": 139.9469265599802,
+      "equivalent_palm_vertical_N": -257.665541176511,
+      "palm_moment_arm_m": 0.7594706125637543,
+      "equivalent_moment_about_cap_Nm": 195.68940639389606,
+      "arm_added_front_cap_N": 164.89171478190113,
+      "clone_front_cap_full_N": 211.31734237063296,
+      "clone_front_cap_zero_arm_N": 46.42562758873182,
+      "arm_added_signed_strap_N": 39.14326785162494,
+      "clone_strap_full_N": 152.29443745607966,
+      "clone_strap_zero_arm_N": 113.15116960445472,
+      "strap_signed_N": [
+        39.391692612068915,
+        156.20513835823246
+      ],
+      "front_cap_N": 151.04111337627756,
+      "rear_cap_N": 341.136518505255,
+      "pitch_deg": 32.491435828832735,
+      "pitch_rate_rad_s": 0.7254271368841714,
+      "com_minus_tip_mm": 207.42675117635207
+    },
+    {
+      "t": 2.1719999999999824,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        -1.9988249641549825,
+        -95.0,
+        95.0,
+        22.384928989878283,
+        2.28991095397975
+      ],
+      "arm_torque_norm_Nm": 136.2362801873876,
+      "equivalent_palm_vertical_N": -73.67022006765272,
+      "palm_moment_arm_m": 0.7699807755419023,
+      "equivalent_moment_about_cap_Nm": 56.724653182033855,
+      "arm_added_front_cap_N": 25.147296454407787,
+      "clone_front_cap_full_N": 65.6605693303504,
+      "clone_front_cap_zero_arm_N": 40.51327287594261,
+      "arm_added_signed_strap_N": 15.744500854189269,
+      "clone_strap_full_N": 102.53082302391176,
+      "clone_strap_zero_arm_N": 86.7863221697225,
+      "strap_signed_N": [
+        1.2662957764882798,
+        122.06626027119869
+      ],
+      "front_cap_N": 124.05360608057083,
+      "rear_cap_N": 364.1323757220264,
+      "pitch_deg": 33.082285810245956,
+      "pitch_rate_rad_s": 0.792211170045452,
+      "com_minus_tip_mm": 215.8535553398151
+    },
+    {
+      "t": 2.183999999999981,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        8.68506199672595,
+        -87.87875405071067,
+        -95.0,
+        48.99316360199316,
+        7.268689678933894
+      ],
+      "arm_torque_norm_Nm": 138.83900620781097,
+      "equivalent_palm_vertical_N": -248.89971684742832,
+      "palm_moment_arm_m": 0.7786734519457648,
+      "equivalent_moment_about_cap_Nm": 193.81160170591045,
+      "arm_added_front_cap_N": 139.34921428174522,
+      "clone_front_cap_full_N": 163.35988643616597,
+      "clone_front_cap_zero_arm_N": 24.01067215442074,
+      "arm_added_signed_strap_N": 63.86283139216039,
+      "clone_strap_full_N": 246.3391582029325,
+      "clone_strap_zero_arm_N": 182.47632681077212,
+      "strap_signed_N": [
+        -0.7997632040946828,
+        224.7919954668765
+      ],
+      "front_cap_N": 94.92082925178474,
+      "rear_cap_N": 422.70739825709205,
+      "pitch_deg": 33.59441192726957,
+      "pitch_rate_rad_s": 0.5990216137290963,
+      "com_minus_tip_mm": 224.62552768285948
+    },
+    {
+      "t": 2.1959999999999797,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        15.445549294785955,
+        -94.99999999999999,
+        75.68325548390987,
+        31.786974284790404,
+        10.990366803458453
+      ],
+      "arm_torque_norm_Nm": 126.9752733815404,
+      "equivalent_palm_vertical_N": -94.26010741111253,
+      "palm_moment_arm_m": 0.7889445430118799,
+      "equivalent_moment_about_cap_Nm": 74.36599736571088,
+      "arm_added_front_cap_N": 37.02872566185849,
+      "clone_front_cap_full_N": 58.556834724680385,
+      "clone_front_cap_zero_arm_N": 21.528109062821898,
+      "arm_added_signed_strap_N": 38.71971364740557,
+      "clone_strap_full_N": 169.2051974356357,
+      "clone_strap_zero_arm_N": 130.48548378823014,
+      "strap_signed_N": [
+        -8.020925753148317,
+        193.55627148817214
+      ],
+      "front_cap_N": 69.61247314985174,
+      "rear_cap_N": 413.6828599017547,
+      "pitch_deg": 34.19095498897204,
+      "pitch_rate_rad_s": 0.7237662079991442,
+      "com_minus_tip_mm": 233.6775079615005
+    },
+    {
+      "t": 2.2079999999999784,
+      "phase": "ms_load",
+      "front_side": 1,
+      "arm_joint_names": [
+        "right_shoulder_roll",
+        "right_shoulder_pitch",
+        "right_elbow",
+        "right_wrist_pitch",
+        "right_wrist_roll"
+      ],
+      "arm_torque_Nm": [
+        7.5891270322495075,
+        -83.37412091400167,
+        -95.0,
+        53.459331961038785,
+        3.9134855835730145
+      ],
+      "arm_torque_norm_Nm": 137.5029251704398,
+      "equivalent_palm_vertical_N": -245.36446415999885,
+      "palm_moment_arm_m": 0.798206497666516,
+      "equivalent_moment_about_cap_Nm": 195.85150958897407,
+      "arm_added_front_cap_N": 92.09356377596741,
+      "clone_front_cap_full_N": 108.5607547337938,
+      "clone_front_cap_zero_arm_N": 16.46719095782639,
+      "arm_added_signed_strap_N": 91.80047279633243,
+      "clone_strap_full_N": 294.30099380051894,
+      "clone_strap_zero_arm_N": 202.5005210041865,
+      "strap_signed_N": [
+        2.301555327819303,
+        290.15560640007175
+      ],
+      "front_cap_N": 34.49592866247008,
+      "rear_cap_N": 443.0374030688459,
+      "pitch_deg": 34.74983555481447,
+      "pitch_rate_rad_s": 0.7150824716838511,
+      "com_minus_tip_mm": 243.07369445047877
+    }
+  ]
+}

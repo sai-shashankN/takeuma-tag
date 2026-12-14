@@ -1,0 +1,4 @@
+base {'full': 0, 'total': 6, 'falls': 0, 'contact': 6, 'touchdown_mm': 40.72609915460001, 'end_cap_N': 0.0, 'peak_com': -0.12545633921269245, 'min_tail_load_N': 0.0}
+teacher {'full': 0, 'total': 6, 'falls': 0, 'contact': 6, 'touchdown_mm': 11.92538150346201, 'end_cap_N': 0.0, 'peak_com': -0.08980561183372303, 'min_tail_load_N': 0.0}
+no_preload {'full': 0, 'total': 6, 'falls': 0, 'contact': 6, 'touchdown_mm': 40.72609915460001, 'end_cap_N': 0.0, 'peak_com': -0.12545633827091088, 'min_tail_load_N': 0.0}
+base_extended {'full': 0, 'total': 6, 'falls': 6, 'contact': 6, 'touchdown_mm': 40.72609915460001, 'end_cap_N': 0.0, 'peak_com': -0.12545633921269245, 'min_tail_load_N': 0.0}

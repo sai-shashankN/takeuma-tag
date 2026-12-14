@@ -1,0 +1,604 @@
+{
+  "cases": [
+    {
+      "checkpoint": "ppo-v12f-strict",
+      "seed": 2702,
+      "distance_mm": 5.0,
+      "landing": {
+        "t": 0.3187376741051666,
+        "cap_N": 205.88548442585207,
+        "shoe_N": 143.72579658799162,
+        "phase": "place",
+        "planned_mm": 1.7651840000000012,
+        "reference_mm": 3.0708635313457098,
+        "native_reference_mm": 1.315214838927912,
+        "dx_mm": 2.1216849570543954,
+        "hold_met": true,
+        "release_s": 0.23473767410516655,
+        "carry_start_s": 0.16273767410516649
+      },
+      "final_dx_mm": 1.6963027902303822,
+      "fell": false,
+      "early_descent_landing": {
+        "t": 0.3187376741051666,
+        "planned_mm": 5.0,
+        "reference_mm": 6.305679531345706,
+        "native_reference_mm": 1.315214838927912,
+        "dx_mm": -8.625848353994,
+        "released": true
+      },
+      "early_descent_final_dx_mm": 44.82508112776998,
+      "early_descent_fell": true
+    },
+    {
+      "checkpoint": "ppo-v12f-strict",
+      "seed": 2703,
+      "distance_mm": 5.0,
+      "landing": {
+        "t": 0.33073767410516663,
+        "cap_N": 222.2735165516665,
+        "shoe_N": 232.0499732498478,
+        "phase": "place",
+        "planned_mm": 2.1819520000000017,
+        "reference_mm": 2.5970888428625343,
+        "native_reference_mm": 0.418168564958455,
+        "dx_mm": 2.754817607139041,
+        "hold_met": true,
+        "release_s": 0.22273767410516654,
+        "carry_start_s": 0.16273767410516649
+      },
+      "final_dx_mm": 2.383542780529075,
+      "fell": false,
+      "early_descent_landing": {
+        "t": 0.33073767410516663,
+        "planned_mm": 5.0,
+        "reference_mm": 5.415136842862495,
+        "native_reference_mm": 0.418168564958455,
+        "dx_mm": 1.28481097709894,
+        "released": true
+      },
+      "early_descent_final_dx_mm": 0.9318601438105681,
+      "early_descent_fell": false
+    },
+    {
+      "checkpoint": "ppo-v12f-strict",
+      "seed": 2709,
+      "distance_mm": 5.0,
+      "landing": {
+        "t": 0.3067376741051666,
+        "cap_N": 178.22142271959692,
+        "shoe_N": 127.47861046443832,
+        "phase": "place",
+        "planned_mm": 1.9666560000000015,
+        "reference_mm": 3.1932287941358495,
+        "native_reference_mm": 1.2355303894594503,
+        "dx_mm": 1.1284815549618106,
+        "hold_met": true,
+        "release_s": 0.21073767410516653,
+        "carry_start_s": 0.16273767410516649
+      },
+      "final_dx_mm": 1.722043903250166,
+      "fell": false,
+      "early_descent_landing": {
+        "t": 0.3067376741051666,
+        "planned_mm": 5.0,
+        "reference_mm": 6.226572794135882,
+        "native_reference_mm": 1.2355303894594503,
+        "dx_mm": -8.273409361020487,
+        "released": true
+      },
+      "early_descent_final_dx_mm": 39.82468576075077,
+      "early_descent_fell": true
+    },
+    {
+      "checkpoint": "ppo-v12f-strict",
+      "seed": 2701,
+      "distance_mm": 5.0,
+      "landing": {
+        "t": 0.3187376741051666,
+        "cap_N": 83.91438629453671,
+        "shoe_N": 0.0,
+        "phase": "place",
+        "planned_mm": 1.9666560000000015,
+        "reference_mm": 3.505561116915483,
+        "native_reference_mm": 1.5501436584391586,
+        "dx_mm": 4.083299498743191,
+        "hold_met": true,
+        "release_s": 0.22273767410516654,
+        "carry_start_s": 0.16273767410516649
+      },
+      "final_dx_mm": 4.22377516130972,
+      "fell": false,
+      "early_descent_landing": {
+        "t": 0.33073767410516663,
+        "planned_mm": 5.0,
+        "reference_mm": 6.498910536984989,
+        "native_reference_mm": 1.5098570002366882,
+        "dx_mm": -1.2001166353747972,
+        "released": true
+      },
+      "early_descent_final_dx_mm": -5.40934974400456,
+      "early_descent_fell": false
+    },
+    {
+      "checkpoint": "ppo-v12f-strict",
+      "seed": 2704,
+      "distance_mm": 5.0,
+      "landing": {
+        "t": 0.3187376741051666,
+        "cap_N": 192.84734442060292,
+        "shoe_N": 133.6696713389523,
+        "phase": "place",
+        "planned_mm": 1.7651840000000012,
+        "reference_mm": 1.8994558330488414,
+        "native_reference_mm": 0.13525241304338398,
+        "dx_mm": 2.863449130863703,
+        "hold_met": true,
+        "release_s": 0.23473767410516655,
+        "carry_start_s": 0.16273767410516649
+      },
+      "final_dx_mm": 2.537702772642995,
+      "fell": false,
+      "early_descent_landing": {
+        "t": 0.3187376741051666,
+        "planned_mm": 5.0,
+        "reference_mm": 5.134271833048843,
+        "native_reference_mm": 0.13525241304338398,
+        "dx_mm": -9.316308186743397,
+        "released": true
+      },
+      "early_descent_final_dx_mm": 25.196095448166272,
+      "early_descent_fell": true
+    },
+    {
+      "checkpoint": "ppo-v12f-strict",
+      "seed": 2702,
+      "distance_mm": 8.0,
+      "landing": {
+        "t": 0.2947376741051666,
+        "cap_N": 96.75354918772871,
+        "shoe_N": 206.52365073938532,
+        "phase": "place",
+        "planned_mm": 3.7551020408163263,
+        "reference_mm": 5.033978484224593,
+        "native_reference_mm": 1.4092589032811182,
+        "dx_mm": -3.269545028862086,
+        "hold_met": false,
+        "release_s": null,
+        "carry_start_s": 0.16273767410516649
+      },
+      "final_dx_mm": 11.022965364937901,
+      "fell": false,
+      "early_descent_landing": {
+        "t": 0.2947376741051666,
+        "planned_mm": 3.7551020408163263,
+        "reference_mm": 5.033978484224593,
+        "native_reference_mm": 1.4092589032811182,
+        "dx_mm": -3.269545028862086,
+        "released": false
+      },
+      "early_descent_final_dx_mm": 11.022965364937901,
+      "early_descent_fell": false
+    },
+    {
+      "checkpoint": "ppo-v12f-strict",
+      "seed": 2703,
+      "distance_mm": 8.0,
+      "landing": {
+        "t": 0.3067376741051666,
+        "cap_N": 146.92805705836503,
+        "shoe_N": 0.0,
+        "phase": "place",
+        "planned_mm": 3.7551020408163263,
+        "reference_mm": 4.213269626989458,
+        "native_reference_mm": 0.5048781321583435,
+        "dx_mm": 3.8030513341366756,
+        "hold_met": false,
+        "release_s": null,
+        "carry_start_s": 0.16273767410516649
+      },
+      "final_dx_mm": 2.577694404158384,
+      "fell": false,
+      "early_descent_landing": {
+        "t": 0.3067376741051666,
+        "planned_mm": 3.7551020408163263,
+        "reference_mm": 4.213269626989458,
+        "native_reference_mm": 0.5048781321583435,
+        "dx_mm": 3.8030513341366756,
+        "released": false
+      },
+      "early_descent_final_dx_mm": 2.577694404158384,
+      "early_descent_fell": false
+    },
+    {
+      "checkpoint": "ppo-v12f-strict",
+      "seed": 2709,
+      "distance_mm": 8.0,
+      "landing": {
+        "t": 0.2947376741051666,
+        "cap_N": 93.12098191490442,
+        "shoe_N": 178.18006718271124,
+        "phase": "place",
+        "planned_mm": 3.7551020408163263,
+        "reference_mm": 4.922447034028543,
+        "native_reference_mm": 1.2863567339630404,
+        "dx_mm": -6.903538665375629,
+        "hold_met": false,
+        "release_s": null,
+        "carry_start_s": 0.16273767410516649
+      },
+      "final_dx_mm": 74.52977154260769,
+      "fell": true,
+      "early_descent_landing": {
+        "t": 0.2947376741051666,
+        "planned_mm": 3.7551020408163263,
+        "reference_mm": 4.922447034028543,
+        "native_reference_mm": 1.2863567339630404,
+        "dx_mm": -6.903538665375629,
+        "released": false
+      },
+      "early_descent_final_dx_mm": 74.52977154260769,
+      "early_descent_fell": true
+    },
+    {
+      "checkpoint": "ppo-v12f-strict",
+      "seed": 2701,
+      "distance_mm": 8.0,
+      "landing": {
+        "t": 0.3067376741051666,
+        "cap_N": 182.29682558201353,
+        "shoe_N": 76.75233325009742,
+        "phase": "place",
+        "planned_mm": 3.7551020408163263,
+        "reference_mm": 5.2013891377579915,
+        "native_reference_mm": 1.5937372046933078,
+        "dx_mm": 2.7363107194624465,
+        "hold_met": false,
+        "release_s": null,
+        "carry_start_s": 0.16273767410516649
+      },
+      "final_dx_mm": 2.839371837856674,
+      "fell": false,
+      "early_descent_landing": {
+        "t": 0.3067376741051666,
+        "planned_mm": 3.7551020408163263,
+        "reference_mm": 5.2013891377579915,
+        "native_reference_mm": 1.5937372046933078,
+        "dx_mm": 2.7363107194624465,
+        "released": false
+      },
+      "early_descent_final_dx_mm": 2.839371837856674,
+      "early_descent_fell": false
+    },
+    {
+      "checkpoint": "ppo-v12f-strict",
+      "seed": 2704,
+      "distance_mm": 8.0,
+      "landing": {
+        "t": 0.2947376741051666,
+        "cap_N": 67.62624693907057,
+        "shoe_N": 176.89207953479306,
+        "phase": "place",
+        "planned_mm": 3.7551020408163263,
+        "reference_mm": 3.9645717693403926,
+        "native_reference_mm": 0.2308253321983882,
+        "dx_mm": -4.228104870740312,
+        "hold_met": false,
+        "release_s": null,
+        "carry_start_s": 0.16273767410516649
+      },
+      "final_dx_mm": -28.33168147077969,
+      "fell": false,
+      "early_descent_landing": {
+        "t": 0.2947376741051666,
+        "planned_mm": 3.7551020408163263,
+        "reference_mm": 3.9645717693403926,
+        "native_reference_mm": 0.2308253321983882,
+        "dx_mm": -4.228104870740312,
+        "released": false
+      },
+      "early_descent_final_dx_mm": -28.33168147077969,
+      "early_descent_fell": false
+    },
+    {
+      "checkpoint": "ppo-v12d-3mm",
+      "seed": 2702,
+      "distance_mm": 5.0,
+      "landing": {
+        "t": 0.3067376741051666,
+        "cap_N": 165.74962318239054,
+        "shoe_N": 82.64413897792828,
+        "phase": "place",
+        "planned_mm": 1.7651840000000012,
+        "reference_mm": 3.1128692985737083,
+        "native_reference_mm": 1.3575273720208412,
+        "dx_mm": 0.6916482918647151,
+        "hold_met": true,
+        "release_s": 0.22273767410516654,
+        "carry_start_s": 0.16273767410516649
+      },
+      "final_dx_mm": 2.5656760401790706,
+      "fell": false,
+      "early_descent_landing": {
+        "t": 0.3187376741051666,
+        "planned_mm": 5.0,
+        "reference_mm": 6.305679531345706,
+        "native_reference_mm": 1.315214838927912,
+        "dx_mm": -7.783369207523179,
+        "released": true
+      },
+      "early_descent_final_dx_mm": 39.8646025505277,
+      "early_descent_fell": true
+    },
+    {
+      "checkpoint": "ppo-v12d-3mm",
+      "seed": 2703,
+      "distance_mm": 5.0,
+      "landing": {
+        "t": 0.33073767410516663,
+        "cap_N": 337.0240108544104,
+        "shoe_N": 304.9255851580976,
+        "phase": "place",
+        "planned_mm": 1.9666560000000015,
+        "reference_mm": 2.3817928428624895,
+        "native_reference_mm": 0.418168564958455,
+        "dx_mm": -0.9646566617414242,
+        "hold_met": true,
+        "release_s": 0.23473767410516655,
+        "carry_start_s": 0.16273767410516649
+      },
+      "final_dx_mm": 104.20718830059536,
+      "fell": false,
+      "early_descent_landing": {
+        "t": 0.3187376741051666,
+        "planned_mm": 5.0,
+        "reference_mm": 5.456433893260664,
+        "native_reference_mm": 0.4597672055005166,
+        "dx_mm": -7.934697457680155,
+        "released": true
+      },
+      "early_descent_final_dx_mm": 50.509539431206484,
+      "early_descent_fell": true
+    },
+    {
+      "checkpoint": "ppo-v12d-3mm",
+      "seed": 2709,
+      "distance_mm": 5.0,
+      "landing": {
+        "t": 0.3067376741051666,
+        "cap_N": 194.47615432939352,
+        "shoe_N": 92.89146048394221,
+        "phase": "place",
+        "planned_mm": 1.9666560000000015,
+        "reference_mm": 3.1932287941358495,
+        "native_reference_mm": 1.2355303894594503,
+        "dx_mm": 0.3397161622585377,
+        "hold_met": true,
+        "release_s": 0.21073767410516653,
+        "carry_start_s": 0.16273767410516649
+      },
+      "final_dx_mm": 4.880977228691341,
+      "fell": false,
+      "early_descent_landing": {
+        "t": 0.3067376741051666,
+        "planned_mm": 5.0,
+        "reference_mm": 6.226572794135882,
+        "native_reference_mm": 1.2355303894594503,
+        "dx_mm": -9.37824049600733,
+        "released": true
+      },
+      "early_descent_final_dx_mm": 39.51518280455725,
+      "early_descent_fell": true
+    },
+    {
+      "checkpoint": "ppo-v12d-3mm",
+      "seed": 2701,
+      "distance_mm": 5.0,
+      "landing": {
+        "t": 0.3187376741051666,
+        "cap_N": 199.92408445339007,
+        "shoe_N": 129.8686814909297,
+        "phase": "place",
+        "planned_mm": 2.1819520000000017,
+        "reference_mm": 3.720857116915454,
+        "native_reference_mm": 1.5501436584391586,
+        "dx_mm": 1.0636322063776738,
+        "hold_met": true,
+        "release_s": 0.21073767410516653,
+        "carry_start_s": 0.16273767410516649
+      },
+      "final_dx_mm": 0.7089199972118189,
+      "fell": false,
+      "early_descent_landing": {
+        "t": 0.3187376741051666,
+        "planned_mm": 5.0,
+        "reference_mm": 6.53890511691548,
+        "native_reference_mm": 1.5501436584391586,
+        "dx_mm": -4.126447356585216,
+        "released": true
+      },
+      "early_descent_final_dx_mm": 13.474830855113003,
+      "early_descent_fell": false
+    },
+    {
+      "checkpoint": "ppo-v12d-3mm",
+      "seed": 2704,
+      "distance_mm": 5.0,
+      "landing": {
+        "t": 0.3067376741051666,
+        "cap_N": 208.19576697589997,
+        "shoe_N": 127.66972711898651,
+        "phase": "place",
+        "planned_mm": 1.580608000000001,
+        "reference_mm": 1.7576012276671813,
+        "native_reference_mm": 0.17828579971511296,
+        "dx_mm": 1.1166229493141622,
+        "hold_met": true,
+        "release_s": 0.23473767410516655,
+        "carry_start_s": 0.16273767410516649
+      },
+      "final_dx_mm": 0.3410065838107771,
+      "fell": false,
+      "early_descent_landing": {
+        "t": 0.3067376741051666,
+        "planned_mm": 5.0,
+        "reference_mm": 5.1769932276672,
+        "native_reference_mm": 0.17828579971511296,
+        "dx_mm": -12.236372926907887,
+        "released": true
+      },
+      "early_descent_final_dx_mm": 4.482272729867161,
+      "early_descent_fell": true
+    },
+    {
+      "checkpoint": "ppo-v12d-3mm",
+      "seed": 2702,
+      "distance_mm": 8.0,
+      "landing": {
+        "t": 0.2947376741051666,
+        "cap_N": 64.17916584002901,
+        "shoe_N": 90.22906635796294,
+        "phase": "place",
+        "planned_mm": 3.7551020408163263,
+        "reference_mm": 5.033978484224593,
+        "native_reference_mm": 1.4092589032811182,
+        "dx_mm": -6.050588972769013,
+        "hold_met": false,
+        "release_s": null,
+        "carry_start_s": 0.16273767410516649
+      },
+      "final_dx_mm": 98.66653269698101,
+      "fell": false,
+      "early_descent_landing": {
+        "t": 0.2947376741051666,
+        "planned_mm": 3.7551020408163263,
+        "reference_mm": 5.033978484224593,
+        "native_reference_mm": 1.4092589032811182,
+        "dx_mm": -6.050588972769013,
+        "released": false
+      },
+      "early_descent_final_dx_mm": 98.66653269698101,
+      "early_descent_fell": false
+    },
+    {
+      "checkpoint": "ppo-v12d-3mm",
+      "seed": 2703,
+      "distance_mm": 8.0,
+      "landing": {
+        "t": 0.3187376741051666,
+        "cap_N": 177.60728598689622,
+        "shoe_N": 0.0,
+        "phase": "place",
+        "planned_mm": 3.7551020408163263,
+        "reference_mm": 4.172332293679903,
+        "native_reference_mm": 0.4597672055005166,
+        "dx_mm": 27.90180435865204,
+        "hold_met": false,
+        "release_s": null,
+        "carry_start_s": 0.16273767410516649
+      },
+      "final_dx_mm": 30.28044602405166,
+      "fell": true,
+      "early_descent_landing": {
+        "t": 0.3187376741051666,
+        "planned_mm": 3.7551020408163263,
+        "reference_mm": 4.172332293679903,
+        "native_reference_mm": 0.4597672055005166,
+        "dx_mm": 27.90180435865204,
+        "released": false
+      },
+      "early_descent_final_dx_mm": 30.28044602405166,
+      "early_descent_fell": true
+    },
+    {
+      "checkpoint": "ppo-v12d-3mm",
+      "seed": 2709,
+      "distance_mm": 8.0,
+      "landing": {
+        "t": 0.2947376741051666,
+        "cap_N": 80.22033923437952,
+        "shoe_N": 133.02280522614504,
+        "phase": "place",
+        "planned_mm": 3.7551020408163263,
+        "reference_mm": 4.922447034028543,
+        "native_reference_mm": 1.2863567339630404,
+        "dx_mm": -7.749079351980214,
+        "hold_met": false,
+        "release_s": null,
+        "carry_start_s": 0.16273767410516649
+      },
+      "final_dx_mm": 64.86091301964062,
+      "fell": true,
+      "early_descent_landing": {
+        "t": 0.2947376741051666,
+        "planned_mm": 3.7551020408163263,
+        "reference_mm": 4.922447034028543,
+        "native_reference_mm": 1.2863567339630404,
+        "dx_mm": -7.749079351980214,
+        "released": false
+      },
+      "early_descent_final_dx_mm": 64.86091301964062,
+      "early_descent_fell": true
+    },
+    {
+      "checkpoint": "ppo-v12d-3mm",
+      "seed": 2701,
+      "distance_mm": 8.0,
+      "landing": {
+        "t": 0.2947376741051666,
+        "cap_N": 295.2886738660135,
+        "shoe_N": 294.0102108653098,
+        "phase": "place",
+        "planned_mm": 3.7551020408163263,
+        "reference_mm": 5.249697915798291,
+        "native_reference_mm": 1.6469711006735075,
+        "dx_mm": -2.11594869219563,
+        "hold_met": false,
+        "release_s": null,
+        "carry_start_s": 0.16273767410516649
+      },
+      "final_dx_mm": 29.19306535946546,
+      "fell": false,
+      "early_descent_landing": {
+        "t": 0.2947376741051666,
+        "planned_mm": 3.7551020408163263,
+        "reference_mm": 5.249697915798291,
+        "native_reference_mm": 1.6469711006735075,
+        "dx_mm": -2.11594869219563,
+        "released": false
+      },
+      "early_descent_final_dx_mm": 29.19306535946546,
+      "early_descent_fell": false
+    },
+    {
+      "checkpoint": "ppo-v12d-3mm",
+      "seed": 2704,
+      "distance_mm": 8.0,
+      "landing": {
+        "t": 0.2947376741051666,
+        "cap_N": 62.471177267125015,
+        "shoe_N": 92.26926064450838,
+        "phase": "place",
+        "planned_mm": 3.7551020408163263,
+        "reference_mm": 3.9645717693403926,
+        "native_reference_mm": 0.2308253321983882,
+        "dx_mm": -5.27777632591376,
+        "hold_met": false,
+        "release_s": null,
+        "carry_start_s": 0.16273767410516649
+      },
+      "final_dx_mm": 65.49222593986781,
+      "fell": false,
+      "early_descent_landing": {
+        "t": 0.2947376741051666,
+        "planned_mm": 3.7551020408163263,
+        "reference_mm": 3.9645717693403926,
+        "native_reference_mm": 0.2308253321983882,
+        "dx_mm": -5.27777632591376,
+        "released": false
+      },
+      "early_descent_final_dx_mm": 65.49222593986781,
+      "early_descent_fell": false
+    }
+  ]
+}

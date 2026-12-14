@@ -1,0 +1,21 @@
+round 1 best 99.479 full(gpu,dr) 0/4 cpu-nominal full 0/4 touchdowns 3 any-full cands 0  sigma 0.245  27.5 cand/s (110 rollouts/s), render 4s
+round 2 best 91.967 full(gpu,dr) 0/4 cpu-nominal full 0/4 touchdowns 3 any-full cands 0  sigma 0.238  27.8 cand/s (111 rollouts/s), render 4s
+round 3 best 88.753 full(gpu,dr) 0/4 cpu-nominal full 0/4 touchdowns 3 any-full cands 0  sigma 0.231  29.4 cand/s (118 rollouts/s), render 4s
+round 4 best 87.087 full(gpu,dr) 0/4 cpu-nominal full 0/4 touchdowns 3 any-full cands 0  sigma 0.217  29.4 cand/s (118 rollouts/s), render 4s
+round 5 best 87.087 full(gpu,dr) 0/4 cpu-nominal full 0/4 touchdowns 3 any-full cands 0  sigma 0.205  33.8 cand/s (135 rollouts/s), render 4s
+round 6 best 87.087 full(gpu,dr) 0/4 cpu-nominal full 0/4 touchdowns 3 any-full cands 0  sigma 0.207  35.4 cand/s (142 rollouts/s), render 4s
+round 7 best 87.087 full(gpu,dr) 0/4 cpu-nominal full 0/4 touchdowns 3 any-full cands 0  sigma 0.211  34.8 cand/s (139 rollouts/s), render 4s
+round 8 best 87.087 full(gpu,dr) 0/4 cpu-nominal full 0/4 touchdowns 3 any-full cands 0  sigma 0.200  38.2 cand/s (153 rollouts/s), render 4s
+round 9 best 87.087 full(gpu,dr) 0/4 cpu-nominal full 0/4 touchdowns 3 any-full cands 0  sigma 0.204  37.7 cand/s (151 rollouts/s), render 4s
+round 10 best 87.087 full(gpu,dr) 0/4 cpu-nominal full 0/4 touchdowns 3 any-full cands 0  sigma 0.194  35.5 cand/s (142 rollouts/s), render 4s
+round 11 best 86.076 full(gpu,dr) 0/4 cpu-nominal full 0/4 touchdowns 3 any-full cands 0  sigma 0.194  37.8 cand/s (151 rollouts/s), render 4s
+round 12 best 86.076 full(gpu,dr) 0/4 cpu-nominal full 0/4 touchdowns 3 any-full cands 0  sigma 0.185  38.1 cand/s (152 rollouts/s), render 4s
+round 13 best 86.076 full(gpu,dr) 0/4 cpu-nominal full 0/4 touchdowns 3 any-full cands 0  sigma 0.185  38.2 cand/s (153 rollouts/s), render 4s
+round 14 best 86.076 full(gpu,dr) 0/4 cpu-nominal full 0/4 touchdowns 3 any-full cands 0  sigma 0.182  38.2 cand/s (153 rollouts/s), render 4s
+round 15 best 86.076 full(gpu,dr) 0/4 cpu-nominal full 0/4 touchdowns 3 any-full cands 0  sigma 0.188  38.1 cand/s (152 rollouts/s), render 4s
+round 16 best 86.076 full(gpu,dr) 0/4 cpu-nominal full 0/4 touchdowns 3 any-full cands 0  sigma 0.183  37.8 cand/s (151 rollouts/s), render 4s
+round 17 best 86.076 full(gpu,dr) 0/4 cpu-nominal full 0/4 touchdowns 3 any-full cands 0  sigma 0.181  38.0 cand/s (152 rollouts/s), render 4s
+round 18 best 86.076 full(gpu,dr) 0/4 cpu-nominal full 0/4 touchdowns 3 any-full cands 0  sigma 0.171  37.6 cand/s (151 rollouts/s), render 4s
+round 19 best 86.076 full(gpu,dr) 0/4 cpu-nominal full 0/4 touchdowns 3 any-full cands 0  sigma 0.175  38.1 cand/s (153 rollouts/s), render 4s
+round 20 best 86.076 full(gpu,dr) 0/4 cpu-nominal full 0/4 touchdowns 3 any-full cands 0  sigma 0.178  37.7 cand/s (151 rollouts/s), render 4s
+{'rounds': 20, 'stop': 'converged', 'params': {'pole_pitch_deg': 11.210780904487924, 'ankle_share': 0.8340175279332502, 'step_m': 0.2104639436080563, 'swing_m': 0.029151033796886192, 'plant_progress': 0.8640265070355135, 'lift_share': 0.5072787749082505, 'arm_impedance': 0.22398490572194318, 'trigger_vx': 0.11441165373767131, 'trigger_ahead_m': 0.040366145745509494, 'transfer_s': 0.49129398266227775}, 'score': 86.0756652842181, 'mean_candidates_per_s': 35.467694214719174, 'mean_rollouts_per_s': 141.8707768588767}

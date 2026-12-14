@@ -1,0 +1,1173 @@
+{
+  "source_round": 127,
+  "passed": false,
+  "totals": {
+    "strikes": 11,
+    "pre_soft_strikes": 0,
+    "velocity": 7,
+    "strap": 0,
+    "two_catches": 0,
+    "placement": 0,
+    "clean_two_catches_with_placement": 0,
+    "tilt_trips": 0
+  },
+  "best_seed": 0,
+  "brake_accel_mps2": 9.0,
+  "brake_margin_m": 0.008,
+  "extension_cap_pct": 88.0,
+  "seeds": [
+    {
+      "seed": 0,
+      "catches": 0,
+      "first_lean": {
+        "t": 1.260000000000001,
+        "vx": 0.1035169129482839,
+        "vx_rise": 0.003143721931804469,
+        "ahead_m": 0.04162164409537546,
+        "leg_drive_s": 1.308000000000001
+      },
+      "end_s": 2.2439999999999745,
+      "soft_strikes": 1,
+      "pre_soft_strikes": 0,
+      "slow": true,
+      "placement": false,
+      "clean": false,
+      "tilt_trip": false,
+      "max_strap_pull_N": 547.3648227274499,
+      "max_swing_strap_pull_N": 226.8510041051658,
+      "max_commanded_extension_pct": 88.00000000000017,
+      "max_abs_contact_vz_mps": 0.006745585298828551,
+      "max_contact_error_m": 0.31970363592212625,
+      "contact": [
+        {
+          "t": 1.7600000000000013,
+          "flight": 1,
+          "phase": "descend",
+          "accepted": false,
+          "scuff": false,
+          "vz": -0.006745585298828551,
+          "x_actual": -0.015320850146408271,
+          "x_target": 0.12879895505645886,
+          "live_capture_x": 0.304382785775718,
+          "capture_error_m": -0.31970363592212625,
+          "placement_error_m": -0.16344127347189175,
+          "endpoint_error_m": -0.14411980520286713,
+          "lag_m": -0.0005185348210842156,
+          "extension_at_plant": [
+            0.9278064549665841,
+            0.23969666251357233
+          ],
+          "soft_descent": true,
+          "vz_fd_mps": -0.006928058732147407,
+          "achieved_leg_extension_pct": 91.93068701897047,
+          "commanded_leg_extension_pct": 88.00000000000011,
+          "strap_pull_N": -3.6967434772711245
+        }
+      ],
+      "flights": [
+        {
+          "start_s": 1.308000000000001,
+          "side": 1,
+          "requested_x": 0.14812042332548347,
+          "launch_vx": 0.11994768145465713,
+          "started_on_contact": false,
+          "requested_extension": [
+            0.9975545299671311,
+            0.39564351960187827
+          ],
+          "touches": [
+            {
+              "t": 1.7600000000000013,
+              "flight": 1,
+              "phase": "descend",
+              "accepted": false,
+              "scuff": false,
+              "vz": -0.006745585298828551,
+              "x_actual": -0.015320850146408271,
+              "x_target": 0.12879895505645886,
+              "live_capture_x": 0.304382785775718,
+              "capture_error_m": -0.31970363592212625,
+              "placement_error_m": -0.16344127347189175,
+              "endpoint_error_m": -0.14411980520286713,
+              "lag_m": -0.0005185348210842156,
+              "extension_at_plant": [
+                0.9278064549665841,
+                0.23969666251357233
+              ],
+              "soft_descent": true,
+              "vz_fd_mps": -0.006928058732147407,
+              "achieved_leg_extension_pct": 91.93068701897047,
+              "commanded_leg_extension_pct": 88.00000000000011,
+              "strap_pull_N": -3.6967434772711245
+            }
+          ],
+          "target_x": 0.12879895505645886,
+          "clip_x_m": 0.019321468269024616,
+          "plant_extension": [
+            0.8677354481950136,
+            0.3130061603809195
+          ],
+          "pelvis_drop_m": 0.10751481540249651,
+          "gain_boost_s": 2.075999999999993,
+          "scuffs": 0,
+          "max_lag_m": 0.06972190759514049,
+          "accepted": false,
+          "soft_enter_s": 1.7580000000000013,
+          "chosen_cap_advance_m": 0.14463834002395135,
+          "chosen_cap_height_m": 0.0
+        }
+      ],
+      "tick_count": 468
+    },
+    {
+      "seed": 1,
+      "catches": 0,
+      "first_lean": {
+        "t": 1.0800000000000007,
+        "vx": 0.10066607749524484,
+        "vx_rise": 0.003064595224529454,
+        "ahead_m": 0.03931895004866286,
+        "leg_drive_s": 1.1280000000000008
+      },
+      "end_s": 2.075999999999993,
+      "soft_strikes": 1,
+      "pre_soft_strikes": 0,
+      "slow": true,
+      "placement": false,
+      "clean": false,
+      "tilt_trip": false,
+      "max_strap_pull_N": 545.3893550715302,
+      "max_swing_strap_pull_N": 214.96314236358597,
+      "max_commanded_extension_pct": 88.0000000000001,
+      "max_abs_contact_vz_mps": 0.007630697156788782,
+      "max_contact_error_m": 0.28961896567947726,
+      "contact": [
+        {
+          "t": 1.5520000000000012,
+          "flight": 1,
+          "phase": "descend",
+          "accepted": false,
+          "scuff": false,
+          "vz": -0.007630697156788782,
+          "x_actual": -0.018079544946470738,
+          "x_target": 0.12036697302712085,
+          "live_capture_x": 0.2715394207330065,
+          "capture_error_m": -0.28961896567947726,
+          "placement_error_m": -0.1568263863326365,
+          "endpoint_error_m": -0.1384465179735916,
+          "lag_m": -0.0005254261010445016,
+          "extension_at_plant": [
+            0.9292400855603835,
+            0.24620616328159134
+          ],
+          "soft_descent": true,
+          "vz_fd_mps": -0.007815556088086588,
+          "achieved_leg_extension_pct": 91.98516773827097,
+          "commanded_leg_extension_pct": 88.00000000000003,
+          "strap_pull_N": -2.766176052518666
+        }
+      ],
+      "flights": [
+        {
+          "start_s": 1.1280000000000008,
+          "side": 1,
+          "requested_x": 0.13874684138616578,
+          "launch_vx": 0.11453653884884606,
+          "started_on_contact": false,
+          "requested_extension": [
+            0.9963852478545813,
+            0.39098605338504355
+          ],
+          "touches": [
+            {
+              "t": 1.5520000000000012,
+              "flight": 1,
+              "phase": "descend",
+              "accepted": false,
+              "scuff": false,
+              "vz": -0.007630697156788782,
+              "x_actual": -0.018079544946470738,
+              "x_target": 0.12036697302712085,
+              "live_capture_x": 0.2715394207330065,
+              "capture_error_m": -0.28961896567947726,
+              "placement_error_m": -0.1568263863326365,
+              "endpoint_error_m": -0.1384465179735916,
+              "lag_m": -0.0005254261010445016,
+              "extension_at_plant": [
+                0.9292400855603835,
+                0.24620616328159134
+              ],
+              "soft_descent": true,
+              "vz_fd_mps": -0.007815556088086588,
+              "achieved_leg_extension_pct": 91.98516773827097,
+              "commanded_leg_extension_pct": 88.00000000000003,
+              "strap_pull_N": -2.766176052518666
+            }
+          ],
+          "target_x": 0.12036697302712085,
+          "clip_x_m": 0.018379868359044926,
+          "plant_extension": [
+            0.8677379492671858,
+            0.31072754470199343
+          ],
+          "pelvis_drop_m": 0.1066082300138158,
+          "gain_boost_s": 1.8840000000000015,
+          "scuffs": 0,
+          "max_lag_m": 0.07433714789085616,
+          "accepted": false,
+          "soft_enter_s": 1.5480000000000012,
+          "chosen_cap_advance_m": 0.1389719440746361,
+          "chosen_cap_height_m": 0.0
+        }
+      ],
+      "tick_count": 474
+    },
+    {
+      "seed": 2,
+      "catches": 0,
+      "first_lean": {
+        "t": 1.428000000000001,
+        "vx": 0.10226204750232243,
+        "vx_rise": 0.0030879384580282665,
+        "ahead_m": 0.04092575882315462,
+        "leg_drive_s": 1.476000000000001
+      },
+      "end_s": 2.4239999999999546,
+      "soft_strikes": 1,
+      "pre_soft_strikes": 0,
+      "slow": false,
+      "placement": false,
+      "clean": false,
+      "tilt_trip": false,
+      "max_strap_pull_N": 549.3410604700325,
+      "max_swing_strap_pull_N": 239.53472009141845,
+      "max_commanded_extension_pct": 88.00000000000017,
+      "max_abs_contact_vz_mps": 0.2474045038180539,
+      "max_contact_error_m": 0.7624468545362518,
+      "contact": [
+        {
+          "t": 2.28399999999997,
+          "flight": 1,
+          "phase": "descend",
+          "accepted": false,
+          "scuff": false,
+          "vz": -0.2474045038180539,
+          "x_actual": 0.02431985733606501,
+          "x_target": 0.12475597297137817,
+          "live_capture_x": 0.7867667118723168,
+          "capture_error_m": -0.7624468545362518,
+          "placement_error_m": -0.1194951294635326,
+          "endpoint_error_m": -0.10043611563531316,
+          "lag_m": 0.03222595518268965,
+          "extension_at_plant": [
+            0.9519992323139195,
+            0.41755890376930743
+          ],
+          "soft_descent": true,
+          "vz_fd_mps": -0.24797082953334448,
+          "achieved_leg_extension_pct": 93.21901626568177,
+          "commanded_leg_extension_pct": 88.00000000000001,
+          "strap_pull_N": 29.98510882976887
+        }
+      ],
+      "flights": [
+        {
+          "start_s": 1.476000000000001,
+          "side": 1,
+          "requested_x": 0.14381498679959762,
+          "launch_vx": 0.11766037207174604,
+          "started_on_contact": false,
+          "requested_extension": [
+            0.9991334587404266,
+            0.3879007242273765
+          ],
+          "touches": [
+            {
+              "t": 2.28399999999997,
+              "flight": 1,
+              "phase": "descend",
+              "accepted": false,
+              "scuff": false,
+              "vz": -0.2474045038180539,
+              "x_actual": 0.02431985733606501,
+              "x_target": 0.12475597297137817,
+              "live_capture_x": 0.7867667118723168,
+              "capture_error_m": -0.7624468545362518,
+              "placement_error_m": -0.1194951294635326,
+              "endpoint_error_m": -0.10043611563531316,
+              "lag_m": 0.03222595518268965,
+              "extension_at_plant": [
+                0.9519992323139195,
+                0.41755890376930743
+              ],
+              "soft_descent": true,
+              "vz_fd_mps": -0.24797082953334448,
+              "achieved_leg_extension_pct": 93.21901626568177,
+              "commanded_leg_extension_pct": 88.00000000000001,
+              "strap_pull_N": 29.98510882976887
+            }
+          ],
+          "target_x": 0.12475597297137817,
+          "clip_x_m": 0.01905901382821945,
+          "plant_extension": [
+            0.8677488283041064,
+            0.3041272886607422
+          ],
+          "pelvis_drop_m": 0.10901752880030256,
+          "gain_boost_s": 2.3159999999999665,
+          "scuffs": 0,
+          "max_lag_m": 0.07259287793104863,
+          "accepted": false,
+          "soft_enter_s": 2.237999999999975,
+          "chosen_cap_advance_m": 0.14078271835770814,
+          "chosen_cap_height_m": 0.0
+        }
+      ],
+      "tick_count": 474
+    },
+    {
+      "seed": 3,
+      "catches": 0,
+      "first_lean": {
+        "t": 1.260000000000001,
+        "vx": 0.10248195884807067,
+        "vx_rise": 0.0031135934401698984,
+        "ahead_m": 0.04153876935261244,
+        "leg_drive_s": 1.308000000000001
+      },
+      "end_s": 2.255999999999973,
+      "soft_strikes": 1,
+      "pre_soft_strikes": 0,
+      "slow": false,
+      "placement": false,
+      "clean": false,
+      "tilt_trip": false,
+      "max_strap_pull_N": 548.0520128323606,
+      "max_swing_strap_pull_N": 228.82220425559157,
+      "max_commanded_extension_pct": 88.00000000000013,
+      "max_abs_contact_vz_mps": 0.20781553654910778,
+      "max_contact_error_m": 0.7255094063005576,
+      "contact": [
+        {
+          "t": 2.111999999999989,
+          "flight": 1,
+          "phase": "descend",
+          "accepted": false,
+          "scuff": false,
+          "vz": -0.20781553654910778,
+          "x_actual": 0.05523447011377236,
+          "x_target": 0.12773154878260687,
+          "live_capture_x": 0.78074387641433,
+          "capture_error_m": -0.7255094063005576,
+          "placement_error_m": -0.09151030384275047,
+          "endpoint_error_m": -0.07249707866883451,
+          "lag_m": 0.03973417853760472,
+          "extension_at_plant": [
+            0.9600455223000771,
+            0.3851161742897068
+          ],
+          "soft_descent": true,
+          "vz_fd_mps": -0.20877477611116546,
+          "achieved_leg_extension_pct": 93.40470520424986,
+          "commanded_leg_extension_pct": 88.00000000000004,
+          "strap_pull_N": -1.2700588896916538
+        }
+      ],
+      "flights": [
+        {
+          "start_s": 1.308000000000001,
+          "side": 1,
+          "requested_x": 0.14674477395652283,
+          "launch_vx": 0.11854802404648605,
+          "started_on_contact": false,
+          "requested_extension": [
+            0.9976329302138869,
+            0.3935443399106312
+          ],
+          "touches": [
+            {
+              "t": 2.111999999999989,
+              "flight": 1,
+              "phase": "descend",
+              "accepted": false,
+              "scuff": false,
+              "vz": -0.20781553654910778,
+              "x_actual": 0.05523447011377236,
+              "x_target": 0.12773154878260687,
+              "live_capture_x": 0.78074387641433,
+              "capture_error_m": -0.7255094063005576,
+              "placement_error_m": -0.09151030384275047,
+              "endpoint_error_m": -0.07249707866883451,
+              "lag_m": 0.03973417853760472,
+              "extension_at_plant": [
+                0.9600455223000771,
+                0.3851161742897068
+              ],
+              "soft_descent": true,
+              "vz_fd_mps": -0.20877477611116546,
+              "achieved_leg_extension_pct": 93.40470520424986,
+              "commanded_leg_extension_pct": 88.00000000000004,
+              "strap_pull_N": -1.2700588896916538
+            }
+          ],
+          "target_x": 0.12773154878260687,
+          "clip_x_m": 0.01901322517391596,
+          "plant_extension": [
+            0.8677370936475389,
+            0.3112695204082171
+          ],
+          "pelvis_drop_m": 0.10760470834538392,
+          "gain_boost_s": 2.0879999999999916,
+          "scuffs": 0,
+          "max_lag_m": 0.06941028077649461,
+          "accepted": false,
+          "soft_enter_s": 2.0639999999999943,
+          "chosen_cap_advance_m": 0.14223600587542648,
+          "chosen_cap_height_m": 0.0
+        }
+      ],
+      "tick_count": 474
+    },
+    {
+      "seed": 4,
+      "catches": 0,
+      "first_lean": {
+        "t": 1.2120000000000009,
+        "vx": 0.10159085260351078,
+        "vx_rise": 0.003082769629380394,
+        "ahead_m": 0.04000616164044703,
+        "leg_drive_s": 1.260000000000001
+      },
+      "end_s": 2.2079999999999784,
+      "soft_strikes": 1,
+      "pre_soft_strikes": 0,
+      "slow": true,
+      "placement": false,
+      "clean": false,
+      "tilt_trip": false,
+      "max_strap_pull_N": 547.912367207427,
+      "max_swing_strap_pull_N": 216.0110269483933,
+      "max_commanded_extension_pct": 88.00000000000017,
+      "max_abs_contact_vz_mps": 0.022659820439677417,
+      "max_contact_error_m": 0.3460139174612357,
+      "contact": [
+        {
+          "t": 1.7480000000000013,
+          "flight": 1,
+          "phase": "descend",
+          "accepted": false,
+          "scuff": false,
+          "vz": -0.022659820439677417,
+          "x_actual": -0.013850401633387077,
+          "x_target": 0.12409124704091545,
+          "live_capture_x": 0.33216351582784864,
+          "capture_error_m": -0.3460139174612357,
+          "placement_error_m": -0.15657184592056406,
+          "endpoint_error_m": -0.13794164867430253,
+          "lag_m": 0.0018377881626602706,
+          "extension_at_plant": [
+            0.925788540992172,
+            0.2270473319829345
+          ],
+          "soft_descent": true,
+          "vz_fd_mps": -0.022952753003568895,
+          "achieved_leg_extension_pct": 91.94230196664374,
+          "commanded_leg_extension_pct": 88.00000000000007,
+          "strap_pull_N": -3.302288325873672
+        }
+      ],
+      "flights": [
+        {
+          "start_s": 1.260000000000001,
+          "side": 1,
+          "requested_x": 0.14272144428717698,
+          "launch_vx": 0.11617448382850652,
+          "started_on_contact": false,
+          "requested_extension": [
+            0.997151074129088,
+            0.38877433020054947
+          ],
+          "touches": [
+            {
+              "t": 1.7480000000000013,
+              "flight": 1,
+              "phase": "descend",
+              "accepted": false,
+              "scuff": false,
+              "vz": -0.022659820439677417,
+              "x_actual": -0.013850401633387077,
+              "x_target": 0.12409124704091545,
+              "live_capture_x": 0.33216351582784864,
+              "capture_error_m": -0.3460139174612357,
+              "placement_error_m": -0.15657184592056406,
+              "endpoint_error_m": -0.13794164867430253,
+              "lag_m": 0.0018377881626602706,
+              "extension_at_plant": [
+                0.925788540992172,
+                0.2270473319829345
+              ],
+              "soft_descent": true,
+              "vz_fd_mps": -0.022952753003568895,
+              "achieved_leg_extension_pct": 91.94230196664374,
+              "commanded_leg_extension_pct": 88.00000000000007,
+              "strap_pull_N": -3.302288325873672
+            }
+          ],
+          "target_x": 0.12409124704091545,
+          "clip_x_m": 0.018630197246261526,
+          "plant_extension": [
+            0.8677447780944144,
+            0.30745747492741626
+          ],
+          "pelvis_drop_m": 0.10732866901473946,
+          "gain_boost_s": 2.039999999999997,
+          "scuffs": 0,
+          "max_lag_m": 0.06837689740404039,
+          "accepted": false,
+          "soft_enter_s": 1.7280000000000013,
+          "chosen_cap_advance_m": 0.13994386051164226,
+          "chosen_cap_height_m": 0.0
+        }
+      ],
+      "tick_count": 474
+    },
+    {
+      "seed": 5,
+      "catches": 0,
+      "first_lean": {
+        "t": 1.320000000000001,
+        "vx": 0.1019092268341679,
+        "vx_rise": 0.003086020328839492,
+        "ahead_m": 0.04031308569028081,
+        "leg_drive_s": 1.368000000000001
+      },
+      "end_s": 2.303999999999968,
+      "soft_strikes": 1,
+      "pre_soft_strikes": 0,
+      "slow": true,
+      "placement": false,
+      "clean": false,
+      "tilt_trip": false,
+      "max_strap_pull_N": 545.5917435589,
+      "max_swing_strap_pull_N": 232.79564870640775,
+      "max_commanded_extension_pct": 88.00000000000014,
+      "max_abs_contact_vz_mps": 0.009968867996957554,
+      "max_contact_error_m": 0.28430382099471124,
+      "contact": [
+        {
+          "t": 1.7840000000000014,
+          "flight": 1,
+          "phase": "descend",
+          "accepted": false,
+          "scuff": false,
+          "vz": -0.009968867996957554,
+          "x_actual": -0.016397432903585363,
+          "x_target": 0.12330634104869512,
+          "live_capture_x": 0.2679063880911259,
+          "capture_error_m": -0.28430382099471124,
+          "placement_error_m": -0.15864955067830985,
+          "endpoint_error_m": -0.13970377395228048,
+          "lag_m": -0.0006378382568483776,
+          "extension_at_plant": [
+            0.9303192842776831,
+            0.2422251542315938
+          ],
+          "soft_descent": true,
+          "vz_fd_mps": -0.010176218458668443,
+          "achieved_leg_extension_pct": 92.05287595067499,
+          "commanded_leg_extension_pct": 88.00000000000001,
+          "strap_pull_N": -4.914866342655566
+        }
+      ],
+      "flights": [
+        {
+          "start_s": 1.368000000000001,
+          "side": 1,
+          "requested_x": 0.1422521177747245,
+          "launch_vx": 0.11677683160044695,
+          "started_on_contact": false,
+          "requested_extension": [
+            0.9987978622766696,
+            0.3899416901526737
+          ],
+          "touches": [
+            {
+              "t": 1.7840000000000014,
+              "flight": 1,
+              "phase": "descend",
+              "accepted": false,
+              "scuff": false,
+              "vz": -0.009968867996957554,
+              "x_actual": -0.016397432903585363,
+              "x_target": 0.12330634104869512,
+              "live_capture_x": 0.2679063880911259,
+              "capture_error_m": -0.28430382099471124,
+              "placement_error_m": -0.15864955067830985,
+              "endpoint_error_m": -0.13970377395228048,
+              "lag_m": -0.0006378382568483776,
+              "extension_at_plant": [
+                0.9303192842776831,
+                0.2422251542315938
+              ],
+              "soft_descent": true,
+              "vz_fd_mps": -0.010176218458668443,
+              "achieved_leg_extension_pct": 92.05287595067499,
+              "commanded_leg_extension_pct": 88.00000000000001,
+              "strap_pull_N": -4.914866342655566
+            }
+          ],
+          "target_x": 0.12330634104869512,
+          "clip_x_m": 0.018945776726029373,
+          "plant_extension": [
+            0.8677542190658522,
+            0.30683696260452087
+          ],
+          "pelvis_drop_m": 0.10874471685550156,
+          "gain_boost_s": 2.111999999999989,
+          "scuffs": 0,
+          "max_lag_m": 0.07521059829130348,
+          "accepted": false,
+          "soft_enter_s": 1.7800000000000014,
+          "chosen_cap_advance_m": 0.14034161220912886,
+          "chosen_cap_height_m": 0.0
+        }
+      ],
+      "tick_count": 468
+    },
+    {
+      "seed": 6,
+      "catches": 0,
+      "first_lean": {
+        "t": 1.0080000000000007,
+        "vx": 0.10120327901559416,
+        "vx_rise": 0.0030669772508659654,
+        "ahead_m": 0.03966302331680022,
+        "leg_drive_s": 1.0560000000000007
+      },
+      "end_s": 2.004000000000001,
+      "soft_strikes": 1,
+      "pre_soft_strikes": 0,
+      "slow": false,
+      "placement": false,
+      "clean": false,
+      "tilt_trip": false,
+      "max_strap_pull_N": 546.8176034519345,
+      "max_swing_strap_pull_N": 207.4284303674177,
+      "max_commanded_extension_pct": 88.00000000000004,
+      "max_abs_contact_vz_mps": 0.2607914665179748,
+      "max_contact_error_m": 0.7010523704127478,
+      "contact": [
+        {
+          "t": 1.8480000000000014,
+          "flight": 1,
+          "phase": "descend",
+          "accepted": false,
+          "scuff": false,
+          "vz": -0.2607914665179748,
+          "x_actual": 0.048342332564412505,
+          "x_target": 0.12275319218038769,
+          "live_capture_x": 0.7493947029771604,
+          "capture_error_m": -0.7010523704127478,
+          "placement_error_m": -0.09275989082937958,
+          "endpoint_error_m": -0.07441085961597518,
+          "lag_m": 0.03571990809644374,
+          "extension_at_plant": [
+            0.9572245980725883,
+            0.35801163517423895
+          ],
+          "soft_descent": true,
+          "vz_fd_mps": -0.2613028989028041,
+          "achieved_leg_extension_pct": 93.40341219446564,
+          "commanded_leg_extension_pct": 87.9999999999999,
+          "strap_pull_N": 6.652804311014636
+        }
+      ],
+      "flights": [
+        {
+          "start_s": 1.0560000000000007,
+          "side": 1,
+          "requested_x": 0.14110222339379208,
+          "launch_vx": 0.11545911270228007,
+          "started_on_contact": false,
+          "requested_extension": [
+            0.9950504042258396,
+            0.3943697318235425
+          ],
+          "touches": [
+            {
+              "t": 1.8480000000000014,
+              "flight": 1,
+              "phase": "descend",
+              "accepted": false,
+              "scuff": false,
+              "vz": -0.2607914665179748,
+              "x_actual": 0.048342332564412505,
+              "x_target": 0.12275319218038769,
+              "live_capture_x": 0.7493947029771604,
+              "capture_error_m": -0.7010523704127478,
+              "placement_error_m": -0.09275989082937958,
+              "endpoint_error_m": -0.07441085961597518,
+              "lag_m": 0.03571990809644374,
+              "extension_at_plant": [
+                0.9572245980725883,
+                0.35801163517423895
+              ],
+              "soft_descent": true,
+              "vz_fd_mps": -0.2613028989028041,
+              "achieved_leg_extension_pct": 93.40341219446564,
+              "commanded_leg_extension_pct": 87.9999999999999,
+              "strap_pull_N": 6.652804311014636
+            }
+          ],
+          "target_x": 0.12275319218038769,
+          "clip_x_m": 0.018349031213404393,
+          "plant_extension": [
+            0.8677240569183733,
+            0.3153079200759877
+          ],
+          "pelvis_drop_m": 0.10537056953623979,
+          "gain_boost_s": 1.8480000000000014,
+          "scuffs": 0,
+          "max_lag_m": 0.07098903642699939,
+          "accepted": false,
+          "soft_enter_s": 1.8040000000000014,
+          "chosen_cap_advance_m": 0.1403484635838361,
+          "chosen_cap_height_m": 0.0
+        }
+      ],
+      "tick_count": 474
+    },
+    {
+      "seed": 7,
+      "catches": 0,
+      "first_lean": {
+        "t": 1.1880000000000008,
+        "vx": 0.10052523532821983,
+        "vx_rise": 0.003058532351668544,
+        "ahead_m": 0.039560258858472405,
+        "leg_drive_s": 1.2360000000000009
+      },
+      "end_s": 2.183999999999981,
+      "soft_strikes": 1,
+      "pre_soft_strikes": 0,
+      "slow": true,
+      "placement": false,
+      "clean": false,
+      "tilt_trip": false,
+      "max_strap_pull_N": 544.5545344839732,
+      "max_swing_strap_pull_N": 222.39313680942294,
+      "max_commanded_extension_pct": 88.00000000000014,
+      "max_abs_contact_vz_mps": 0.010056998325774565,
+      "max_contact_error_m": 0.27051836029660287,
+      "contact": [
+        {
+          "t": 1.6380000000000012,
+          "flight": 1,
+          "phase": "descend",
+          "accepted": false,
+          "scuff": false,
+          "vz": -0.010056998325774565,
+          "x_actual": -0.016427620148492472,
+          "x_target": 0.12063468670563893,
+          "live_capture_x": 0.2540907401481104,
+          "capture_error_m": -0.27051836029660287,
+          "placement_error_m": -0.15550868856559946,
+          "endpoint_error_m": -0.1370623068541314,
+          "lag_m": -0.0007908765784708227,
+          "extension_at_plant": [
+            0.9308739728888513,
+            0.24565691096207176
+          ],
+          "soft_descent": true,
+          "vz_fd_mps": -0.010280412458096846,
+          "achieved_leg_extension_pct": 92.07901931524785,
+          "commanded_leg_extension_pct": 88.0,
+          "strap_pull_N": -2.7523947846470205
+        }
+      ],
+      "flights": [
+        {
+          "start_s": 1.2360000000000009,
+          "side": 1,
+          "requested_x": 0.139081068417107,
+          "launch_vx": 0.11448021735879921,
+          "started_on_contact": false,
+          "requested_extension": [
+            0.997754378258724,
+            0.3885925266341723
+          ],
+          "touches": [
+            {
+              "t": 1.6380000000000012,
+              "flight": 1,
+              "phase": "descend",
+              "accepted": false,
+              "scuff": false,
+              "vz": -0.010056998325774565,
+              "x_actual": -0.016427620148492472,
+              "x_target": 0.12063468670563893,
+              "live_capture_x": 0.2540907401481104,
+              "capture_error_m": -0.27051836029660287,
+              "placement_error_m": -0.15550868856559946,
+              "endpoint_error_m": -0.1370623068541314,
+              "lag_m": -0.0007908765784708227,
+              "extension_at_plant": [
+                0.9308739728888513,
+                0.24565691096207176
+              ],
+              "soft_descent": true,
+              "vz_fd_mps": -0.010280412458096846,
+              "achieved_leg_extension_pct": 92.07901931524785,
+              "commanded_leg_extension_pct": 88.0,
+              "strap_pull_N": -2.7523947846470205
+            }
+          ],
+          "target_x": 0.12063468670563893,
+          "clip_x_m": 0.018446381711468063,
+          "plant_extension": [
+            0.8677523115763814,
+            0.307157408589165
+          ],
+          "pelvis_drop_m": 0.10786541816910832,
+          "gain_boost_s": 1.9800000000000015,
+          "scuffs": 0,
+          "max_lag_m": 0.07306468588497117,
+          "accepted": false,
+          "soft_enter_s": 1.6320000000000012,
+          "chosen_cap_advance_m": 0.13785318343260222,
+          "chosen_cap_height_m": 0.0
+        }
+      ],
+      "tick_count": 474
+    },
+    {
+      "seed": 8,
+      "catches": 0,
+      "first_lean": null,
+      "end_s": 1.500000000000001,
+      "soft_strikes": 0,
+      "pre_soft_strikes": 0,
+      "slow": false,
+      "placement": false,
+      "clean": false,
+      "tilt_trip": false,
+      "max_strap_pull_N": 106.91107892207067,
+      "max_swing_strap_pull_N": 0.0,
+      "max_commanded_extension_pct": null,
+      "max_abs_contact_vz_mps": null,
+      "max_contact_error_m": null,
+      "contact": [],
+      "flights": [],
+      "tick_count": 0
+    },
+    {
+      "seed": 9,
+      "catches": 0,
+      "first_lean": {
+        "t": 1.1640000000000008,
+        "vx": 0.10098919537251035,
+        "vx_rise": 0.0030675010613171044,
+        "ahead_m": 0.039456293139853146,
+        "leg_drive_s": 1.2120000000000009
+      },
+      "end_s": 2.1599999999999837,
+      "soft_strikes": 1,
+      "pre_soft_strikes": 0,
+      "slow": true,
+      "placement": false,
+      "clean": false,
+      "tilt_trip": false,
+      "max_strap_pull_N": 545.1096621172612,
+      "max_swing_strap_pull_N": 210.633990015198,
+      "max_commanded_extension_pct": 88.00000000000014,
+      "max_abs_contact_vz_mps": 0.02241211253512087,
+      "max_contact_error_m": 0.2777047932143988,
+      "contact": [
+        {
+          "t": 1.6220000000000012,
+          "flight": 1,
+          "phase": "descend",
+          "accepted": false,
+          "scuff": false,
+          "vz": -0.02241211253512087,
+          "x_actual": -0.015823639891701102,
+          "x_target": 0.12206235309562757,
+          "live_capture_x": 0.2618811533226977,
+          "capture_error_m": -0.2777047932143988,
+          "placement_error_m": -0.15636072421268224,
+          "endpoint_error_m": -0.13788599298732868,
+          "lag_m": 0.0029248183247562627,
+          "extension_at_plant": [
+            0.9306819801161114,
+            0.2456767487528407
+          ],
+          "soft_descent": true,
+          "vz_fd_mps": -0.022668858656982295,
+          "achieved_leg_extension_pct": 92.09387852810443,
+          "commanded_leg_extension_pct": 88.00000000000013,
+          "strap_pull_N": -21.188315392204643
+        }
+      ],
+      "flights": [
+        {
+          "start_s": 1.2120000000000009,
+          "side": 1,
+          "requested_x": 0.14053708432098114,
+          "launch_vx": 0.11498947068222336,
+          "started_on_contact": false,
+          "requested_extension": [
+            0.9971298695262053,
+            0.3892461239310984
+          ],
+          "touches": [
+            {
+              "t": 1.6220000000000012,
+              "flight": 1,
+              "phase": "descend",
+              "accepted": false,
+              "scuff": false,
+              "vz": -0.02241211253512087,
+              "x_actual": -0.015823639891701102,
+              "x_target": 0.12206235309562757,
+              "live_capture_x": 0.2618811533226977,
+              "capture_error_m": -0.2777047932143988,
+              "placement_error_m": -0.15636072421268224,
+              "endpoint_error_m": -0.13788599298732868,
+              "lag_m": 0.0029248183247562627,
+              "extension_at_plant": [
+                0.9306819801161114,
+                0.2456767487528407
+              ],
+              "soft_descent": true,
+              "vz_fd_mps": -0.022668858656982295,
+              "achieved_leg_extension_pct": 92.09387852810443,
+              "commanded_leg_extension_pct": 88.00000000000013,
+              "strap_pull_N": -21.188315392204643
+            }
+          ],
+          "target_x": 0.12206235309562757,
+          "clip_x_m": 0.018474731225353563,
+          "plant_extension": [
+            0.8677472901441895,
+            0.3082769111651878
+          ],
+          "pelvis_drop_m": 0.10731874044393107,
+          "gain_boost_s": 1.9440000000000015,
+          "scuffs": 0,
+          "max_lag_m": 0.07334729141995776,
+          "accepted": false,
+          "soft_enter_s": 1.6160000000000012,
+          "chosen_cap_advance_m": 0.1388011746625724,
+          "chosen_cap_height_m": 0.0
+        }
+      ],
+      "tick_count": 474
+    },
+    {
+      "seed": 10,
+      "catches": 0,
+      "first_lean": {
+        "t": 1.0440000000000007,
+        "vx": 0.10152932147319751,
+        "vx_rise": 0.003084949214675309,
+        "ahead_m": 0.040575408721375536,
+        "leg_drive_s": 1.0920000000000007
+      },
+      "end_s": 2.039999999999997,
+      "soft_strikes": 1,
+      "pre_soft_strikes": 0,
+      "slow": false,
+      "placement": false,
+      "clean": false,
+      "tilt_trip": false,
+      "max_strap_pull_N": 547.8046013606362,
+      "max_swing_strap_pull_N": 207.21043470006632,
+      "max_commanded_extension_pct": 88.00000000000014,
+      "max_abs_contact_vz_mps": 0.26386594094692417,
+      "max_contact_error_m": 0.7047160388632628,
+      "contact": [
+        {
+          "t": 1.8840000000000015,
+          "flight": 1,
+          "phase": "descend",
+          "accepted": false,
+          "scuff": false,
+          "vz": -0.26386594094692417,
+          "x_actual": 0.048101739006812916,
+          "x_target": 0.12377512031312399,
+          "live_capture_x": 0.7528177778700758,
+          "capture_error_m": -0.7047160388632628,
+          "placement_error_m": -0.09422279217596102,
+          "endpoint_error_m": -0.07567338130631107,
+          "lag_m": 0.03588991076128202,
+          "extension_at_plant": [
+            0.9564902253192752,
+            0.36064159542186836
+          ],
+          "soft_descent": true,
+          "vz_fd_mps": -0.26439211478734825,
+          "achieved_leg_extension_pct": 93.34687146951318,
+          "commanded_leg_extension_pct": 88.00000000000006,
+          "strap_pull_N": 7.759607657582034
+        }
+      ],
+      "flights": [
+        {
+          "start_s": 1.0920000000000007,
+          "side": 1,
+          "requested_x": 0.14232453118277394,
+          "launch_vx": 0.11664656915321744,
+          "started_on_contact": false,
+          "requested_extension": [
+            0.9954982861986685,
+            0.39461207520672353
+          ],
+          "touches": [
+            {
+              "t": 1.8840000000000015,
+              "flight": 1,
+              "phase": "descend",
+              "accepted": false,
+              "scuff": false,
+              "vz": -0.26386594094692417,
+              "x_actual": 0.048101739006812916,
+              "x_target": 0.12377512031312399,
+              "live_capture_x": 0.7528177778700758,
+              "capture_error_m": -0.7047160388632628,
+              "placement_error_m": -0.09422279217596102,
+              "endpoint_error_m": -0.07567338130631107,
+              "lag_m": 0.03588991076128202,
+              "extension_at_plant": [
+                0.9564902253192752,
+                0.36064159542186836
+              ],
+              "soft_descent": true,
+              "vz_fd_mps": -0.26439211478734825,
+              "achieved_leg_extension_pct": 93.34687146951318,
+              "commanded_leg_extension_pct": 88.00000000000006,
+              "strap_pull_N": 7.759607657582034
+            }
+          ],
+          "target_x": 0.12377512031312399,
+          "clip_x_m": 0.01854941086964995,
+          "plant_extension": [
+            0.8677237482823151,
+            0.3147578331563497
+          ],
+          "pelvis_drop_m": 0.10571851028460132,
+          "gain_boost_s": 1.8840000000000015,
+          "scuffs": 0,
+          "max_lag_m": 0.07245318587711147,
+          "accepted": false,
+          "soft_enter_s": 1.8380000000000014,
+          "chosen_cap_advance_m": 0.1413309418047463,
+          "chosen_cap_height_m": 0.0
+        }
+      ],
+      "tick_count": 474
+    },
+    {
+      "seed": 11,
+      "catches": 0,
+      "first_lean": {
+        "t": 1.404000000000001,
+        "vx": 0.10331299026155877,
+        "vx_rise": 0.003112448852755939,
+        "ahead_m": 0.040306245332655505,
+        "leg_drive_s": 1.452000000000001
+      },
+      "end_s": 2.3999999999999573,
+      "soft_strikes": 1,
+      "pre_soft_strikes": 0,
+      "slow": true,
+      "placement": false,
+      "clean": false,
+      "tilt_trip": false,
+      "max_strap_pull_N": 540.8026294285959,
+      "max_swing_strap_pull_N": 233.42986612071715,
+      "max_commanded_extension_pct": 88.0000000000001,
+      "max_abs_contact_vz_mps": 0.008180107798538144,
+      "max_contact_error_m": 0.2127296359216116,
+      "contact": [
+        {
+          "t": 1.7580000000000013,
+          "flight": 1,
+          "phase": "descend",
+          "accepted": false,
+          "scuff": false,
+          "vz": -0.008180107798538144,
+          "x_actual": -0.01745314424155775,
+          "x_target": 0.12564109383029015,
+          "live_capture_x": 0.19527649168005384,
+          "capture_error_m": -0.2127296359216116,
+          "placement_error_m": -0.16259163906475357,
+          "endpoint_error_m": -0.1430942380718479,
+          "lag_m": -1.1141637801137527e-05,
+          "extension_at_plant": [
+            0.9366746760791699,
+            0.24483668257028113
+          ],
+          "soft_descent": true,
+          "vz_fd_mps": -0.00836475050347562,
+          "achieved_leg_extension_pct": 92.31094110928728,
+          "commanded_leg_extension_pct": 88.00000000000007,
+          "strap_pull_N": -22.842356042903905
+        }
+      ],
+      "flights": [
+        {
+          "start_s": 1.452000000000001,
+          "side": 1,
+          "requested_x": 0.14513849482319582,
+          "launch_vx": 0.11851371967589328,
+          "started_on_contact": false,
+          "requested_extension": [
+            0.9998956524804923,
+            0.3950046524937614
+          ],
+          "touches": [
+            {
+              "t": 1.7580000000000013,
+              "flight": 1,
+              "phase": "descend",
+              "accepted": false,
+              "scuff": false,
+              "vz": -0.008180107798538144,
+              "x_actual": -0.01745314424155775,
+              "x_target": 0.12564109383029015,
+              "live_capture_x": 0.19527649168005384,
+              "capture_error_m": -0.2127296359216116,
+              "placement_error_m": -0.16259163906475357,
+              "endpoint_error_m": -0.1430942380718479,
+              "lag_m": -1.1141637801137527e-05,
+              "extension_at_plant": [
+                0.9366746760791699,
+                0.24483668257028113
+              ],
+              "soft_descent": true,
+              "vz_fd_mps": -0.00836475050347562,
+              "achieved_leg_extension_pct": 92.31094110928728,
+              "commanded_leg_extension_pct": 88.00000000000007,
+              "strap_pull_N": -22.842356042903905
+            }
+          ],
+          "target_x": 0.12564109383029015,
+          "clip_x_m": 0.019497400992905672,
+          "plant_extension": [
+            0.867765800112713,
+            0.3106851846867966
+          ],
+          "pelvis_drop_m": 0.10970838475340848,
+          "gain_boost_s": 2.1599999999999837,
+          "scuffs": 0,
+          "max_lag_m": 0.05026717508997125,
+          "accepted": false,
+          "soft_enter_s": 1.7560000000000013,
+          "chosen_cap_advance_m": 0.14310537970964904,
+          "chosen_cap_height_m": 0.0
+        }
+      ],
+      "tick_count": 474
+    }
+  ]
+}

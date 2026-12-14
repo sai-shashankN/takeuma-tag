@@ -1,0 +1,23 @@
+{
+  "selected": "forward_press",
+  "base": {
+    "full": 0,
+    "total": 12,
+    "falls": 12,
+    "contact": 12,
+    "touchdown_mm": 58.78471201152516,
+    "end_cap_N": 0.0,
+    "peak_com": -0.1907010839378532,
+    "min_tail_load_N": 0.0
+  },
+  "teacher": {
+    "full": 0,
+    "total": 12,
+    "falls": 12,
+    "contact": 12,
+    "touchdown_mm": 15.125923389154845,
+    "end_cap_N": 0.0,
+    "peak_com": -0.15385762599804137,
+    "min_tail_load_N": 0.0
+  }
+}

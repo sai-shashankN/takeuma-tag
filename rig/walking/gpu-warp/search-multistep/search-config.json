@@ -1,0 +1,102 @@
+{
+ "population": 1024,
+ "seeds": 4,
+ "elite": 256,
+ "horizon_s": 10.0,
+ "model": "v4.2",
+ "domain_randomization": {
+  "friction": 0.2,
+  "mass": 0.05,
+  "push_N": 0.0,
+  "push_s": 0.1,
+  "push_window": [
+   0.3,
+   2.0
+  ]
+ },
+ "space": {
+  "margin": [
+   0.0,
+   0.1
+  ],
+  "swing_s": [
+   0.18,
+   0.4
+  ],
+  "arc_gain": [
+   0.8,
+   2.0
+  ],
+  "arc_clear": [
+   0.01,
+   0.06
+  ],
+  "hand_pull": [
+   0.0,
+   150.0
+  ],
+  "load_share": [
+   0.3,
+   0.8
+  ],
+  "knee_drop": [
+   0.0,
+   0.06
+  ],
+  "body_lean": [
+   0.5,
+   1.5
+  ],
+  "land_pitch": [
+   -0.3,
+   0.0
+  ],
+  "catch_gain": [
+   0.0,
+   4.0
+  ],
+  "rear_soft": [
+   0.0,
+   1.0
+  ],
+  "descent_s": [
+   0.04,
+   0.12
+  ],
+  "min_swing_frac": [
+   0.4,
+   0.8
+  ],
+  "v_ref": [
+   0.3,
+   0.6
+  ],
+  "v_gain": [
+   0.0,
+   0.5
+  ],
+  "lean_gain": [
+   0.0,
+   3.0
+  ]
+ },
+ "start": {
+  "margin": 0.07725609379769655,
+  "swing_s": 0.3063454821335032,
+  "arc_gain": 1.1700337081074375,
+  "arc_clear": 0.05470866699477552,
+  "hand_pull": 133.69953985839058,
+  "load_share": 0.45096944983950155,
+  "knee_drop": 0.01819301653058739,
+  "body_lean": 1.0680069760486262,
+  "land_pitch": -0.19235362778429377,
+  "catch_gain": 0.05550801505983414,
+  "rear_soft": 0.005231193480771959,
+  "descent_s": 0.11762741996195496,
+  "min_swing_frac": 0.49626827455377603,
+  "v_ref": 0.4,
+  "v_gain": 0.25,
+  "lean_gain": 1.5
+ },
+ "score": "step_search_multistep.score without its strap term (mean over seeds)"
+}

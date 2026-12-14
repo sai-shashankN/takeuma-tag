@@ -1,0 +1,1 @@
+The front-pole controller transfers weight onto the front pole before the next catch fails.

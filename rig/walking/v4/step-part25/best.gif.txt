@@ -1,0 +1,1 @@
+Earlier forward swing: seed 5 makes 5 catches in 3.16 seconds before falling.

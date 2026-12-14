@@ -1,0 +1,1 @@
+Search round 239: best walker so far makes 3.2 catches on average (max 7) and stays up 2.9 of 10 s; this replay: 3 catches, falls at 2.9 s, median speed 0.36 m/s, strap peak 554 N.

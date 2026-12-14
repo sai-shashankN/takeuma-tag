@@ -1,0 +1,18 @@
+[
+ {
+  "tag": "step4-16k",
+  "worlds": 16384,
+  "seconds": 86.52106906399968,
+  "ticks": 240,
+  "world_ticks_per_s": 45447.427343869036,
+  "active_world_ticks_per_s": 30829.311621507288,
+  "rollouts_per_s": 189.3642805994543,
+  "mean_end_s": 1.953651123046853,
+  "gpu_util_pct": 100.0,
+  "power_W": 80.49117647058823,
+  "ik_passes_mean": 1.7135573036974634,
+  "ik_passes_max": 3,
+  "ik_failures": 0,
+  "peak_mem_GB": 1.165477376
+ }
+]

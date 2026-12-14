@@ -1,0 +1,53 @@
+{
+  "selected": "preload",
+  "controller_options": {
+    "preload": true
+  },
+  "variants": {
+    "baseline": {
+      "contacted": 12,
+      "survived_100ms": 12,
+      "retained_100ms": 12,
+      "max_relift_mm": 4.709906128741226,
+      "falls": 5,
+      "slow_hits": 0,
+      "gate": true
+    },
+    "latched": {
+      "contacted": 12,
+      "survived_100ms": 12,
+      "retained_100ms": 12,
+      "max_relift_mm": 4.759606400099647,
+      "falls": 5,
+      "slow_hits": 0,
+      "gate": true
+    },
+    "soft": {
+      "contacted": 11,
+      "survived_100ms": 11,
+      "retained_100ms": 11,
+      "max_relift_mm": 1.9505376655222229,
+      "falls": 10,
+      "slow_hits": 0,
+      "gate": false
+    },
+    "preload": {
+      "contacted": 12,
+      "survived_100ms": 12,
+      "retained_100ms": 12,
+      "max_relift_mm": 1.9057060769964718,
+      "falls": 6,
+      "slow_hits": 0,
+      "gate": true
+    },
+    "preload_latched": {
+      "contacted": 12,
+      "survived_100ms": 12,
+      "retained_100ms": 12,
+      "max_relift_mm": 3.833216617749269,
+      "falls": 6,
+      "slow_hits": 0,
+      "gate": true
+    }
+  }
+}

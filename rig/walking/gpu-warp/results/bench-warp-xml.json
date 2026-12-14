@@ -1,0 +1,78 @@
+{
+  "tag": "warp-xml",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "iterations": 10,
+  "ls_iterations": 4,
+  "solver": "newton",
+  "no_nativeccd": true,
+  "nconmax": 32,
+  "njmax": 128,
+  "warp": [
+    {
+      "worlds": 256,
+      "ticks": 150,
+      "seconds": 0.4798771109999507,
+      "steps_per_s": 480122.9204699944,
+      "ticks_per_s": 80020.48674499907,
+      "nacon_last": 1993,
+      "naconmax": 8192,
+      "nefc_max_last": 43,
+      "njmax": 128,
+      "nan_worlds": 0,
+      "fallen_worlds": 0
+    },
+    {
+      "worlds": 1024,
+      "ticks": 150,
+      "seconds": 1.2587174990003405,
+      "steps_per_s": 732173.8203623327,
+      "ticks_per_s": 122028.97006038879,
+      "nacon_last": 7990,
+      "naconmax": 32768,
+      "nefc_max_last": 43,
+      "njmax": 128,
+      "nan_worlds": 0,
+      "fallen_worlds": 0
+    },
+    {
+      "worlds": 4096,
+      "ticks": 150,
+      "seconds": 5.00994388800018,
+      "steps_per_s": 735816.6243796996,
+      "ticks_per_s": 122636.10406328326,
+      "nacon_last": 31868,
+      "naconmax": 131072,
+      "nefc_max_last": 43,
+      "njmax": 128,
+      "nan_worlds": 0,
+      "fallen_worlds": 0
+    },
+    {
+      "worlds": 8192,
+      "ticks": 150,
+      "seconds": 10.343068238000342,
+      "steps_per_s": 712825.2304197702,
+      "ticks_per_s": 118804.2050699617,
+      "nacon_last": 63760,
+      "naconmax": 262144,
+      "nefc_max_last": 43,
+      "njmax": 128,
+      "nan_worlds": 0,
+      "fallen_worlds": 0
+    },
+    {
+      "worlds": 16384,
+      "ticks": 150,
+      "seconds": 21.38284350999993,
+      "steps_per_s": 689599.5845035322,
+      "ticks_per_s": 114933.26408392203,
+      "nacon_last": 127456,
+      "naconmax": 524288,
+      "nefc_max_last": 43,
+      "njmax": 128,
+      "nan_worlds": 0,
+      "fallen_worlds": 0
+    }
+  ],
+  "cpu": []
+}

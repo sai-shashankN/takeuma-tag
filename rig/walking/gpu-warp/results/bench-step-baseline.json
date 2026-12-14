@@ -1,0 +1,15 @@
+[
+ {
+  "tag": "baseline",
+  "worlds": 4096,
+  "seconds": 34.0453532929987,
+  "ticks": 237,
+  "world_ticks_per_s": 28513.49468003998,
+  "active_world_ticks_per_s": 19541.22767575492,
+  "rollouts_per_s": 120.31010413518979,
+  "mean_end_s": 1.9490859374999783,
+  "gpu_util_pct": 91.41176470588235,
+  "power_W": 65.62264705882353,
+  "ik_passes_mean": 2.8734177215189876
+ }
+]

@@ -1,0 +1,1144 @@
+{
+  "model_sha256": "e42ba5c07d1b2a196f6dd78cf7aa9d39287ac324e12ce73c4c79f16839bc2985",
+  "gain_anchors": {
+    "shift/double": {
+      "knot": 29,
+      "phase": "shift",
+      "time_s": 0.34800000000000003
+    },
+    "unload/double": {
+      "knot": 62,
+      "phase": "unload",
+      "time_s": 0.744
+    },
+    "unload/left": {
+      "knot": 67,
+      "phase": "unload",
+      "time_s": 0.804
+    },
+    "swing/left": {
+      "knot": 94,
+      "phase": "swing",
+      "time_s": 1.1280000000000001
+    },
+    "touchdown/left": {
+      "knot": 122,
+      "phase": "touchdown",
+      "time_s": 1.464
+    },
+    "touchdown/double": {
+      "knot": 126,
+      "phase": "touchdown",
+      "time_s": 1.512
+    },
+    "transfer/double": {
+      "knot": 158,
+      "phase": "transfer",
+      "time_s": 1.8960000000000001
+    }
+  },
+  "position_noise_std": 0.0003,
+  "velocity_noise_std": 0.004,
+  "open_loop": {
+    "nominal": {
+      "seed": null,
+      "fell": false,
+      "time_s": 2.255999999999973,
+      "terminal_reached": true,
+      "first_touchdown_error_mm": 77.02083300877254,
+      "landing_error_mm": 169.06717555759514,
+      "flight_seated_ticks": 24,
+      "flight_ticks": 24,
+      "swing_ticks": 50,
+      "peak_swing_clearance_mm": 14.578872435725668,
+      "support_drift_mm": 5.471389068417018,
+      "min_swing_shoe_N": 83.36092894945232,
+      "success": false
+    },
+    "cases": [
+      {
+        "seed": 0,
+        "fell": false,
+        "time_s": 2.255999999999973,
+        "terminal_reached": true,
+        "first_touchdown_error_mm": 86.61564698787173,
+        "landing_error_mm": 191.72534851501834,
+        "flight_seated_ticks": 25,
+        "flight_ticks": 25,
+        "swing_ticks": 50,
+        "peak_swing_clearance_mm": 16.558663174687485,
+        "support_drift_mm": 4.620614198717776,
+        "min_swing_shoe_N": 83.909223828425,
+        "success": false
+      },
+      {
+        "seed": 1,
+        "fell": false,
+        "time_s": 2.255999999999973,
+        "terminal_reached": true,
+        "first_touchdown_error_mm": 68.25224804822801,
+        "landing_error_mm": 122.87142211628215,
+        "flight_seated_ticks": 24,
+        "flight_ticks": 24,
+        "swing_ticks": 50,
+        "peak_swing_clearance_mm": 12.514730360338813,
+        "support_drift_mm": 6.568103288390589,
+        "min_swing_shoe_N": 87.05153135103836,
+        "success": false
+      },
+      {
+        "seed": 2,
+        "fell": false,
+        "time_s": 2.255999999999973,
+        "terminal_reached": true,
+        "first_touchdown_error_mm": 88.82232774949505,
+        "landing_error_mm": 188.58224815324198,
+        "flight_seated_ticks": 24,
+        "flight_ticks": 24,
+        "swing_ticks": 50,
+        "peak_swing_clearance_mm": 16.64137424463388,
+        "support_drift_mm": 3.4479287518764874,
+        "min_swing_shoe_N": 82.93239198984338,
+        "success": false
+      },
+      {
+        "seed": 3,
+        "fell": false,
+        "time_s": 2.255999999999973,
+        "terminal_reached": true,
+        "first_touchdown_error_mm": 80.23537423644979,
+        "landing_error_mm": 177.37974076362406,
+        "flight_seated_ticks": 24,
+        "flight_ticks": 24,
+        "swing_ticks": 50,
+        "peak_swing_clearance_mm": 15.672026966410815,
+        "support_drift_mm": 4.074987055681935,
+        "min_swing_shoe_N": 81.47057561497056,
+        "success": false
+      },
+      {
+        "seed": 4,
+        "fell": false,
+        "time_s": 2.255999999999973,
+        "terminal_reached": true,
+        "first_touchdown_error_mm": 71.81816593470452,
+        "landing_error_mm": 150.60373700696738,
+        "flight_seated_ticks": 23,
+        "flight_ticks": 23,
+        "swing_ticks": 50,
+        "peak_swing_clearance_mm": 13.120116618009073,
+        "support_drift_mm": 6.550713487760665,
+        "min_swing_shoe_N": 83.95450541152451,
+        "success": false
+      },
+      {
+        "seed": 5,
+        "fell": false,
+        "time_s": 2.255999999999973,
+        "terminal_reached": true,
+        "first_touchdown_error_mm": 85.67858801744664,
+        "landing_error_mm": 187.97329301644368,
+        "flight_seated_ticks": 24,
+        "flight_ticks": 24,
+        "swing_ticks": 50,
+        "peak_swing_clearance_mm": 16.254591710460645,
+        "support_drift_mm": 4.388082314098552,
+        "min_swing_shoe_N": 82.9123372313622,
+        "success": false
+      },
+      {
+        "seed": 6,
+        "fell": false,
+        "time_s": 2.255999999999973,
+        "terminal_reached": true,
+        "first_touchdown_error_mm": 60.6575330473221,
+        "landing_error_mm": 99.5204860000618,
+        "flight_seated_ticks": 23,
+        "flight_ticks": 23,
+        "swing_ticks": 50,
+        "peak_swing_clearance_mm": 10.927826414631328,
+        "support_drift_mm": 9.327525992887058,
+        "min_swing_shoe_N": 86.55882951908488,
+        "success": false
+      },
+      {
+        "seed": 7,
+        "fell": false,
+        "time_s": 2.255999999999973,
+        "terminal_reached": true,
+        "first_touchdown_error_mm": 74.80337409408627,
+        "landing_error_mm": 155.38389300677082,
+        "flight_seated_ticks": 24,
+        "flight_ticks": 24,
+        "swing_ticks": 50,
+        "peak_swing_clearance_mm": 13.712808540427027,
+        "support_drift_mm": 5.738237063764706,
+        "min_swing_shoe_N": 83.72169691463473,
+        "success": false
+      },
+      {
+        "seed": 8,
+        "fell": true,
+        "time_s": 2.039999999999997,
+        "terminal_reached": true,
+        "first_touchdown_error_mm": 116.25302298189266,
+        "landing_error_mm": 181.0323982593552,
+        "flight_seated_ticks": 25,
+        "flight_ticks": 25,
+        "swing_ticks": 50,
+        "peak_swing_clearance_mm": 21.146134170508613,
+        "support_drift_mm": 5.32265761392376,
+        "min_swing_shoe_N": 83.95993656013901,
+        "success": false
+      },
+      {
+        "seed": 9,
+        "fell": false,
+        "time_s": 2.255999999999973,
+        "terminal_reached": true,
+        "first_touchdown_error_mm": 76.27382559729872,
+        "landing_error_mm": 156.45638298162305,
+        "flight_seated_ticks": 24,
+        "flight_ticks": 24,
+        "swing_ticks": 50,
+        "peak_swing_clearance_mm": 13.969723924762947,
+        "support_drift_mm": 6.583577184546372,
+        "min_swing_shoe_N": 84.17478131715725,
+        "success": false
+      },
+      {
+        "seed": 10,
+        "fell": false,
+        "time_s": 2.255999999999973,
+        "terminal_reached": true,
+        "first_touchdown_error_mm": 62.880250755155394,
+        "landing_error_mm": 100.95478244327082,
+        "flight_seated_ticks": 23,
+        "flight_ticks": 23,
+        "swing_ticks": 50,
+        "peak_swing_clearance_mm": 11.337681115586776,
+        "support_drift_mm": 7.2500909393887225,
+        "min_swing_shoe_N": 84.71858957501242,
+        "success": false
+      },
+      {
+        "seed": 11,
+        "fell": false,
+        "time_s": 2.255999999999973,
+        "terminal_reached": true,
+        "first_touchdown_error_mm": 95.04111368343845,
+        "landing_error_mm": 193.75907679963444,
+        "flight_seated_ticks": 25,
+        "flight_ticks": 25,
+        "swing_ticks": 50,
+        "peak_swing_clearance_mm": 17.77371008177766,
+        "support_drift_mm": 5.62551484127192,
+        "min_swing_shoe_N": 85.91833183778155,
+        "success": false
+      }
+    ],
+    "costs": {
+      "pelvis_position": {
+        "scale": 0.02,
+        "weight": 100,
+        "samples": 59,
+        "peak_scale": 6.895895824069899,
+        "mean_cost": 2594.2971899275235
+      },
+      "pelvis_rotation": {
+        "scale": 0.05,
+        "weight": 100,
+        "samples": 59,
+        "peak_scale": 4.02561354433336,
+        "mean_cost": 693.049740811124
+      },
+      "pelvis_height": {
+        "scale": 0.02,
+        "weight": 50,
+        "samples": 59,
+        "peak_scale": 0.0,
+        "mean_cost": 0.0
+      },
+      "support_drift": {
+        "scale": 0.005,
+        "weight": 500,
+        "samples": 59,
+        "peak_scale": 1.2061114706079519,
+        "mean_cost": 507.83147743777414
+      },
+      "support_speed": {
+        "scale": 0.02,
+        "weight": 200,
+        "samples": 59,
+        "peak_scale": 1.313702643098699,
+        "mean_cost": 38.08139332290315
+      },
+      "support_slip": {
+        "scale": 0.02,
+        "weight": 500,
+        "samples": 59,
+        "peak_scale": 0.1486768790665003,
+        "mean_cost": 4.276149589325094
+      },
+      "swing_clearance": {
+        "scale": 0.01,
+        "weight": 300,
+        "samples": 51,
+        "peak_scale": 3.951135182348943,
+        "mean_cost": 3430.16375715753
+      },
+      "swing_lateral": {
+        "scale": 0.01,
+        "weight": 200,
+        "samples": 51,
+        "peak_scale": 4.018530254107155,
+        "mean_cost": 898.3944520871938
+      },
+      "swing_apex": {
+        "scale": 0.01,
+        "weight": 200,
+        "samples": 51,
+        "peak_scale": 1.3628979759005642,
+        "mean_cost": 143.51689601424656
+      },
+      "landing_xy": {
+        "scale": 0.01,
+        "weight": 500,
+        "samples": 1,
+        "peak_scale": 5.429649912995866,
+        "mean_cost": 14740.549088848007
+      },
+      "landing_vz": {
+        "scale": 0.1,
+        "weight": 300,
+        "samples": 1,
+        "peak_scale": 0.8269879728681181,
+        "mean_cost": 205.17273218055578
+      },
+      "landing_vxy": {
+        "scale": 0.05,
+        "weight": 300,
+        "samples": 1,
+        "peak_scale": 3.053858251080167,
+        "mean_cost": 2797.8150653071248
+      },
+      "com_support": {
+        "scale": 0.02,
+        "weight": 200,
+        "samples": 59,
+        "peak_scale": 4.251801696727133,
+        "mean_cost": 797.253129195813
+      },
+      "yaw": {
+        "scale": 0.02,
+        "weight": 500,
+        "samples": 59,
+        "peak_scale": 10.033981946561518,
+        "mean_cost": 19810.62952885788
+      },
+      "tilt": {
+        "scale": 0.02,
+        "weight": 300,
+        "samples": 59,
+        "peak_scale": 8.592934260985242,
+        "mean_cost": 10736.243000674813
+      },
+      "joint_speed": {
+        "scale": 1.0,
+        "weight": 10,
+        "samples": 59,
+        "peak_scale": 4.394960445537558,
+        "mean_cost": 35.15825482750969
+      },
+      "control_offset": {
+        "scale": 0.1,
+        "weight": 20,
+        "samples": 59,
+        "peak_scale": 0.0,
+        "mean_cost": 0.0
+      },
+      "control_rate": {
+        "scale": 0.05,
+        "weight": 20,
+        "samples": 59,
+        "peak_scale": 6.6212169972860595,
+        "mean_cost": 35.92493253174654
+      },
+      "joint_limit": {
+        "scale": 1.0,
+        "weight": 500,
+        "samples": 59,
+        "peak_scale": 0.06345233632335227,
+        "mean_cost": 1.4782043705138133
+      },
+      "extra_contacts": {
+        "scale": 1.0,
+        "weight": 500,
+        "samples": 59,
+        "peak_scale": 2.0,
+        "mean_cost": 881.3559322033898
+      },
+      "angular_momentum": {
+        "scale": 0.05,
+        "weight": 50,
+        "samples": 59,
+        "peak_scale": 92.45530501642833,
+        "mean_cost": 60243.35610001855
+      },
+      "shoe_load": {
+        "scale": 20.0,
+        "weight": 500,
+        "samples": 59,
+        "peak_scale": 2.624809046785432,
+        "mean_cost": 172.60955056549653
+      },
+      "shoe_slip": {
+        "scale": 0.02,
+        "weight": 500,
+        "samples": 59,
+        "peak_scale": 1.3572147968205666,
+        "mean_cost": 93.86327138529201
+      },
+      "terminal_full_state": {
+        "samples": 1,
+        "mean_cost": 113603.79537767314,
+        "multiplier": 5.0,
+        "terms": [
+          "pelvis_position",
+          "pelvis_rotation",
+          "landing_xy",
+          "landing_vz",
+          "landing_vxy"
+        ]
+      }
+    },
+    "seed_costs": {
+      "pelvis_position": {
+        "scale": 0.02,
+        "weight": 100,
+        "samples": 708,
+        "peak_scale": 11.956625046891737,
+        "mean_cost": 2875.0292313071027
+      },
+      "pelvis_rotation": {
+        "scale": 0.05,
+        "weight": 100,
+        "samples": 708,
+        "peak_scale": 4.168805286333932,
+        "mean_cost": 721.2100019858027
+      },
+      "pelvis_height": {
+        "scale": 0.02,
+        "weight": 50,
+        "samples": 708,
+        "peak_scale": 0.0,
+        "mean_cost": 0.0
+      },
+      "support_drift": {
+        "scale": 0.005,
+        "weight": 500,
+        "samples": 708,
+        "peak_scale": 1.4428926224168563,
+        "mean_cost": 486.9708906380256
+      },
+      "support_speed": {
+        "scale": 0.02,
+        "weight": 200,
+        "samples": 708,
+        "peak_scale": 1.3363505590931706,
+        "mean_cost": 38.23828956658426
+      },
+      "support_slip": {
+        "scale": 0.02,
+        "weight": 500,
+        "samples": 708,
+        "peak_scale": 0.2700791885526393,
+        "mean_cost": 6.221002467964326
+      },
+      "swing_clearance": {
+        "scale": 0.01,
+        "weight": 300,
+        "samples": 612,
+        "peak_scale": 3.9704596972537782,
+        "mean_cost": 3415.546907906129
+      },
+      "swing_lateral": {
+        "scale": 0.01,
+        "weight": 200,
+        "samples": 612,
+        "peak_scale": 4.204251588193079,
+        "mean_cost": 913.5377842054332
+      },
+      "swing_apex": {
+        "scale": 0.01,
+        "weight": 200,
+        "samples": 612,
+        "peak_scale": 1.371931306827908,
+        "mean_cost": 143.23201702524386
+      },
+      "landing_xy": {
+        "scale": 0.01,
+        "weight": 500,
+        "samples": 12,
+        "peak_scale": 6.727036847493135,
+        "mean_cost": 15602.14747181266
+      },
+      "landing_vz": {
+        "scale": 0.1,
+        "weight": 300,
+        "samples": 12,
+        "peak_scale": 1.029789582233456,
+        "mean_cost": 219.26987304440132
+      },
+      "landing_vxy": {
+        "scale": 0.05,
+        "weight": 300,
+        "samples": 12,
+        "peak_scale": 3.182196071993389,
+        "mean_cost": 2817.014626298378
+      },
+      "com_support": {
+        "scale": 0.02,
+        "weight": 200,
+        "samples": 708,
+        "peak_scale": 5.255583566320127,
+        "mean_cost": 1132.3935331852258
+      },
+      "yaw": {
+        "scale": 0.02,
+        "weight": 500,
+        "samples": 708,
+        "peak_scale": 10.385519825364948,
+        "mean_cost": 20061.501833393086
+      },
+      "tilt": {
+        "scale": 0.02,
+        "weight": 300,
+        "samples": 708,
+        "peak_scale": 12.839827602760806,
+        "mean_cost": 11333.268276023928
+      },
+      "joint_speed": {
+        "scale": 1.0,
+        "weight": 10,
+        "samples": 708,
+        "peak_scale": 4.404465405742884,
+        "mean_cost": 35.173201638850955
+      },
+      "control_offset": {
+        "scale": 0.1,
+        "weight": 20,
+        "samples": 708,
+        "peak_scale": 0.0,
+        "mean_cost": 0.0
+      },
+      "control_rate": {
+        "scale": 0.05,
+        "weight": 20,
+        "samples": 708,
+        "peak_scale": 6.6212169972860595,
+        "mean_cost": 35.92493253174654
+      },
+      "joint_limit": {
+        "scale": 1.0,
+        "weight": 500,
+        "samples": 708,
+        "peak_scale": 0.0637500475895106,
+        "mean_cost": 1.470936879917452
+      },
+      "extra_contacts": {
+        "scale": 1.0,
+        "weight": 500,
+        "samples": 708,
+        "peak_scale": 2.0,
+        "mean_cost": 843.9265536723163
+      },
+      "angular_momentum": {
+        "scale": 0.05,
+        "weight": 50,
+        "samples": 708,
+        "peak_scale": 96.65684140880562,
+        "mean_cost": 69658.94984740898
+      },
+      "shoe_load": {
+        "scale": 20.0,
+        "weight": 500,
+        "samples": 708,
+        "peak_scale": 3.0,
+        "mean_cost": 175.35067003506603
+      },
+      "shoe_slip": {
+        "scale": 0.02,
+        "weight": 500,
+        "samples": 708,
+        "peak_scale": 1.3978434105901567,
+        "mean_cost": 85.67799967354483
+      },
+      "terminal_full_state": {
+        "samples": 12,
+        "mean_cost": 123403.39101988332,
+        "multiplier": 5.0,
+        "terms": [
+          "pelvis_position",
+          "pelvis_rotation",
+          "landing_xy",
+          "landing_vz",
+          "landing_vxy"
+        ]
+      }
+    },
+    "full": 0,
+    "falls": 1
+  },
+  "phase_lqr": {
+    "nominal": {
+      "seed": null,
+      "fell": true,
+      "time_s": 1.6080000000000012,
+      "terminal_reached": true,
+      "first_touchdown_error_mm": null,
+      "landing_error_mm": 579.1593212061848,
+      "flight_seated_ticks": 17,
+      "flight_ticks": 50,
+      "swing_ticks": 50,
+      "peak_swing_clearance_mm": 219.8848137686318,
+      "support_drift_mm": 18.33833232664766,
+      "min_swing_shoe_N": 0.0,
+      "success": false
+    },
+    "cases": [
+      {
+        "seed": 0,
+        "fell": true,
+        "time_s": 1.6080000000000012,
+        "terminal_reached": true,
+        "first_touchdown_error_mm": null,
+        "landing_error_mm": 581.4009625152161,
+        "flight_seated_ticks": 18,
+        "flight_ticks": 50,
+        "swing_ticks": 50,
+        "peak_swing_clearance_mm": 241.32592829541724,
+        "support_drift_mm": 20.073864846389835,
+        "min_swing_shoe_N": 0.0,
+        "success": false
+      },
+      {
+        "seed": 1,
+        "fell": true,
+        "time_s": 1.6080000000000012,
+        "terminal_reached": true,
+        "first_touchdown_error_mm": null,
+        "landing_error_mm": 532.0620851870583,
+        "flight_seated_ticks": 38,
+        "flight_ticks": 50,
+        "swing_ticks": 50,
+        "peak_swing_clearance_mm": 160.021541453282,
+        "support_drift_mm": 15.954922428550445,
+        "min_swing_shoe_N": 0.0,
+        "success": false
+      },
+      {
+        "seed": 2,
+        "fell": true,
+        "time_s": 1.2120000000000009,
+        "terminal_reached": false,
+        "first_touchdown_error_mm": null,
+        "landing_error_mm": 401.6040901201696,
+        "flight_seated_ticks": 23,
+        "flight_ticks": 32,
+        "swing_ticks": 32,
+        "peak_swing_clearance_mm": 147.6949787704014,
+        "support_drift_mm": 28.153156611156337,
+        "min_swing_shoe_N": 0.0,
+        "success": false
+      },
+      {
+        "seed": 3,
+        "fell": true,
+        "time_s": 1.6080000000000012,
+        "terminal_reached": true,
+        "first_touchdown_error_mm": null,
+        "landing_error_mm": 579.5399333159846,
+        "flight_seated_ticks": 15,
+        "flight_ticks": 50,
+        "swing_ticks": 50,
+        "peak_swing_clearance_mm": 226.86821557445793,
+        "support_drift_mm": 19.447875290680244,
+        "min_swing_shoe_N": 0.0,
+        "success": false
+      },
+      {
+        "seed": 4,
+        "fell": true,
+        "time_s": 1.6080000000000012,
+        "terminal_reached": true,
+        "first_touchdown_error_mm": null,
+        "landing_error_mm": 588.2717869628317,
+        "flight_seated_ticks": 16,
+        "flight_ticks": 50,
+        "swing_ticks": 50,
+        "peak_swing_clearance_mm": 231.2732463868801,
+        "support_drift_mm": 25.201274336667417,
+        "min_swing_shoe_N": 0.0,
+        "success": false
+      },
+      {
+        "seed": 5,
+        "fell": true,
+        "time_s": 1.452000000000001,
+        "terminal_reached": false,
+        "first_touchdown_error_mm": null,
+        "landing_error_mm": 657.771450538595,
+        "flight_seated_ticks": 22,
+        "flight_ticks": 50,
+        "swing_ticks": 50,
+        "peak_swing_clearance_mm": 399.34761910304604,
+        "support_drift_mm": 20.623180170805973,
+        "min_swing_shoe_N": 0.0,
+        "success": false
+      },
+      {
+        "seed": 6,
+        "fell": true,
+        "time_s": 1.6080000000000012,
+        "terminal_reached": true,
+        "first_touchdown_error_mm": null,
+        "landing_error_mm": 368.83738393094205,
+        "flight_seated_ticks": 49,
+        "flight_ticks": 50,
+        "swing_ticks": 50,
+        "peak_swing_clearance_mm": 107.59570095162555,
+        "support_drift_mm": 12.987379641198942,
+        "min_swing_shoe_N": 0.0,
+        "success": false
+      },
+      {
+        "seed": 7,
+        "fell": true,
+        "time_s": 1.6080000000000012,
+        "terminal_reached": true,
+        "first_touchdown_error_mm": null,
+        "landing_error_mm": 580.6319700033025,
+        "flight_seated_ticks": 16,
+        "flight_ticks": 50,
+        "swing_ticks": 50,
+        "peak_swing_clearance_mm": 215.87646832571997,
+        "support_drift_mm": 17.657479905284973,
+        "min_swing_shoe_N": 0.0,
+        "success": false
+      },
+      {
+        "seed": 8,
+        "fell": true,
+        "time_s": 1.380000000000001,
+        "terminal_reached": false,
+        "first_touchdown_error_mm": null,
+        "landing_error_mm": 719.4754643850994,
+        "flight_seated_ticks": 26,
+        "flight_ticks": 46,
+        "swing_ticks": 46,
+        "peak_swing_clearance_mm": 468.37395835882245,
+        "support_drift_mm": 10.854425198949924,
+        "min_swing_shoe_N": 0.0,
+        "success": false
+      },
+      {
+        "seed": 9,
+        "fell": true,
+        "time_s": 1.6080000000000012,
+        "terminal_reached": true,
+        "first_touchdown_error_mm": null,
+        "landing_error_mm": 424.6950092259308,
+        "flight_seated_ticks": 42,
+        "flight_ticks": 50,
+        "swing_ticks": 50,
+        "peak_swing_clearance_mm": 176.625877285437,
+        "support_drift_mm": 16.65209748841492,
+        "min_swing_shoe_N": 0.0,
+        "success": false
+      },
+      {
+        "seed": 10,
+        "fell": true,
+        "time_s": 1.6080000000000012,
+        "terminal_reached": true,
+        "first_touchdown_error_mm": null,
+        "landing_error_mm": 417.75459571975443,
+        "flight_seated_ticks": 47,
+        "flight_ticks": 50,
+        "swing_ticks": 50,
+        "peak_swing_clearance_mm": 139.05757564668988,
+        "support_drift_mm": 14.676233451378245,
+        "min_swing_shoe_N": 0.0,
+        "success": false
+      },
+      {
+        "seed": 11,
+        "fell": true,
+        "time_s": 1.428000000000001,
+        "terminal_reached": false,
+        "first_touchdown_error_mm": null,
+        "landing_error_mm": 692.5581997895014,
+        "flight_seated_ticks": 31,
+        "flight_ticks": 50,
+        "swing_ticks": 50,
+        "peak_swing_clearance_mm": 486.8539643654191,
+        "support_drift_mm": 14.703478389725987,
+        "min_swing_shoe_N": 0.0,
+        "success": false
+      }
+    ],
+    "costs": {
+      "pelvis_position": {
+        "scale": 0.02,
+        "weight": 100,
+        "samples": 59,
+        "peak_scale": 31.19615213004197,
+        "mean_cost": 30675.93374921978
+      },
+      "pelvis_rotation": {
+        "scale": 0.05,
+        "weight": 100,
+        "samples": 59,
+        "peak_scale": 10.18080038200034,
+        "mean_cost": 7372.525427442239
+      },
+      "pelvis_height": {
+        "scale": 0.02,
+        "weight": 50,
+        "samples": 59,
+        "peak_scale": 5.914221509159235,
+        "mean_cost": 307.54715305803757
+      },
+      "support_drift": {
+        "scale": 0.005,
+        "weight": 500,
+        "samples": 59,
+        "peak_scale": 3.7030156474719433,
+        "mean_cost": 6058.905212353467
+      },
+      "support_speed": {
+        "scale": 0.02,
+        "weight": 200,
+        "samples": 59,
+        "peak_scale": 12.696300121285732,
+        "mean_cost": 2500.4072726360705
+      },
+      "support_slip": {
+        "scale": 0.02,
+        "weight": 500,
+        "samples": 59,
+        "peak_scale": 4.017841627184882,
+        "mean_cost": 460.25911202085354
+      },
+      "swing_clearance": {
+        "scale": 0.01,
+        "weight": 300,
+        "samples": 51,
+        "peak_scale": 0.0,
+        "mean_cost": 0.0
+      },
+      "swing_lateral": {
+        "scale": 0.01,
+        "weight": 200,
+        "samples": 51,
+        "peak_scale": 24.033567845561247,
+        "mean_cost": 32401.050328262285
+      },
+      "swing_apex": {
+        "scale": 0.01,
+        "weight": 200,
+        "samples": 51,
+        "peak_scale": 0.0,
+        "mean_cost": 0.0
+      },
+      "landing_xy": {
+        "scale": 0.01,
+        "weight": 500,
+        "samples": 1,
+        "peak_scale": 57.761965508902755,
+        "mean_cost": 1668222.329725836
+      },
+      "landing_vz": {
+        "scale": 0.1,
+        "weight": 300,
+        "samples": 1,
+        "peak_scale": 4.587596464301855,
+        "mean_cost": 6313.8123957824655
+      },
+      "landing_vxy": {
+        "scale": 0.05,
+        "weight": 300,
+        "samples": 1,
+        "peak_scale": 22.538316778117856,
+        "mean_cost": 152392.71695723667
+      },
+      "com_support": {
+        "scale": 0.02,
+        "weight": 200,
+        "samples": 59,
+        "peak_scale": 26.058914792281623,
+        "mean_cost": 33989.4681929819
+      },
+      "yaw": {
+        "scale": 0.02,
+        "weight": 500,
+        "samples": 59,
+        "peak_scale": 17.760305386024026,
+        "mean_cost": 106606.99065742495
+      },
+      "tilt": {
+        "scale": 0.02,
+        "weight": 300,
+        "samples": 59,
+        "peak_scale": 16.441730582136078,
+        "mean_cost": 40874.95017822595
+      },
+      "joint_speed": {
+        "scale": 1.0,
+        "weight": 10,
+        "samples": 59,
+        "peak_scale": 14.210708927228495,
+        "mean_cost": 287.3294709167166
+      },
+      "control_offset": {
+        "scale": 0.1,
+        "weight": 20,
+        "samples": 59,
+        "peak_scale": 13.418928116321062,
+        "mean_cost": 3337.479820673436
+      },
+      "control_rate": {
+        "scale": 0.05,
+        "weight": 20,
+        "samples": 59,
+        "peak_scale": 40.14585584111879,
+        "mean_cost": 2533.5256320046815
+      },
+      "joint_limit": {
+        "scale": 1.0,
+        "weight": 500,
+        "samples": 59,
+        "peak_scale": 0.09192241398914029,
+        "mean_cost": 3.340826040857129
+      },
+      "extra_contacts": {
+        "scale": 1.0,
+        "weight": 500,
+        "samples": 59,
+        "peak_scale": 1.0,
+        "mean_cost": 101.6949152542373
+      },
+      "angular_momentum": {
+        "scale": 0.05,
+        "weight": 50,
+        "samples": 59,
+        "peak_scale": 250.11580102869732,
+        "mean_cost": 1099903.346731449
+      },
+      "shoe_load": {
+        "scale": 20.0,
+        "weight": 500,
+        "samples": 59,
+        "peak_scale": 3.0,
+        "mean_cost": 3092.406818794262
+      },
+      "shoe_slip": {
+        "scale": 0.02,
+        "weight": 500,
+        "samples": 59,
+        "peak_scale": 24.80224343742344,
+        "mean_cost": 6978.626506316956
+      },
+      "terminal_full_state": {
+        "samples": 1,
+        "mean_cost": 9647378.158229128,
+        "multiplier": 5.0,
+        "terms": [
+          "pelvis_position",
+          "pelvis_rotation",
+          "landing_xy",
+          "landing_vz",
+          "landing_vxy"
+        ]
+      }
+    },
+    "seed_costs": {
+      "pelvis_position": {
+        "scale": 0.02,
+        "weight": 100,
+        "samples": 652,
+        "peak_scale": 33.49521468149539,
+        "mean_cost": 25975.235373350944
+      },
+      "pelvis_rotation": {
+        "scale": 0.05,
+        "weight": 100,
+        "samples": 652,
+        "peak_scale": 13.22816313206968,
+        "mean_cost": 7663.762596623809
+      },
+      "pelvis_height": {
+        "scale": 0.02,
+        "weight": 50,
+        "samples": 652,
+        "peak_scale": 10.804074507741019,
+        "mean_cost": 283.8935870835321
+      },
+      "support_drift": {
+        "scale": 0.005,
+        "weight": 500,
+        "samples": 652,
+        "peak_scale": 5.419312926418511,
+        "mean_cost": 6100.049648272224
+      },
+      "support_speed": {
+        "scale": 0.02,
+        "weight": 200,
+        "samples": 652,
+        "peak_scale": 28.85444827469109,
+        "mean_cost": 2628.7929432826277
+      },
+      "support_slip": {
+        "scale": 0.02,
+        "weight": 500,
+        "samples": 652,
+        "peak_scale": 27.139148677295882,
+        "mean_cost": 1152.4715391381558
+      },
+      "swing_clearance": {
+        "scale": 0.01,
+        "weight": 300,
+        "samples": 586,
+        "peak_scale": 0.0,
+        "mean_cost": 0.0
+      },
+      "swing_lateral": {
+        "scale": 0.01,
+        "weight": 200,
+        "samples": 586,
+        "peak_scale": 29.623370880754347,
+        "mean_cost": 43574.18456288093
+      },
+      "swing_apex": {
+        "scale": 0.01,
+        "weight": 200,
+        "samples": 586,
+        "peak_scale": 0.0,
+        "mean_cost": 0.0
+      },
+      "landing_xy": {
+        "scale": 0.01,
+        "weight": 500,
+        "samples": 8,
+        "peak_scale": 58.738256642115125,
+        "mean_cost": 1301064.6585933287
+      },
+      "landing_vz": {
+        "scale": 0.1,
+        "weight": 300,
+        "samples": 8,
+        "peak_scale": 8.12326904846497,
+        "mean_cost": 6732.817558981561
+      },
+      "landing_vxy": {
+        "scale": 0.05,
+        "weight": 300,
+        "samples": 8,
+        "peak_scale": 58.86355311393153,
+        "mean_cost": 487511.75076206075
+      },
+      "com_support": {
+        "scale": 0.02,
+        "weight": 200,
+        "samples": 652,
+        "peak_scale": 28.33547064388536,
+        "mean_cost": 29047.473640330038
+      },
+      "yaw": {
+        "scale": 0.02,
+        "weight": 500,
+        "samples": 652,
+        "peak_scale": 22.860352300782953,
+        "mean_cost": 109713.65284017056
+      },
+      "tilt": {
+        "scale": 0.02,
+        "weight": 300,
+        "samples": 652,
+        "peak_scale": 26.5068449352236,
+        "mean_cost": 46189.67505979063
+      },
+      "joint_speed": {
+        "scale": 1.0,
+        "weight": 10,
+        "samples": 652,
+        "peak_scale": 14.930612096457711,
+        "mean_cost": 262.4143841996385
+      },
+      "control_offset": {
+        "scale": 0.1,
+        "weight": 20,
+        "samples": 652,
+        "peak_scale": 13.563099025889663,
+        "mean_cost": 3292.6493428866434
+      },
+      "control_rate": {
+        "scale": 0.05,
+        "weight": 20,
+        "samples": 652,
+        "peak_scale": 42.03742038569448,
+        "mean_cost": 2349.37042928695
+      },
+      "joint_limit": {
+        "scale": 1.0,
+        "weight": 500,
+        "samples": 652,
+        "peak_scale": 0.09664469390563206,
+        "mean_cost": 3.306090053162417
+      },
+      "extra_contacts": {
+        "scale": 1.0,
+        "weight": 500,
+        "samples": 652,
+        "peak_scale": 2.0,
+        "mean_cost": 200.920245398773
+      },
+      "angular_momentum": {
+        "scale": 0.05,
+        "weight": 50,
+        "samples": 652,
+        "peak_scale": 279.9075864243632,
+        "mean_cost": 1248440.1875897672
+      },
+      "shoe_load": {
+        "scale": 20.0,
+        "weight": 500,
+        "samples": 652,
+        "peak_scale": 3.0,
+        "mean_cost": 1693.24283518679
+      },
+      "shoe_slip": {
+        "scale": 0.02,
+        "weight": 500,
+        "samples": 652,
+        "peak_scale": 42.08478341119053,
+        "mean_cost": 9591.525333196338
+      },
+      "terminal_full_state": {
+        "samples": 8,
+        "mean_cost": 9476545.587308608,
+        "multiplier": 5.0,
+        "terms": [
+          "pelvis_position",
+          "pelvis_rotation",
+          "landing_xy",
+          "landing_vz",
+          "landing_vxy"
+        ]
+      }
+    },
+    "full": 0,
+    "falls": 12
+  }
+}

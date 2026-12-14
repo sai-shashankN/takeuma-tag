@@ -1,0 +1,82 @@
+{
+  "baseline": {
+    "seeds": 8,
+    "falls": 8,
+    "mean_catches": 3.25,
+    "max_catches": 6,
+    "mean_end_s": 3.0524999999998856,
+    "mean_peak_vx": 1.2665905273544829,
+    "max_peak_vx": 1.6850187127787708,
+    "shortfall_per_catch": [
+      {
+        "catch": 1,
+        "n": 8,
+        "median_mm": 71.99199729239734
+      },
+      {
+        "catch": 2,
+        "n": 8,
+        "median_mm": 105.09627613044822
+      },
+      {
+        "catch": 3,
+        "n": 7,
+        "median_mm": 16.987410634902833
+      },
+      {
+        "catch": 4,
+        "n": 1,
+        "median_mm": 64.19613833978077
+      },
+      {
+        "catch": 5,
+        "n": 1,
+        "median_mm": 18.686831483284983
+      },
+      {
+        "catch": 6,
+        "n": 1,
+        "median_mm": 228.5887120393949
+      }
+    ],
+    "reached": {
+      "4": 1,
+      "8": 0
+    },
+    "milestone": {
+      "4": 0,
+      "8": 0
+    },
+    "best_seed": 2
+  },
+  "late_swing_clearance": {
+    "seeds": 8,
+    "falls": 8,
+    "mean_catches": 1.875,
+    "max_catches": 2,
+    "mean_end_s": 2.299499999999968,
+    "mean_peak_vx": 0.48132608718167225,
+    "max_peak_vx": 0.5020417855593767,
+    "shortfall_per_catch": [
+      {
+        "catch": 1,
+        "n": 8,
+        "median_mm": 71.99199729239734
+      },
+      {
+        "catch": 2,
+        "n": 7,
+        "median_mm": 5.630025851333098
+      }
+    ],
+    "reached": {
+      "4": 0,
+      "8": 0
+    },
+    "milestone": {
+      "4": 0,
+      "8": 0
+    },
+    "best_seed": 5
+  }
+}

@@ -1,0 +1,1 @@
+The frozen controller records left strap tension before failure on seed 10.

@@ -1,0 +1,2152 @@
+[
+  {
+    "round": 1,
+    "params": {
+      "knee_deg": 32.53538228110669,
+      "hip_gain": 1.3052227382236956,
+      "pitch_deg": 3.4071286543701484,
+      "brake_kp": 19.007311997970675,
+      "brake_kd": 10.6559392211289,
+      "arm_impedance": 0.12185244804040811,
+      "hand_lift_N": 15.79300147424449,
+      "swing_s": 0.27144536559224985,
+      "margin": 0.01725420109168775
+    },
+    "counts": {
+      "n": 3,
+      "first_touches": 3,
+      "peak_strap_N": 338.30380463864367,
+      "stance_gate": 0,
+      "unload_pass": 0,
+      "second_pass": 0,
+      "lift_pass": 0,
+      "failed_fast": 3,
+      "fell": 0
+    },
+    "cases": [
+      {
+        "seed": 101,
+        "fell": false,
+        "end_s": 1.6320000000000012,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.476,
+            1,
+            0.256,
+            -60
+          ]
+        ],
+        "peak_vx": 0.41341599720307065,
+        "peak_strap_N": 331.67215842017634,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.8982478159121597,
+          1.2215244782570747
+        ],
+        "walk_vx_range": [
+          0.31968595779405723,
+          0.40466754743973443
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.6320000000000012,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 25.117845021040267,
+          "front_cap_N": 674.6123572065811,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -56.01245801461874,
+          "pitch_rate": 0.14734864023960212
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          190.74286653975636,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.476000000000001,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      },
+      {
+        "seed": 102,
+        "fell": false,
+        "end_s": 1.8960000000000015,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.74,
+            1,
+            0.276,
+            -40
+          ]
+        ],
+        "peak_vx": 0.41315709684673785,
+        "peak_strap_N": 334.34986657874686,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          1.0238043858034642,
+          1.2076430644756169
+        ],
+        "walk_vx_range": [
+          0.31011131627726307,
+          0.39876244290274365
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.8960000000000015,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 28.37806128068763,
+          "front_cap_N": 681.3375866578914,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -72.16402456650103,
+          "pitch_rate": 0.10972026777854256
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          197.45018922944053,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.7400000000000013,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      },
+      {
+        "seed": 103,
+        "fell": false,
+        "end_s": 1.7640000000000013,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.608,
+            1,
+            0.252,
+            -57
+          ]
+        ],
+        "peak_vx": 0.40312313679608064,
+        "peak_strap_N": 338.30380463864367,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.7749375750684708,
+          1.4115199809389207
+        ],
+        "walk_vx_range": [
+          0.3345274908719743,
+          0.39428904337749915
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.7640000000000013,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 28.344273758907203,
+          "front_cap_N": 654.6628417994414,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -49.282420398675335,
+          "pitch_rate": 0.14466367588300072
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          144.5099726070649,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.6080000000000012,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      }
+    ],
+    "score": [
+      0,
+      0,
+      0,
+      0,
+      -86.75705119156619
+    ],
+    "replay_seed": 101
+  },
+  {
+    "round": 2,
+    "params": {
+      "knee_deg": 32.53538228110669,
+      "hip_gain": 1.3052227382236956,
+      "pitch_deg": 3.4071286543701484,
+      "brake_kp": 19.007311997970675,
+      "brake_kd": 10.6559392211289,
+      "arm_impedance": 0.12185244804040811,
+      "hand_lift_N": 15.79300147424449,
+      "swing_s": 0.27144536559224985,
+      "margin": 0.01725420109168775
+    },
+    "counts": {
+      "n": 3,
+      "first_touches": 3,
+      "peak_strap_N": 338.30380463864367,
+      "stance_gate": 0,
+      "unload_pass": 0,
+      "second_pass": 0,
+      "lift_pass": 0,
+      "failed_fast": 3,
+      "fell": 0
+    },
+    "cases": [
+      {
+        "seed": 101,
+        "fell": false,
+        "end_s": 1.6320000000000012,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.476,
+            1,
+            0.256,
+            -60
+          ]
+        ],
+        "peak_vx": 0.41341599720307065,
+        "peak_strap_N": 331.67215842017634,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.8982478159121597,
+          1.2215244782570747
+        ],
+        "walk_vx_range": [
+          0.31968595779405723,
+          0.40466754743973443
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.6320000000000012,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 25.117845021040267,
+          "front_cap_N": 674.6123572065811,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -56.01245801461874,
+          "pitch_rate": 0.14734864023960212
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          190.74286653975636,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.476000000000001,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      },
+      {
+        "seed": 102,
+        "fell": false,
+        "end_s": 1.8960000000000015,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.74,
+            1,
+            0.276,
+            -40
+          ]
+        ],
+        "peak_vx": 0.41315709684673785,
+        "peak_strap_N": 334.34986657874686,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          1.0238043858034642,
+          1.2076430644756169
+        ],
+        "walk_vx_range": [
+          0.31011131627726307,
+          0.39876244290274365
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.8960000000000015,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 28.37806128068763,
+          "front_cap_N": 681.3375866578914,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -72.16402456650103,
+          "pitch_rate": 0.10972026777854256
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          197.45018922944053,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.7400000000000013,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      },
+      {
+        "seed": 103,
+        "fell": false,
+        "end_s": 1.7640000000000013,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.608,
+            1,
+            0.252,
+            -57
+          ]
+        ],
+        "peak_vx": 0.40312313679608064,
+        "peak_strap_N": 338.30380463864367,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.7749375750684708,
+          1.4115199809389207
+        ],
+        "walk_vx_range": [
+          0.3345274908719743,
+          0.39428904337749915
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.7640000000000013,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 28.344273758907203,
+          "front_cap_N": 654.6628417994414,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -49.282420398675335,
+          "pitch_rate": 0.14466367588300072
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          144.5099726070649,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.6080000000000012,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      }
+    ],
+    "score": [
+      0,
+      0,
+      0,
+      0,
+      -86.75705119156619
+    ],
+    "replay_seed": 101
+  },
+  {
+    "round": 3,
+    "params": {
+      "knee_deg": 32.53538228110669,
+      "hip_gain": 1.3052227382236956,
+      "pitch_deg": 3.4071286543701484,
+      "brake_kp": 19.007311997970675,
+      "brake_kd": 10.6559392211289,
+      "arm_impedance": 0.12185244804040811,
+      "hand_lift_N": 15.79300147424449,
+      "swing_s": 0.27144536559224985,
+      "margin": 0.01725420109168775
+    },
+    "counts": {
+      "n": 3,
+      "first_touches": 3,
+      "peak_strap_N": 338.30380463864367,
+      "stance_gate": 0,
+      "unload_pass": 0,
+      "second_pass": 0,
+      "lift_pass": 0,
+      "failed_fast": 3,
+      "fell": 0
+    },
+    "cases": [
+      {
+        "seed": 101,
+        "fell": false,
+        "end_s": 1.6320000000000012,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.476,
+            1,
+            0.256,
+            -60
+          ]
+        ],
+        "peak_vx": 0.41341599720307065,
+        "peak_strap_N": 331.67215842017634,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.8982478159121597,
+          1.2215244782570747
+        ],
+        "walk_vx_range": [
+          0.31968595779405723,
+          0.40466754743973443
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.6320000000000012,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 25.117845021040267,
+          "front_cap_N": 674.6123572065811,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -56.01245801461874,
+          "pitch_rate": 0.14734864023960212
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          190.74286653975636,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.476000000000001,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      },
+      {
+        "seed": 102,
+        "fell": false,
+        "end_s": 1.8960000000000015,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.74,
+            1,
+            0.276,
+            -40
+          ]
+        ],
+        "peak_vx": 0.41315709684673785,
+        "peak_strap_N": 334.34986657874686,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          1.0238043858034642,
+          1.2076430644756169
+        ],
+        "walk_vx_range": [
+          0.31011131627726307,
+          0.39876244290274365
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.8960000000000015,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 28.37806128068763,
+          "front_cap_N": 681.3375866578914,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -72.16402456650103,
+          "pitch_rate": 0.10972026777854256
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          197.45018922944053,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.7400000000000013,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      },
+      {
+        "seed": 103,
+        "fell": false,
+        "end_s": 1.7640000000000013,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.608,
+            1,
+            0.252,
+            -57
+          ]
+        ],
+        "peak_vx": 0.40312313679608064,
+        "peak_strap_N": 338.30380463864367,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.7749375750684708,
+          1.4115199809389207
+        ],
+        "walk_vx_range": [
+          0.3345274908719743,
+          0.39428904337749915
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.7640000000000013,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 28.344273758907203,
+          "front_cap_N": 654.6628417994414,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -49.282420398675335,
+          "pitch_rate": 0.14466367588300072
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          144.5099726070649,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.6080000000000012,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      }
+    ],
+    "score": [
+      0,
+      0,
+      0,
+      0,
+      -86.75705119156619
+    ],
+    "replay_seed": 101
+  },
+  {
+    "round": 4,
+    "params": {
+      "knee_deg": 32.88829894384318,
+      "hip_gain": 1.279070020242297,
+      "pitch_deg": 3.327687277012104,
+      "brake_kp": 19.05325865941877,
+      "brake_kd": 11.267775606892927,
+      "arm_impedance": 0.1284891265367378,
+      "hand_lift_N": 16.066429695598586,
+      "swing_s": 0.2721592005062912,
+      "margin": 0.016897387688182428
+    },
+    "counts": {
+      "n": 3,
+      "first_touches": 3,
+      "peak_strap_N": 338.18862988471835,
+      "stance_gate": 0,
+      "unload_pass": 0,
+      "second_pass": 0,
+      "lift_pass": 0,
+      "failed_fast": 3,
+      "fell": 0
+    },
+    "cases": [
+      {
+        "seed": 101,
+        "fell": false,
+        "end_s": 1.6320000000000012,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.476,
+            1,
+            0.254,
+            -61
+          ]
+        ],
+        "peak_vx": 0.413306229216151,
+        "peak_strap_N": 331.04546854965054,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.9280861904640012,
+          1.212668437869042
+        ],
+        "walk_vx_range": [
+          0.32014862737748945,
+          0.4046656032856918
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.6320000000000012,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 24.97953714302864,
+          "front_cap_N": 676.1856815709085,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -54.88935671733525,
+          "pitch_rate": 0.1459767793426438
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          190.48693962089777,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.476000000000001,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      },
+      {
+        "seed": 102,
+        "fell": false,
+        "end_s": 1.8960000000000015,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.74,
+            1,
+            0.276,
+            -41
+          ]
+        ],
+        "peak_vx": 0.41306834984212853,
+        "peak_strap_N": 334.32330801605036,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          1.0351966052805743,
+          1.2065965000220045
+        ],
+        "walk_vx_range": [
+          0.3102795085220564,
+          0.3988043003638119
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.8960000000000015,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 28.061414259402646,
+          "front_cap_N": 682.040199930187,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -71.77809096823756,
+          "pitch_rate": 0.10875529070603204
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          198.51380276863924,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.7400000000000013,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      },
+      {
+        "seed": 103,
+        "fell": false,
+        "end_s": 1.7640000000000013,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.608,
+            1,
+            0.252,
+            -57
+          ]
+        ],
+        "peak_vx": 0.4030185511356103,
+        "peak_strap_N": 338.18862988471835,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.7729401430981312,
+          1.4093683043369607
+        ],
+        "walk_vx_range": [
+          0.33495382495192316,
+          0.39427362353237505
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.7640000000000013,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 28.065149671538187,
+          "front_cap_N": 655.229854613651,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -48.951424439987626,
+          "pitch_rate": 0.14347343578268765
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          144.45598146705183,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.6080000000000012,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      }
+    ],
+    "score": [
+      0,
+      0,
+      0,
+      0,
+      -86.65290636541373
+    ],
+    "replay_seed": 101
+  },
+  {
+    "round": 5,
+    "params": {
+      "knee_deg": 32.68655272647261,
+      "hip_gain": 1.2933126818133653,
+      "pitch_deg": 3.2465683764566005,
+      "brake_kp": 19.432269641156573,
+      "brake_kd": 11.127147061231678,
+      "arm_impedance": 0.13882757869915419,
+      "hand_lift_N": 15.221280271937147,
+      "swing_s": 0.27822051303476997,
+      "margin": 0.017043581058522803
+    },
+    "counts": {
+      "n": 3,
+      "first_touches": 3,
+      "peak_strap_N": 338.23356182830196,
+      "stance_gate": 0,
+      "unload_pass": 0,
+      "second_pass": 0,
+      "lift_pass": 0,
+      "failed_fast": 3,
+      "fell": 0
+    },
+    "cases": [
+      {
+        "seed": 101,
+        "fell": false,
+        "end_s": 1.6320000000000012,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.476,
+            1,
+            0.255,
+            -61
+          ]
+        ],
+        "peak_vx": 0.41333737782480995,
+        "peak_strap_N": 331.14206890316206,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.9264150501192574,
+          1.2128401665568787
+        ],
+        "walk_vx_range": [
+          0.32000958626710096,
+          0.4046564231907227
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.6320000000000012,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 24.944977360855994,
+          "front_cap_N": 676.21265013137,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -55.03761990616437,
+          "pitch_rate": 0.1457894393614498
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          190.28563570959287,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.476000000000001,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      },
+      {
+        "seed": 102,
+        "fell": false,
+        "end_s": 1.8960000000000015,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.74,
+            1,
+            0.276,
+            -41
+          ]
+        ],
+        "peak_vx": 0.4130896563707468,
+        "peak_strap_N": 334.3341914622223,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          1.0336478341802455,
+          1.206923893579342
+        ],
+        "walk_vx_range": [
+          0.31024352395151855,
+          0.3987865503321161
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.8960000000000015,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 28.051290279644128,
+          "front_cap_N": 682.0482440408662,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -71.86223515323346,
+          "pitch_rate": 0.10866477341001027
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          198.38511140120943,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.7400000000000013,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      },
+      {
+        "seed": 103,
+        "fell": false,
+        "end_s": 1.7640000000000013,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.608,
+            1,
+            0.252,
+            -57
+          ]
+        ],
+        "peak_vx": 0.4030679417103536,
+        "peak_strap_N": 338.23356182830196,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.7753026024602682,
+          1.410308172170808
+        ],
+        "walk_vx_range": [
+          0.33477556154548255,
+          0.3942862921507031
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.7640000000000013,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 28.041946823793765,
+          "front_cap_N": 655.2536467378762,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -49.09912568156563,
+          "pitch_rate": 0.14351896229362282
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          144.49470563847942,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.6080000000000012,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      }
+    ],
+    "score": [
+      0,
+      0,
+      0,
+      0,
+      -86.65221433417683
+    ],
+    "replay_seed": 101
+  },
+  {
+    "round": 6,
+    "params": {
+      "knee_deg": 32.48325263384766,
+      "hip_gain": 1.279362998499968,
+      "pitch_deg": 2.9831206182300445,
+      "brake_kp": 20.701241558650445,
+      "brake_kd": 11.528838839407682,
+      "arm_impedance": 0.13225406964533165,
+      "hand_lift_N": 15.709126671304098,
+      "swing_s": 0.2746945238320644,
+      "margin": 0.01708047611256969
+    },
+    "counts": {
+      "n": 3,
+      "first_touches": 3,
+      "peak_strap_N": 338.2442114749775,
+      "stance_gate": 0,
+      "unload_pass": 0,
+      "second_pass": 0,
+      "lift_pass": 0,
+      "failed_fast": 3,
+      "fell": 0
+    },
+    "cases": [
+      {
+        "seed": 101,
+        "fell": false,
+        "end_s": 1.6320000000000012,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.476,
+            1,
+            0.255,
+            -61
+          ]
+        ],
+        "peak_vx": 0.4133449651585267,
+        "peak_strap_N": 331.1627151937577,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.9318325852364138,
+          1.212983232330862
+        ],
+        "walk_vx_range": [
+          0.3199026401503095,
+          0.40465603856803933
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.6320000000000012,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 24.541634607540466,
+          "front_cap_N": 676.921239795992,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -55.061243529336195,
+          "pitch_rate": 0.1442872067722744
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          190.2980209349087,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.476000000000001,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      },
+      {
+        "seed": 102,
+        "fell": false,
+        "end_s": 1.8960000000000015,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.74,
+            1,
+            0.276,
+            -41
+          ]
+        ],
+        "peak_vx": 0.41309919140922885,
+        "peak_strap_N": 334.3369377215499,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          1.0356715232172506,
+          1.2070712661750476
+        ],
+        "walk_vx_range": [
+          0.3101452494004436,
+          0.3987770255381272
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.8960000000000015,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 27.796202932085613,
+          "front_cap_N": 682.5102884795893,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -71.89062481796962,
+          "pitch_rate": 0.10740413648104291
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          198.20011562161883,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.7400000000000013,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      },
+      {
+        "seed": 103,
+        "fell": false,
+        "end_s": 1.7640000000000013,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.608,
+            1,
+            0.252,
+            -57
+          ]
+        ],
+        "peak_vx": 0.40307603420278926,
+        "peak_strap_N": 338.2442114749775,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.7773854990581406,
+          1.4106118413124638
+        ],
+        "walk_vx_range": [
+          0.33471690158146217,
+          0.394299078483558
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.7640000000000013,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 27.71368043237257,
+          "front_cap_N": 655.7671366687554,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -49.11699548189149,
+          "pitch_rate": 0.14253230385726823
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          144.48760490178455,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.6080000000000012,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      }
+    ],
+    "score": [
+      0,
+      0,
+      0,
+      0,
+      -86.55490637281127
+    ],
+    "replay_seed": 101
+  },
+  {
+    "round": 7,
+    "params": {
+      "knee_deg": 32.48325263384766,
+      "hip_gain": 1.279362998499968,
+      "pitch_deg": 2.9831206182300445,
+      "brake_kp": 20.701241558650445,
+      "brake_kd": 11.528838839407682,
+      "arm_impedance": 0.13225406964533165,
+      "hand_lift_N": 15.709126671304098,
+      "swing_s": 0.2746945238320644,
+      "margin": 0.01708047611256969
+    },
+    "counts": {
+      "n": 3,
+      "first_touches": 3,
+      "peak_strap_N": 338.2442114749775,
+      "stance_gate": 0,
+      "unload_pass": 0,
+      "second_pass": 0,
+      "lift_pass": 0,
+      "failed_fast": 3,
+      "fell": 0
+    },
+    "cases": [
+      {
+        "seed": 101,
+        "fell": false,
+        "end_s": 1.6320000000000012,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.476,
+            1,
+            0.255,
+            -61
+          ]
+        ],
+        "peak_vx": 0.4133449651585267,
+        "peak_strap_N": 331.1627151937577,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.9318325852364138,
+          1.212983232330862
+        ],
+        "walk_vx_range": [
+          0.3199026401503095,
+          0.40465603856803933
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.6320000000000012,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 24.541634607540466,
+          "front_cap_N": 676.921239795992,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -55.061243529336195,
+          "pitch_rate": 0.1442872067722744
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          190.2980209349087,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.476000000000001,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      },
+      {
+        "seed": 102,
+        "fell": false,
+        "end_s": 1.8960000000000015,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.74,
+            1,
+            0.276,
+            -41
+          ]
+        ],
+        "peak_vx": 0.41309919140922885,
+        "peak_strap_N": 334.3369377215499,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          1.0356715232172506,
+          1.2070712661750476
+        ],
+        "walk_vx_range": [
+          0.3101452494004436,
+          0.3987770255381272
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.8960000000000015,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 27.796202932085613,
+          "front_cap_N": 682.5102884795893,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -71.89062481796962,
+          "pitch_rate": 0.10740413648104291
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          198.20011562161883,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.7400000000000013,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      },
+      {
+        "seed": 103,
+        "fell": false,
+        "end_s": 1.7640000000000013,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.608,
+            1,
+            0.252,
+            -57
+          ]
+        ],
+        "peak_vx": 0.40307603420278926,
+        "peak_strap_N": 338.2442114749775,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.7773854990581406,
+          1.4106118413124638
+        ],
+        "walk_vx_range": [
+          0.33471690158146217,
+          0.394299078483558
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.7640000000000013,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 27.71368043237257,
+          "front_cap_N": 655.7671366687554,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -49.11699548189149,
+          "pitch_rate": 0.14253230385726823
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          144.48760490178455,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.6080000000000012,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      }
+    ],
+    "score": [
+      0,
+      0,
+      0,
+      0,
+      -86.55490637281127
+    ],
+    "replay_seed": 101
+  },
+  {
+    "round": 8,
+    "params": {
+      "knee_deg": 32.48325263384766,
+      "hip_gain": 1.279362998499968,
+      "pitch_deg": 2.9831206182300445,
+      "brake_kp": 20.701241558650445,
+      "brake_kd": 11.528838839407682,
+      "arm_impedance": 0.13225406964533165,
+      "hand_lift_N": 15.709126671304098,
+      "swing_s": 0.2746945238320644,
+      "margin": 0.01708047611256969
+    },
+    "counts": {
+      "n": 3,
+      "first_touches": 3,
+      "peak_strap_N": 338.2442114749775,
+      "stance_gate": 0,
+      "unload_pass": 0,
+      "second_pass": 0,
+      "lift_pass": 0,
+      "failed_fast": 3,
+      "fell": 0
+    },
+    "cases": [
+      {
+        "seed": 101,
+        "fell": false,
+        "end_s": 1.6320000000000012,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.476,
+            1,
+            0.255,
+            -61
+          ]
+        ],
+        "peak_vx": 0.4133449651585267,
+        "peak_strap_N": 331.1627151937577,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.9318325852364138,
+          1.212983232330862
+        ],
+        "walk_vx_range": [
+          0.3199026401503095,
+          0.40465603856803933
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.6320000000000012,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 24.541634607540466,
+          "front_cap_N": 676.921239795992,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -55.061243529336195,
+          "pitch_rate": 0.1442872067722744
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          190.2980209349087,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.476000000000001,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      },
+      {
+        "seed": 102,
+        "fell": false,
+        "end_s": 1.8960000000000015,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.74,
+            1,
+            0.276,
+            -41
+          ]
+        ],
+        "peak_vx": 0.41309919140922885,
+        "peak_strap_N": 334.3369377215499,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          1.0356715232172506,
+          1.2070712661750476
+        ],
+        "walk_vx_range": [
+          0.3101452494004436,
+          0.3987770255381272
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.8960000000000015,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 27.796202932085613,
+          "front_cap_N": 682.5102884795893,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -71.89062481796962,
+          "pitch_rate": 0.10740413648104291
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          198.20011562161883,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.7400000000000013,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      },
+      {
+        "seed": 103,
+        "fell": false,
+        "end_s": 1.7640000000000013,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.608,
+            1,
+            0.252,
+            -57
+          ]
+        ],
+        "peak_vx": 0.40307603420278926,
+        "peak_strap_N": 338.2442114749775,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.7773854990581406,
+          1.4106118413124638
+        ],
+        "walk_vx_range": [
+          0.33471690158146217,
+          0.394299078483558
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.7640000000000013,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 27.71368043237257,
+          "front_cap_N": 655.7671366687554,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -49.11699548189149,
+          "pitch_rate": 0.14253230385726823
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          144.48760490178455,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.6080000000000012,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      }
+    ],
+    "score": [
+      0,
+      0,
+      0,
+      0,
+      -86.55490637281127
+    ],
+    "replay_seed": 101
+  },
+  {
+    "round": 9,
+    "params": {
+      "knee_deg": 32.17157587361445,
+      "hip_gain": 1.3011413843050978,
+      "pitch_deg": 2.957507285134403,
+      "brake_kp": 21.004195675787358,
+      "brake_kd": 11.383729018635464,
+      "arm_impedance": 0.14183878146417472,
+      "hand_lift_N": 16.493040670557207,
+      "swing_s": 0.2770737745752002,
+      "margin": 0.016838148685618334
+    },
+    "counts": {
+      "n": 3,
+      "first_touches": 3,
+      "peak_strap_N": 338.1724083810727,
+      "stance_gate": 0,
+      "unload_pass": 0,
+      "second_pass": 0,
+      "lift_pass": 0,
+      "failed_fast": 3,
+      "fell": 0
+    },
+    "cases": [
+      {
+        "seed": 101,
+        "fell": false,
+        "end_s": 1.6320000000000012,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.476,
+            1,
+            0.254,
+            -61
+          ]
+        ],
+        "peak_vx": 0.4132932884016526,
+        "peak_strap_N": 331.0075029061822,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.9326565191940548,
+          1.2123610801845865
+        ],
+        "walk_vx_range": [
+          0.3202078723592546,
+          0.40466156102144785
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.6320000000000012,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 24.50474990568631,
+          "front_cap_N": 677.0355243160758,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -54.811884276016656,
+          "pitch_rate": 0.14423520393972047
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          190.61018022074617,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.476000000000001,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      },
+      {
+        "seed": 102,
+        "fell": false,
+        "end_s": 1.8960000000000015,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.74,
+            1,
+            0.276,
+            -41
+          ]
+        ],
+        "peak_vx": 0.413059697048269,
+        "peak_strap_N": 334.31889719324886,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          1.038012658205976,
+          1.2063003917989028
+        ],
+        "walk_vx_range": [
+          0.3103214816799762,
+          0.39881247209590054
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.8960000000000015,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 27.758012365741948,
+          "front_cap_N": 682.57724210146,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -71.73513613792387,
+          "pitch_rate": 0.10742769357632731
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          198.78729416293461,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.7400000000000013,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      },
+      {
+        "seed": 103,
+        "fell": false,
+        "end_s": 1.7640000000000013,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.608,
+            1,
+            0.252,
+            -57
+          ]
+        ],
+        "peak_vx": 0.4030036773710727,
+        "peak_strap_N": 338.1724083810727,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.7736128915918296,
+          1.4091335246951677
+        ],
+        "walk_vx_range": [
+          0.3350586326389089,
+          0.39427729247995535
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.7640000000000013,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 27.69646322348745,
+          "front_cap_N": 655.8081054783311,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -48.89141784384377,
+          "pitch_rate": 0.14206817538239574
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          144.42873684054763,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.6080000000000012,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      }
+    ],
+    "score": [
+      0,
+      0,
+      0,
+      0,
+      -86.53587488871172
+    ],
+    "replay_seed": 101
+  },
+  {
+    "round": 10,
+    "params": {
+      "knee_deg": 31.95713706069704,
+      "hip_gain": 1.3011211538984786,
+      "pitch_deg": 2.768782693600635,
+      "brake_kp": 20.74512310676996,
+      "brake_kd": 11.716880922394367,
+      "arm_impedance": 0.14060048188564034,
+      "hand_lift_N": 15.798595141463544,
+      "swing_s": 0.2761253415483373,
+      "margin": 0.017101086427625197
+    },
+    "counts": {
+      "n": 3,
+      "first_touches": 3,
+      "peak_strap_N": 338.2578586672057,
+      "stance_gate": 0,
+      "unload_pass": 0,
+      "second_pass": 0,
+      "lift_pass": 0,
+      "failed_fast": 3,
+      "fell": 0
+    },
+    "cases": [
+      {
+        "seed": 101,
+        "fell": false,
+        "end_s": 1.6320000000000012,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.476,
+            1,
+            0.255,
+            -61
+          ]
+        ],
+        "peak_vx": 0.41335080096694077,
+        "peak_strap_N": 331.175904919419,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.937369577871012,
+          1.2131747809530975
+        ],
+        "walk_vx_range": [
+          0.31981046771566896,
+          0.4046567454662481
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.6320000000000012,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 24.326218301269172,
+          "front_cap_N": 677.3826506231609,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -55.08151307501025,
+          "pitch_rate": 0.14347742366177724
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          190.36396456084378,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.476000000000001,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      },
+      {
+        "seed": 102,
+        "fell": false,
+        "end_s": 1.8960000000000015,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.74,
+            1,
+            0.276,
+            -41
+          ]
+        ],
+        "peak_vx": 0.4131018092773932,
+        "peak_strap_N": 334.33847176424774,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          1.0394317264528923,
+          1.2072460129111662
+        ],
+        "walk_vx_range": [
+          0.3100637321369933,
+          0.3987743436681801
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.8960000000000015,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 27.60727604637212,
+          "front_cap_N": 682.9069561047498,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -71.90357129707762,
+          "pitch_rate": 0.1064759448862006
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          198.24222678261782,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.7400000000000013,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      },
+      {
+        "seed": 103,
+        "fell": false,
+        "end_s": 1.7640000000000013,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.608,
+            1,
+            0.252,
+            -57
+          ]
+        ],
+        "peak_vx": 0.40308146581594667,
+        "peak_strap_N": 338.2578586672057,
+        "phase_end": "ms_load",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.779833447998023,
+          1.410756489909189
+        ],
+        "walk_vx_range": [
+          0.3346896458505543,
+          0.3943106970983027
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "stance_gate": false,
+        "stance_sample": null,
+        "failed_fast": true,
+        "deadline": {
+          "t": 1.7640000000000013,
+          "step": 2,
+          "age_s": 0.15600000000000014,
+          "rear_cap_N": 27.519235067293423,
+          "front_cap_N": 656.1213020164527,
+          "rear_low_ms": 0.0,
+          "com_error_mm": -49.124148868377574,
+          "pitch_rate": 0.14203427776040775
+        },
+        "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+        "unload_pass": false,
+        "unload_ms": 0.0,
+        "second_pass": false,
+        "lift_pass": false,
+        "loaded_low_arm_peak_N": [
+          144.5072474586746,
+          0.0
+        ],
+        "sustained_front_ms": 0.0,
+        "phases": [
+          {
+            "t": 1.6080000000000012,
+            "phase": "ms_load",
+            "stance": 1
+          }
+        ]
+      }
+    ],
+    "score": [
+      0,
+      0,
+      0,
+      0,
+      -86.49616235552837
+    ],
+    "replay_seed": 101
+  }
+]

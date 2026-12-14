@@ -1,0 +1,18 @@
+[
+ {
+  "tag": "nosync-graph",
+  "worlds": 4096,
+  "seconds": 23.077517769001133,
+  "ticks": 240,
+  "world_ticks_per_s": 42597.30226794443,
+  "active_world_ticks_per_s": 29363.643299204374,
+  "rollouts_per_s": 177.48875944976848,
+  "mean_end_s": 1.985273437499976,
+  "gpu_util_pct": 100.0,
+  "power_W": 70.83391304347825,
+  "ik_passes_mean": 1.7028419635795502,
+  "ik_passes_max": 3,
+  "ik_failures": 0,
+  "peak_mem_GB": 0.342517248
+ }
+]

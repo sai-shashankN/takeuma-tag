@@ -1,0 +1,53 @@
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.5
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5070 Laptop GPU" (8 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/boop/.cache/warp/1.20.1
+Module mujoco_warp._src.smooth a0e29d9 load on device 'cuda:0' took 1.97 ms  (cached)
+Module _subtree_com_acc__locals__kernel_c0521265 c052126 load on device 'cuda:0' took 0.42 ms  (cached)
+Module _crb_accumulate__locals__kernel_b5fd330a b5fd330 load on device 'cuda:0' took 0.39 ms  (cached)
+Module _nxn_broadphase__locals__kernel_ceaa3693 ceaa369 load on device 'cuda:0' took 0.45 ms  (cached)
+Module _nxn_broadphase__locals__kernel_ceaa3693 7250289 load on device 'cuda:0' took 0.38 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_d72337ab d72337a load on device 'cuda:0' took 1.73 ms  (cached)
+Module mujoco_warp._src.constraint dada579 load on device 'cuda:0' took 0.50 ms  (cached)
+Module _equality_weld__locals__kernel_e9da6d97 e9da6d9 load on device 'cuda:0' took 0.72 ms  (cached)
+Module _friction_dof__locals__kernel_940231ac 940231a load on device 'cuda:0' took 0.47 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_d59c5392 d59c539 load on device 'cuda:0' took 0.59 ms  (cached)
+Module _efc_contact_init__locals__kernel_d8c678be d8c678b load on device 'cuda:0' took 0.45 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_0e5bed1f 1b50a17 load on device 'cuda:0' took 0.60 ms  (cached)
+Module _efc_contact_update__locals__kernel_e8b1661c e8b1661 load on device 'cuda:0' took 0.48 ms  (cached)
+Module _transmission__locals__kernel_2d9572b0 2d9572b load on device 'cuda:0' took 0.65 ms  (cached)
+Module mujoco_warp._src.forward e82c191 load on device 'cuda:0' took 1.63 ms  (cached)
+Module mujoco_warp._src.passive 2ab54a2 load on device 'cuda:0' took 0.75 ms  (cached)
+Module _gravity_force__locals__kernel_30cdbccf 30cdbcc load on device 'cuda:0' took 0.43 ms  (cached)
+Module _qfrc_passive_kernel__locals__kernel_d0f0984e d0f0984 load on device 'cuda:0' took 0.88 ms  (cached)
+Module _cfrc_backward__locals__kernel_132d7efa 132d7ef load on device 'cuda:0' took 0.37 ms  (cached)
+Module _qfrc_actuator__locals__kernel_0a9ef450 0a9ef45 load on device 'cuda:0' took 0.47 ms  (cached)
+Module _qfrc_smooth__locals__kernel_a0589e4a a0589e4 load on device 'cuda:0' took 0.42 ms  (cached)
+Module mujoco_warp._src.support 12dd852 load on device 'cuda:0' took 0.47 ms  (cached)
+Module _tile_cholesky_factorize_solve_block__locals__kernel_5f41de2a e3988c2 load on device 'cuda:0' took 1.04 ms  (cached)
+Module _solve_init_dof__locals__kernel_ef1dda83 ef1dda8 load on device 'cuda:0' took 0.37 ms  (cached)
+Module mujoco_warp._src.solver 83156e1 load on device 'cuda:0' took 0.89 ms  (cached)
+Module _solve_init_jaref_kernel__locals__kernel_f8f4d6fd f8f4d6f load on device 'cuda:0' took 1.18 ms  (cached)
+Module mul_m_kernel__locals___mul_m_7d30cdca 7d30cdc load on device 'cuda:0' took 0.58 ms  (cached)
+Module _update_constraint_efc__locals__kernel_eac9480a eac9480 load on device 'cuda:0' took 0.39 ms  (cached)
+Module _update_constraint_init_qfrc_constraint_dense__locals__kernel_77e74eda 77e74ed load on device 'cuda:0' took 0.41 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_5613f67c 5613f67 load on device 'cuda:0' took 0.39 ms  (cached)
+Module _update_gradient_grad__locals__kernel_90c32388 90c3238 load on device 'cuda:0' took 0.37 ms  (cached)
+Module _update_gradient_JTDAJ_dense_tiled__locals__kernel_4bed054c 72296d0 load on device 'cuda:0' took 0.80 ms  (cached)
+Module _update_gradient_JTCJ_dense__locals__kernel_69dcfc45 69dcfc4 load on device 'cuda:0' took 0.47 ms  (cached)
+Module _update_gradient_cholesky__locals__kernel_1014054d f2fe4f2 load on device 'cuda:0' took 1.56 ms  (cached)
+Module _linesearch_iterative_kernel__locals__kernel_696eb1d1 516bdd2 load on device 'cuda:0' took 0.82 ms  (cached)
+Module _solve_done__locals__kernel_a2825a2d a2825a2 load on device 'cuda:0' took 1.78 ms  (cached)
+Module ik_warp afacd43 load on device 'cuda:0' took 17.54 ms  (cached)
+Module mul_m_kernel__locals___mul_m_370f429c 370f429 load on device 'cuda:0' took 0.93 ms  (cached)
+Module mujoco_warp._src.derivative 40863bb load on device 'cuda:0' took 1.41 ms  (cached)
+Module _qderiv_actuator_passive_actuation_sparse__locals__kernel_b15e99dd b15e99d load on device 'cuda:0' took 0.50 ms  (cached)
+Module _next_time_builder__locals___next_time_522b8dfc 522b8df load on device 'cuda:0' took 0.42 ms  (cached)
+round 1 best 837.4 gates(best,dr) {'passed': 0, 'gate_strap': 0, 'gate_touchdown': 4, 'gate_place': 3, 'gate_ahead': 1, 'gate_vx': 2, 'gate_settle': 0, 'gate_full': 0, 'gate_upright': 0} any-pass 0 all-rollout gates {'passed': 0, 'gate_strap': 0, 'gate_touchdown': 6263, 'gate_place': 3900, 'gate_ahead': 26, 'gate_vx': 775, 'gate_settle': 0, 'gate_full': 0, 'gate_upright': 1929} sigma 0.235 42.2 cand/s (169 rollouts/s) render 5s
+round 2 best 831.4 gates(best,dr) {'passed': 0, 'gate_strap': 0, 'gate_touchdown': 4, 'gate_place': 4, 'gate_ahead': 1, 'gate_vx': 1, 'gate_settle': 0, 'gate_full': 0, 'gate_upright': 0} any-pass 0 all-rollout gates {'passed': 0, 'gate_strap': 0, 'gate_touchdown': 6383, 'gate_place': 4528, 'gate_ahead': 48, 'gate_vx': 1031, 'gate_settle': 0, 'gate_full': 0, 'gate_upright': 1809} sigma 0.229 45.1 cand/s (181 rollouts/s) render 5s
+round 3 best 810.7 gates(best,dr) {'passed': 0, 'gate_strap': 0, 'gate_touchdown': 4, 'gate_place': 4, 'gate_ahead': 1, 'gate_vx': 1, 'gate_settle': 0, 'gate_full': 0, 'gate_upright': 0} any-pass 0 all-rollout gates {'passed': 0, 'gate_strap': 0, 'gate_touchdown': 6397, 'gate_place': 4660, 'gate_ahead': 44, 'gate_vx': 1164, 'gate_settle': 0, 'gate_full': 0, 'gate_upright': 1795} sigma 0.227 45.5 cand/s (182 rollouts/s) render 4s
+round 4 best 810.7 gates(best,dr) {'passed': 0, 'gate_strap': 0, 'gate_touchdown': 4, 'gate_place': 4, 'gate_ahead': 1, 'gate_vx': 1, 'gate_settle': 0, 'gate_full': 0, 'gate_upright': 0} any-pass 0 all-rollout gates {'passed': 0, 'gate_strap': 0, 'gate_touchdown': 6456, 'gate_place': 4667, 'gate_ahead': 77, 'gate_vx': 1297, 'gate_settle': 0, 'gate_full': 0, 'gate_upright': 1736} sigma 0.222 45.6 cand/s (182 rollouts/s) render 4s
+round 5 best 802.0 gates(best,dr) {'passed': 0, 'gate_strap': 0, 'gate_touchdown': 4, 'gate_place': 4, 'gate_ahead': 2, 'gate_vx': 1, 'gate_settle': 0, 'gate_full': 0, 'gate_upright': 0} any-pass 0 all-rollout gates {'passed': 0, 'gate_strap': 0, 'gate_touchdown': 6467, 'gate_place': 4623, 'gate_ahead': 108, 'gate_vx': 1455, 'gate_settle': 0, 'gate_full': 0, 'gate_upright': 1725} sigma 0.223 45.6 cand/s (182 rollouts/s) render 5s

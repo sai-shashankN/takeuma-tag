@@ -1,0 +1,18 @@
+[
+ {
+  "tag": "step1-warpqp-eager",
+  "worlds": 4096,
+  "seconds": 27.056454186000337,
+  "ticks": 240,
+  "world_ticks_per_s": 36332.92053873965,
+  "active_world_ticks_per_s": 24592.099002547093,
+  "rollouts_per_s": 151.38716891141522,
+  "mean_end_s": 1.9493408203124782,
+  "gpu_util_pct": 90.22222222222223,
+  "power_W": 65.03296296296297,
+  "ik_passes_mean": 1.7131727074110874,
+  "ik_passes_max": 3,
+  "ik_failures": 0,
+  "peak_mem_GB": 0.311883264
+ }
+]

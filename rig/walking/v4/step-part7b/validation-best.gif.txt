@@ -1,0 +1,1 @@
+The moving capture-point target holds both caps after touchdown.

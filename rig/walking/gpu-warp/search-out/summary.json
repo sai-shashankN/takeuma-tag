@@ -1,0 +1,19 @@
+{
+ "rounds": 20,
+ "stop": "converged",
+ "params": {
+  "pole_pitch_deg": 11.210780904487924,
+  "ankle_share": 0.8340175279332502,
+  "step_m": 0.2104639436080563,
+  "swing_m": 0.029151033796886192,
+  "plant_progress": 0.8640265070355135,
+  "lift_share": 0.5072787749082505,
+  "arm_impedance": 0.22398490572194318,
+  "trigger_vx": 0.11441165373767131,
+  "trigger_ahead_m": 0.040366145745509494,
+  "transfer_s": 0.49129398266227775
+ },
+ "score": 86.0756652842181,
+ "mean_candidates_per_s": 35.467694214719174,
+ "mean_rollouts_per_s": 141.8707768588767
+}

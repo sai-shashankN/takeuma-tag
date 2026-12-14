@@ -1,0 +1,1 @@
+The rider runs a shared pole and trunk reference, and still loads the weld near its mounted pose.

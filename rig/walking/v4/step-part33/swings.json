@@ -1,0 +1,554 @@
+[
+  {
+    "seed": 0,
+    "catch": 2,
+    "accepted": true,
+    "ticks": 19,
+    "clamped_ticks": 16,
+    "infeasible_ticks": 14,
+    "median_goal_minus_cp_mm": -103.84235177548523,
+    "last_goal_minus_cp_mm": -116.64264166338614,
+    "last_tip_minus_goal_mm": -45.80270287293162,
+    "deadline_tip_minus_goal_mm": -169.81293950212375,
+    "rate_mps": 2.62,
+    "crossings": [
+      {
+        "t": 1.8840000000000015,
+        "swing_s": 0.2280000000000002,
+        "phase": "ms_swing",
+        "accepted": true
+      }
+    ]
+  },
+  {
+    "seed": 0,
+    "catch": 3,
+    "accepted": true,
+    "ticks": 30,
+    "clamped_ticks": 8,
+    "infeasible_ticks": 2,
+    "median_goal_minus_cp_mm": -176.66183471818186,
+    "last_goal_minus_cp_mm": -166.2451217171963,
+    "last_tip_minus_goal_mm": 90.98867296843538,
+    "deadline_tip_minus_goal_mm": 0.0,
+    "rate_mps": 2.62,
+    "crossings": [
+      {
+        "t": 1.9680000000000015,
+        "swing_s": 0.02400000000000002,
+        "phase": "ms_swing",
+        "accepted": false
+      },
+      {
+        "t": 2.303999999999968,
+        "swing_s": 0.35999999999996635,
+        "phase": "ms_plant",
+        "accepted": true
+      }
+    ]
+  },
+  {
+    "seed": 0,
+    "catch": 4,
+    "accepted": false,
+    "ticks": 56,
+    "clamped_ticks": 53,
+    "infeasible_ticks": 51,
+    "median_goal_minus_cp_mm": -367.4477605198812,
+    "last_goal_minus_cp_mm": -838.632086799807,
+    "last_tip_minus_goal_mm": -347.65927656315677,
+    "deadline_tip_minus_goal_mm": -304.1505549325829,
+    "rate_mps": 2.62,
+    "crossings": [
+      {
+        "t": 2.5799999999999375,
+        "swing_s": 0.2159999999999762,
+        "phase": "ms_swing",
+        "accepted": false
+      },
+      {
+        "t": 2.855999999999907,
+        "swing_s": 0.4919999999999458,
+        "phase": "ms_plant",
+        "accepted": false
+      },
+      {
+        "t": 2.8799999999999044,
+        "swing_s": 0.5159999999999432,
+        "phase": "ms_plant",
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "seed": 1,
+    "catch": 2,
+    "accepted": true,
+    "ticks": 19,
+    "clamped_ticks": 16,
+    "infeasible_ticks": 14,
+    "median_goal_minus_cp_mm": -106.12634444176244,
+    "last_goal_minus_cp_mm": -116.89083878296144,
+    "last_tip_minus_goal_mm": -46.98395714656142,
+    "deadline_tip_minus_goal_mm": -160.40823621681335,
+    "rate_mps": 2.62,
+    "crossings": [
+      {
+        "t": 1.7040000000000013,
+        "swing_s": 0.2280000000000002,
+        "phase": "ms_swing",
+        "accepted": true
+      }
+    ]
+  },
+  {
+    "seed": 1,
+    "catch": 3,
+    "accepted": true,
+    "ticks": 30,
+    "clamped_ticks": 9,
+    "infeasible_ticks": 2,
+    "median_goal_minus_cp_mm": -194.4283855914038,
+    "last_goal_minus_cp_mm": -185.14991599028264,
+    "last_tip_minus_goal_mm": 76.36367545478706,
+    "deadline_tip_minus_goal_mm": 0.0,
+    "rate_mps": 2.62,
+    "crossings": [
+      {
+        "t": 1.7880000000000014,
+        "swing_s": 0.02400000000000002,
+        "phase": "ms_swing",
+        "accepted": false
+      },
+      {
+        "t": 2.1239999999999877,
+        "swing_s": 0.35999999999998633,
+        "phase": "ms_plant",
+        "accepted": true
+      }
+    ]
+  },
+  {
+    "seed": 1,
+    "catch": 4,
+    "accepted": false,
+    "ticks": 49,
+    "clamped_ticks": 46,
+    "infeasible_ticks": 44,
+    "median_goal_minus_cp_mm": -457.1041528093245,
+    "last_goal_minus_cp_mm": -729.5449597740773,
+    "last_tip_minus_goal_mm": -404.29265898294176,
+    "deadline_tip_minus_goal_mm": -322.1083109156574,
+    "rate_mps": 2.62,
+    "crossings": [
+      {
+        "t": 2.3879999999999586,
+        "swing_s": 0.20399999999997753,
+        "phase": "ms_swing",
+        "accepted": false
+      },
+      {
+        "t": 2.6999999999999242,
+        "swing_s": 0.5159999999999432,
+        "phase": "ms_plant",
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "seed": 2,
+    "catch": 2,
+    "accepted": true,
+    "ticks": 19,
+    "clamped_ticks": 16,
+    "infeasible_ticks": 14,
+    "median_goal_minus_cp_mm": -93.72641500001922,
+    "last_goal_minus_cp_mm": -122.16282468336867,
+    "last_tip_minus_goal_mm": -37.146965008795526,
+    "deadline_tip_minus_goal_mm": -171.85894819113577,
+    "rate_mps": 2.62,
+    "crossings": [
+      {
+        "t": 2.0519999999999956,
+        "swing_s": 0.2279999999999942,
+        "phase": "ms_swing",
+        "accepted": true
+      }
+    ]
+  },
+  {
+    "seed": 2,
+    "catch": 3,
+    "accepted": true,
+    "ticks": 27,
+    "clamped_ticks": 15,
+    "infeasible_ticks": 4,
+    "median_goal_minus_cp_mm": -134.73545710030348,
+    "last_goal_minus_cp_mm": -89.65872209788562,
+    "last_tip_minus_goal_mm": 0.0,
+    "deadline_tip_minus_goal_mm": 0.0,
+    "rate_mps": 2.62,
+    "crossings": [
+      {
+        "t": 2.1359999999999864,
+        "swing_s": 0.023999999999997357,
+        "phase": "ms_swing",
+        "accepted": false
+      },
+      {
+        "t": 2.4359999999999533,
+        "swing_s": 0.3239999999999643,
+        "phase": "ms_plant",
+        "accepted": true
+      }
+    ]
+  },
+  {
+    "seed": 2,
+    "catch": 4,
+    "accepted": false,
+    "ticks": 57,
+    "clamped_ticks": 55,
+    "infeasible_ticks": 52,
+    "median_goal_minus_cp_mm": -426.4798297806727,
+    "last_goal_minus_cp_mm": -882.9854028611059,
+    "last_tip_minus_goal_mm": -365.4733663247308,
+    "deadline_tip_minus_goal_mm": -269.438272711856,
+    "rate_mps": 2.62,
+    "crossings": [
+      {
+        "t": 2.5319999999999427,
+        "swing_s": 0.023999999999997357,
+        "phase": "ms_swing",
+        "accepted": false
+      },
+      {
+        "t": 2.7239999999999216,
+        "swing_s": 0.2159999999999762,
+        "phase": "ms_swing",
+        "accepted": false
+      },
+      {
+        "t": 3.119999999999878,
+        "swing_s": 0.6119999999999326,
+        "phase": "ms_plant",
+        "accepted": false
+      },
+      {
+        "t": 3.1679999999998727,
+        "swing_s": 0.6599999999999273,
+        "phase": "ms_plant",
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "seed": 3,
+    "catch": 2,
+    "accepted": true,
+    "ticks": 19,
+    "clamped_ticks": 16,
+    "infeasible_ticks": 14,
+    "median_goal_minus_cp_mm": -100.18904803116202,
+    "last_goal_minus_cp_mm": -113.4398266997426,
+    "last_tip_minus_goal_mm": -42.44374301934936,
+    "deadline_tip_minus_goal_mm": -170.5484615217139,
+    "rate_mps": 2.62,
+    "crossings": [
+      {
+        "t": 1.8840000000000015,
+        "swing_s": 0.2280000000000002,
+        "phase": "ms_swing",
+        "accepted": true
+      }
+    ]
+  },
+  {
+    "seed": 3,
+    "catch": 3,
+    "accepted": true,
+    "ticks": 28,
+    "clamped_ticks": 13,
+    "infeasible_ticks": 2,
+    "median_goal_minus_cp_mm": -165.65506952303178,
+    "last_goal_minus_cp_mm": -109.60299189010992,
+    "last_tip_minus_goal_mm": 13.947780437422175,
+    "deadline_tip_minus_goal_mm": 0.0,
+    "rate_mps": 2.62,
+    "crossings": [
+      {
+        "t": 1.9680000000000015,
+        "swing_s": 0.02400000000000002,
+        "phase": "ms_swing",
+        "accepted": false
+      },
+      {
+        "t": 2.2799999999999705,
+        "swing_s": 0.335999999999969,
+        "phase": "ms_plant",
+        "accepted": true
+      }
+    ]
+  },
+  {
+    "seed": 3,
+    "catch": 4,
+    "accepted": false,
+    "ticks": 54,
+    "clamped_ticks": 51,
+    "infeasible_ticks": 48,
+    "median_goal_minus_cp_mm": -445.14070876318715,
+    "last_goal_minus_cp_mm": -847.3168230764301,
+    "last_tip_minus_goal_mm": -359.53881277912836,
+    "deadline_tip_minus_goal_mm": -271.40745116241436,
+    "rate_mps": 2.62,
+    "crossings": [
+      {
+        "t": 2.5439999999999414,
+        "swing_s": 0.20399999999997753,
+        "phase": "ms_swing",
+        "accepted": false
+      },
+      {
+        "t": 2.8439999999999084,
+        "swing_s": 0.5039999999999445,
+        "phase": "ms_plant",
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "seed": 4,
+    "catch": 2,
+    "accepted": true,
+    "ticks": 19,
+    "clamped_ticks": 15,
+    "infeasible_ticks": 14,
+    "median_goal_minus_cp_mm": -85.0848491221681,
+    "last_goal_minus_cp_mm": -93.83716953810287,
+    "last_tip_minus_goal_mm": -43.34975902346008,
+    "deadline_tip_minus_goal_mm": -164.15966256667267,
+    "rate_mps": 2.62,
+    "crossings": [
+      {
+        "t": 1.8240000000000014,
+        "swing_s": 0.2280000000000002,
+        "phase": "ms_swing",
+        "accepted": true
+      }
+    ]
+  },
+  {
+    "seed": 4,
+    "catch": 3,
+    "accepted": true,
+    "ticks": 30,
+    "clamped_ticks": 11,
+    "infeasible_ticks": 2,
+    "median_goal_minus_cp_mm": -101.45767404385109,
+    "last_goal_minus_cp_mm": -87.58447614687337,
+    "last_tip_minus_goal_mm": 60.90089252578812,
+    "deadline_tip_minus_goal_mm": 0.0,
+    "rate_mps": 2.62,
+    "crossings": [
+      {
+        "t": 2.2439999999999745,
+        "swing_s": 0.359999999999973,
+        "phase": "ms_plant",
+        "accepted": true
+      }
+    ]
+  },
+  {
+    "seed": 4,
+    "catch": 4,
+    "accepted": false,
+    "ticks": 58,
+    "clamped_ticks": 55,
+    "infeasible_ticks": 53,
+    "median_goal_minus_cp_mm": -262.49672524641744,
+    "last_goal_minus_cp_mm": -792.7457311444249,
+    "last_tip_minus_goal_mm": -377.4890476129228,
+    "deadline_tip_minus_goal_mm": -359.3663282283277,
+    "rate_mps": 2.62,
+    "crossings": [
+      {
+        "t": 2.483999999999948,
+        "swing_s": 0.17999999999998018,
+        "phase": "ms_swing",
+        "accepted": false
+      },
+      {
+        "t": 2.8319999999999097,
+        "swing_s": 0.5279999999999418,
+        "phase": "ms_plant",
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "seed": 5,
+    "catch": 2,
+    "accepted": true,
+    "ticks": 19,
+    "clamped_ticks": 16,
+    "infeasible_ticks": 14,
+    "median_goal_minus_cp_mm": -113.09566329517205,
+    "last_goal_minus_cp_mm": -125.19378516007892,
+    "last_tip_minus_goal_mm": -46.733965684692485,
+    "deadline_tip_minus_goal_mm": -167.86107595401253,
+    "rate_mps": 2.62,
+    "crossings": [
+      {
+        "t": 1.9560000000000015,
+        "swing_s": 0.2280000000000002,
+        "phase": "ms_swing",
+        "accepted": true
+      }
+    ]
+  },
+  {
+    "seed": 5,
+    "catch": 3,
+    "accepted": true,
+    "ticks": 29,
+    "clamped_ticks": 9,
+    "infeasible_ticks": 2,
+    "median_goal_minus_cp_mm": -217.105485651918,
+    "last_goal_minus_cp_mm": -198.46699915072287,
+    "last_tip_minus_goal_mm": 111.14235921494975,
+    "deadline_tip_minus_goal_mm": 11.677255600015368,
+    "rate_mps": 2.62,
+    "crossings": [
+      {
+        "t": 2.039999999999997,
+        "swing_s": 0.023999999999997357,
+        "phase": "ms_swing",
+        "accepted": false
+      },
+      {
+        "t": 2.3639999999999612,
+        "swing_s": 0.3479999999999617,
+        "phase": "ms_plant",
+        "accepted": true
+      }
+    ]
+  },
+  {
+    "seed": 5,
+    "catch": 4,
+    "accepted": false,
+    "ticks": 55,
+    "clamped_ticks": 52,
+    "infeasible_ticks": 51,
+    "median_goal_minus_cp_mm": -373.77394326451764,
+    "last_goal_minus_cp_mm": -832.8620695494367,
+    "last_tip_minus_goal_mm": -349.21031933468714,
+    "deadline_tip_minus_goal_mm": -308.73420612550194,
+    "rate_mps": 2.6573244902491258,
+    "crossings": [
+      {
+        "t": 2.639999999999931,
+        "swing_s": 0.2159999999999762,
+        "phase": "ms_swing",
+        "accepted": false
+      },
+      {
+        "t": 2.9159999999999004,
+        "swing_s": 0.4919999999999458,
+        "phase": "ms_plant",
+        "accepted": false
+      },
+      {
+        "t": 2.939999999999898,
+        "swing_s": 0.5159999999999432,
+        "phase": "ms_plant",
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "seed": 6,
+    "catch": 2,
+    "accepted": true,
+    "ticks": 19,
+    "clamped_ticks": 16,
+    "infeasible_ticks": 14,
+    "median_goal_minus_cp_mm": -107.23608631097115,
+    "last_goal_minus_cp_mm": -119.09209510978793,
+    "last_tip_minus_goal_mm": -45.84518974087262,
+    "deadline_tip_minus_goal_mm": -161.2048191648536,
+    "rate_mps": 2.62,
+    "crossings": [
+      {
+        "t": 1.6560000000000012,
+        "swing_s": 0.2280000000000002,
+        "phase": "ms_swing",
+        "accepted": true
+      }
+    ]
+  },
+  {
+    "seed": 6,
+    "catch": 3,
+    "accepted": false,
+    "ticks": 34,
+    "clamped_ticks": 2,
+    "infeasible_ticks": 2,
+    "median_goal_minus_cp_mm": -235.91922970382006,
+    "last_goal_minus_cp_mm": -249.5723332674509,
+    "last_tip_minus_goal_mm": 165.55316634057826,
+    "deadline_tip_minus_goal_mm": 11.027929402884773,
+    "rate_mps": 2.62,
+    "crossings": [
+      {
+        "t": 1.7400000000000013,
+        "swing_s": 0.02400000000000002,
+        "phase": "ms_swing",
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "seed": 7,
+    "catch": 2,
+    "accepted": true,
+    "ticks": 19,
+    "clamped_ticks": 16,
+    "infeasible_ticks": 14,
+    "median_goal_minus_cp_mm": -115.72959196844224,
+    "last_goal_minus_cp_mm": -123.11320734433038,
+    "last_tip_minus_goal_mm": -44.95241323823021,
+    "deadline_tip_minus_goal_mm": -162.71095566486858,
+    "rate_mps": 2.62,
+    "crossings": [
+      {
+        "t": 1.8480000000000014,
+        "swing_s": 0.2280000000000002,
+        "phase": "ms_swing",
+        "accepted": true
+      }
+    ]
+  },
+  {
+    "seed": 7,
+    "catch": 3,
+    "accepted": false,
+    "ticks": 33,
+    "clamped_ticks": 2,
+    "infeasible_ticks": 2,
+    "median_goal_minus_cp_mm": -245.9912297800219,
+    "last_goal_minus_cp_mm": -284.1743212114681,
+    "last_tip_minus_goal_mm": 177.6492090997136,
+    "deadline_tip_minus_goal_mm": 29.103190759915464,
+    "rate_mps": 2.62,
+    "crossings": [
+      {
+        "t": 1.9320000000000015,
+        "swing_s": 0.02400000000000002,
+        "phase": "ms_swing",
+        "accepted": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,1 @@
+Original swing timing: seed 4 makes 7 catches in 3.46 seconds before falling.

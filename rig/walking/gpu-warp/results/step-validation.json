@@ -1,0 +1,2759 @@
+{
+ "summary": {
+  "worlds": 48,
+  "cpu_wall_s": 1.9707111609986896,
+  "cpu_workers": 8,
+  "gpu_wall_s": 6.029646511000465,
+  "phase_entries_compared": 108,
+  "within_1_tick": 1.0,
+  "exact": 0.9814814814814815,
+  "max_tick_diff": 1,
+  "flag_agreement": {
+   "full": "48/48",
+   "fell": "48/48",
+   "settled": "48/48",
+   "premature_liftoff": "48/48",
+   "rear_lift": "48/48",
+   "swing": "48/48",
+   "touchdown": "48/48"
+  }
+ },
+ "cases": [
+  {
+   "set": "initial",
+   "seed": 0,
+   "cpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "phase_ticks_match": 125,
+   "ticks_cpu": 125,
+   "ticks_gpu": 125,
+   "cpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": null,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": NaN,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "initial",
+   "seed": 1,
+   "cpu_entries": {
+    "pull": 104,
+    "swing": 108,
+    "plant": 134,
+    "transfer": 163,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 104,
+    "swing": 108,
+    "plant": 134,
+    "transfer": 163,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 211,
+   "ticks_cpu": 211,
+   "ticks_gpu": 211,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.5319999999999427,
+    "touchdown_error_mm": 188.55546927002342,
+    "slip_mm": 6.683713231774907,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.5319999999999427,
+    "touchdown_error_mm": 188.56032476621897,
+    "slip_mm": 6.6327036540024,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "initial",
+   "seed": 2,
+   "cpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "phase_ticks_match": 125,
+   "ticks_cpu": 125,
+   "ticks_gpu": 125,
+   "cpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": null,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": NaN,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "initial",
+   "seed": 3,
+   "cpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "phase_ticks_match": 125,
+   "ticks_cpu": 125,
+   "ticks_gpu": 125,
+   "cpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": null,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": NaN,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "initial",
+   "seed": 4,
+   "cpu_entries": {
+    "pull": 120,
+    "swing": 124,
+    "plant": 149,
+    "transfer": 180,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 120,
+    "swing": 124,
+    "plant": 149,
+    "transfer": 180,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 228,
+   "ticks_cpu": 228,
+   "ticks_gpu": 228,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.7359999999999203,
+    "touchdown_error_mm": 179.43544595841283,
+    "slip_mm": 6.87310384874304,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.7359999999999203,
+    "touchdown_error_mm": 183.8453699251907,
+    "slip_mm": 6.78112417366356,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "initial",
+   "seed": 5,
+   "cpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "phase_ticks_match": 125,
+   "ticks_cpu": 125,
+   "ticks_gpu": 125,
+   "cpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": null,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": NaN,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "initial",
+   "seed": 6,
+   "cpu_entries": {
+    "pull": 95,
+    "swing": 99,
+    "plant": 124,
+    "transfer": 154,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 95,
+    "swing": 99,
+    "plant": 124,
+    "transfer": 154,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 204,
+   "ticks_cpu": 204,
+   "ticks_gpu": 204,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.447999999999952,
+    "touchdown_error_mm": 186.53963466215546,
+    "slip_mm": 6.888192095373845,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.447999999999952,
+    "touchdown_error_mm": 186.5039447776774,
+    "slip_mm": 6.889468597481029,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "initial",
+   "seed": 7,
+   "cpu_entries": {
+    "pull": 118,
+    "swing": 122,
+    "plant": 148,
+    "transfer": 177,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 118,
+    "swing": 122,
+    "plant": 148,
+    "transfer": 177,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 224,
+   "ticks_cpu": 224,
+   "ticks_gpu": 224,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.6879999999999256,
+    "touchdown_error_mm": 184.84379483100543,
+    "slip_mm": 6.884362005359386,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.6879999999999256,
+    "touchdown_error_mm": 184.8427974214081,
+    "slip_mm": 6.837333764880898,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "initial",
+   "seed": 8,
+   "cpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "phase_ticks_match": 125,
+   "ticks_cpu": 125,
+   "ticks_gpu": 125,
+   "cpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": null,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": NaN,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "initial",
+   "seed": 9,
+   "cpu_entries": {
+    "pull": 116,
+    "swing": 120,
+    "plant": 144,
+    "transfer": 175,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 116,
+    "swing": 120,
+    "plant": 144,
+    "transfer": 175,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 213,
+   "ticks_cpu": 213,
+   "ticks_gpu": 213,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.55599999999994,
+    "touchdown_error_mm": 171.53859565237295,
+    "slip_mm": 6.0267468168001885,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.55599999999994,
+    "touchdown_error_mm": 172.85412461427097,
+    "slip_mm": 5.9481245581992015,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "initial",
+   "seed": 10,
+   "cpu_entries": {
+    "pull": 99,
+    "swing": 103,
+    "plant": 129,
+    "transfer": 157,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 99,
+    "swing": 103,
+    "plant": 129,
+    "transfer": 157,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 208,
+   "ticks_cpu": 208,
+   "ticks_gpu": 208,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.4959999999999467,
+    "touchdown_error_mm": 186.8449172176909,
+    "slip_mm": 6.8069319306889655,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.4959999999999467,
+    "touchdown_error_mm": 186.7720487208062,
+    "slip_mm": 6.806863711914045,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "initial",
+   "seed": 11,
+   "cpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "phase_ticks_match": 125,
+   "ticks_cpu": 125,
+   "ticks_gpu": 125,
+   "cpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": null,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": NaN,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "part7_best",
+   "seed": 0,
+   "cpu_entries": {
+    "pull": 104,
+    "swing": 108,
+    "plant": 126,
+    "transfer": 134,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 104,
+    "swing": 108,
+    "plant": 126,
+    "transfer": 134,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 196,
+   "ticks_cpu": 196,
+   "ticks_gpu": 196,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.3519999999999626,
+    "touchdown_error_mm": 64.85261072429928,
+    "slip_mm": 7.271358125556269,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.3519999999999626,
+    "touchdown_error_mm": 64.81130799207968,
+    "slip_mm": 7.274354750523343,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "part7_best",
+   "seed": 1,
+   "cpu_entries": {
+    "pull": 92,
+    "swing": 96,
+    "plant": 114,
+    "transfer": 122,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 92,
+    "swing": 96,
+    "plant": 114,
+    "transfer": 122,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 183,
+   "ticks_cpu": 183,
+   "ticks_gpu": 183,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.1959999999999797,
+    "touchdown_error_mm": 68.28012908048079,
+    "slip_mm": 7.215536339824876,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.1959999999999797,
+    "touchdown_error_mm": 68.287440762558,
+    "slip_mm": 7.215015580994076,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "part7_best",
+   "seed": 2,
+   "cpu_entries": {
+    "pull": 116,
+    "swing": 120,
+    "plant": 138,
+    "transfer": 146,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 116,
+    "swing": 120,
+    "plant": 138,
+    "transfer": 146,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 209,
+   "ticks_cpu": 209,
+   "ticks_gpu": 209,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.5079999999999454,
+    "touchdown_error_mm": 64.41434412901975,
+    "slip_mm": 7.532800085681908,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.5079999999999454,
+    "touchdown_error_mm": 64.4233441609719,
+    "slip_mm": 7.528749477583915,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "part7_best",
+   "seed": 3,
+   "cpu_entries": {
+    "pull": 105,
+    "swing": 109,
+    "plant": 126,
+    "transfer": 134,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 105,
+    "swing": 109,
+    "plant": 126,
+    "transfer": 134,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 195,
+   "ticks_cpu": 195,
+   "ticks_gpu": 195,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.339999999999964,
+    "touchdown_error_mm": 75.10829657738566,
+    "slip_mm": 7.158505949708368,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.339999999999964,
+    "touchdown_error_mm": 75.12766190789054,
+    "slip_mm": 7.148939894745129,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "part7_best",
+   "seed": 4,
+   "cpu_entries": {
+    "pull": 101,
+    "swing": 105,
+    "plant": 123,
+    "transfer": 131,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 101,
+    "swing": 105,
+    "plant": 123,
+    "transfer": 131,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 194,
+   "ticks_cpu": 194,
+   "ticks_gpu": 194,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.327999999999965,
+    "touchdown_error_mm": 64.10809115728918,
+    "slip_mm": 6.999984288623955,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.327999999999965,
+    "touchdown_error_mm": 64.08753950168494,
+    "slip_mm": 6.982944069663062,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "part7_best",
+   "seed": 5,
+   "cpu_entries": {
+    "pull": 109,
+    "swing": 113,
+    "plant": 131,
+    "transfer": 140,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 109,
+    "swing": 113,
+    "plant": 131,
+    "transfer": 140,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 201,
+   "ticks_cpu": 201,
+   "ticks_gpu": 201,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.411999999999956,
+    "touchdown_error_mm": 57.25308552185602,
+    "slip_mm": 6.742040855198898,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.411999999999956,
+    "touchdown_error_mm": 57.29375565557687,
+    "slip_mm": 6.742321249214006,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "part7_best",
+   "seed": 6,
+   "cpu_entries": {
+    "pull": 86,
+    "swing": 90,
+    "plant": 108,
+    "transfer": 116,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 86,
+    "swing": 90,
+    "plant": 108,
+    "transfer": 116,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 177,
+   "ticks_cpu": 177,
+   "ticks_gpu": 177,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.1239999999999877,
+    "touchdown_error_mm": 77.05629989717096,
+    "slip_mm": 6.789010234348445,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.1239999999999877,
+    "touchdown_error_mm": 77.0395715008819,
+    "slip_mm": 6.787778856931258,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "part7_best",
+   "seed": 7,
+   "cpu_entries": {
+    "pull": 100,
+    "swing": 104,
+    "plant": 122,
+    "transfer": 131,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 100,
+    "swing": 104,
+    "plant": 122,
+    "transfer": 131,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 192,
+   "ticks_cpu": 192,
+   "ticks_gpu": 192,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.303999999999968,
+    "touchdown_error_mm": 57.663155002221814,
+    "slip_mm": 6.762122057765706,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.303999999999968,
+    "touchdown_error_mm": 57.68451875351416,
+    "slip_mm": 6.762700457358732,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "part7_best",
+   "seed": 8,
+   "cpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "phase_ticks_match": 125,
+   "ticks_cpu": 125,
+   "ticks_gpu": 125,
+   "cpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": null,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": NaN,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "part7_best",
+   "seed": 9,
+   "cpu_entries": {
+    "pull": 98,
+    "swing": 102,
+    "plant": 120,
+    "transfer": 129,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 98,
+    "swing": 102,
+    "plant": 120,
+    "transfer": 129,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 190,
+   "ticks_cpu": 190,
+   "ticks_gpu": 190,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.2799999999999705,
+    "touchdown_error_mm": 59.40867954190263,
+    "slip_mm": 6.776528599634794,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.2799999999999705,
+    "touchdown_error_mm": 59.40812728647985,
+    "slip_mm": 6.776329414453356,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "part7_best",
+   "seed": 10,
+   "cpu_entries": {
+    "pull": 89,
+    "swing": 93,
+    "plant": 111,
+    "transfer": 119,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 89,
+    "swing": 93,
+    "plant": 111,
+    "transfer": 119,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 180,
+   "ticks_cpu": 180,
+   "ticks_gpu": 180,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.1599999999999837,
+    "touchdown_error_mm": 78.82274534874577,
+    "slip_mm": 6.940803734344767,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.1599999999999837,
+    "touchdown_error_mm": 78.78856180830078,
+    "slip_mm": 6.942002242663872,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "part7_best",
+   "seed": 11,
+   "cpu_entries": {
+    "pull": 114,
+    "swing": 118,
+    "plant": 136,
+    "transfer": 147,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 114,
+    "swing": 118,
+    "plant": 136,
+    "transfer": 147,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 206,
+   "ticks_cpu": 206,
+   "ticks_gpu": 206,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.4719999999999493,
+    "touchdown_error_mm": 45.38656803357743,
+    "slip_mm": 6.526271092987222,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.4719999999999493,
+    "touchdown_error_mm": 45.367553819466494,
+    "slip_mm": 6.525499896379191,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random0",
+   "seed": 0,
+   "cpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "phase_ticks_match": 125,
+   "ticks_cpu": 125,
+   "ticks_gpu": 125,
+   "cpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": null,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": NaN,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random0",
+   "seed": 1,
+   "cpu_entries": {
+    "pull": 108,
+    "swing": 112,
+    "plant": 138,
+    "transfer": 170,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 108,
+    "swing": 112,
+    "plant": 138,
+    "transfer": 170,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 213,
+   "ticks_cpu": 214,
+   "ticks_gpu": 213,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.5679999999999388,
+    "touchdown_error_mm": 185.87414078753727,
+    "slip_mm": 6.941755745811887,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.55599999999994,
+    "touchdown_error_mm": 186.0273525992159,
+    "slip_mm": 6.770138030406093,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random0",
+   "seed": 2,
+   "cpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "phase_ticks_match": 125,
+   "ticks_cpu": 125,
+   "ticks_gpu": 125,
+   "cpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": null,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": NaN,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random0",
+   "seed": 3,
+   "cpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "phase_ticks_match": 125,
+   "ticks_cpu": 125,
+   "ticks_gpu": 125,
+   "cpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": null,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": NaN,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random0",
+   "seed": 4,
+   "cpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "phase_ticks_match": 125,
+   "ticks_cpu": 125,
+   "ticks_gpu": 125,
+   "cpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": null,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": NaN,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random0",
+   "seed": 5,
+   "cpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "phase_ticks_match": 125,
+   "ticks_cpu": 125,
+   "ticks_gpu": 125,
+   "cpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": null,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": NaN,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random0",
+   "seed": 6,
+   "cpu_entries": {
+    "pull": 92,
+    "swing": 96,
+    "plant": 126,
+    "transfer": 158,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 92,
+    "swing": 96,
+    "plant": 126,
+    "transfer": 159,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 1,
+    "roll": null
+   },
+   "phase_ticks_match": 199,
+   "ticks_cpu": 201,
+   "ticks_gpu": 200,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.411999999999956,
+    "touchdown_error_mm": 154.82200480099434,
+    "slip_mm": 6.83719231604696,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.3999999999999573,
+    "touchdown_error_mm": 153.4244317824705,
+    "slip_mm": 6.52250760095194,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random0",
+   "seed": 7,
+   "cpu_entries": {
+    "pull": 122,
+    "swing": 126,
+    "plant": 154,
+    "transfer": 186,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 122,
+    "swing": 126,
+    "plant": 154,
+    "transfer": 186,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 201,
+   "ticks_cpu": 201,
+   "ticks_gpu": 201,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.411999999999956,
+    "touchdown_error_mm": 171.14201936224867,
+    "slip_mm": 1.4064724198610106,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.411999999999956,
+    "touchdown_error_mm": 173.45526304944337,
+    "slip_mm": 1.4094831999391315,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random0",
+   "seed": 8,
+   "cpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "phase_ticks_match": 125,
+   "ticks_cpu": 125,
+   "ticks_gpu": 125,
+   "cpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": null,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": NaN,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random0",
+   "seed": 9,
+   "cpu_entries": {
+    "pull": 120,
+    "swing": 124,
+    "plant": 150,
+    "transfer": 184,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 120,
+    "swing": 124,
+    "plant": 150,
+    "transfer": 183,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": -1,
+    "roll": null
+   },
+   "phase_ticks_match": 198,
+   "ticks_cpu": 199,
+   "ticks_gpu": 200,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.3879999999999586,
+    "touchdown_error_mm": 180.11500029713054,
+    "slip_mm": 1.3478734205650904,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.3999999999999573,
+    "touchdown_error_mm": 182.9299924069948,
+    "slip_mm": 1.7362112321425232,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random0",
+   "seed": 10,
+   "cpu_entries": {
+    "pull": 102,
+    "swing": 106,
+    "plant": 132,
+    "transfer": 165,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 102,
+    "swing": 106,
+    "plant": 132,
+    "transfer": 165,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 203,
+   "ticks_cpu": 203,
+   "ticks_gpu": 204,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.4359999999999533,
+    "touchdown_error_mm": 177.7671416721836,
+    "slip_mm": 5.907762623029325,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.447999999999952,
+    "touchdown_error_mm": 179.30190467956385,
+    "slip_mm": 6.040722874458878,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random0",
+   "seed": 11,
+   "cpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "phase_ticks_match": 125,
+   "ticks_cpu": 125,
+   "ticks_gpu": 125,
+   "cpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": null,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": NaN,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random1",
+   "seed": 0,
+   "cpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "phase_ticks_match": 125,
+   "ticks_cpu": 125,
+   "ticks_gpu": 125,
+   "cpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": null,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": NaN,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random1",
+   "seed": 1,
+   "cpu_entries": {
+    "pull": 110,
+    "swing": 114,
+    "plant": 137,
+    "transfer": 171,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 110,
+    "swing": 114,
+    "plant": 137,
+    "transfer": 171,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 185,
+   "ticks_cpu": 185,
+   "ticks_gpu": 185,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.219999999999977,
+    "touchdown_error_mm": 170.13901658770695,
+    "slip_mm": 1.408280262208736,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.219999999999977,
+    "touchdown_error_mm": 170.2749794688718,
+    "slip_mm": 1.4077363582327957,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random1",
+   "seed": 2,
+   "cpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "phase_ticks_match": 125,
+   "ticks_cpu": 125,
+   "ticks_gpu": 125,
+   "cpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": null,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": NaN,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random1",
+   "seed": 3,
+   "cpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "phase_ticks_match": 125,
+   "ticks_cpu": 125,
+   "ticks_gpu": 125,
+   "cpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": null,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": NaN,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random1",
+   "seed": 4,
+   "cpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "phase_ticks_match": 125,
+   "ticks_cpu": 125,
+   "ticks_gpu": 125,
+   "cpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": null,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": NaN,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random1",
+   "seed": 5,
+   "cpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "phase_ticks_match": 125,
+   "ticks_cpu": 125,
+   "ticks_gpu": 125,
+   "cpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": null,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": NaN,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random1",
+   "seed": 6,
+   "cpu_entries": {
+    "pull": 100,
+    "swing": 104,
+    "plant": 128,
+    "transfer": 160,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 100,
+    "swing": 104,
+    "plant": 128,
+    "transfer": 160,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 199,
+   "ticks_cpu": 199,
+   "ticks_gpu": 200,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.3879999999999586,
+    "touchdown_error_mm": 186.46612980755864,
+    "slip_mm": 5.910732020002697,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.3999999999999573,
+    "touchdown_error_mm": 186.5196372755934,
+    "slip_mm": 5.9880468333140024,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random1",
+   "seed": 7,
+   "cpu_entries": {
+    "pull": 123,
+    "swing": 127,
+    "plant": 151,
+    "transfer": 184,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 123,
+    "swing": 127,
+    "plant": 151,
+    "transfer": 184,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 223,
+   "ticks_cpu": 223,
+   "ticks_gpu": 223,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.675999999999927,
+    "touchdown_error_mm": 185.0666732116219,
+    "slip_mm": 5.842561638949085,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.675999999999927,
+    "touchdown_error_mm": 184.36573407930516,
+    "slip_mm": 5.858830708544704,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random1",
+   "seed": 8,
+   "cpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "phase_ticks_match": 125,
+   "ticks_cpu": 125,
+   "ticks_gpu": 125,
+   "cpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": null,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": NaN,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random1",
+   "seed": 9,
+   "cpu_entries": {
+    "pull": 114,
+    "swing": 118,
+    "plant": 144,
+    "transfer": 183,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 114,
+    "swing": 118,
+    "plant": 144,
+    "transfer": 183,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 194,
+   "ticks_cpu": 194,
+   "ticks_gpu": 194,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.327999999999965,
+    "touchdown_error_mm": 123.08405438917822,
+    "slip_mm": 1.292830192426713,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.327999999999965,
+    "touchdown_error_mm": 123.1638175442808,
+    "slip_mm": 1.2389851538464431,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random1",
+   "seed": 10,
+   "cpu_entries": {
+    "pull": 104,
+    "swing": 108,
+    "plant": 132,
+    "transfer": 163,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": 104,
+    "swing": 108,
+    "plant": 132,
+    "transfer": 163,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": 0,
+    "swing": 0,
+    "plant": 0,
+    "transfer": 0,
+    "roll": null
+   },
+   "phase_ticks_match": 205,
+   "ticks_cpu": 205,
+   "ticks_gpu": 205,
+   "cpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.4599999999999507,
+    "touchdown_error_mm": 188.66556835056238,
+    "slip_mm": 6.149234538809341,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": true,
+    "settled": false,
+    "end_s": 2.4599999999999507,
+    "touchdown_error_mm": 188.48224270745166,
+    "slip_mm": 6.085312745533887,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  },
+  {
+   "set": "random1",
+   "seed": 11,
+   "cpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "gpu_entries": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "tick_diff": {
+    "pull": null,
+    "swing": null,
+    "plant": null,
+    "transfer": null,
+    "roll": null
+   },
+   "phase_ticks_match": 125,
+   "ticks_cpu": 125,
+   "ticks_gpu": 125,
+   "cpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": null,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "gpu": {
+    "full": false,
+    "fell": false,
+    "settled": false,
+    "end_s": 1.500000000000001,
+    "touchdown_error_mm": NaN,
+    "slip_mm": 0.0,
+    "min_tail_right_N": 0.0,
+    "ik_failures": 0
+   },
+   "same": {
+    "full": true,
+    "fell": true,
+    "settled": true,
+    "premature_liftoff": true,
+    "rear_lift": true,
+    "swing": true,
+    "touchdown": true
+   }
+  }
+ ]
+}

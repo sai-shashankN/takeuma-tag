@@ -1,0 +1,1851 @@
+{
+  "rounds": 10,
+  "params": {
+    "knee_deg": 31.95713706069704,
+    "hip_gain": 1.3011211538984786,
+    "pitch_deg": 2.768782693600635,
+    "brake_kp": 20.74512310676996,
+    "brake_kd": 11.716880922394367,
+    "arm_impedance": 0.14060048188564034,
+    "hand_lift_N": 15.798595141463544,
+    "swing_s": 0.2761253415483373,
+    "margin": 0.017101086427625197
+  },
+  "gate": {
+    "n": 12,
+    "first_touches": 11,
+    "peak_strap_N": 348.3227441470769,
+    "stance_gate": 0,
+    "unload_pass": 0,
+    "second_pass": 0,
+    "lift_pass": 0,
+    "failed_fast": 11,
+    "fell": 0
+  },
+  "cases": [
+    {
+      "seed": 0,
+      "fell": false,
+      "end_s": 1.8360000000000014,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.68,
+          1,
+          0.256,
+          -54
+        ]
+      ],
+      "peak_vx": 0.4065110133704966,
+      "peak_strap_N": 334.61340568444496,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        0.9060136446109536,
+        1.249830075060182
+      ],
+      "walk_vx_range": [
+        0.3262488795988872,
+        0.39555601177354727
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "stance_gate": false,
+      "stance_sample": null,
+      "failed_fast": true,
+      "deadline": {
+        "t": 1.8360000000000014,
+        "step": 2,
+        "age_s": 0.15600000000000014,
+        "rear_cap_N": 25.17536749485727,
+        "front_cap_N": 678.940926137226,
+        "rear_low_ms": 0.0,
+        "com_error_mm": -53.84600548069188,
+        "pitch_rate": 0.12155749671541605
+      },
+      "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+      "unload_pass": false,
+      "unload_ms": 0.0,
+      "second_pass": false,
+      "lift_pass": false,
+      "loaded_low_arm_peak_N": [
+        169.14601702265028,
+        0.0
+      ],
+      "sustained_front_ms": 0.0,
+      "phases": [
+        {
+          "t": 1.6800000000000013,
+          "phase": "ms_load",
+          "stance": 1
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "fell": false,
+      "end_s": 1.6920000000000013,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.536,
+          1,
+          0.253,
+          -58
+        ]
+      ],
+      "peak_vx": 0.4083349108440834,
+      "peak_strap_N": 333.757757840479,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        0.8146485058157855,
+        1.2902571897128225
+      ],
+      "walk_vx_range": [
+        0.33407564532608863,
+        0.39756524759045964
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "stance_gate": false,
+      "stance_sample": null,
+      "failed_fast": true,
+      "deadline": {
+        "t": 1.6920000000000013,
+        "step": 2,
+        "age_s": 0.15600000000000014,
+        "rear_cap_N": 26.382877640240544,
+        "front_cap_N": 668.9612691269292,
+        "rear_low_ms": 0.0,
+        "com_error_mm": -49.24902732802766,
+        "pitch_rate": 0.14420631798678363
+      },
+      "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+      "unload_pass": false,
+      "unload_ms": 0.0,
+      "second_pass": false,
+      "lift_pass": false,
+      "loaded_low_arm_peak_N": [
+        158.3885502964778,
+        0.0
+      ],
+      "sustained_front_ms": 0.0,
+      "phases": [
+        {
+          "t": 1.5360000000000011,
+          "phase": "ms_load",
+          "stance": 1
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "fell": false,
+      "end_s": 1.9800000000000015,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.824,
+          1,
+          0.278,
+          -35
+        ]
+      ],
+      "peak_vx": 0.41007979356143626,
+      "peak_strap_N": 348.3227441470769,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        0.998082311480861,
+        1.2123520063313142
+      ],
+      "walk_vx_range": [
+        0.3096801321446218,
+        0.39494448280721833
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "stance_gate": false,
+      "stance_sample": null,
+      "failed_fast": true,
+      "deadline": {
+        "t": 1.9800000000000015,
+        "step": 2,
+        "age_s": 0.15600000000000014,
+        "rear_cap_N": 0.0,
+        "front_cap_N": 683.1567298370658,
+        "rear_low_ms": 0.0,
+        "com_error_mm": -77.2838021185575,
+        "pitch_rate": 0.08526678771992621
+      },
+      "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+      "unload_pass": false,
+      "unload_ms": 0.0,
+      "second_pass": false,
+      "lift_pass": false,
+      "loaded_low_arm_peak_N": [
+        153.77188478888112,
+        0.0
+      ],
+      "sustained_front_ms": 0.0,
+      "phases": [
+        {
+          "t": 1.8240000000000014,
+          "phase": "ms_load",
+          "stance": 1
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "fell": false,
+      "end_s": 1.8480000000000014,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.692,
+          1,
+          0.27,
+          -50
+        ]
+      ],
+      "peak_vx": 0.4185578434157324,
+      "peak_strap_N": 345.27665752782184,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        1.035821027107089,
+        1.2530015300011674
+      ],
+      "walk_vx_range": [
+        0.3249555331845768,
+        0.4054077791154399
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "stance_gate": false,
+      "stance_sample": null,
+      "failed_fast": true,
+      "deadline": {
+        "t": 1.8480000000000014,
+        "step": 2,
+        "age_s": 0.15600000000000014,
+        "rear_cap_N": 25.84594667806843,
+        "front_cap_N": 683.0060507941427,
+        "rear_low_ms": 0.0,
+        "com_error_mm": -62.3605446631775,
+        "pitch_rate": 0.1298682157470152
+      },
+      "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+      "unload_pass": false,
+      "unload_ms": 0.0,
+      "second_pass": false,
+      "lift_pass": false,
+      "loaded_low_arm_peak_N": [
+        173.41267400372467,
+        0.0
+      ],
+      "sustained_front_ms": 0.0,
+      "phases": [
+        {
+          "t": 1.6920000000000013,
+          "phase": "ms_load",
+          "stance": 1
+        }
+      ]
+    },
+    {
+      "seed": 4,
+      "fell": false,
+      "end_s": 1.7880000000000014,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.632,
+          1,
+          0.259,
+          -51
+        ]
+      ],
+      "peak_vx": 0.40458710072691906,
+      "peak_strap_N": 335.4342042899573,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        0.7916225542217985,
+        1.2740140645849485
+      ],
+      "walk_vx_range": [
+        0.3136831325569374,
+        0.39431912634168487
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "stance_gate": false,
+      "stance_sample": null,
+      "failed_fast": true,
+      "deadline": {
+        "t": 1.7880000000000014,
+        "step": 2,
+        "age_s": 0.15600000000000014,
+        "rear_cap_N": 28.30398452912608,
+        "front_cap_N": 662.1296648148884,
+        "rear_low_ms": 0.0,
+        "com_error_mm": -63.36139179428393,
+        "pitch_rate": 0.11247246163367484
+      },
+      "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+      "unload_pass": false,
+      "unload_ms": 0.0,
+      "second_pass": false,
+      "lift_pass": false,
+      "loaded_low_arm_peak_N": [
+        178.17429135870574,
+        0.0
+      ],
+      "sustained_front_ms": 0.0,
+      "phases": [
+        {
+          "t": 1.6320000000000012,
+          "phase": "ms_load",
+          "stance": 1
+        }
+      ]
+    },
+    {
+      "seed": 5,
+      "fell": false,
+      "end_s": 1.8960000000000015,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.74,
+          1,
+          0.262,
+          -51
+        ]
+      ],
+      "peak_vx": 0.4101197998750317,
+      "peak_strap_N": 334.8636479927706,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        0.8522376706948682,
+        1.317203124400574
+      ],
+      "walk_vx_range": [
+        0.32968453473453996,
+        0.39896753207476765
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "stance_gate": false,
+      "stance_sample": null,
+      "failed_fast": true,
+      "deadline": {
+        "t": 1.8960000000000015,
+        "step": 2,
+        "age_s": 0.15600000000000014,
+        "rear_cap_N": 26.717665020402578,
+        "front_cap_N": 669.5947790114583,
+        "rear_low_ms": 0.0,
+        "com_error_mm": -58.29153619974814,
+        "pitch_rate": 0.12025660025089802
+      },
+      "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+      "unload_pass": false,
+      "unload_ms": 0.0,
+      "second_pass": false,
+      "lift_pass": false,
+      "loaded_low_arm_peak_N": [
+        163.26228774414113,
+        0.0
+      ],
+      "sustained_front_ms": 0.0,
+      "phases": [
+        {
+          "t": 1.7400000000000013,
+          "phase": "ms_load",
+          "stance": 1
+        }
+      ]
+    },
+    {
+      "seed": 6,
+      "fell": false,
+      "end_s": 1.6080000000000012,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.452,
+          1,
+          0.241,
+          -67
+        ]
+      ],
+      "peak_vx": 0.40233570786439915,
+      "peak_strap_N": 327.14514751270366,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        0.8159014194970395,
+        1.2698659027909038
+      ],
+      "walk_vx_range": [
+        0.32488394315651065,
+        0.39457843800309733
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "stance_gate": false,
+      "stance_sample": null,
+      "failed_fast": true,
+      "deadline": {
+        "t": 1.6080000000000012,
+        "step": 2,
+        "age_s": 0.15600000000000014,
+        "rear_cap_N": 24.703644941031946,
+        "front_cap_N": 664.3141298709555,
+        "rear_low_ms": 0.0,
+        "com_error_mm": -44.482424905141066,
+        "pitch_rate": 0.14580391447886268
+      },
+      "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+      "unload_pass": false,
+      "unload_ms": 0.0,
+      "second_pass": false,
+      "lift_pass": false,
+      "loaded_low_arm_peak_N": [
+        186.15715531842903,
+        0.0
+      ],
+      "sustained_front_ms": 0.0,
+      "phases": [
+        {
+          "t": 1.452000000000001,
+          "phase": "ms_load",
+          "stance": 1
+        }
+      ]
+    },
+    {
+      "seed": 7,
+      "fell": false,
+      "end_s": 1.7880000000000014,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.632,
+          1,
+          0.255,
+          -57
+        ]
+      ],
+      "peak_vx": 0.4087609268733483,
+      "peak_strap_N": 335.27901319058384,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        0.8221637626244477,
+        1.326582073265828
+      ],
+      "walk_vx_range": [
+        0.334181987778791,
+        0.3978651175755613
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "stance_gate": false,
+      "stance_sample": null,
+      "failed_fast": true,
+      "deadline": {
+        "t": 1.7880000000000014,
+        "step": 2,
+        "age_s": 0.15600000000000014,
+        "rear_cap_N": 26.572092001422796,
+        "front_cap_N": 667.6568763470499,
+        "rear_low_ms": 0.0,
+        "com_error_mm": -50.5159817925136,
+        "pitch_rate": 0.13903717577962565
+      },
+      "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+      "unload_pass": false,
+      "unload_ms": 0.0,
+      "second_pass": false,
+      "lift_pass": false,
+      "loaded_low_arm_peak_N": [
+        156.61427630773215,
+        0.0
+      ],
+      "sustained_front_ms": 0.0,
+      "phases": [
+        {
+          "t": 1.6320000000000012,
+          "phase": "ms_load",
+          "stance": 1
+        }
+      ]
+    },
+    {
+      "seed": 8,
+      "fell": false,
+      "end_s": 1.500000000000001,
+      "n_steps": 0,
+      "steps": [],
+      "peak_vx": 0.05901228971342313,
+      "peak_strap_N": 107.82261001425748,
+      "phase_end": "lean",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        0.0,
+        0.0
+      ],
+      "walk_vx_range": null,
+      "gate_2": false,
+      "gate_4": false,
+      "stance_gate": false,
+      "stance_sample": null,
+      "failed_fast": false,
+      "deadline": null,
+      "reason": null,
+      "unload_pass": false,
+      "unload_ms": 0.0,
+      "second_pass": false,
+      "lift_pass": false,
+      "loaded_low_arm_peak_N": [
+        0.0,
+        0.0
+      ],
+      "sustained_front_ms": 0.0,
+      "phases": []
+    },
+    {
+      "seed": 9,
+      "fell": false,
+      "end_s": 1.7640000000000013,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.608,
+          1,
+          0.258,
+          -54
+        ]
+      ],
+      "peak_vx": 0.40752454639115104,
+      "peak_strap_N": 345.8413920278324,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        0.8053046761496757,
+        1.3155078091653734
+      ],
+      "walk_vx_range": [
+        0.32936298109118656,
+        0.3957670652673215
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "stance_gate": false,
+      "stance_sample": null,
+      "failed_fast": true,
+      "deadline": {
+        "t": 1.7640000000000013,
+        "step": 2,
+        "age_s": 0.15600000000000014,
+        "rear_cap_N": 27.76509586201299,
+        "front_cap_N": 665.3443213233581,
+        "rear_low_ms": 0.0,
+        "com_error_mm": -54.34562989629682,
+        "pitch_rate": 0.1328435624337787
+      },
+      "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+      "unload_pass": false,
+      "unload_ms": 0.0,
+      "second_pass": false,
+      "lift_pass": false,
+      "loaded_low_arm_peak_N": [
+        161.9870846152035,
+        0.0
+      ],
+      "sustained_front_ms": 0.0,
+      "phases": [
+        {
+          "t": 1.6080000000000012,
+          "phase": "ms_load",
+          "stance": 1
+        }
+      ]
+    },
+    {
+      "seed": 10,
+      "fell": false,
+      "end_s": 1.6440000000000012,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.488,
+          1,
+          0.252,
+          -61
+        ]
+      ],
+      "peak_vx": 0.4098556487463699,
+      "peak_strap_N": 331.2787569155669,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        0.8609133936742582,
+        1.2788963449463826
+      ],
+      "walk_vx_range": [
+        0.3201050600694159,
+        0.4013818730942424
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "stance_gate": false,
+      "stance_sample": null,
+      "failed_fast": true,
+      "deadline": {
+        "t": 1.6440000000000012,
+        "step": 2,
+        "age_s": 0.15600000000000014,
+        "rear_cap_N": 24.96983825128011,
+        "front_cap_N": 668.9123738599386,
+        "rear_low_ms": 0.0,
+        "com_error_mm": -53.89431206309084,
+        "pitch_rate": 0.1448070602500278
+      },
+      "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+      "unload_pass": false,
+      "unload_ms": 0.0,
+      "second_pass": false,
+      "lift_pass": false,
+      "loaded_low_arm_peak_N": [
+        185.4515670723257,
+        0.0
+      ],
+      "sustained_front_ms": 0.0,
+      "phases": [
+        {
+          "t": 1.488000000000001,
+          "phase": "ms_load",
+          "stance": 1
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "fell": false,
+      "end_s": 1.9680000000000015,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.812,
+          1,
+          0.255,
+          -52
+        ]
+      ],
+      "peak_vx": 0.4065729528622921,
+      "peak_strap_N": 334.32010803632625,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        0.7825042274356977,
+        1.383490020344714
+      ],
+      "walk_vx_range": [
+        0.350165174260371,
+        0.4065729528622921
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "stance_gate": false,
+      "stance_sample": null,
+      "failed_fast": true,
+      "deadline": {
+        "t": 1.9680000000000015,
+        "step": 2,
+        "age_s": 0.15600000000000014,
+        "rear_cap_N": 26.08315161422998,
+        "front_cap_N": 668.5120168454964,
+        "rear_low_ms": 0.0,
+        "com_error_mm": -46.907523193243094,
+        "pitch_rate": 0.12275827111302826
+      },
+      "reason": "rear cap did not remain below 20 N for 30 ms by the lift deadline",
+      "unload_pass": false,
+      "unload_ms": 0.0,
+      "second_pass": false,
+      "lift_pass": false,
+      "loaded_low_arm_peak_N": [
+        136.59053186958255,
+        0.0
+      ],
+      "sustained_front_ms": 0.0,
+      "phases": [
+        {
+          "t": 1.8120000000000014,
+          "phase": "ms_load",
+          "stance": 1
+        }
+      ]
+    }
+  ],
+  "trace": {
+    "seed": 6,
+    "control": [
+      {
+        "t": 1.464000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "pitch_rate_rad_s": 0.41727831034232543,
+        "com_from_tip_mm": -92.73133574229975,
+        "vx": 0.38847626761278314,
+        "caps_N": [
+          186.06737022055955,
+          987.5687274143215
+        ],
+        "plate_N": [
+          136.23329317250284,
+          458.947487326049
+        ],
+        "clearance_mm": -5.161933765246627,
+        "foot_rise_mm": 0.0,
+        "planting_arm_pd_fraction": 0.004525260800000011,
+        "trailing_arm_requested_peak_Nm": 0.0,
+        "trailing_arm_applied_peak_Nm": 1.9095836023552692e-14
+      },
+      {
+        "t": 1.476000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "pitch_rate_rad_s": 0.3529097790139816,
+        "com_from_tip_mm": -88.30879636077637,
+        "vx": 0.3683292713494127,
+        "caps_N": [
+          39.60387079212433,
+          1048.8705321206887
+        ],
+        "plate_N": [
+          140.81756854318027,
+          634.8349030130529
+        ],
+        "clearance_mm": -3.629048620059392,
+        "foot_rise_mm": 0.0,
+        "planting_arm_pd_fraction": 0.03175874560000008,
+        "trailing_arm_requested_peak_Nm": 0.0,
+        "trailing_arm_applied_peak_Nm": 1.9984014443252818e-14
+      },
+      {
+        "t": 1.488000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "pitch_rate_rad_s": 0.3049345277169159,
+        "com_from_tip_mm": -84.03571206649626,
+        "vx": 0.35430859619824795,
+        "caps_N": [
+          45.82209602408058,
+          779.4842929929924
+        ],
+        "plate_N": [
+          183.12612757565344,
+          427.9060541286571
+        ],
+        "clearance_mm": -2.4276947927839054,
+        "foot_rise_mm": 0.0,
+        "planting_arm_pd_fraction": 0.09325117440000022,
+        "trailing_arm_requested_peak_Nm": 0.0,
+        "trailing_arm_applied_peak_Nm": 2.3092638912203256e-14
+      },
+      {
+        "t": 1.500000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "pitch_rate_rad_s": 0.2759511418671326,
+        "com_from_tip_mm": -79.82285455287555,
+        "vx": 0.35180054350053164,
+        "caps_N": [
+          56.34198181406222,
+          498.90813028225466
+        ],
+        "plate_N": [
+          134.42841553717125,
+          203.40733462275733
+        ],
+        "clearance_mm": -1.7053888261222319,
+        "foot_rise_mm": 0.0,
+        "planting_arm_pd_fraction": 0.1905262592000004,
+        "trailing_arm_requested_peak_Nm": 0.0,
+        "trailing_arm_applied_peak_Nm": 2.6201263381153694e-14
+      },
+      {
+        "t": 1.5120000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "pitch_rate_rad_s": 0.26965591384214516,
+        "com_from_tip_mm": -75.69140822039994,
+        "vx": 0.3479004738669139,
+        "caps_N": [
+          57.09699562549626,
+          426.53816963340824
+        ],
+        "plate_N": [
+          115.33601415915261,
+          204.93271600367814
+        ],
+        "clearance_mm": -1.256267112230012,
+        "foot_rise_mm": 0.0,
+        "planting_arm_pd_fraction": 0.3174400000000006,
+        "trailing_arm_requested_peak_Nm": 0.0,
+        "trailing_arm_applied_peak_Nm": 2.3092638912203256e-14
+      },
+      {
+        "t": 1.5240000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "pitch_rate_rad_s": 0.2679049075374617,
+        "com_from_tip_mm": -71.63422134746322,
+        "vx": 0.3435000130521505,
+        "caps_N": [
+          57.06872437051135,
+          428.86248995738515
+        ],
+        "plate_N": [
+          115.82783132818135,
+          244.7971251479989
+        ],
+        "clearance_mm": -1.020502730784332,
+        "foot_rise_mm": 0.0,
+        "planting_arm_pd_fraction": 0.4625399808000008,
+        "trailing_arm_requested_peak_Nm": 0.0,
+        "trailing_arm_applied_peak_Nm": 1.0422218643668657e-14
+      },
+      {
+        "t": 1.5360000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "pitch_rate_rad_s": 0.2628045498553787,
+        "com_from_tip_mm": -67.64019039087094,
+        "vx": 0.33939520238612414,
+        "caps_N": [
+          61.708656874565364,
+          462.28432059177925
+        ],
+        "plate_N": [
+          125.93443245667851,
+          287.61111411361645
+        ],
+        "clearance_mm": -0.9678848957652454,
+        "foot_rise_mm": 0.0,
+        "planting_arm_pd_fraction": 0.6114246656000009,
+        "trailing_arm_requested_peak_Nm": 0.0,
+        "trailing_arm_applied_peak_Nm": 2.3314683517128287e-14
+      },
+      {
+        "t": 1.5480000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "pitch_rate_rad_s": 0.2524818743245314,
+        "com_from_tip_mm": -63.69814684856867,
+        "vx": 0.3359032527781235,
+        "caps_N": [
+          63.9283826446978,
+          506.54129747459024
+        ],
+        "plate_N": [
+          128.05593511352114,
+          323.1278837101778
+        ],
+        "clearance_mm": -1.018112648073475,
+        "foot_rise_mm": 0.0,
+        "planting_arm_pd_fraction": 0.749102694400001,
+        "trailing_arm_requested_peak_Nm": 0.0,
+        "trailing_arm_applied_peak_Nm": 1.199040866595169e-14
+      },
+      {
+        "t": 1.5600000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "pitch_rate_rad_s": 0.23715132465793226,
+        "com_from_tip_mm": -59.79707729341757,
+        "vx": 0.33292313672038215,
+        "caps_N": [
+          60.33817823763897,
+          551.1037001740553
+        ],
+        "plate_N": [
+          126.14571707328946,
+          350.16223259980154
+        ],
+        "clearance_mm": -1.0725406885774038,
+        "foot_rise_mm": 0.0,
+        "planting_arm_pd_fraction": 0.8623521792000007,
+        "trailing_arm_requested_peak_Nm": 0.0,
+        "trailing_arm_applied_peak_Nm": 2.4868995751603507e-14
+      },
+      {
+        "t": 1.5720000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "pitch_rate_rad_s": 0.2177634449596595,
+        "com_from_tip_mm": -55.92927630322894,
+        "vx": 0.3301919129166395,
+        "caps_N": [
+          51.38484609633813,
+          591.0965390552363
+        ],
+        "plate_N": [
+          121.75191831354608,
+          371.33256887838854
+        ],
+        "clearance_mm": -1.0795867444062004,
+        "foot_rise_mm": 0.0,
+        "planting_arm_pd_fraction": 0.9420800000000006,
+        "trailing_arm_requested_peak_Nm": 0.0,
+        "trailing_arm_applied_peak_Nm": 2.4868995751603507e-14
+      },
+      {
+        "t": 1.5840000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "pitch_rate_rad_s": 0.19540615331858951,
+        "com_from_tip_mm": -52.089876907715826,
+        "vx": 0.3275272690228981,
+        "caps_N": [
+          39.38517679731965,
+          624.0006091141631
+        ],
+        "plate_N": [
+          116.24137280087376,
+          388.3023194451194
+        ],
+        "clearance_mm": -1.0261416415897375,
+        "foot_rise_mm": 0.0,
+        "planting_arm_pd_fraction": 0.9856811008000006,
+        "trailing_arm_requested_peak_Nm": 0.0,
+        "trailing_arm_applied_peak_Nm": 1.1546319456101628e-14
+      },
+      {
+        "t": 1.5960000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "pitch_rate_rad_s": 0.1710913512791113,
+        "com_from_tip_mm": -48.27539539245759,
+        "vx": 0.32488394315651065,
+        "caps_N": [
+          27.030459526508736,
+          648.7099490847818
+        ],
+        "plate_N": [
+          110.70147112305062,
+          401.40964520748173
+        ],
+        "clearance_mm": -0.9196165461757589,
+        "foot_rise_mm": 0.0,
+        "planting_arm_pd_fraction": 0.9993977855999995,
+        "trailing_arm_requested_peak_Nm": 0.0,
+        "trailing_arm_applied_peak_Nm": 6.217248937900877e-15
+      }
+    ],
+    "straps": [
+      {
+        "t": 1.452000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          121.32407640544874,
+          -254.72810702748563
+        ],
+        "arm_blend": 0.0,
+        "front_cap_N": 901.5579706129314
+      },
+      {
+        "t": 1.454000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          72.66137746821866,
+          -303.22617925406985
+        ],
+        "arm_blend": 0.0,
+        "front_cap_N": 942.4216483796894
+      },
+      {
+        "t": 1.456000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          46.67793467115507,
+          -323.0612393935493
+        ],
+        "arm_blend": 0.0,
+        "front_cap_N": 973.7878794154412
+      },
+      {
+        "t": 1.458000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          33.862111631544614,
+          -344.9369542235543
+        ],
+        "arm_blend": 0.0,
+        "front_cap_N": 990.8664579347551
+      },
+      {
+        "t": 1.460000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          29.216696705434615,
+          -375.9291170131959
+        ],
+        "arm_blend": 0.0,
+        "front_cap_N": 994.9482795018355
+      },
+      {
+        "t": 1.462000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          30.208402135919187,
+          -400.1163473783757
+        ],
+        "arm_blend": 0.0,
+        "front_cap_N": 993.1246664115677
+      },
+      {
+        "t": 1.464000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          128.72578492296438,
+          -476.6758606799464
+        ],
+        "arm_blend": 0.004525260800000011,
+        "front_cap_N": 1201.295238456908
+      },
+      {
+        "t": 1.466000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          126.53226947918535,
+          -467.3105649047512
+        ],
+        "arm_blend": 0.004525260800000011,
+        "front_cap_N": 1177.0789208664537
+      },
+      {
+        "t": 1.468000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          130.99473817206376,
+          -458.3353850586504
+        ],
+        "arm_blend": 0.004525260800000011,
+        "front_cap_N": 1152.3298483120764
+      },
+      {
+        "t": 1.470000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          138.73290947022,
+          -449.27203921981055
+        ],
+        "arm_blend": 0.004525260800000011,
+        "front_cap_N": 1126.7818460008937
+      },
+      {
+        "t": 1.472000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          147.96591318476072,
+          -439.8719401596793
+        ],
+        "arm_blend": 0.004525260800000011,
+        "front_cap_N": 1100.8568125883207
+      },
+      {
+        "t": 1.474000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          157.5120312570653,
+          -430.03752848788747
+        ],
+        "arm_blend": 0.004525260800000011,
+        "front_cap_N": 1074.8298104692221
+      },
+      {
+        "t": 1.476000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          143.21525166475442,
+          -324.0219857933365
+        ],
+        "arm_blend": 0.03175874560000008,
+        "front_cap_N": 824.4311768922524
+      },
+      {
+        "t": 1.478000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          154.5981043835297,
+          -327.8570967538271
+        ],
+        "arm_blend": 0.03175874560000008,
+        "front_cap_N": 825.5910122538965
+      },
+      {
+        "t": 1.480000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          165.33193688086658,
+          -326.4986888808333
+        ],
+        "arm_blend": 0.03175874560000008,
+        "front_cap_N": 821.1303948611126
+      },
+      {
+        "t": 1.482000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          174.54605990099913,
+          -322.33081696475006
+        ],
+        "arm_blend": 0.03175874560000008,
+        "front_cap_N": 813.5868651539784
+      },
+      {
+        "t": 1.484000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          181.104469285156,
+          -316.02972749197846
+        ],
+        "arm_blend": 0.03175874560000008,
+        "front_cap_N": 803.6788439104259
+      },
+      {
+        "t": 1.486000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          186.15715531842903,
+          -308.18764289846825
+        ],
+        "arm_blend": 0.03175874560000008,
+        "front_cap_N": 792.129270028653
+      },
+      {
+        "t": 1.488000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          153.76445528494395,
+          -190.6289074520782
+        ],
+        "arm_blend": 0.09325117440000022,
+        "front_cap_N": 415.731749026325
+      },
+      {
+        "t": 1.490000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          122.85659601421362,
+          -212.47778891644896
+        ],
+        "arm_blend": 0.09325117440000022,
+        "front_cap_N": 445.5251647963519
+      },
+      {
+        "t": 1.492000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          120.71561115734592,
+          -222.28951031841802
+        ],
+        "arm_blend": 0.09325117440000022,
+        "front_cap_N": 465.48946502481897
+      },
+      {
+        "t": 1.494000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          118.3722896907628,
+          -225.36014560297616
+        ],
+        "arm_blend": 0.09325117440000022,
+        "front_cap_N": 479.62011712264797
+      },
+      {
+        "t": 1.496000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          116.29470339166488,
+          -224.39883900591312
+        ],
+        "arm_blend": 0.09325117440000022,
+        "front_cap_N": 489.1716983160548
+      },
+      {
+        "t": 1.498000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          114.51935679314332,
+          -220.66617909934757
+        ],
+        "arm_blend": 0.09325117440000022,
+        "front_cap_N": 495.28938924108286
+      },
+      {
+        "t": 1.500000000000001,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          107.26717945278158,
+          -168.24367147374298
+        ],
+        "arm_blend": 0.1905262592000004,
+        "front_cap_N": 347.13257293970867
+      },
+      {
+        "t": 1.5020000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          101.76876805771991,
+          -178.08920993101972
+        ],
+        "arm_blend": 0.1905262592000004,
+        "front_cap_N": 370.13758585557696
+      },
+      {
+        "t": 1.5040000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          98.21923498742595,
+          -178.3566603977209
+        ],
+        "arm_blend": 0.1905262592000004,
+        "front_cap_N": 387.98282535421436
+      },
+      {
+        "t": 1.5060000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          96.05894058982123,
+          -175.53749793815746
+        ],
+        "arm_blend": 0.1905262592000004,
+        "front_cap_N": 401.6201084521893
+      },
+      {
+        "t": 1.5080000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          94.84520785109284,
+          -171.1566193398465
+        ],
+        "arm_blend": 0.1905262592000004,
+        "front_cap_N": 412.04283600450975
+      },
+      {
+        "t": 1.5100000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          94.27777879359839,
+          -165.9177166677727
+        ],
+        "arm_blend": 0.1905262592000004,
+        "front_cap_N": 420.1285632283428
+      },
+      {
+        "t": 1.5120000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          92.74000150038398,
+          -145.97981649162068
+        ],
+        "arm_blend": 0.3174400000000006,
+        "front_cap_N": 358.1489010938762
+      },
+      {
+        "t": 1.5140000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          89.22041966372304,
+          -145.166228530268
+        ],
+        "arm_blend": 0.3174400000000006,
+        "front_cap_N": 376.44659369568626
+      },
+      {
+        "t": 1.5160000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          87.37502728527289,
+          -142.99697174102195
+        ],
+        "arm_blend": 0.3174400000000006,
+        "front_cap_N": 390.8747502808892
+      },
+      {
+        "t": 1.5180000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          86.60913597185049,
+          -140.23620399518614
+        ],
+        "arm_blend": 0.3174400000000006,
+        "front_cap_N": 402.68546157766656
+      },
+      {
+        "t": 1.5200000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          86.54610683247124,
+          -137.27682833288225
+        ],
+        "arm_blend": 0.3174400000000006,
+        "front_cap_N": 412.5904335399167
+      },
+      {
+        "t": 1.5220000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          90.88444364973083,
+          -134.01622450854742
+        ],
+        "arm_blend": 0.3174400000000006,
+        "front_cap_N": 421.17239651456214
+      },
+      {
+        "t": 1.5240000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          94.1763089726394,
+          -125.11395020573799
+        ],
+        "arm_blend": 0.4625399808000008,
+        "front_cap_N": 394.1813079461151
+      },
+      {
+        "t": 1.5260000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          91.8560655494223,
+          -124.63097212511205
+        ],
+        "arm_blend": 0.4625399808000008,
+        "front_cap_N": 409.90494366935167
+      },
+      {
+        "t": 1.5280000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          95.14796662127303,
+          -123.8062941780221
+        ],
+        "arm_blend": 0.4625399808000008,
+        "front_cap_N": 423.1416465915095
+      },
+      {
+        "t": 1.5300000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          95.54810019085177,
+          -122.98056996712701
+        ],
+        "arm_blend": 0.4625399808000008,
+        "front_cap_N": 434.6488114717794
+      },
+      {
+        "t": 1.5320000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          96.17154583835553,
+          -122.2737164138316
+        ],
+        "arm_blend": 0.4625399808000008,
+        "front_cap_N": 444.8287171307768
+      },
+      {
+        "t": 1.5340000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          96.36637692715243,
+          -121.62910849196983
+        ],
+        "arm_blend": 0.4625399808000008,
+        "front_cap_N": 453.9719154008495
+      },
+      {
+        "t": 1.5360000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          101.36243708562333,
+          -118.19119565140544
+        ],
+        "arm_blend": 0.6114246656000009,
+        "front_cap_N": 440.12417042506837
+      },
+      {
+        "t": 1.5380000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          99.8202525447126,
+          -119.69064268677201
+        ],
+        "arm_blend": 0.6114246656000009,
+        "front_cap_N": 455.0754808726661
+      },
+      {
+        "t": 1.5400000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          98.87823599209646,
+          -121.08128812785183
+        ],
+        "arm_blend": 0.6114246656000009,
+        "front_cap_N": 467.94476283650295
+      },
+      {
+        "t": 1.5420000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          98.21257929524585,
+          -122.50920440280485
+        ],
+        "arm_blend": 0.6114246656000009,
+        "front_cap_N": 479.2286632633926
+      },
+      {
+        "t": 1.5440000000000011,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          97.73971150071858,
+          -124.04249325768465
+        ],
+        "arm_blend": 0.6114246656000009,
+        "front_cap_N": 489.26826547313067
+      },
+      {
+        "t": 1.5460000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          97.39158870927804,
+          -125.71849454231976
+        ],
+        "arm_blend": 0.6114246656000009,
+        "front_cap_N": 498.3111859226816
+      },
+      {
+        "t": 1.5480000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          103.00391666369114,
+          -125.32328686202295
+        ],
+        "arm_blend": 0.749102694400001,
+        "front_cap_N": 488.44463632678884
+      },
+      {
+        "t": 1.5500000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          100.93390693213935,
+          -128.37672236607966
+        ],
+        "arm_blend": 0.749102694400001,
+        "front_cap_N": 502.58331447854033
+      },
+      {
+        "t": 1.5520000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          99.80157258192288,
+          -131.2878067176444
+        ],
+        "arm_blend": 0.749102694400001,
+        "front_cap_N": 514.7545786142489
+      },
+      {
+        "t": 1.5540000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          99.1322323509912,
+          -134.16351270890397
+        ],
+        "arm_blend": 0.749102694400001,
+        "front_cap_N": 525.4287660777514
+      },
+      {
+        "t": 1.5560000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          98.7258788682955,
+          -137.03012790855908
+        ],
+        "arm_blend": 0.749102694400001,
+        "front_cap_N": 534.9044135924344
+      },
+      {
+        "t": 1.5580000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          98.45748035116071,
+          -139.9006632510161
+        ],
+        "arm_blend": 0.749102694400001,
+        "front_cap_N": 543.4063064894447
+      },
+      {
+        "t": 1.5600000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          103.9382470518638,
+          -140.763121384964
+        ],
+        "arm_blend": 0.8623521792000007,
+        "front_cap_N": 533.9458706186391
+      },
+      {
+        "t": 1.5620000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          102.36043930250605,
+          -144.35953996113554
+        ],
+        "arm_blend": 0.8623521792000007,
+        "front_cap_N": 547.0360818491927
+      },
+      {
+        "t": 1.5640000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          101.62922270784452,
+          -147.733479815142
+        ],
+        "arm_blend": 0.8623521792000007,
+        "front_cap_N": 558.2144241138135
+      },
+      {
+        "t": 1.5660000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          101.31555331732174,
+          -151.0024404515695
+        ],
+        "arm_blend": 0.8623521792000007,
+        "front_cap_N": 567.9630283878503
+      },
+      {
+        "t": 1.5680000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          101.24261727171411,
+          -154.17684612625763
+        ],
+        "arm_blend": 0.8623521792000007,
+        "front_cap_N": 576.5609768611115
+      },
+      {
+        "t": 1.5700000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          101.29989785465703,
+          -157.26309674418093
+        ],
+        "arm_blend": 0.8623521792000007,
+        "front_cap_N": 584.2191068756756
+      },
+      {
+        "t": 1.5720000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          106.54847010895354,
+          -158.21869748141535
+        ],
+        "arm_blend": 0.9420800000000006,
+        "front_cap_N": 573.8319893704185
+      },
+      {
+        "t": 1.5740000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          105.58773436434836,
+          -161.5757749511449
+        ],
+        "arm_blend": 0.9420800000000006,
+        "front_cap_N": 585.6059146324061
+      },
+      {
+        "t": 1.5760000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          105.31003298206168,
+          -164.66764835073226
+        ],
+        "arm_blend": 0.9420800000000006,
+        "front_cap_N": 595.5156121412875
+      },
+      {
+        "t": 1.5780000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          105.36226747360534,
+          -167.64491695308746
+        ],
+        "arm_blend": 0.9420800000000006,
+        "front_cap_N": 604.0778118148373
+      },
+      {
+        "t": 1.5800000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          105.59762723864408,
+          -170.50659608589442
+        ],
+        "arm_blend": 0.9420800000000006,
+        "front_cap_N": 611.5550429386174
+      },
+      {
+        "t": 1.5820000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          105.92459682007308,
+          -173.2539901235423
+        ],
+        "arm_blend": 0.9420800000000006,
+        "front_cap_N": 618.1459406509936
+      },
+      {
+        "t": 1.5840000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          110.70629587286517,
+          -173.74552733700727
+        ],
+        "arm_blend": 0.9856811008000006,
+        "front_cap_N": 606.4481926440781
+      },
+      {
+        "t": 1.5860000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          110.20818333431964,
+          -176.49270443041965
+        ],
+        "arm_blend": 0.9856811008000006,
+        "front_cap_N": 616.7056836716602
+      },
+      {
+        "t": 1.5880000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          110.21276279528989,
+          -178.9742212000339
+        ],
+        "arm_blend": 0.9856811008000006,
+        "front_cap_N": 625.1585468140299
+      },
+      {
+        "t": 1.5900000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          110.45694650822037,
+          -181.3789264111291
+        ],
+        "arm_blend": 0.9856811008000006,
+        "front_cap_N": 632.3674283980289
+      },
+      {
+        "t": 1.5920000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          110.8245219256055,
+          -183.69300539112493
+        ],
+        "arm_blend": 0.9856811008000006,
+        "front_cap_N": 638.5789094246344
+      },
+      {
+        "t": 1.5940000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          111.2432584686202,
+          -185.91002541773403
+        ],
+        "arm_blend": 0.9856811008000006,
+        "front_cap_N": 643.9794638928508
+      },
+      {
+        "t": 1.5960000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          114.89650326306123,
+          -185.7996560690471
+        ],
+        "arm_blend": 0.9993977855999995,
+        "front_cap_N": 631.1452043384811
+      },
+      {
+        "t": 1.5980000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          114.19750856213504,
+          -187.82323562129417
+        ],
+        "arm_blend": 0.9993977855999995,
+        "front_cap_N": 639.7263812666376
+      },
+      {
+        "t": 1.6000000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          113.93430582999495,
+          -189.6037708175582
+        ],
+        "arm_blend": 0.9993977855999995,
+        "front_cap_N": 646.5703255546238
+      },
+      {
+        "t": 1.6020000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          113.76341180937169,
+          -191.35188243913856
+        ],
+        "arm_blend": 0.9993977855999995,
+        "front_cap_N": 652.2517235960078
+      },
+      {
+        "t": 1.6040000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          113.5893868880537,
+          -193.03736964861864
+        ],
+        "arm_blend": 0.9993977855999995,
+        "front_cap_N": 656.9958970215248
+      },
+      {
+        "t": 1.6060000000000012,
+        "phase": "ms_load",
+        "stance": 1,
+        "signed_N": [
+          113.37359151687,
+          -194.64209887008832
+        ],
+        "arm_blend": 0.9993977855999995,
+        "front_cap_N": 660.9735074583118
+      }
+    ]
+  },
+  "minimum_arm_gate": {
+    "n": 12,
+    "first_touches": 11,
+    "peak_strap_N": 402.58119489071345,
+    "stance_gate": 10,
+    "unload_pass": 0,
+    "second_pass": 0,
+    "lift_pass": 0,
+    "failed_fast": 0,
+    "fell": 11
+  },
+  "stop_owner_candidate": false
+}

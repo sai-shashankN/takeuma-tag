@@ -1,0 +1,5816 @@
+{
+  "model": "v4.2",
+  "horizon_s": 10,
+  "baseline_params_file": "rig/walking/gpu-warp/search-multistep-tilt/best.json",
+  "baseline_params": {
+    "margin": 0.09121700183940884,
+    "swing_s": 0.3093225979345905,
+    "arc_gain": 0.883327172997588,
+    "arc_clear": 0.04279781683792649,
+    "hand_pull": 93.85202864742632,
+    "load_share": 0.6553819566040818,
+    "knee_drop": 0.013945271731390284,
+    "body_lean": 0.9491584045637546,
+    "land_pitch": -0.2795186812813609,
+    "catch_gain": 2.486003828308675,
+    "rear_soft": 0.0,
+    "descent_s": 0.10005496975236633,
+    "min_swing_frac": 0.4103742363356276,
+    "v_ref": 0.38413016756950896,
+    "v_gain": 0.40938443376973505,
+    "lean_gain": 2.305960074070859,
+    "short_start": true,
+    "horizon_s": 10.0
+  },
+  "selection": "Improve catch count and reach while reducing total scuffs versus the original. Compare with shaping disabled at the selected settings.",
+  "baseline_instrumented": [
+    {
+      "seed": 0,
+      "fell": true,
+      "end_s": 3.19199999999987,
+      "n_steps": 3,
+      "forward_fall": true,
+      "scuff_count": 7,
+      "reach_events": [
+        {
+          "t": 1.5120000000000011,
+          "side": 1,
+          "phase": "swing",
+          "swing_s": 0.2520000000000002,
+          "crossing": false,
+          "planned_descent": true,
+          "scuff": false,
+          "tip_x": 0.08246076652681561,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.1628314557661823,
+          "predicted_capture_x": 0.19432678427918346,
+          "clearance_m": 0.00595876371936457,
+          "shortfall_m": 0.08037068923936669,
+          "goal_gap_m": 0.08025473278972967,
+          "tip_vx": 1.0948301973972554,
+          "capture_vx": 0.4857647799855846
+        },
+        {
+          "t": 1.5480000000000012,
+          "side": 1,
+          "phase": "plant",
+          "swing_s": 0.28800000000000026,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.0935969522679484,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.16588206484595447,
+          "predicted_capture_x": 0.19432678427918346,
+          "clearance_m": -0.001095501098617089,
+          "shortfall_m": 0.07228511257800607,
+          "goal_gap_m": 0.06911854704859688,
+          "tip_vx": 0.1292080569828499,
+          "capture_vx": 0.12452081928076182
+        },
+        {
+          "t": 1.8600000000000014,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.20400000000000018,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.1996964883728051,
+          "goal_x": 0.4470619739247541,
+          "capture_x": 0.3105805448088883,
+          "predicted_capture_x": 0.48123907828482065,
+          "clearance_m": -0.001975104560386385,
+          "shortfall_m": 0.1108840564360832,
+          "goal_gap_m": 0.247365485551949,
+          "tip_vx": 2.3084981797991935,
+          "capture_vx": -1.028728160646474
+        },
+        {
+          "t": 1.9440000000000015,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.02400000000000002,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.10981061846802864,
+          "goal_x": 0.5499907040453744,
+          "capture_x": 0.31619994675388874,
+          "predicted_capture_x": 0.5498644019477505,
+          "clearance_m": -0.0012730441982559994,
+          "shortfall_m": 0.2063893282858601,
+          "goal_gap_m": 0.4401800855773458,
+          "tip_vx": 0.23621634553500986,
+          "capture_vx": -0.9578332156072354
+        },
+        {
+          "t": 2.183999999999981,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.2639999999999796,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.4371363629772506,
+          "goal_x": 0.5508537118772807,
+          "capture_x": 0.45523825934490036,
+          "predicted_capture_x": 0.5863867657235295,
+          "clearance_m": -0.0017902022142799213,
+          "shortfall_m": 0.01810189636764975,
+          "goal_gap_m": 0.1137173489000301,
+          "tip_vx": 2.0201329951756306,
+          "capture_vx": -1.6147770105482058
+        },
+        {
+          "t": 2.3159999999999665,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.011999999999998678,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.22497261812829883,
+          "goal_x": 0.6338801259404175,
+          "capture_x": 0.47709329528082484,
+          "predicted_capture_x": 0.5578033309557073,
+          "clearance_m": -0.0022557480529192576,
+          "shortfall_m": 0.252120677152526,
+          "goal_gap_m": 0.4089075078121187,
+          "tip_vx": 0.6416089637788931,
+          "capture_vx": -0.25262200821813324
+        },
+        {
+          "t": 2.4959999999999467,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.19199999999997885,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.3362855612665088,
+          "goal_x": 0.7137735950434662,
+          "capture_x": 0.5460416983551897,
+          "predicted_capture_x": 0.6380572031963775,
+          "clearance_m": -0.003208278017534403,
+          "shortfall_m": 0.20975613708868085,
+          "goal_gap_m": 0.37748803377695733,
+          "tip_vx": 1.3936498924205472,
+          "capture_vx": -1.6807285667019927
+        },
+        {
+          "t": 2.6159999999999335,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.31199999999996564,
+          "crossing": false,
+          "planned_descent": true,
+          "scuff": false,
+          "tip_x": 0.33599213857421567,
+          "goal_x": 0.7594204565941094,
+          "capture_x": 0.6052627759689106,
+          "predicted_capture_x": 0.6666464737078923,
+          "clearance_m": -0.005334777189484694,
+          "shortfall_m": 0.269270637394695,
+          "goal_gap_m": 0.4234283180198937,
+          "tip_vx": 0.0011024716745912204,
+          "capture_vx": 0.4319257065433618
+        },
+        {
+          "t": 2.7359999999999203,
+          "side": 0,
+          "phase": "ms_plant",
+          "swing_s": 0.4319999999999524,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.28895482238077186,
+          "goal_x": 0.7594204565941094,
+          "capture_x": 0.6764172450952023,
+          "predicted_capture_x": 0.6764172450952023,
+          "clearance_m": -0.0033723315420261836,
+          "shortfall_m": 0.38746242271443043,
+          "goal_gap_m": 0.47046563421333754,
+          "tip_vx": -0.4029098575821168,
+          "capture_vx": 2.0116481129852737
+        }
+      ],
+      "back_tilt_deg": 0.0,
+      "tilt_fail": false,
+      "steps": [
+        [
+          1.548,
+          1,
+          0.094,
+          -101
+        ],
+        [
+          1.86,
+          0,
+          0.2,
+          -282
+        ],
+        [
+          2.184,
+          1,
+          0.437,
+          -149
+        ]
+      ],
+      "peak_vx": 1.627885925088237,
+      "peak_strap_N": 511.0267419314114,
+      "phase_end": "ms_plant",
+      "arcs": [
+        [
+          1.656,
+          0,
+          16.6,
+          1.472,
+          0.097
+        ],
+        [
+          1.92,
+          1,
+          21.5,
+          1.472,
+          0.133
+        ],
+        [
+          2.304,
+          0,
+          14.7,
+          1.472,
+          0.085
+        ]
+      ],
+      "releases": [
+        {
+          "t": 1.6560000000000012,
+          "stance": 1,
+          "stance_N": 499.9993352424378,
+          "trailing_N": 40.25450753708202
+        },
+        {
+          "t": 1.9200000000000015,
+          "stance": 0,
+          "stance_N": 810.0349215339496,
+          "trailing_N": 0.0
+        },
+        {
+          "t": 2.303999999999968,
+          "stance": 1,
+          "stance_N": 470.50457557949187,
+          "trailing_N": 0.0
+        }
+      ],
+      "rejected_contacts": [
+        {
+          "t": 2.4959999999999467,
+          "side": 0,
+          "advance_m": -0.10302083207469587
+        },
+        {
+          "t": 2.7359999999999203,
+          "side": 0,
+          "advance_m": -0.03271339859493738
+        }
+      ],
+      "slip_mm": [
+        17.279134162604297,
+        18.42746026862028
+      ],
+      "walk_vx_range": [
+        0.22965756762317957,
+        1.627885925088237
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "over_speed": 0.09703842778347405,
+      "score": 23.866423583247887
+    },
+    {
+      "seed": 1,
+      "fell": true,
+      "end_s": 2.7719999999999163,
+      "n_steps": 3,
+      "forward_fall": true,
+      "scuff_count": 4,
+      "reach_events": [
+        {
+          "t": 1.332000000000001,
+          "side": 1,
+          "phase": "swing",
+          "swing_s": 0.2520000000000002,
+          "crossing": false,
+          "planned_descent": true,
+          "scuff": false,
+          "tip_x": 0.07361489361577239,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.15591330808599918,
+          "predicted_capture_x": 0.18603849022400917,
+          "clearance_m": 0.005960859887044891,
+          "shortfall_m": 0.08229841447022679,
+          "goal_gap_m": 0.08910060570077288,
+          "tip_vx": 1.0490880948287677,
+          "capture_vx": 0.4712135407550079
+        },
+        {
+          "t": 1.368000000000001,
+          "side": 1,
+          "phase": "plant",
+          "swing_s": 0.28800000000000026,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.0848622948623935,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.1589230766343779,
+          "predicted_capture_x": 0.18603849022400917,
+          "clearance_m": -0.001190200022481467,
+          "shortfall_m": 0.07406078177198441,
+          "goal_gap_m": 0.07785320445415178,
+          "tip_vx": 0.18414741629860215,
+          "capture_vx": 0.1057190187258004
+        },
+        {
+          "t": 1.7040000000000013,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.20400000000000018,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.1988853868649547,
+          "goal_x": 0.43840694846857065,
+          "capture_x": 0.3098192963471864,
+          "predicted_capture_x": 0.48678707215218675,
+          "clearance_m": -0.0015183694896210055,
+          "shortfall_m": 0.11093390948223172,
+          "goal_gap_m": 0.23952156160361596,
+          "tip_vx": 1.8465846002985644,
+          "capture_vx": -1.4243817274271289
+        },
+        {
+          "t": 1.7880000000000014,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.02400000000000002,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.10493376964832335,
+          "goal_x": 0.5491641488174411,
+          "capture_x": 0.32074426841910775,
+          "predicted_capture_x": 0.5652080627524525,
+          "clearance_m": -0.0012467260954473793,
+          "shortfall_m": 0.2158104987707844,
+          "goal_gap_m": 0.4442303791691178,
+          "tip_vx": 0.4529448615881259,
+          "capture_vx": -0.941391880829598
+        },
+        {
+          "t": 2.0519999999999956,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.28799999999999426,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.5016296515356461,
+          "goal_x": 0.5502909249867249,
+          "capture_x": 0.49295255125755433,
+          "predicted_capture_x": 0.61441139675095,
+          "clearance_m": -0.0006950474744180403,
+          "shortfall_m": -0.008677100278091765,
+          "goal_gap_m": 0.048661273451078846,
+          "tip_vx": 2.406573676984886,
+          "capture_vx": -0.9775969051628645
+        }
+      ],
+      "back_tilt_deg": 0.0,
+      "tilt_fail": false,
+      "steps": [
+        [
+          1.368,
+          1,
+          0.085,
+          -101
+        ],
+        [
+          1.704,
+          0,
+          0.199,
+          -288
+        ],
+        [
+          2.052,
+          1,
+          0.502,
+          -113
+        ]
+      ],
+      "peak_vx": 0.7854086078400719,
+      "peak_strap_N": 523.308892057276,
+      "phase_end": "ms_pickup",
+      "arcs": [
+        [
+          1.5,
+          0,
+          17.0,
+          1.472,
+          0.099
+        ],
+        [
+          1.764,
+          1,
+          22.2,
+          1.472,
+          0.139
+        ]
+      ],
+      "releases": [
+        {
+          "t": 1.500000000000001,
+          "stance": 1,
+          "stance_N": 570.1743173723876,
+          "trailing_N": 30.301288319331807
+        },
+        {
+          "t": 1.7640000000000013,
+          "stance": 0,
+          "stance_N": 855.6190186160286,
+          "trailing_N": 0.0
+        }
+      ],
+      "rejected_contacts": [],
+      "slip_mm": [
+        11.434033900208705,
+        15.56833958289075
+      ],
+      "walk_vx_range": [
+        0.22280938056967597,
+        0.7854086078400719
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "over_speed": 0.004951200164433788,
+      "score": 25.26173199753324
+    },
+    {
+      "seed": 2,
+      "fell": true,
+      "end_s": 3.491999999999837,
+      "n_steps": 4,
+      "forward_fall": true,
+      "scuff_count": 11,
+      "reach_events": [
+        {
+          "t": 1.6800000000000013,
+          "side": 1,
+          "phase": "swing",
+          "swing_s": 0.2520000000000002,
+          "crossing": false,
+          "planned_descent": true,
+          "scuff": false,
+          "tip_x": 0.08426852039685334,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.16030243720609239,
+          "predicted_capture_x": 0.19137112682707696,
+          "clearance_m": 0.005226340138949206,
+          "shortfall_m": 0.07603391680923904,
+          "goal_gap_m": 0.07844697891969193,
+          "tip_vx": 1.1240998359631391,
+          "capture_vx": 0.48029625313774227
+        },
+        {
+          "t": 1.7160000000000013,
+          "side": 1,
+          "phase": "plant",
+          "swing_s": 0.28800000000000026,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.09514638365648376,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.16283218672014865,
+          "predicted_capture_x": 0.19137112682707696,
+          "clearance_m": -0.0017337998556583335,
+          "shortfall_m": 0.0676858030636649,
+          "goal_gap_m": 0.06756911566006152,
+          "tip_vx": 0.0757841338690177,
+          "capture_vx": 0.12436964347747176
+        },
+        {
+          "t": 1.8240000000000014,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.0,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": -0.01585806885240093,
+          "goal_x": 0.4354308036903488,
+          "capture_x": 0.1904507019399818,
+          "predicted_capture_x": 0.3985045497387131,
+          "clearance_m": -1.5838818536704352e-05,
+          "shortfall_m": 0.20630877079238272,
+          "goal_gap_m": 0.45128887254274974,
+          "tip_vx": null,
+          "capture_vx": null
+        },
+        {
+          "t": 2.0279999999999982,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.20399999999999685,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.20148252118448895,
+          "goal_x": 0.4486528286977268,
+          "capture_x": 0.3200818501305237,
+          "predicted_capture_x": 0.4970629525716728,
+          "clearance_m": -8.776290355580821e-05,
+          "shortfall_m": 0.11859932894603475,
+          "goal_gap_m": 0.24717030751323787,
+          "tip_vx": 2.695465212537351,
+          "capture_vx": 0.6575125756278298
+        },
+        {
+          "t": 2.0999999999999903,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.011999999999998678,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.10616073496720158,
+          "goal_x": 0.5524195575494655,
+          "capture_x": 0.30434127089721175,
+          "predicted_capture_x": 0.5199916470100079,
+          "clearance_m": -0.0007567129717922262,
+          "shortfall_m": 0.19818053593001017,
+          "goal_gap_m": 0.4462588225822639,
+          "tip_vx": 0.5212709614433616,
+          "capture_vx": -0.3379003646078601
+        },
+        {
+          "t": 2.339999999999964,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.25199999999997225,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.38575666685555454,
+          "goal_x": 0.5531710911670423,
+          "capture_x": 0.4121648958245444,
+          "predicted_capture_x": 0.530971348822346,
+          "clearance_m": -0.0047628546599809175,
+          "shortfall_m": 0.026408228968989866,
+          "goal_gap_m": 0.1674144243114878,
+          "tip_vx": 0.5587687651422345,
+          "capture_vx": -2.249365496399834
+        },
+        {
+          "t": 2.4599999999999507,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.011999999999998678,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.21421795905874658,
+          "goal_x": 0.595319853357885,
+          "capture_x": 0.4343154308745193,
+          "predicted_capture_x": 0.5342729176120234,
+          "clearance_m": -0.0025911433197242963,
+          "shortfall_m": 0.22009747181577272,
+          "goal_gap_m": 0.3811018942991384,
+          "tip_vx": 0.33630781059590853,
+          "capture_vx": -0.22557955979479447
+        },
+        {
+          "t": 2.663999999999928,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.2159999999999762,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.4094184289751598,
+          "goal_x": 0.6806618002231825,
+          "capture_x": 0.5168673207969215,
+          "predicted_capture_x": 0.6108545715044589,
+          "clearance_m": -0.004060284885869268,
+          "shortfall_m": 0.10744889182176176,
+          "goal_gap_m": 0.27124337124802267,
+          "tip_vx": 1.0787689576176118,
+          "capture_vx": -2.164171983750053
+        },
+        {
+          "t": 2.7599999999999176,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.31199999999996564,
+          "crossing": false,
+          "planned_descent": true,
+          "scuff": false,
+          "tip_x": 0.40901955085584357,
+          "goal_x": 0.6413168807270208,
+          "capture_x": 0.5355815689518073,
+          "predicted_capture_x": 0.5834637178069841,
+          "clearance_m": -0.002261286472553945,
+          "shortfall_m": 0.12656201809596374,
+          "goal_gap_m": 0.23229732987117718,
+          "tip_vx": -0.0027846148901170278,
+          "capture_vx": 0.5002041037680164
+        },
+        {
+          "t": 2.819999999999911,
+          "side": 0,
+          "phase": "ms_plant",
+          "swing_s": 0.37199999999995903,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.4099026741158095,
+          "goal_x": 0.6413168807270208,
+          "capture_x": 0.5714292536413872,
+          "predicted_capture_x": 0.5932307052787992,
+          "clearance_m": -0.00019295504631886354,
+          "shortfall_m": 0.1615265795255777,
+          "goal_gap_m": 0.23141420661121126,
+          "tip_vx": -0.09361524697398459,
+          "capture_vx": 0.5648796708509645
+        },
+        {
+          "t": 3.1079999999998793,
+          "side": 0,
+          "phase": "ms_plant",
+          "swing_s": 0.6599999999999273,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.4116074062919829,
+          "goal_x": 0.6413168807270208,
+          "capture_x": 0.783179578115971,
+          "predicted_capture_x": 0.783179578115971,
+          "clearance_m": -0.0001698444636561748,
+          "shortfall_m": 0.37157217182398816,
+          "goal_gap_m": 0.22970947443503786,
+          "tip_vx": 0.3463548556573171,
+          "capture_vx": 0.6176937988102736
+        },
+        {
+          "t": 3.155999999999874,
+          "side": 0,
+          "phase": "ms_plant",
+          "swing_s": 0.707999999999922,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.41648568270705644,
+          "goal_x": 0.6413168807270208,
+          "capture_x": 0.8382383784814507,
+          "predicted_capture_x": 0.8382383784814507,
+          "clearance_m": -7.912415058550573e-05,
+          "shortfall_m": 0.4217526957743942,
+          "goal_gap_m": 0.22483119801996432,
+          "tip_vx": 0.3320525833343427,
+          "capture_vx": 0.98804628779624
+        },
+        {
+          "t": 3.2519999999998634,
+          "side": 0,
+          "phase": "ms_plant",
+          "swing_s": 0.8039999999999115,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.43503379565177913,
+          "goal_x": 0.6413168807270208,
+          "capture_x": 0.9731951353829351,
+          "predicted_capture_x": 0.9731951353829351,
+          "clearance_m": -0.0001320940662370186,
+          "shortfall_m": 0.538161339731156,
+          "goal_gap_m": 0.20628308507524162,
+          "tip_vx": 0.46245522878048123,
+          "capture_vx": 1.3605211848430443
+        }
+      ],
+      "back_tilt_deg": 0.0,
+      "tilt_fail": false,
+      "steps": [
+        [
+          1.716,
+          1,
+          0.095,
+          -96
+        ],
+        [
+          2.028,
+          0,
+          0.201,
+          -296
+        ],
+        [
+          2.34,
+          1,
+          0.386,
+          -145
+        ],
+        [
+          3.252,
+          0,
+          0.435,
+          -538
+        ]
+      ],
+      "peak_vx": 1.2931088841776803,
+      "peak_strap_N": 526.218324013009,
+      "phase_end": "ms_load",
+      "arcs": [
+        [
+          1.824,
+          0,
+          16.2,
+          1.472,
+          0.094
+        ],
+        [
+          2.088,
+          1,
+          21.3,
+          1.472,
+          0.131
+        ],
+        [
+          2.448,
+          0,
+          12.9,
+          1.472,
+          0.076
+        ]
+      ],
+      "releases": [
+        {
+          "t": 1.8240000000000014,
+          "stance": 1,
+          "stance_N": 513.5655522756376,
+          "trailing_N": 37.259280201566305
+        },
+        {
+          "t": 2.0879999999999916,
+          "stance": 0,
+          "stance_N": 789.9712962286434,
+          "trailing_N": 0.0
+        },
+        {
+          "t": 2.447999999999952,
+          "stance": 1,
+          "stance_N": 482.3968000850056,
+          "trailing_N": 0.0
+        }
+      ],
+      "rejected_contacts": [
+        {
+          "t": 2.663999999999928,
+          "side": 0,
+          "advance_m": 0.01980774592702389
+        },
+        {
+          "t": 2.819999999999911,
+          "side": 0,
+          "advance_m": 0.018091371815704194
+        },
+        {
+          "t": 3.1079999999998793,
+          "side": 0,
+          "advance_m": 0.017485621952724628
+        },
+        {
+          "t": 3.155999999999874,
+          "side": 0,
+          "advance_m": 0.022212153151447978
+        }
+      ],
+      "slip_mm": [
+        22.3140475588611,
+        18.057528085560516
+      ],
+      "walk_vx_range": [
+        0.2225031378336817,
+        1.2931088841776803
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "over_speed": 0.04711289332523702,
+      "score": 30.119306600120954
+    },
+    {
+      "seed": 3,
+      "fell": true,
+      "end_s": 3.1799999999998714,
+      "n_steps": 3,
+      "forward_fall": true,
+      "scuff_count": 7,
+      "reach_events": [
+        {
+          "t": 1.5120000000000011,
+          "side": 1,
+          "phase": "swing",
+          "swing_s": 0.2520000000000002,
+          "crossing": false,
+          "planned_descent": true,
+          "scuff": false,
+          "tip_x": 0.08390010124112485,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.16229487404365744,
+          "predicted_capture_x": 0.1935868608031024,
+          "clearance_m": 0.005398803883390559,
+          "shortfall_m": 0.0783947728025326,
+          "goal_gap_m": 0.07881539807542043,
+          "tip_vx": 1.0954101607772104,
+          "capture_vx": 0.48301374007597203
+        },
+        {
+          "t": 1.5480000000000012,
+          "side": 1,
+          "phase": "plant",
+          "swing_s": 0.28800000000000026,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.09445362005733737,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.16516284637152168,
+          "predicted_capture_x": 0.1935868608031024,
+          "clearance_m": -0.0015184803656715685,
+          "shortfall_m": 0.0707092263141843,
+          "goal_gap_m": 0.0682618792592079,
+          "tip_vx": 0.080067751056174,
+          "capture_vx": 0.11570954520804615
+        },
+        {
+          "t": 1.8600000000000014,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.20400000000000018,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.20140312224847998,
+          "goal_x": 0.4478834840287296,
+          "capture_x": 0.32771497776085773,
+          "predicted_capture_x": 0.5114119063441429,
+          "clearance_m": -0.00102048064392821,
+          "shortfall_m": 0.12631185551237775,
+          "goal_gap_m": 0.2464803617802496,
+          "tip_vx": 2.6874303790720746,
+          "capture_vx": 0.6873315412805747
+        },
+        {
+          "t": 1.9320000000000015,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.01200000000000001,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.10727858164798687,
+          "goal_x": 0.5522196064021767,
+          "capture_x": 0.321563516201722,
+          "predicted_capture_x": 0.5740765302562734,
+          "clearance_m": -9.012742727479428e-08,
+          "shortfall_m": 0.21428493455373515,
+          "goal_gap_m": 0.44494102475418984,
+          "tip_vx": 0.6512910499475993,
+          "capture_vx": 0.19706637245743547
+        },
+        {
+          "t": 2.1719999999999824,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.2519999999999809,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.40634054817657206,
+          "goal_x": 0.5530292602028772,
+          "capture_x": 0.4641387620421452,
+          "predicted_capture_x": 0.6125713617949565,
+          "clearance_m": -0.0005353963416067954,
+          "shortfall_m": 0.057798213865573156,
+          "goal_gap_m": 0.14668871202630518,
+          "tip_vx": 2.9016155186006176,
+          "capture_vx": 0.6755226975271963
+        },
+        {
+          "t": 2.291999999999969,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.011999999999998678,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.21729568796895854,
+          "goal_x": 0.6201110614015899,
+          "capture_x": 0.4541595767979727,
+          "predicted_capture_x": 0.550414661933267,
+          "clearance_m": -0.0023970310525236217,
+          "shortfall_m": 0.23686388882901416,
+          "goal_gap_m": 0.40281537343263135,
+          "tip_vx": 0.5153083818788784,
+          "capture_vx": -0.19973223259320158
+        },
+        {
+          "t": 2.4719999999999493,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.19199999999997885,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.33424471427184776,
+          "goal_x": 0.748800699775591,
+          "capture_x": 0.559547998104968,
+          "predicted_capture_x": 0.6981267355311329,
+          "clearance_m": -3.365470671254714e-05,
+          "shortfall_m": 0.22530328383312026,
+          "goal_gap_m": 0.4145559855037433,
+          "tip_vx": 2.6788381590043717,
+          "capture_vx": 0.6806702733901021
+        },
+        {
+          "t": 2.591999999999936,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.31199999999996564,
+          "crossing": false,
+          "planned_descent": true,
+          "scuff": false,
+          "tip_x": 0.3351475107970237,
+          "goal_x": 0.7329601510800957,
+          "capture_x": 0.5885394965089122,
+          "predicted_capture_x": 0.6566482908221303,
+          "clearance_m": -0.0047329471222847565,
+          "shortfall_m": 0.25339198571188853,
+          "goal_gap_m": 0.397812640283072,
+          "tip_vx": -0.0027890198396055294,
+          "capture_vx": 0.43830702980663955
+        },
+        {
+          "t": 2.6999999999999242,
+          "side": 0,
+          "phase": "ms_plant",
+          "swing_s": 0.41999999999995374,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.297675627559199,
+          "goal_x": 0.7329601510800957,
+          "capture_x": 0.6468240001606366,
+          "predicted_capture_x": 0.6468240001606366,
+          "clearance_m": -0.0016843983747043302,
+          "shortfall_m": 0.34914837260143755,
+          "goal_gap_m": 0.4352845235208967,
+          "tip_vx": -0.5981894383055308,
+          "capture_vx": 1.3706987278696507
+        }
+      ],
+      "back_tilt_deg": 0.0,
+      "tilt_fail": false,
+      "steps": [
+        [
+          1.548,
+          1,
+          0.094,
+          -99
+        ],
+        [
+          1.86,
+          0,
+          0.201,
+          -310
+        ],
+        [
+          2.172,
+          1,
+          0.406,
+          -206
+        ]
+      ],
+      "peak_vx": 1.640057807871172,
+      "peak_strap_N": 514.0097533407089,
+      "phase_end": "ms_plant",
+      "arcs": [
+        [
+          1.656,
+          0,
+          16.5,
+          1.472,
+          0.097
+        ],
+        [
+          1.92,
+          1,
+          21.3,
+          1.472,
+          0.132
+        ],
+        [
+          2.28,
+          0,
+          14.1,
+          1.472,
+          0.082
+        ]
+      ],
+      "releases": [
+        {
+          "t": 1.6560000000000012,
+          "stance": 1,
+          "stance_N": 504.00328042917914,
+          "trailing_N": 40.69578117520335
+        },
+        {
+          "t": 1.9200000000000015,
+          "stance": 0,
+          "stance_N": 811.8594434320556,
+          "trailing_N": 0.0
+        },
+        {
+          "t": 2.2799999999999705,
+          "stance": 1,
+          "stance_N": 491.5452596920831,
+          "trailing_N": 0.0
+        }
+      ],
+      "rejected_contacts": [
+        {
+          "t": 2.4719999999999493,
+          "side": 0,
+          "advance_m": -0.06455598550374331
+        },
+        {
+          "t": 2.6999999999999242,
+          "side": 0,
+          "advance_m": 0.001253032940407628
+        }
+      ],
+      "slip_mm": [
+        16.000614427717142,
+        17.82414132853954
+      ],
+      "walk_vx_range": [
+        0.22657164484531717,
+        1.640057807871172
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "over_speed": 0.0975321294625652,
+      "score": 23.513018058061522
+    },
+    {
+      "seed": 4,
+      "fell": true,
+      "end_s": 3.227999999999866,
+      "n_steps": 3,
+      "forward_fall": true,
+      "scuff_count": 7,
+      "reach_events": [
+        {
+          "t": 1.464000000000001,
+          "side": 1,
+          "phase": "swing",
+          "swing_s": 0.2520000000000002,
+          "crossing": false,
+          "planned_descent": true,
+          "scuff": false,
+          "tip_x": 0.08324685053729092,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.16003934303723655,
+          "predicted_capture_x": 0.19069575877860018,
+          "clearance_m": 0.004672824014357226,
+          "shortfall_m": 0.07679249249994563,
+          "goal_gap_m": 0.07946864877925436,
+          "tip_vx": 1.0976324094091179,
+          "capture_vx": 0.4765290845790619
+        },
+        {
+          "t": 1.488000000000001,
+          "side": 1,
+          "phase": "plant",
+          "swing_s": 0.27600000000000025,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.09289968900308998,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.16127488983278643,
+          "predicted_capture_x": 0.19069575877860018,
+          "clearance_m": -4.097715592219289e-05,
+          "shortfall_m": 0.06837520082969645,
+          "goal_gap_m": 0.0698158103134553,
+          "tip_vx": 0.22261238719839055,
+          "capture_vx": 0.21164856890192021
+        },
+        {
+          "t": 1.8000000000000014,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.20400000000000018,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.19081220541602406,
+          "goal_x": 0.44626366486940716,
+          "capture_x": 0.28301514218319895,
+          "predicted_capture_x": 0.4322795977800388,
+          "clearance_m": -0.002788916487830726,
+          "shortfall_m": 0.09220293676717489,
+          "goal_gap_m": 0.2554514594533831,
+          "tip_vx": 1.8671188152136806,
+          "capture_vx": -1.5358556540283652
+        },
+        {
+          "t": 1.8840000000000015,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.02400000000000002,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.1089357528943925,
+          "goal_x": 0.5325806540188389,
+          "capture_x": 0.28903349543517387,
+          "predicted_capture_x": 0.48596831586973954,
+          "clearance_m": -0.001679030321976669,
+          "shortfall_m": 0.18009774254078137,
+          "goal_gap_m": 0.4236449011244464,
+          "tip_vx": 0.23337234938120915,
+          "capture_vx": -1.0184514800067408
+        },
+        {
+          "t": 2.1239999999999877,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.26399999999998625,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.4145145833968766,
+          "goal_x": 0.5418007694590531,
+          "capture_x": 0.40777938515512846,
+          "predicted_capture_x": 0.5191276299295802,
+          "clearance_m": -0.0040492654531436335,
+          "shortfall_m": -0.006735198241748119,
+          "goal_gap_m": 0.1272861860621765,
+          "tip_vx": 1.0370051118728505,
+          "capture_vx": -2.228526981882866
+        },
+        {
+          "t": 2.255999999999973,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.011999999999998678,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.20930431210376182,
+          "goal_x": 0.5159294101056869,
+          "capture_x": 0.4219304545472713,
+          "predicted_capture_x": 0.43462772432806707,
+          "clearance_m": -0.0027031670188575087,
+          "shortfall_m": 0.21262614244350947,
+          "goal_gap_m": 0.3066250980019251,
+          "tip_vx": 0.4142762436369669,
+          "capture_vx": -0.17547459401463877
+        },
+        {
+          "t": 2.411999999999956,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.1679999999999815,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.28616345760854456,
+          "goal_x": 0.568083284878007,
+          "capture_x": 0.467794464812706,
+          "predicted_capture_x": 0.5218301206055953,
+          "clearance_m": -0.0004470225107610949,
+          "shortfall_m": 0.18163100720416142,
+          "goal_gap_m": 0.2819198272694624,
+          "tip_vx": 0.49730277973890274,
+          "capture_vx": -0.5871277031936025
+        },
+        {
+          "t": 2.55599999999994,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.31199999999996564,
+          "crossing": false,
+          "planned_descent": true,
+          "scuff": false,
+          "tip_x": 0.28575028041652006,
+          "goal_x": 0.6250309104571978,
+          "capture_x": 0.5227433006883363,
+          "predicted_capture_x": 0.5640894585628426,
+          "clearance_m": -0.004175377031380354,
+          "shortfall_m": 0.23699302027181623,
+          "goal_gap_m": 0.33928063004067777,
+          "tip_vx": -0.0007657950301897079,
+          "capture_vx": 0.3649794603559848
+        },
+        {
+          "t": 3.0239999999998886,
+          "side": 0,
+          "phase": "ms_plant",
+          "swing_s": 0.7799999999999141,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.28861901943537116,
+          "goal_x": 0.6250309104571978,
+          "capture_x": 1.1279687583499234,
+          "predicted_capture_x": 1.1279687583499234,
+          "clearance_m": -0.00018581504055334777,
+          "shortfall_m": 0.8393497389145522,
+          "goal_gap_m": 0.33641189102182667,
+          "tip_vx": 0.31613332778842934,
+          "capture_vx": 1.6786747107113695
+        }
+      ],
+      "back_tilt_deg": 0.0,
+      "tilt_fail": false,
+      "steps": [
+        [
+          1.488,
+          1,
+          0.093,
+          -98
+        ],
+        [
+          1.8,
+          0,
+          0.191,
+          -241
+        ],
+        [
+          2.124,
+          1,
+          0.415,
+          -105
+        ]
+      ],
+      "peak_vx": 1.6413471263950548,
+      "peak_strap_N": 527.9822782765315,
+      "phase_end": "ms_plant",
+      "arcs": [
+        [
+          1.596,
+          0,
+          16.2,
+          1.472,
+          0.095
+        ],
+        [
+          1.86,
+          1,
+          20.9,
+          1.472,
+          0.128
+        ],
+        [
+          2.244,
+          0,
+          13.3,
+          1.472,
+          0.078
+        ]
+      ],
+      "releases": [
+        {
+          "t": 1.5960000000000012,
+          "stance": 1,
+          "stance_N": 493.1228994433732,
+          "trailing_N": 46.794619676551584
+        },
+        {
+          "t": 1.8600000000000014,
+          "stance": 0,
+          "stance_N": 755.2782997798787,
+          "trailing_N": 0.0
+        },
+        {
+          "t": 2.2439999999999745,
+          "stance": 1,
+          "stance_N": 477.36375024191364,
+          "trailing_N": 0.0
+        }
+      ],
+      "rejected_contacts": [
+        {
+          "t": 2.411999999999956,
+          "side": 0,
+          "advance_m": -0.127290676032715
+        },
+        {
+          "t": 3.0239999999998886,
+          "side": 0,
+          "advance_m": -0.05387550907035654
+        }
+      ],
+      "slip_mm": [
+        18.92445879026674,
+        18.24726981534847
+      ],
+      "walk_vx_range": [
+        0.21557695797211412,
+        1.6413471263950548
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "over_speed": 0.10191492267428862,
+      "score": 23.393276159885673
+    },
+    {
+      "seed": 5,
+      "fell": true,
+      "end_s": 3.1319999999998767,
+      "n_steps": 3,
+      "forward_fall": true,
+      "scuff_count": 8,
+      "reach_events": [
+        {
+          "t": 1.5720000000000012,
+          "side": 1,
+          "phase": "swing",
+          "swing_s": 0.2520000000000002,
+          "crossing": false,
+          "planned_descent": true,
+          "scuff": false,
+          "tip_x": 0.07735607529334021,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.15866570785774078,
+          "predicted_capture_x": 0.1893702488197138,
+          "clearance_m": 0.00763984266070852,
+          "shortfall_m": 0.08130963256440057,
+          "goal_gap_m": 0.08535942402320507,
+          "tip_vx": 1.0879899968249895,
+          "capture_vx": 0.4771487915163048
+        },
+        {
+          "t": 1.6200000000000012,
+          "side": 1,
+          "phase": "plant",
+          "swing_s": 0.30000000000000027,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.09065392073507084,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.16553557985925327,
+          "predicted_capture_x": 0.1893702488197138,
+          "clearance_m": -0.002254105041950869,
+          "shortfall_m": 0.07488165912418243,
+          "goal_gap_m": 0.07206157858147444,
+          "tip_vx": 0.0467256105847376,
+          "capture_vx": 0.11393307861755111
+        },
+        {
+          "t": 1.9320000000000015,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.20400000000000018,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.19744178652599945,
+          "goal_x": 0.4442849494016069,
+          "capture_x": 0.3181156035646299,
+          "predicted_capture_x": 0.49701625388393433,
+          "clearance_m": -0.0014578788568364344,
+          "shortfall_m": 0.12067381703863048,
+          "goal_gap_m": 0.24684316287560745,
+          "tip_vx": 2.291741802553799,
+          "capture_vx": -0.9448236078995699
+        },
+        {
+          "t": 2.0159999999999996,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.023999999999998023,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.10744822886754146,
+          "goal_x": 0.5477261251239967,
+          "capture_x": 0.3258121445274993,
+          "predicted_capture_x": 0.5833574932820809,
+          "clearance_m": -0.0015559476944006813,
+          "shortfall_m": 0.21836391565995783,
+          "goal_gap_m": 0.4402778962564552,
+          "tip_vx": 0.24498819716672815,
+          "capture_vx": -0.946131476813358
+        },
+        {
+          "t": 2.255999999999973,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.2639999999999716,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.4240924891867287,
+          "goal_x": 0.5486897206528167,
+          "capture_x": 0.4740037599884209,
+          "predicted_capture_x": 0.6159425113920615,
+          "clearance_m": -0.0031244253587088024,
+          "shortfall_m": 0.04991127080169222,
+          "goal_gap_m": 0.12459723146608803,
+          "tip_vx": 1.5181608655575012,
+          "capture_vx": -1.7367816747992249
+        },
+        {
+          "t": 2.3519999999999626,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.011999999999998678,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.20549770230855346,
+          "goal_x": 0.7636980972692079,
+          "capture_x": 0.5008938747160616,
+          "predicted_capture_x": 0.66016841276973,
+          "clearance_m": -0.002088633038671326,
+          "shortfall_m": 0.29539617240750815,
+          "goal_gap_m": 0.5582003949606544,
+          "tip_vx": 0.28961401554577076,
+          "capture_vx": -0.07820143552329269
+        },
+        {
+          "t": 2.5439999999999414,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.20399999999997753,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.326710214946499,
+          "goal_x": 0.7439221061599188,
+          "capture_x": 0.6162230767852686,
+          "predicted_capture_x": 0.7939011002008095,
+          "clearance_m": -0.005728835368081307,
+          "shortfall_m": 0.28951286183876956,
+          "goal_gap_m": 0.41721189121341984,
+          "tip_vx": 0.5205746368670106,
+          "capture_vx": -1.2100638843624594
+        },
+        {
+          "t": 2.6519999999999295,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.31199999999996564,
+          "crossing": false,
+          "planned_descent": true,
+          "scuff": false,
+          "tip_x": 0.32612679143190626,
+          "goal_x": 0.7376088963654271,
+          "capture_x": 0.7095749044415478,
+          "predicted_capture_x": 0.8162428022994939,
+          "clearance_m": -0.005375108580697428,
+          "shortfall_m": 0.38344811300964154,
+          "goal_gap_m": 0.4114821049335209,
+          "tip_vx": -0.002977267499519463,
+          "capture_vx": 0.7202672857075522
+        },
+        {
+          "t": 2.7719999999999163,
+          "side": 0,
+          "phase": "ms_plant",
+          "swing_s": 0.4319999999999524,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.2898011283993637,
+          "goal_x": 0.7376088963654271,
+          "capture_x": 0.8058891834931481,
+          "predicted_capture_x": 0.8058891834931481,
+          "clearance_m": -0.001661950022745471,
+          "shortfall_m": 0.5160880550937843,
+          "goal_gap_m": 0.4478077679660634,
+          "tip_vx": -0.5779099885916487,
+          "capture_vx": 2.1134327846239307
+        },
+        {
+          "t": 2.9519999999998965,
+          "side": 0,
+          "phase": "ms_plant",
+          "swing_s": 0.6119999999999326,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.2917991169186599,
+          "goal_x": 0.7376088963654271,
+          "capture_x": 1.1673382215138353,
+          "predicted_capture_x": 1.1673382215138353,
+          "clearance_m": -1.4835693721713256e-05,
+          "shortfall_m": 0.8755391045951754,
+          "goal_gap_m": 0.44580977944676725,
+          "tip_vx": 0.242525093375892,
+          "capture_vx": 1.642537957761051
+        }
+      ],
+      "back_tilt_deg": 0.0,
+      "tilt_fail": false,
+      "steps": [
+        [
+          1.62,
+          1,
+          0.091,
+          -99
+        ],
+        [
+          1.932,
+          0,
+          0.197,
+          -300
+        ],
+        [
+          2.256,
+          1,
+          0.424,
+          -192
+        ]
+      ],
+      "peak_vx": 1.6389957003253113,
+      "peak_strap_N": 565.3991276372866,
+      "phase_end": "ms_plant",
+      "arcs": [
+        [
+          1.728,
+          0,
+          16.6,
+          1.472,
+          0.097
+        ],
+        [
+          1.992,
+          1,
+          22.0,
+          1.472,
+          0.137
+        ],
+        [
+          2.34,
+          0,
+          15.5,
+          1.472,
+          0.09
+        ]
+      ],
+      "releases": [
+        {
+          "t": 1.7280000000000013,
+          "stance": 1,
+          "stance_N": 505.6746595132367,
+          "trailing_N": 41.151023161180944
+        },
+        {
+          "t": 1.9920000000000015,
+          "stance": 0,
+          "stance_N": 846.2394080802574,
+          "trailing_N": 0.0
+        },
+        {
+          "t": 2.339999999999964,
+          "stance": 1,
+          "stance_N": 472.3332933825218,
+          "trailing_N": 0.0
+        }
+      ],
+      "rejected_contacts": [
+        {
+          "t": 2.5439999999999414,
+          "side": 0,
+          "advance_m": -0.0672118912134198
+        },
+        {
+          "t": 2.7719999999999163,
+          "side": 0,
+          "advance_m": -0.02062002275636393
+        },
+        {
+          "t": 2.9519999999998965,
+          "side": 0,
+          "advance_m": -0.025721680587273088
+        }
+      ],
+      "slip_mm": [
+        16.74654920301587,
+        16.95777511708226
+      ],
+      "walk_vx_range": [
+        0.23274671603465738,
+        1.6389957003253113
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "over_speed": 0.09764787303032678,
+      "score": 23.9432819045451
+    }
+  ],
+  "reach_score": [
+    {
+      "seed": 0,
+      "steps": [
+        [
+          1.548,
+          1,
+          0.094,
+          -101
+        ],
+        [
+          1.86,
+          0,
+          0.2,
+          -282
+        ],
+        [
+          2.184,
+          1,
+          0.437,
+          -149
+        ]
+      ],
+      "n_steps": 3,
+      "end_s": 3.19199999999987,
+      "fell": true,
+      "forward_fall": true,
+      "scuff_count": 7,
+      "score": 23.360085245219707,
+      "protected_shortfalls": [
+        0.07228511257800607,
+        0.1108840564360832,
+        0.01810189636764975
+      ],
+      "attempts": 4,
+      "walk_vx_range": [
+        0.22965756762317957,
+        1.627885925088237
+      ]
+    },
+    {
+      "seed": 1,
+      "steps": [
+        [
+          1.368,
+          1,
+          0.085,
+          -101
+        ],
+        [
+          1.704,
+          0,
+          0.199,
+          -288
+        ],
+        [
+          2.052,
+          1,
+          0.502,
+          -113
+        ]
+      ],
+      "n_steps": 3,
+      "end_s": 2.7719999999999163,
+      "fell": true,
+      "forward_fall": true,
+      "scuff_count": 4,
+      "score": 24.981746154188663,
+      "protected_shortfalls": [
+        0.07406078177198441,
+        0.11093390948223172,
+        -0.008677100278091765
+      ],
+      "attempts": 3,
+      "walk_vx_range": [
+        0.22280938056967597,
+        0.7854086078400719
+      ]
+    },
+    {
+      "seed": 2,
+      "steps": [
+        [
+          1.716,
+          1,
+          0.095,
+          -96
+        ],
+        [
+          2.028,
+          0,
+          0.201,
+          -296
+        ],
+        [
+          2.34,
+          1,
+          0.386,
+          -145
+        ],
+        [
+          3.252,
+          0,
+          0.435,
+          -538
+        ]
+      ],
+      "n_steps": 4,
+      "end_s": 3.491999999999837,
+      "fell": true,
+      "forward_fall": true,
+      "scuff_count": 11,
+      "score": 29.606736336101555,
+      "protected_shortfalls": [
+        0.0676858030636649,
+        0.11859932894603475,
+        0.026408228968989866,
+        0.538161339731156
+      ],
+      "attempts": 4,
+      "walk_vx_range": [
+        0.2225031378336817,
+        1.2931088841776803
+      ]
+    },
+    {
+      "seed": 3,
+      "steps": [
+        [
+          1.548,
+          1,
+          0.094,
+          -99
+        ],
+        [
+          1.86,
+          0,
+          0.201,
+          -310
+        ],
+        [
+          2.172,
+          1,
+          0.406,
+          -206
+        ]
+      ],
+      "n_steps": 3,
+      "end_s": 3.1799999999998714,
+      "fell": true,
+      "forward_fall": true,
+      "scuff_count": 7,
+      "score": 22.943379466677253,
+      "protected_shortfalls": [
+        0.0707092263141843,
+        0.12631185551237775,
+        0.057798213865573156
+      ],
+      "attempts": 4,
+      "walk_vx_range": [
+        0.22657164484531717,
+        1.640057807871172
+      ]
+    },
+    {
+      "seed": 4,
+      "steps": [
+        [
+          1.488,
+          1,
+          0.093,
+          -98
+        ],
+        [
+          1.8,
+          0,
+          0.191,
+          -241
+        ],
+        [
+          2.124,
+          1,
+          0.415,
+          -105
+        ]
+      ],
+      "n_steps": 3,
+      "end_s": 3.227999999999866,
+      "fell": true,
+      "forward_fall": true,
+      "scuff_count": 7,
+      "score": 22.93211988469193,
+      "protected_shortfalls": [
+        0.06837520082969645,
+        0.09220293676717489,
+        -0.006735198241748119
+      ],
+      "attempts": 4,
+      "walk_vx_range": [
+        0.21557695797211412,
+        1.6413471263950548
+      ]
+    },
+    {
+      "seed": 5,
+      "steps": [
+        [
+          1.62,
+          1,
+          0.091,
+          -99
+        ],
+        [
+          1.932,
+          0,
+          0.197,
+          -300
+        ],
+        [
+          2.256,
+          1,
+          0.424,
+          -192
+        ]
+      ],
+      "n_steps": 3,
+      "end_s": 3.1319999999998767,
+      "fell": true,
+      "forward_fall": true,
+      "scuff_count": 8,
+      "score": 23.392348410616087,
+      "protected_shortfalls": [
+        0.07488165912418243,
+        0.12067381703863048,
+        0.04991127080169222
+      ],
+      "attempts": 4,
+      "walk_vx_range": [
+        0.23274671603465738,
+        1.6389957003253113
+      ]
+    }
+  ],
+  "shaping_screen": {
+    "control": [
+      {
+        "seed": 0,
+        "steps": [
+          [
+            1.548,
+            1,
+            0.094,
+            -101
+          ],
+          [
+            1.86,
+            0,
+            0.2,
+            -282
+          ],
+          [
+            2.184,
+            1,
+            0.437,
+            -149
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 3.19199999999987,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 7,
+        "score": 23.360085245219707,
+        "protected_shortfalls": [
+          0.07228511257800607,
+          0.1108840564360832,
+          0.01810189636764975
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          0.22965756762317957,
+          1.627885925088237
+        ]
+      },
+      {
+        "seed": 1,
+        "steps": [
+          [
+            1.368,
+            1,
+            0.085,
+            -101
+          ],
+          [
+            1.704,
+            0,
+            0.199,
+            -288
+          ],
+          [
+            2.052,
+            1,
+            0.502,
+            -113
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 2.7719999999999163,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 4,
+        "score": 24.981746154188663,
+        "protected_shortfalls": [
+          0.07406078177198441,
+          0.11093390948223172,
+          -0.008677100278091765
+        ],
+        "attempts": 3,
+        "walk_vx_range": [
+          0.22280938056967597,
+          0.7854086078400719
+        ]
+      },
+      {
+        "seed": 2,
+        "steps": [
+          [
+            1.716,
+            1,
+            0.095,
+            -96
+          ],
+          [
+            2.028,
+            0,
+            0.201,
+            -296
+          ],
+          [
+            2.34,
+            1,
+            0.386,
+            -145
+          ],
+          [
+            3.252,
+            0,
+            0.435,
+            -538
+          ]
+        ],
+        "n_steps": 4,
+        "end_s": 3.491999999999837,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 11,
+        "score": 29.606736336101555,
+        "protected_shortfalls": [
+          0.0676858030636649,
+          0.11859932894603475,
+          0.026408228968989866,
+          0.538161339731156
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          0.2225031378336817,
+          1.2931088841776803
+        ]
+      },
+      {
+        "seed": 3,
+        "steps": [
+          [
+            1.548,
+            1,
+            0.094,
+            -99
+          ],
+          [
+            1.86,
+            0,
+            0.201,
+            -310
+          ],
+          [
+            2.172,
+            1,
+            0.406,
+            -206
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 3.1799999999998714,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 7,
+        "score": 22.943379466677253,
+        "protected_shortfalls": [
+          0.0707092263141843,
+          0.12631185551237775,
+          0.057798213865573156
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          0.22657164484531717,
+          1.640057807871172
+        ]
+      },
+      {
+        "seed": 4,
+        "steps": [
+          [
+            1.488,
+            1,
+            0.093,
+            -98
+          ],
+          [
+            1.8,
+            0,
+            0.191,
+            -241
+          ],
+          [
+            2.124,
+            1,
+            0.415,
+            -105
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 3.227999999999866,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 7,
+        "score": 22.93211988469193,
+        "protected_shortfalls": [
+          0.06837520082969645,
+          0.09220293676717489,
+          -0.006735198241748119
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          0.21557695797211412,
+          1.6413471263950548
+        ]
+      },
+      {
+        "seed": 5,
+        "steps": [
+          [
+            1.62,
+            1,
+            0.091,
+            -99
+          ],
+          [
+            1.932,
+            0,
+            0.197,
+            -300
+          ],
+          [
+            2.256,
+            1,
+            0.424,
+            -192
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 3.1319999999998767,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 8,
+        "score": 23.392348410616087,
+        "protected_shortfalls": [
+          0.07488165912418243,
+          0.12067381703863048,
+          0.04991127080169222
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          0.23274671603465738,
+          1.6389957003253113
+        ]
+      }
+    ],
+    "lift10": [
+      {
+        "seed": 0,
+        "steps": [
+          [
+            1.548,
+            1,
+            0.094,
+            -101
+          ],
+          [
+            1.872,
+            0,
+            0.227,
+            -244
+          ],
+          [
+            2.208,
+            1,
+            0.507,
+            -83
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 3.4439999999998423,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 12,
+        "score": 24.30591813985361,
+        "protected_shortfalls": [
+          0.07228511257800607,
+          0.0851818723854467,
+          -0.03168747777141612
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          0.17968800364687648,
+          1.4842133087197684
+        ]
+      },
+      {
+        "seed": 1,
+        "steps": [
+          [
+            1.368,
+            1,
+            0.085,
+            -101
+          ],
+          [
+            1.716,
+            0,
+            0.225,
+            -260
+          ]
+        ],
+        "n_steps": 2,
+        "end_s": 2.1359999999999864,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 3,
+        "score": 16.030472207948588,
+        "protected_shortfalls": [
+          0.07406078177198441,
+          0.09126214024727963
+        ],
+        "attempts": 3,
+        "walk_vx_range": [
+          0.22280938056967597,
+          0.5286762837847576
+        ]
+      },
+      {
+        "seed": 2,
+        "steps": [
+          [
+            1.716,
+            1,
+            0.095,
+            -96
+          ],
+          [
+            2.04,
+            0,
+            0.242,
+            -260
+          ],
+          [
+            2.34,
+            1,
+            0.389,
+            -89
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 3.971999999999784,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 17,
+        "score": 23.770334981012322,
+        "protected_shortfalls": [
+          0.0676858030636649,
+          0.08902953638948802,
+          -0.0009337759884560648
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          0.14070482278759103,
+          1.634574422386701
+        ]
+      },
+      {
+        "seed": 3,
+        "steps": [
+          [
+            1.548,
+            1,
+            0.094,
+            -99
+          ],
+          [
+            1.872,
+            0,
+            0.23,
+            -238
+          ],
+          [
+            2.196,
+            1,
+            0.449,
+            -79
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 3.455999999999841,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 12,
+        "score": 23.685621737618597,
+        "protected_shortfalls": [
+          0.0707092263141843,
+          0.0806924925935446,
+          -0.021576614802565786
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          0.22657164484531717,
+          1.5822249251582723
+        ]
+      },
+      {
+        "seed": 4,
+        "steps": [
+          [
+            1.488,
+            1,
+            0.093,
+            -98
+          ],
+          [
+            1.812,
+            0,
+            0.226,
+            -205
+          ]
+        ],
+        "n_steps": 2,
+        "end_s": 2.1599999999999837,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 3,
+        "score": 16.203176852390527,
+        "protected_shortfalls": [
+          0.06837520082969645,
+          0.06293347952383785
+        ],
+        "attempts": 3,
+        "walk_vx_range": [
+          0.21557695797211412,
+          0.41980074674258816
+        ]
+      },
+      {
+        "seed": 5,
+        "steps": [
+          [
+            1.62,
+            1,
+            0.091,
+            -99
+          ],
+          [
+            1.944,
+            0,
+            0.225,
+            -261
+          ],
+          [
+            2.28,
+            1,
+            0.481,
+            -93
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 3.5759999999998278,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 12,
+        "score": 24.194303696297737,
+        "protected_shortfalls": [
+          0.07488165912418243,
+          0.09457993222218919,
+          -0.017094962071076636
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          0.23274671603465738,
+          1.6531515745682253
+        ]
+      }
+    ],
+    "lift20": [
+      {
+        "seed": 0,
+        "steps": [
+          [
+            1.548,
+            1,
+            0.094,
+            -101
+          ],
+          [
+            1.884,
+            0,
+            0.255,
+            -211
+          ]
+        ],
+        "n_steps": 2,
+        "end_s": 2.3519999999999626,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 3,
+        "score": 17.061346853171848,
+        "protected_shortfalls": [
+          0.07228511257800607,
+          0.061959817482509005
+        ],
+        "attempts": 3,
+        "walk_vx_range": [
+          0.22965756762317957,
+          0.4598407034297104
+        ]
+      },
+      {
+        "seed": 1,
+        "steps": [
+          [
+            1.368,
+            1,
+            0.085,
+            -101
+          ],
+          [
+            1.728,
+            0,
+            0.254,
+            -227
+          ]
+        ],
+        "n_steps": 2,
+        "end_s": 2.231999999999976,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 3,
+        "score": 16.669720770945457,
+        "protected_shortfalls": [
+          0.07406078177198441,
+          0.0682939291234419
+        ],
+        "attempts": 3,
+        "walk_vx_range": [
+          0.22280938056967597,
+          0.46683955498804863
+        ]
+      },
+      {
+        "seed": 2,
+        "steps": [
+          [
+            1.716,
+            1,
+            0.095,
+            -96
+          ],
+          [
+            2.052,
+            0,
+            0.269,
+            -194
+          ],
+          [
+            2.364,
+            1,
+            0.424,
+            -13
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 3.311999999999857,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 6,
+        "score": 25.36363104301408,
+        "protected_shortfalls": [
+          0.0676858030636649,
+          0.04649867542929509,
+          -0.04766216122347766
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          -0.3245183294413496,
+          0.4411892686282175
+        ]
+      },
+      {
+        "seed": 3,
+        "steps": [
+          [
+            1.548,
+            1,
+            0.094,
+            -99
+          ],
+          [
+            1.884,
+            0,
+            0.264,
+            -203
+          ],
+          [
+            2.208,
+            1,
+            0.496,
+            3
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 3.863999999999796,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 9,
+        "score": 24.273956700502747,
+        "protected_shortfalls": [
+          0.0707092263141843,
+          0.05346890457882508,
+          -0.07998286853281933
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          0.032324328622816485,
+          1.6718047409730368
+        ]
+      },
+      {
+        "seed": 4,
+        "steps": [
+          [
+            1.488,
+            1,
+            0.093,
+            -98
+          ],
+          [
+            1.824,
+            0,
+            0.252,
+            -174
+          ]
+        ],
+        "n_steps": 2,
+        "end_s": 2.291999999999969,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 3,
+        "score": 16.918182477657343,
+        "protected_shortfalls": [
+          0.06837520082969645,
+          0.040806370048765084
+        ],
+        "attempts": 3,
+        "walk_vx_range": [
+          0.20543075606319275,
+          0.4274630822205888
+        ]
+      },
+      {
+        "seed": 5,
+        "steps": [
+          [
+            1.62,
+            1,
+            0.091,
+            -99
+          ],
+          [
+            1.956,
+            0,
+            0.257,
+            -228
+          ],
+          [
+            2.316,
+            1,
+            0.562,
+            43
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 3.8039999999998027,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 10,
+        "score": 25.447893589242934,
+        "protected_shortfalls": [
+          0.07488165912418243,
+          0.06968452119371393,
+          -0.11265814089389226
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          0.08996140745447562,
+          1.5120649684019987
+        ]
+      }
+    ],
+    "lift30": [
+      {
+        "seed": 0,
+        "steps": [
+          [
+            1.548,
+            1,
+            0.094,
+            -101
+          ],
+          [
+            1.896,
+            0,
+            0.282,
+            -182
+          ]
+        ],
+        "n_steps": 2,
+        "end_s": 2.3879999999999586,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 3,
+        "score": 17.49439987190165,
+        "protected_shortfalls": [
+          0.07228511257800607,
+          0.04131493545882875
+        ],
+        "attempts": 3,
+        "walk_vx_range": [
+          0.22965756762317957,
+          0.46838076656499694
+        ]
+      },
+      {
+        "seed": 1,
+        "steps": [
+          [
+            1.368,
+            1,
+            0.085,
+            -101
+          ],
+          [
+            1.74,
+            0,
+            0.278,
+            -197
+          ]
+        ],
+        "n_steps": 2,
+        "end_s": 2.2799999999999705,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 3,
+        "score": 17.10685788903151,
+        "protected_shortfalls": [
+          0.07406078177198441,
+          0.048367509841167
+        ],
+        "attempts": 3,
+        "walk_vx_range": [
+          0.22280938056967597,
+          0.4741183666799036
+        ]
+      },
+      {
+        "seed": 2,
+        "steps": [
+          [
+            1.716,
+            1,
+            0.095,
+            -96
+          ],
+          [
+            2.064,
+            0,
+            0.302,
+            -161
+          ],
+          [
+            2.4,
+            1,
+            0.457,
+            72
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 2.8799999999999044,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 6,
+        "score": 24.85462839387238,
+        "protected_shortfalls": [
+          0.0676858030636649,
+          0.0208237927742152,
+          -0.09729207439577708
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          -0.2674942290644253,
+          0.4497524838707775
+        ]
+      },
+      {
+        "seed": 3,
+        "steps": [
+          [
+            1.548,
+            1,
+            0.094,
+            -99
+          ],
+          [
+            1.896,
+            0,
+            0.292,
+            -174
+          ]
+        ],
+        "n_steps": 2,
+        "end_s": 2.255999999999973,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 3,
+        "score": 17.20610872982876,
+        "protected_shortfalls": [
+          0.0707092263141843,
+          0.0326623767299406
+        ],
+        "attempts": 3,
+        "walk_vx_range": [
+          0.22040727306329,
+          0.46232860077725146
+        ]
+      },
+      {
+        "seed": 4,
+        "steps": [
+          [
+            1.488,
+            1,
+            0.093,
+            -98
+          ],
+          [
+            1.836,
+            0,
+            0.28,
+            -141
+          ]
+        ],
+        "n_steps": 2,
+        "end_s": 2.291999999999969,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 3,
+        "score": 17.200332797787382,
+        "protected_shortfalls": [
+          0.06837520082969645,
+          0.016276379959537957
+        ],
+        "attempts": 3,
+        "walk_vx_range": [
+          0.19061087035032584,
+          0.43606770896093877
+        ]
+      },
+      {
+        "seed": 5,
+        "steps": [
+          [
+            1.62,
+            1,
+            0.091,
+            -99
+          ],
+          [
+            1.968,
+            0,
+            0.278,
+            -202
+          ]
+        ],
+        "n_steps": 2,
+        "end_s": 2.4599999999999507,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 3,
+        "score": 17.630435155078004,
+        "protected_shortfalls": [
+          0.07488165912418243,
+          0.05370515772150991
+        ],
+        "attempts": 3,
+        "walk_vx_range": [
+          0.23274671603465738,
+          0.4817910582329082
+        ]
+      }
+    ],
+    "lift10-hold30": [
+      {
+        "seed": 0,
+        "steps": [
+          [
+            1.548,
+            1,
+            0.094,
+            -101
+          ],
+          [
+            1.872,
+            0,
+            0.227,
+            -244
+          ],
+          [
+            2.208,
+            1,
+            0.507,
+            -83
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 3.4439999999998423,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 14,
+        "score": 24.341386065650156,
+        "protected_shortfalls": [
+          0.07228511257800607,
+          0.0851818723854467,
+          -0.03168747777141612
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          0.17968800364687648,
+          1.4767817598220079
+        ]
+      },
+      {
+        "seed": 1,
+        "steps": [
+          [
+            1.368,
+            1,
+            0.085,
+            -101
+          ],
+          [
+            1.716,
+            0,
+            0.225,
+            -260
+          ]
+        ],
+        "n_steps": 2,
+        "end_s": 2.1359999999999864,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 3,
+        "score": 16.030472207948588,
+        "protected_shortfalls": [
+          0.07406078177198441,
+          0.09126214024727963
+        ],
+        "attempts": 3,
+        "walk_vx_range": [
+          0.22280938056967597,
+          0.5286762837847576
+        ]
+      },
+      {
+        "seed": 2,
+        "steps": [
+          [
+            1.716,
+            1,
+            0.095,
+            -96
+          ],
+          [
+            2.04,
+            0,
+            0.242,
+            -260
+          ],
+          [
+            2.34,
+            1,
+            0.389,
+            -89
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 3.971999999999784,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 16,
+        "score": 23.771420377376412,
+        "protected_shortfalls": [
+          0.0676858030636649,
+          0.08902953638948802,
+          -0.0009337759884560648
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          0.14251685862965535,
+          1.6321655192884863
+        ]
+      },
+      {
+        "seed": 3,
+        "steps": [
+          [
+            1.548,
+            1,
+            0.094,
+            -99
+          ],
+          [
+            1.872,
+            0,
+            0.23,
+            -238
+          ],
+          [
+            2.196,
+            1,
+            0.449,
+            -79
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 3.4679999999998397,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 12,
+        "score": 23.635155450302552,
+        "protected_shortfalls": [
+          0.0707092263141843,
+          0.0806924925935446,
+          -0.021576614802565786
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          0.22657164484531717,
+          1.6145444508082716
+        ]
+      },
+      {
+        "seed": 4,
+        "steps": [
+          [
+            1.488,
+            1,
+            0.093,
+            -98
+          ],
+          [
+            1.812,
+            0,
+            0.226,
+            -205
+          ]
+        ],
+        "n_steps": 2,
+        "end_s": 2.1599999999999837,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 3,
+        "score": 16.203176852390527,
+        "protected_shortfalls": [
+          0.06837520082969645,
+          0.06293347952383785
+        ],
+        "attempts": 3,
+        "walk_vx_range": [
+          0.21557695797211412,
+          0.41980074674258816
+        ]
+      },
+      {
+        "seed": 5,
+        "steps": [
+          [
+            1.62,
+            1,
+            0.091,
+            -99
+          ],
+          [
+            1.944,
+            0,
+            0.225,
+            -261
+          ],
+          [
+            2.28,
+            1,
+            0.481,
+            -93
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 3.5759999999998278,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 13,
+        "score": 24.22739599986709,
+        "protected_shortfalls": [
+          0.07488165912418243,
+          0.09457993222218919,
+          -0.017094962071076636
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          0.23274671603465738,
+          1.636323205549488
+        ]
+      }
+    ],
+    "lift20-hold30": [
+      {
+        "seed": 0,
+        "steps": [
+          [
+            1.548,
+            1,
+            0.094,
+            -101
+          ],
+          [
+            1.884,
+            0,
+            0.255,
+            -211
+          ]
+        ],
+        "n_steps": 2,
+        "end_s": 2.3519999999999626,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 3,
+        "score": 17.061346853171848,
+        "protected_shortfalls": [
+          0.07228511257800607,
+          0.061959817482509005
+        ],
+        "attempts": 3,
+        "walk_vx_range": [
+          0.22965756762317957,
+          0.4598407034297104
+        ]
+      },
+      {
+        "seed": 1,
+        "steps": [
+          [
+            1.368,
+            1,
+            0.085,
+            -101
+          ],
+          [
+            1.728,
+            0,
+            0.254,
+            -227
+          ]
+        ],
+        "n_steps": 2,
+        "end_s": 2.231999999999976,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 3,
+        "score": 16.669720770945457,
+        "protected_shortfalls": [
+          0.07406078177198441,
+          0.0682939291234419
+        ],
+        "attempts": 3,
+        "walk_vx_range": [
+          0.22280938056967597,
+          0.46683955498804863
+        ]
+      },
+      {
+        "seed": 2,
+        "steps": [
+          [
+            1.716,
+            1,
+            0.095,
+            -96
+          ],
+          [
+            2.052,
+            0,
+            0.269,
+            -194
+          ],
+          [
+            2.364,
+            1,
+            0.424,
+            -13
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 3.311999999999857,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 6,
+        "score": 25.36363104301408,
+        "protected_shortfalls": [
+          0.0676858030636649,
+          0.04649867542929509,
+          -0.04766216122347766
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          -0.3349059472265842,
+          0.4411892686282175
+        ]
+      },
+      {
+        "seed": 3,
+        "steps": [
+          [
+            1.548,
+            1,
+            0.094,
+            -99
+          ],
+          [
+            1.884,
+            0,
+            0.264,
+            -203
+          ],
+          [
+            2.208,
+            1,
+            0.496,
+            3
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 3.8759999999997947,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 12,
+        "score": 24.245481671720007,
+        "protected_shortfalls": [
+          0.0707092263141843,
+          0.05346890457882508,
+          -0.07998286853281933
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          0.032324328622816485,
+          1.6783234173197588
+        ]
+      },
+      {
+        "seed": 4,
+        "steps": [
+          [
+            1.488,
+            1,
+            0.093,
+            -98
+          ],
+          [
+            1.824,
+            0,
+            0.252,
+            -174
+          ]
+        ],
+        "n_steps": 2,
+        "end_s": 2.291999999999969,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 3,
+        "score": 16.918182477657343,
+        "protected_shortfalls": [
+          0.06837520082969645,
+          0.040806370048765084
+        ],
+        "attempts": 3,
+        "walk_vx_range": [
+          0.20543075606319275,
+          0.4274630822205888
+        ]
+      },
+      {
+        "seed": 5,
+        "steps": [
+          [
+            1.62,
+            1,
+            0.091,
+            -99
+          ],
+          [
+            1.956,
+            0,
+            0.257,
+            -228
+          ],
+          [
+            2.316,
+            1,
+            0.562,
+            43
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 3.8399999999997987,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 10,
+        "score": 25.410610319526963,
+        "protected_shortfalls": [
+          0.07488165912418243,
+          0.06968452119371393,
+          -0.11265814089389226
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          0.08996140745447562,
+          1.5358722412440973
+        ]
+      }
+    ],
+    "lift30-hold60": [
+      {
+        "seed": 0,
+        "steps": [
+          [
+            1.548,
+            1,
+            0.094,
+            -101
+          ],
+          [
+            1.896,
+            0,
+            0.282,
+            -182
+          ]
+        ],
+        "n_steps": 2,
+        "end_s": 2.3879999999999586,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 3,
+        "score": 17.49439987190165,
+        "protected_shortfalls": [
+          0.07228511257800607,
+          0.04131493545882875
+        ],
+        "attempts": 3,
+        "walk_vx_range": [
+          0.22965756762317957,
+          0.46838076656499694
+        ]
+      },
+      {
+        "seed": 1,
+        "steps": [
+          [
+            1.368,
+            1,
+            0.085,
+            -101
+          ],
+          [
+            1.74,
+            0,
+            0.278,
+            -197
+          ]
+        ],
+        "n_steps": 2,
+        "end_s": 2.2799999999999705,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 3,
+        "score": 17.10685788903151,
+        "protected_shortfalls": [
+          0.07406078177198441,
+          0.048367509841167
+        ],
+        "attempts": 3,
+        "walk_vx_range": [
+          0.22280938056967597,
+          0.4741183666799036
+        ]
+      },
+      {
+        "seed": 2,
+        "steps": [
+          [
+            1.716,
+            1,
+            0.095,
+            -96
+          ],
+          [
+            2.064,
+            0,
+            0.302,
+            -161
+          ],
+          [
+            2.4,
+            1,
+            0.457,
+            72
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 2.8799999999999044,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 6,
+        "score": 24.85462839387238,
+        "protected_shortfalls": [
+          0.0676858030636649,
+          0.0208237927742152,
+          -0.09729207439577708
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          -0.2650092001534331,
+          0.4497524838707775
+        ]
+      },
+      {
+        "seed": 3,
+        "steps": [
+          [
+            1.548,
+            1,
+            0.094,
+            -99
+          ],
+          [
+            1.896,
+            0,
+            0.292,
+            -174
+          ]
+        ],
+        "n_steps": 2,
+        "end_s": 2.255999999999973,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 3,
+        "score": 17.20610872982876,
+        "protected_shortfalls": [
+          0.0707092263141843,
+          0.0326623767299406
+        ],
+        "attempts": 3,
+        "walk_vx_range": [
+          0.22040727306329,
+          0.46232860077725146
+        ]
+      },
+      {
+        "seed": 4,
+        "steps": [
+          [
+            1.488,
+            1,
+            0.093,
+            -98
+          ],
+          [
+            1.836,
+            0,
+            0.28,
+            -141
+          ]
+        ],
+        "n_steps": 2,
+        "end_s": 2.291999999999969,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 3,
+        "score": 17.200332797787382,
+        "protected_shortfalls": [
+          0.06837520082969645,
+          0.016276379959537957
+        ],
+        "attempts": 3,
+        "walk_vx_range": [
+          0.19061087035032584,
+          0.43606770896093877
+        ]
+      },
+      {
+        "seed": 5,
+        "steps": [
+          [
+            1.62,
+            1,
+            0.091,
+            -99
+          ],
+          [
+            1.968,
+            0,
+            0.278,
+            -202
+          ]
+        ],
+        "n_steps": 2,
+        "end_s": 2.4599999999999507,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 3,
+        "score": 17.630435155078004,
+        "protected_shortfalls": [
+          0.07488165912418243,
+          0.05370515772150991
+        ],
+        "attempts": 3,
+        "walk_vx_range": [
+          0.23274671603465738,
+          0.4817910582329082
+        ]
+      }
+    ],
+    "hold60": [
+      {
+        "seed": 0,
+        "steps": [
+          [
+            1.548,
+            1,
+            0.094,
+            -101
+          ],
+          [
+            1.86,
+            0,
+            0.2,
+            -282
+          ],
+          [
+            2.184,
+            1,
+            0.437,
+            -149
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 3.2039999999998687,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 8,
+        "score": 23.27081133666569,
+        "protected_shortfalls": [
+          0.07228511257800607,
+          0.1108840564360832,
+          0.01810189636764975
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          0.22965756762317957,
+          1.656097215895434
+        ]
+      },
+      {
+        "seed": 1,
+        "steps": [
+          [
+            1.368,
+            1,
+            0.085,
+            -101
+          ],
+          [
+            1.704,
+            0,
+            0.199,
+            -288
+          ],
+          [
+            2.052,
+            1,
+            0.502,
+            -113
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 2.7719999999999163,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 4,
+        "score": 24.981746154188663,
+        "protected_shortfalls": [
+          0.07406078177198441,
+          0.11093390948223172,
+          -0.008677100278091765
+        ],
+        "attempts": 3,
+        "walk_vx_range": [
+          0.22280938056967597,
+          0.7854086078400719
+        ]
+      },
+      {
+        "seed": 2,
+        "steps": [
+          [
+            1.716,
+            1,
+            0.095,
+            -96
+          ],
+          [
+            2.028,
+            0,
+            0.201,
+            -296
+          ],
+          [
+            2.34,
+            1,
+            0.386,
+            -145
+          ],
+          [
+            3.252,
+            0,
+            0.43,
+            -543
+          ]
+        ],
+        "n_steps": 4,
+        "end_s": 3.491999999999837,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 11,
+        "score": 29.557144790930163,
+        "protected_shortfalls": [
+          0.0676858030636649,
+          0.11859932894603475,
+          0.026408228968989866,
+          0.5425394959316139
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          0.2225031378336817,
+          1.2915087089100181
+        ]
+      },
+      {
+        "seed": 3,
+        "steps": [
+          [
+            1.548,
+            1,
+            0.094,
+            -99
+          ],
+          [
+            1.86,
+            0,
+            0.201,
+            -310
+          ],
+          [
+            2.172,
+            1,
+            0.406,
+            -206
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 3.1799999999998714,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 7,
+        "score": 22.925483884514982,
+        "protected_shortfalls": [
+          0.0707092263141843,
+          0.12631185551237775,
+          0.057798213865573156
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          0.22657164484531717,
+          1.660821229918399
+        ]
+      },
+      {
+        "seed": 4,
+        "steps": [
+          [
+            1.488,
+            1,
+            0.093,
+            -98
+          ],
+          [
+            1.8,
+            0,
+            0.191,
+            -241
+          ],
+          [
+            2.124,
+            1,
+            0.415,
+            -105
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 3.227999999999866,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 6,
+        "score": 22.932031096323996,
+        "protected_shortfalls": [
+          0.06837520082969645,
+          0.09220293676717489,
+          -0.006735198241748119
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          0.21557695797211412,
+          1.638480885248116
+        ]
+      },
+      {
+        "seed": 5,
+        "steps": [
+          [
+            1.62,
+            1,
+            0.091,
+            -99
+          ],
+          [
+            1.932,
+            0,
+            0.197,
+            -300
+          ],
+          [
+            2.256,
+            1,
+            0.424,
+            -192
+          ]
+        ],
+        "n_steps": 3,
+        "end_s": 3.1319999999998767,
+        "fell": true,
+        "forward_fall": true,
+        "scuff_count": 7,
+        "score": 23.413718198894443,
+        "protected_shortfalls": [
+          0.07488165912418243,
+          0.12067381703863048,
+          0.04991127080169222
+        ],
+        "attempts": 4,
+        "walk_vx_range": [
+          0.23274671603465738,
+          1.6355432440923445
+        ]
+      }
+    ]
+  },
+  "consistency_score_at_baseline": [
+    {
+      "seed": 0,
+      "steps": [
+        [
+          1.548,
+          1,
+          0.094,
+          -101
+        ],
+        [
+          1.86,
+          0,
+          0.2,
+          -282
+        ],
+        [
+          2.184,
+          1,
+          0.437,
+          -149
+        ]
+      ],
+      "n_steps": 3,
+      "end_s": 3.19199999999987,
+      "fell": true,
+      "forward_fall": true,
+      "scuff_count": 7,
+      "score": 23.305468915136917,
+      "protected_shortfalls": [
+        0.07228511257800607,
+        0.1108840564360832,
+        0.01810189636764975
+      ],
+      "attempts": 4,
+      "walk_vx_range": [
+        0.22965756762317957,
+        1.627885925088237
+      ]
+    },
+    {
+      "seed": 1,
+      "steps": [
+        [
+          1.368,
+          1,
+          0.085,
+          -101
+        ],
+        [
+          1.704,
+          0,
+          0.199,
+          -288
+        ],
+        [
+          2.052,
+          1,
+          0.502,
+          -113
+        ]
+      ],
+      "n_steps": 3,
+      "end_s": 2.7719999999999163,
+      "fell": true,
+      "forward_fall": true,
+      "scuff_count": 4,
+      "score": 24.10496885246234,
+      "protected_shortfalls": [
+        0.07406078177198441,
+        0.11093390948223172,
+        -0.008677100278091765
+      ],
+      "attempts": 3,
+      "walk_vx_range": [
+        0.22280938056967597,
+        0.7854086078400719
+      ]
+    },
+    {
+      "seed": 2,
+      "steps": [
+        [
+          1.716,
+          1,
+          0.095,
+          -96
+        ],
+        [
+          2.028,
+          0,
+          0.201,
+          -296
+        ],
+        [
+          2.34,
+          1,
+          0.386,
+          -145
+        ],
+        [
+          3.252,
+          0,
+          0.435,
+          -538
+        ]
+      ],
+      "n_steps": 4,
+      "end_s": 3.491999999999837,
+      "fell": true,
+      "forward_fall": true,
+      "scuff_count": 11,
+      "score": 29.41742678423542,
+      "protected_shortfalls": [
+        0.0676858030636649,
+        0.11859932894603475,
+        0.026408228968989866,
+        0.538161339731156
+      ],
+      "attempts": 4,
+      "walk_vx_range": [
+        0.2225031378336817,
+        1.2931088841776803
+      ]
+    },
+    {
+      "seed": 3,
+      "steps": [
+        [
+          1.548,
+          1,
+          0.094,
+          -99
+        ],
+        [
+          1.86,
+          0,
+          0.201,
+          -310
+        ],
+        [
+          2.172,
+          1,
+          0.406,
+          -206
+        ]
+      ],
+      "n_steps": 3,
+      "end_s": 3.1799999999998714,
+      "fell": true,
+      "forward_fall": true,
+      "scuff_count": 7,
+      "score": 22.753136757954888,
+      "protected_shortfalls": [
+        0.0707092263141843,
+        0.12631185551237775,
+        0.057798213865573156
+      ],
+      "attempts": 4,
+      "walk_vx_range": [
+        0.22657164484531717,
+        1.640057807871172
+      ]
+    },
+    {
+      "seed": 4,
+      "steps": [
+        [
+          1.488,
+          1,
+          0.093,
+          -98
+        ],
+        [
+          1.8,
+          0,
+          0.191,
+          -241
+        ],
+        [
+          2.124,
+          1,
+          0.415,
+          -105
+        ]
+      ],
+      "n_steps": 3,
+      "end_s": 3.227999999999866,
+      "fell": true,
+      "forward_fall": true,
+      "scuff_count": 7,
+      "score": 22.91942509647162,
+      "protected_shortfalls": [
+        0.06837520082969645,
+        0.09220293676717489,
+        -0.006735198241748119
+      ],
+      "attempts": 4,
+      "walk_vx_range": [
+        0.21557695797211412,
+        1.6413471263950548
+      ]
+    },
+    {
+      "seed": 5,
+      "steps": [
+        [
+          1.62,
+          1,
+          0.091,
+          -99
+        ],
+        [
+          1.932,
+          0,
+          0.197,
+          -300
+        ],
+        [
+          2.256,
+          1,
+          0.424,
+          -192
+        ]
+      ],
+      "n_steps": 3,
+      "end_s": 3.1319999999998767,
+      "fell": true,
+      "forward_fall": true,
+      "scuff_count": 8,
+      "score": 23.31216406839131,
+      "protected_shortfalls": [
+        0.07488165912418243,
+        0.12067381703863048,
+        0.04991127080169222
+      ],
+      "attempts": 4,
+      "walk_vx_range": [
+        0.23274671603465738,
+        1.6389957003253113
+      ]
+    }
+  ],
+  "selected": [
+    {
+      "seed": 0,
+      "fell": true,
+      "end_s": 3.2879999999998595,
+      "n_steps": 3,
+      "forward_fall": true,
+      "scuff_count": 7,
+      "reach_events": [
+        {
+          "t": 1.5120000000000011,
+          "side": 1,
+          "phase": "swing",
+          "swing_s": 0.2520000000000002,
+          "crossing": false,
+          "planned_descent": true,
+          "scuff": false,
+          "tip_x": 0.08246076652681561,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.1628314557661823,
+          "predicted_capture_x": 0.19432678427918346,
+          "clearance_m": 0.00595876371936457,
+          "shortfall_m": 0.08037068923936669,
+          "goal_gap_m": 0.08025473278972967,
+          "tip_vx": 1.0948301973972554,
+          "capture_vx": 0.4857647799855846
+        },
+        {
+          "t": 1.5480000000000012,
+          "side": 1,
+          "phase": "plant",
+          "swing_s": 0.28800000000000026,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.0935969522679484,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.16588206484595447,
+          "predicted_capture_x": 0.19432678427918346,
+          "clearance_m": -0.001095501098617089,
+          "shortfall_m": 0.07228511257800607,
+          "goal_gap_m": 0.06911854704859688,
+          "tip_vx": 0.1292080569828499,
+          "capture_vx": 0.12452081928076182
+        },
+        {
+          "t": 1.8600000000000014,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.20400000000000018,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.20111663908218466,
+          "goal_x": 0.4471162003044259,
+          "capture_x": 0.3018405198670139,
+          "predicted_capture_x": 0.45437724300161314,
+          "clearance_m": -0.0038914113784584738,
+          "shortfall_m": 0.10072388078482922,
+          "goal_gap_m": 0.24599956122224123,
+          "tip_vx": 1.045415228186155,
+          "capture_vx": -1.978974568991023
+        },
+        {
+          "t": 1.9440000000000015,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.02400000000000002,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.10998450508323843,
+          "goal_x": 0.5512156237117097,
+          "capture_x": 0.3123506871881434,
+          "predicted_capture_x": 0.5257361161065536,
+          "clearance_m": -0.0014395433941851478,
+          "shortfall_m": 0.20236618210490498,
+          "goal_gap_m": 0.4412311186284713,
+          "tip_vx": 0.23517591840150692,
+          "capture_vx": -0.9535201702013515
+        },
+        {
+          "t": 2.183999999999981,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.2639999999999796,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.44723672349565813,
+          "goal_x": 0.5520473121867733,
+          "capture_x": 0.4462955050912374,
+          "predicted_capture_x": 0.5610706260392173,
+          "clearance_m": -0.00323495411613137,
+          "shortfall_m": -0.0009412184044207406,
+          "goal_gap_m": 0.10481058869111515,
+          "tip_vx": 1.1063790064363808,
+          "capture_vx": -2.214219629904769
+        },
+        {
+          "t": 2.3159999999999665,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.011999999999998678,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.22212805671682084,
+          "goal_x": 0.5827762956638964,
+          "capture_x": 0.4675865651381165,
+          "predicted_capture_x": 0.505586033237851,
+          "clearance_m": -0.003334785538962024,
+          "shortfall_m": 0.24545850842129563,
+          "goal_gap_m": 0.3606482389470756,
+          "tip_vx": 0.16330028166669455,
+          "capture_vx": -0.16506780259041995
+        },
+        {
+          "t": 2.4959999999999467,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.19199999999997885,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.34000837894059105,
+          "goal_x": 0.6612517873651371,
+          "capture_x": 0.5270375926396749,
+          "predicted_capture_x": 0.5908898026643478,
+          "clearance_m": -0.0031709949157685303,
+          "shortfall_m": 0.18702921369908382,
+          "goal_gap_m": 0.3212434084245461,
+          "tip_vx": 0.9413094215873146,
+          "capture_vx": -1.8745244827172372
+        },
+        {
+          "t": 2.603999999999935,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.29999999999996696,
+          "crossing": false,
+          "planned_descent": true,
+          "scuff": false,
+          "tip_x": 0.33941915208495305,
+          "goal_x": 0.6903244121054698,
+          "capture_x": 0.5693082896444165,
+          "predicted_capture_x": 0.6121725359370587,
+          "clearance_m": -0.005959866341255646,
+          "shortfall_m": 0.22988913755946344,
+          "goal_gap_m": 0.35090526002051675,
+          "tip_vx": -0.00468322059258245,
+          "capture_vx": 0.415642520495825
+        },
+        {
+          "t": 2.675999999999927,
+          "side": 0,
+          "phase": "ms_plant",
+          "swing_s": 0.37199999999995903,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.3375131144724056,
+          "goal_x": 0.6903244121054698,
+          "capture_x": 0.6084552648597177,
+          "predicted_capture_x": 0.6332058685249333,
+          "clearance_m": -0.00021040746511899813,
+          "shortfall_m": 0.27094215038731206,
+          "goal_gap_m": 0.3528112976330642,
+          "tip_vx": -0.10075618611760742,
+          "capture_vx": 0.4995868032377407
+        }
+      ],
+      "attempts": 4,
+      "protected_shortfalls": [
+        0.07228511257800607,
+        0.10072388078482922,
+        -0.0009412184044207406
+      ],
+      "catch_com_x": [
+        0.07855121320985521,
+        0.1764244354292586,
+        0.302171314925313
+      ],
+      "com_displacement_xy": [
+        1.0614896482305476,
+        -0.05895560556571122
+      ],
+      "back_tilt_deg": 0.0,
+      "tilt_fail": false,
+      "steps": [
+        [
+          1.548,
+          1,
+          0.094,
+          -101
+        ],
+        [
+          1.86,
+          0,
+          0.201,
+          -253
+        ],
+        [
+          2.184,
+          1,
+          0.447,
+          -114
+        ]
+      ],
+      "peak_vx": 1.6515198185232993,
+      "peak_strap_N": 521.134089196642,
+      "phase_end": "ms_plant",
+      "arcs": [
+        [
+          1.656,
+          0,
+          16.6,
+          1.472,
+          0.097
+        ],
+        [
+          1.92,
+          1,
+          21.7,
+          1.472,
+          0.134
+        ],
+        [
+          2.304,
+          0,
+          13.8,
+          1.472,
+          0.08
+        ]
+      ],
+      "releases": [
+        {
+          "t": 1.6560000000000012,
+          "stance": 1,
+          "stance_N": 497.38108551913905,
+          "trailing_N": 42.37309382033193
+        },
+        {
+          "t": 1.9200000000000015,
+          "stance": 0,
+          "stance_N": 773.0143122617558,
+          "trailing_N": 0.0
+        },
+        {
+          "t": 2.303999999999968,
+          "stance": 1,
+          "stance_N": 479.7205765921796,
+          "trailing_N": 0.0
+        }
+      ],
+      "rejected_contacts": [
+        {
+          "t": 2.4959999999999467,
+          "side": 0,
+          "advance_m": -0.10780952598605881
+        },
+        {
+          "t": 2.675999999999927,
+          "side": 0,
+          "advance_m": -0.057056710428569635
+        }
+      ],
+      "slip_mm": [
+        18.346387472342013,
+        19.262945987219403
+      ],
+      "walk_vx_range": [
+        0.22915431261007743,
+        1.6515198185232993
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "over_speed": 0.09957687816647567,
+      "score": 23.32441762964577
+    },
+    {
+      "seed": 1,
+      "fell": true,
+      "end_s": 2.7719999999999163,
+      "n_steps": 3,
+      "forward_fall": true,
+      "scuff_count": 4,
+      "reach_events": [
+        {
+          "t": 1.332000000000001,
+          "side": 1,
+          "phase": "swing",
+          "swing_s": 0.2520000000000002,
+          "crossing": false,
+          "planned_descent": true,
+          "scuff": false,
+          "tip_x": 0.07361489361577239,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.15591330808599918,
+          "predicted_capture_x": 0.18603849022400917,
+          "clearance_m": 0.005960859887044891,
+          "shortfall_m": 0.08229841447022679,
+          "goal_gap_m": 0.08910060570077288,
+          "tip_vx": 1.0490880948287677,
+          "capture_vx": 0.4712135407550079
+        },
+        {
+          "t": 1.368000000000001,
+          "side": 1,
+          "phase": "plant",
+          "swing_s": 0.28800000000000026,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.0848622948623935,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.1589230766343779,
+          "predicted_capture_x": 0.18603849022400917,
+          "clearance_m": -0.001190200022481467,
+          "shortfall_m": 0.07406078177198441,
+          "goal_gap_m": 0.07785320445415178,
+          "tip_vx": 0.18414741629860215,
+          "capture_vx": 0.1057190187258004
+        },
+        {
+          "t": 1.7160000000000013,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.20400000000000018,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.20011291128288625,
+          "goal_x": 0.4386118238508111,
+          "capture_x": 0.3125130345948328,
+          "predicted_capture_x": 0.4793381439210414,
+          "clearance_m": -0.003432834704446084,
+          "shortfall_m": 0.11240012331194657,
+          "goal_gap_m": 0.23849891256792485,
+          "tip_vx": 1.0078796410478421,
+          "capture_vx": -1.8209937966921064
+        },
+        {
+          "t": 1.8000000000000014,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.02400000000000002,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.10710065803134639,
+          "goal_x": 0.5502163726309004,
+          "capture_x": 0.32445748185244966,
+          "predicted_capture_x": 0.5630072387989699,
+          "clearance_m": -0.001289066518405966,
+          "shortfall_m": 0.21735682382110327,
+          "goal_gap_m": 0.443115714599554,
+          "tip_vx": 0.4962066435869508,
+          "capture_vx": -0.9835551374796674
+        },
+        {
+          "t": 2.075999999999993,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.2999999999999916,
+          "crossing": true,
+          "planned_descent": true,
+          "scuff": true,
+          "tip_x": 0.5235089288771122,
+          "goal_x": 0.551512468183387,
+          "capture_x": 0.5039123333942572,
+          "predicted_capture_x": 0.605615876011638,
+          "clearance_m": -0.002432062370832464,
+          "shortfall_m": -0.019596595482854973,
+          "goal_gap_m": 0.02800353930627475,
+          "tip_vx": 0.9673562430903793,
+          "capture_vx": -1.8968894423401734
+        }
+      ],
+      "attempts": 3,
+      "protected_shortfalls": [
+        0.07406078177198441,
+        0.11240012331194657,
+        -0.019596595482854973
+      ],
+      "catch_com_x": [
+        0.07461745817214563,
+        0.18260692315090762,
+        0.3348241818321589
+      ],
+      "com_displacement_xy": [
+        0.6852895096674338,
+        0.40621760906665877
+      ],
+      "back_tilt_deg": 0.0,
+      "tilt_fail": false,
+      "steps": [
+        [
+          1.368,
+          1,
+          0.085,
+          -101
+        ],
+        [
+          1.716,
+          0,
+          0.2,
+          -279
+        ],
+        [
+          2.076,
+          1,
+          0.524,
+          -82
+        ]
+      ],
+      "peak_vx": 0.9471751213295695,
+      "peak_strap_N": 608.9867603407318,
+      "phase_end": "ms_pickup",
+      "arcs": [
+        [
+          1.512,
+          0,
+          17.2,
+          1.472,
+          0.1
+        ],
+        [
+          1.776,
+          1,
+          22.8,
+          1.472,
+          0.143
+        ]
+      ],
+      "releases": [
+        {
+          "t": 1.5120000000000011,
+          "stance": 1,
+          "stance_N": 597.4519311181632,
+          "trailing_N": 22.451077423891544
+        },
+        {
+          "t": 1.7760000000000014,
+          "stance": 0,
+          "stance_N": 845.3272978944932,
+          "trailing_N": 0.0
+        }
+      ],
+      "rejected_contacts": [],
+      "slip_mm": [
+        11.91542701413967,
+        14.843337065435117
+      ],
+      "walk_vx_range": [
+        0.22222098906787818,
+        0.9471751213295695
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "over_speed": 0.013666088667408198,
+      "score": 24.254677704964827
+    },
+    {
+      "seed": 2,
+      "fell": true,
+      "end_s": 4.091999999999771,
+      "n_steps": 6,
+      "forward_fall": true,
+      "scuff_count": 13,
+      "reach_events": [
+        {
+          "t": 1.6800000000000013,
+          "side": 1,
+          "phase": "swing",
+          "swing_s": 0.2520000000000002,
+          "crossing": false,
+          "planned_descent": true,
+          "scuff": false,
+          "tip_x": 0.08426852039685334,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.16030243720609239,
+          "predicted_capture_x": 0.19137112682707696,
+          "clearance_m": 0.005226340138949206,
+          "shortfall_m": 0.07603391680923904,
+          "goal_gap_m": 0.07844697891969193,
+          "tip_vx": 1.1240998359631391,
+          "capture_vx": 0.48029625313774227
+        },
+        {
+          "t": 1.7160000000000013,
+          "side": 1,
+          "phase": "plant",
+          "swing_s": 0.28800000000000026,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.09514638365648376,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.16283218672014865,
+          "predicted_capture_x": 0.19137112682707696,
+          "clearance_m": -0.0017337998556583335,
+          "shortfall_m": 0.0676858030636649,
+          "goal_gap_m": 0.06756911566006152,
+          "tip_vx": 0.0757841338690177,
+          "capture_vx": 0.12436964347747176
+        },
+        {
+          "t": 1.8240000000000014,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.0,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": -0.01576946791644368,
+          "goal_x": 0.4398158176125422,
+          "capture_x": 0.19091867798944867,
+          "predicted_capture_x": 0.3908920942688884,
+          "clearance_m": -3.8886810104641484e-05,
+          "shortfall_m": 0.20668814590589235,
+          "goal_gap_m": 0.45558528552898586,
+          "tip_vx": null,
+          "capture_vx": null
+        },
+        {
+          "t": 2.0279999999999982,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.20399999999999685,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.21177770923086753,
+          "goal_x": 0.44871526029538267,
+          "capture_x": 0.29385551215860084,
+          "predicted_capture_x": 0.43925130409223245,
+          "clearance_m": -0.0021576702407086513,
+          "shortfall_m": 0.08207780292773331,
+          "goal_gap_m": 0.23693755106451514,
+          "tip_vx": 2.0613239643548846,
+          "capture_vx": -1.736177845205653
+        },
+        {
+          "t": 2.0999999999999903,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.011999999999998678,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.10516700543343149,
+          "goal_x": 0.5377518869366185,
+          "capture_x": 0.29874481042821865,
+          "predicted_capture_x": 0.4744212658752581,
+          "clearance_m": -0.001077884880856781,
+          "shortfall_m": 0.19357780499478716,
+          "goal_gap_m": 0.43258488150318697,
+          "tip_vx": 0.4296161345568605,
+          "capture_vx": -0.6153496138224323
+        },
+        {
+          "t": 2.327999999999965,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.23999999999997357,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.37057587546673154,
+          "goal_x": 0.5624550111823917,
+          "capture_x": 0.39817576750203676,
+          "predicted_capture_x": 0.5048444682352033,
+          "clearance_m": -0.003803633607162491,
+          "shortfall_m": 0.027599892035305218,
+          "goal_gap_m": 0.19187913571566018,
+          "tip_vx": 1.6570454389988907,
+          "capture_vx": -2.1554938218104676
+        },
+        {
+          "t": 2.4959999999999467,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.011999999999998678,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.22686841149785364,
+          "goal_x": 0.6084573296723547,
+          "capture_x": 0.43007893314126305,
+          "predicted_capture_x": 0.5470799900472642,
+          "clearance_m": -0.0008636732585098651,
+          "shortfall_m": 0.20321052164340941,
+          "goal_gap_m": 0.381588918174501,
+          "tip_vx": 0.11171766189165294,
+          "capture_vx": 0.21836626842987872
+        },
+        {
+          "t": 2.6879999999999256,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.20399999999997753,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.41565094237461486,
+          "goal_x": 0.6363980842579943,
+          "capture_x": 0.49022155019380875,
+          "predicted_capture_x": 0.5766604376559881,
+          "clearance_m": -0.0033289004235137233,
+          "shortfall_m": 0.07457060781919389,
+          "goal_gap_m": 0.2207471418833794,
+          "tip_vx": 1.595011123232871,
+          "capture_vx": -2.0661716230380027
+        },
+        {
+          "t": 2.819999999999911,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.011999999999998678,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.3897465216890826,
+          "goal_x": 0.7661652832909662,
+          "capture_x": 0.5208513175302641,
+          "predicted_capture_x": 0.7325276085771274,
+          "clearance_m": -0.003926770326391191,
+          "shortfall_m": 0.13110479584118157,
+          "goal_gap_m": 0.37641876160188364,
+          "tip_vx": 0.0939168988466458,
+          "capture_vx": -0.25256438395041
+        },
+        {
+          "t": 3.0239999999998886,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.2159999999999762,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.5684524280886415,
+          "goal_x": 0.7673960496056418,
+          "capture_x": 0.6460187909348339,
+          "predicted_capture_x": 0.8029016276057281,
+          "clearance_m": -0.00023594624132969658,
+          "shortfall_m": 0.07756636284619245,
+          "goal_gap_m": 0.1989436215170003,
+          "tip_vx": 2.659353231200947,
+          "capture_vx": 0.6901473186888941
+        },
+        {
+          "t": 3.419999999999845,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.2159999999999762,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.5746951421491893,
+          "goal_x": 0.9225145782289391,
+          "capture_x": 0.7779399319225277,
+          "predicted_capture_x": 0.9189045272388244,
+          "clearance_m": -0.002736181814418235,
+          "shortfall_m": 0.20324478977333849,
+          "goal_gap_m": 0.34781943607974986,
+          "tip_vx": 1.9597284542562963,
+          "capture_vx": -1.3316989689201573
+        },
+        {
+          "t": 3.5039999999998357,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.29999999999996696,
+          "crossing": false,
+          "planned_descent": true,
+          "scuff": false,
+          "tip_x": 0.5740505776798424,
+          "goal_x": 0.9218140905409433,
+          "capture_x": 0.8220127360061271,
+          "predicted_capture_x": 0.9061598919056019,
+          "clearance_m": -0.007881611850558,
+          "shortfall_m": 0.24796215832628477,
+          "goal_gap_m": 0.34776351286110097,
+          "tip_vx": -0.006830526035950998,
+          "capture_vx": 0.4580037417803019
+        },
+        {
+          "t": 3.6239999999998225,
+          "side": 0,
+          "phase": "ms_plant",
+          "swing_s": 0.41999999999995374,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.5487470086029909,
+          "goal_x": 0.9218140905409433,
+          "capture_x": 0.8920384868146849,
+          "predicted_capture_x": 0.8920384868146849,
+          "clearance_m": -0.001404898306838629,
+          "shortfall_m": 0.34329147821169403,
+          "goal_gap_m": 0.37306708193795246,
+          "tip_vx": -0.5048585588354194,
+          "capture_vx": 1.2777407788581274
+        },
+        {
+          "t": 3.7319999999998106,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.047999999999994714,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.5488730879477325,
+          "goal_x": 0.8979135197399932,
+          "capture_x": 1.0358161020351553,
+          "predicted_capture_x": 1.8781050181350984,
+          "clearance_m": -0.0051155826226909375,
+          "shortfall_m": 0.4869430140874228,
+          "goal_gap_m": 0.34904043179226074,
+          "tip_vx": 0.33377575332864834,
+          "capture_vx": -0.1224876101543524
+        },
+        {
+          "t": 3.8879999999997934,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.20399999999997753,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.5757017837926458,
+          "goal_x": 0.9053485800979381,
+          "capture_x": 1.3068176436162489,
+          "predicted_capture_x": 1.8667248824388605,
+          "clearance_m": -0.00010584295292568116,
+          "shortfall_m": 0.731115859823603,
+          "goal_gap_m": 0.32964679630529226,
+          "tip_vx": 0.6835463132662362,
+          "capture_vx": 1.386945583972459
+        },
+        {
+          "t": 3.983999999999783,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.29999999999996696,
+          "crossing": false,
+          "planned_descent": true,
+          "scuff": false,
+          "tip_x": 0.5758637611782866,
+          "goal_x": 0.908333204038365,
+          "capture_x": 1.4853403037915978,
+          "predicted_capture_x": 1.797112618936725,
+          "clearance_m": -0.0030655261147467285,
+          "shortfall_m": 0.9094765426133111,
+          "goal_gap_m": 0.3324694428600784,
+          "tip_vx": -0.013737163804346378,
+          "capture_vx": 2.063129997194144
+        }
+      ],
+      "attempts": 7,
+      "protected_shortfalls": [
+        0.0676858030636649,
+        0.08207780292773331,
+        0.027599892035305218,
+        0.07457060781919389,
+        0.07756636284619245,
+        0.34329147821169403
+      ],
+      "catch_com_x": [
+        0.07688297133535714,
+        0.17160746808287225,
+        0.27536661434348025,
+        0.39134428387010084,
+        0.49864602980077277,
+        0.7269124960883037
+      ],
+      "com_displacement_xy": [
+        1.1932145141322121,
+        0.08528680670664948
+      ],
+      "back_tilt_deg": 0.0,
+      "tilt_fail": false,
+      "steps": [
+        [
+          1.716,
+          1,
+          0.095,
+          -96
+        ],
+        [
+          2.028,
+          0,
+          0.212,
+          -227
+        ],
+        [
+          2.328,
+          1,
+          0.371,
+          -134
+        ],
+        [
+          2.688,
+          0,
+          0.416,
+          -161
+        ],
+        [
+          3.024,
+          1,
+          0.568,
+          -234
+        ],
+        [
+          3.624,
+          0,
+          0.549,
+          -343
+        ]
+      ],
+      "peak_vx": 1.4954687460186311,
+      "peak_strap_N": 791.4478231678116,
+      "phase_end": "ms_plant",
+      "arcs": [
+        [
+          1.824,
+          0,
+          16.2,
+          1.472,
+          0.094
+        ],
+        [
+          2.088,
+          1,
+          21.5,
+          1.472,
+          0.132
+        ],
+        [
+          2.484,
+          0,
+          13.1,
+          1.472,
+          0.077
+        ],
+        [
+          2.808,
+          1,
+          18.7,
+          1.472,
+          0.111
+        ],
+        [
+          3.204,
+          0,
+          19.0,
+          1.472,
+          0.113
+        ],
+        [
+          3.684,
+          1,
+          33.9,
+          1.472,
+          0.259
+        ]
+      ],
+      "releases": [
+        {
+          "t": 1.8240000000000014,
+          "stance": 1,
+          "stance_N": 510.494192270799,
+          "trailing_N": 40.26153601091251
+        },
+        {
+          "t": 2.0879999999999916,
+          "stance": 0,
+          "stance_N": 773.0458256659655,
+          "trailing_N": 0.0
+        },
+        {
+          "t": 2.483999999999948,
+          "stance": 1,
+          "stance_N": 627.2364529395645,
+          "trailing_N": 0.0
+        },
+        {
+          "t": 2.8079999999999123,
+          "stance": 0,
+          "stance_N": 490.06400804870975,
+          "trailing_N": 0.0
+        },
+        {
+          "t": 3.2039999999998687,
+          "stance": 1,
+          "stance_N": 604.4493629464463,
+          "trailing_N": 47.30317492895165
+        },
+        {
+          "t": 3.683999999999816,
+          "stance": 0,
+          "stance_N": 628.6031201269648,
+          "trailing_N": 0.0
+        }
+      ],
+      "rejected_contacts": [
+        {
+          "t": 3.419999999999845,
+          "side": 0,
+          "advance_m": 0.0021805639202501226
+        },
+        {
+          "t": 3.8879999999997934,
+          "side": 1,
+          "advance_m": 0.020353203694707722
+        }
+      ],
+      "slip_mm": [
+        26.056240835357432,
+        25.38393969959992
+      ],
+      "walk_vx_range": [
+        0.22198283603180818,
+        1.4954687460186311
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "over_speed": 0.058938973383126175,
+      "score": 40.238485878202255
+    },
+    {
+      "seed": 3,
+      "fell": true,
+      "end_s": 3.299999999999858,
+      "n_steps": 3,
+      "forward_fall": true,
+      "scuff_count": 8,
+      "reach_events": [
+        {
+          "t": 1.5120000000000011,
+          "side": 1,
+          "phase": "swing",
+          "swing_s": 0.2520000000000002,
+          "crossing": false,
+          "planned_descent": true,
+          "scuff": false,
+          "tip_x": 0.08390010124112485,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.16229487404365744,
+          "predicted_capture_x": 0.1935868608031024,
+          "clearance_m": 0.005398803883390559,
+          "shortfall_m": 0.0783947728025326,
+          "goal_gap_m": 0.07881539807542043,
+          "tip_vx": 1.0954101607772104,
+          "capture_vx": 0.48301374007597203
+        },
+        {
+          "t": 1.5480000000000012,
+          "side": 1,
+          "phase": "plant",
+          "swing_s": 0.28800000000000026,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.09445362005733737,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.16516284637152168,
+          "predicted_capture_x": 0.1935868608031024,
+          "clearance_m": -0.0015184803656715685,
+          "shortfall_m": 0.0707092263141843,
+          "goal_gap_m": 0.0682618792592079,
+          "tip_vx": 0.080067751056174,
+          "capture_vx": 0.11570954520804615
+        },
+        {
+          "t": 1.8600000000000014,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.20400000000000018,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.2103372610678993,
+          "goal_x": 0.4479422089393923,
+          "capture_x": 0.3018501343248873,
+          "predicted_capture_x": 0.4537785755864487,
+          "clearance_m": -0.0033026525535217767,
+          "shortfall_m": 0.09151287325698798,
+          "goal_gap_m": 0.237604947871493,
+          "tip_vx": 2.0038690017335496,
+          "capture_vx": -1.6987702219381444
+        },
+        {
+          "t": 1.9320000000000015,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.01200000000000001,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.1065314045444753,
+          "goal_x": 0.5604710084364668,
+          "capture_x": 0.3122686663275536,
+          "predicted_capture_x": 0.5181046292257798,
+          "clearance_m": -0.0002648998520635472,
+          "shortfall_m": 0.20573726178307833,
+          "goal_gap_m": 0.4539396038919915,
+          "tip_vx": 0.5758234945780385,
+          "capture_vx": -0.35807658109223306
+        },
+        {
+          "t": 2.1719999999999824,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.2519999999999809,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.42264104322206164,
+          "goal_x": 0.5612750445129644,
+          "capture_x": 0.42257008290816855,
+          "predicted_capture_x": 0.5327044297998267,
+          "clearance_m": -0.0032438412568040788,
+          "shortfall_m": -7.096031389308699e-05,
+          "goal_gap_m": 0.13863400129090275,
+          "tip_vx": 1.6628060071566373,
+          "capture_vx": -2.164574051330292
+        },
+        {
+          "t": 2.291999999999969,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.011999999999998678,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.22500014686421393,
+          "goal_x": 0.5236853188781879,
+          "capture_x": 0.43471888056404395,
+          "predicted_capture_x": 0.4570288613716084,
+          "clearance_m": -0.0023111193857809666,
+          "shortfall_m": 0.20971873369983002,
+          "goal_gap_m": 0.298685172013974,
+          "tip_vx": 0.3912478482907744,
+          "capture_vx": -0.2549092204284512
+        },
+        {
+          "t": 2.4719999999999493,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.19199999999997885,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.32961549670617407,
+          "goal_x": 0.6158048092808376,
+          "capture_x": 0.4929577245959276,
+          "predicted_capture_x": 0.5529523785740411,
+          "clearance_m": -0.004699529547512047,
+          "shortfall_m": 0.16334222788975356,
+          "goal_gap_m": 0.2861893125746635,
+          "tip_vx": 0.883191865613503,
+          "capture_vx": -1.735620597890269
+        },
+        {
+          "t": 2.5799999999999375,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.29999999999996696,
+          "crossing": false,
+          "planned_descent": true,
+          "scuff": false,
+          "tip_x": 0.3290241689994292,
+          "goal_x": 0.6314189730789878,
+          "capture_x": 0.527664308267532,
+          "predicted_capture_x": 0.5656149841694812,
+          "clearance_m": -0.005191236693403687,
+          "shortfall_m": 0.19864013926810276,
+          "goal_gap_m": 0.30239480407955854,
+          "tip_vx": -0.005269825756489106,
+          "capture_vx": 0.4085287617737175
+        },
+        {
+          "t": 2.999999999999891,
+          "side": 0,
+          "phase": "ms_plant",
+          "swing_s": 0.7199999999999207,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.3304140642682831,
+          "goal_x": 0.6314189730789878,
+          "capture_x": 0.961236545528144,
+          "predicted_capture_x": 0.961236545528144,
+          "clearance_m": -0.00010068308633923509,
+          "shortfall_m": 0.6308224812598608,
+          "goal_gap_m": 0.30100490881070463,
+          "tip_vx": 0.18948796986320807,
+          "capture_vx": 1.0291852049643506
+        },
+        {
+          "t": 3.119999999999878,
+          "side": 0,
+          "phase": "ms_plant",
+          "swing_s": 0.8399999999999075,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.3266675829659451,
+          "goal_x": 0.6314189730789878,
+          "capture_x": 1.1928887084588338,
+          "predicted_capture_x": 1.1928887084588338,
+          "clearance_m": -9.464322671901351e-05,
+          "shortfall_m": 0.8662211254928887,
+          "goal_gap_m": 0.30475139011304264,
+          "tip_vx": 0.27647634438664925,
+          "capture_vx": 2.2860080051177754
+        }
+      ],
+      "attempts": 4,
+      "protected_shortfalls": [
+        0.0707092263141843,
+        0.09151287325698798,
+        -7.096031389308699e-05
+      ],
+      "catch_com_x": [
+        0.07857766468002814,
+        0.1752939742790901,
+        0.2903561783981594
+      ],
+      "com_displacement_xy": [
+        1.0304109827188062,
+        -0.12388100080299147
+      ],
+      "back_tilt_deg": 0.0,
+      "tilt_fail": false,
+      "steps": [
+        [
+          1.548,
+          1,
+          0.094,
+          -99
+        ],
+        [
+          1.86,
+          0,
+          0.21,
+          -243
+        ],
+        [
+          2.172,
+          1,
+          0.423,
+          -110
+        ]
+      ],
+      "peak_vx": 1.6225665379635204,
+      "peak_strap_N": 565.284522588956,
+      "phase_end": "ms_plant",
+      "arcs": [
+        [
+          1.656,
+          0,
+          16.6,
+          1.472,
+          0.097
+        ],
+        [
+          1.92,
+          1,
+          21.5,
+          1.472,
+          0.132
+        ],
+        [
+          2.28,
+          0,
+          12.9,
+          1.472,
+          0.076
+        ]
+      ],
+      "releases": [
+        {
+          "t": 1.6560000000000012,
+          "stance": 1,
+          "stance_N": 502.2311785223411,
+          "trailing_N": 42.91901281228893
+        },
+        {
+          "t": 1.9200000000000015,
+          "stance": 0,
+          "stance_N": 785.2389960858975,
+          "trailing_N": 0.0
+        },
+        {
+          "t": 2.2799999999999705,
+          "stance": 1,
+          "stance_N": 464.67576737827324,
+          "trailing_N": 0.0
+        }
+      ],
+      "rejected_contacts": [
+        {
+          "t": 2.4719999999999493,
+          "side": 0,
+          "advance_m": -0.0889085042839356
+        },
+        {
+          "t": 2.999999999999891,
+          "side": 0,
+          "advance_m": -0.006771401168442326
+        },
+        {
+          "t": 3.119999999999878,
+          "side": 0,
+          "advance_m": -0.010645751916158797
+        }
+      ],
+      "slip_mm": [
+        18.085621853261614,
+        19.073929031548133
+      ],
+      "walk_vx_range": [
+        0.22605653204579435,
+        1.6225665379635204
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "over_speed": 0.09439561620652702,
+      "score": 23.017859556153766
+    },
+    {
+      "seed": 4,
+      "fell": true,
+      "end_s": 3.0359999999998872,
+      "n_steps": 3,
+      "forward_fall": true,
+      "scuff_count": 4,
+      "reach_events": [
+        {
+          "t": 1.464000000000001,
+          "side": 1,
+          "phase": "swing",
+          "swing_s": 0.2520000000000002,
+          "crossing": false,
+          "planned_descent": true,
+          "scuff": false,
+          "tip_x": 0.08324685053729092,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.16003934303723655,
+          "predicted_capture_x": 0.19069575877860018,
+          "clearance_m": 0.004672824014357226,
+          "shortfall_m": 0.07679249249994563,
+          "goal_gap_m": 0.07946864877925436,
+          "tip_vx": 1.0976324094091179,
+          "capture_vx": 0.4765290845790619
+        },
+        {
+          "t": 1.488000000000001,
+          "side": 1,
+          "phase": "plant",
+          "swing_s": 0.27600000000000025,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.09289968900308998,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.16127488983278643,
+          "predicted_capture_x": 0.19069575877860018,
+          "clearance_m": -4.097715592219289e-05,
+          "shortfall_m": 0.06837520082969645,
+          "goal_gap_m": 0.0698158103134553,
+          "tip_vx": 0.22261238719839055,
+          "capture_vx": 0.21164856890192021
+        },
+        {
+          "t": 1.8360000000000014,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.20400000000000018,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.2110306998006858,
+          "goal_x": 0.44670822346905126,
+          "capture_x": 0.29597660274240506,
+          "predicted_capture_x": 0.44444819450855744,
+          "clearance_m": -0.003769368585726938,
+          "shortfall_m": 0.08494590294171925,
+          "goal_gap_m": 0.23567752366836545,
+          "tip_vx": 1.496977147827292,
+          "capture_vx": -1.8630402676609343
+        },
+        {
+          "t": 1.9200000000000015,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.02400000000000002,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.11130330612712791,
+          "goal_x": 0.5126369907810793,
+          "capture_x": 0.29624230856635053,
+          "predicted_capture_x": 0.45961647237071895,
+          "clearance_m": -0.0021209547320952572,
+          "shortfall_m": 0.18493900243922262,
+          "goal_gap_m": 0.40133368465395136,
+          "tip_vx": 0.2599652290427947,
+          "capture_vx": -1.0917924628083866
+        },
+        {
+          "t": 2.1719999999999824,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.2759999999999809,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.46890074792979125,
+          "goal_x": 0.5619556717690632,
+          "capture_x": 0.421783689762704,
+          "predicted_capture_x": 0.5099786728541194,
+          "clearance_m": -0.0022287116770482764,
+          "shortfall_m": -0.04711705816708728,
+          "goal_gap_m": 0.093054923839272,
+          "tip_vx": 1.0964613159333239,
+          "capture_vx": -2.321959883192667
+        }
+      ],
+      "attempts": 3,
+      "protected_shortfalls": [
+        0.06837520082969645,
+        0.08494590294171925,
+        -0.04711705816708728
+      ],
+      "catch_com_x": [
+        0.0744306596262279,
+        0.17636361616478805,
+        0.2945655399913477
+      ],
+      "com_displacement_xy": [
+        0.6726275582517218,
+        0.4743156416876853
+      ],
+      "back_tilt_deg": 0.0,
+      "tilt_fail": false,
+      "steps": [
+        [
+          1.488,
+          1,
+          0.093,
+          -98
+        ],
+        [
+          1.836,
+          0,
+          0.211,
+          -233
+        ],
+        [
+          2.172,
+          1,
+          0.469,
+          -41
+        ]
+      ],
+      "peak_vx": 0.9859307758404129,
+      "peak_strap_N": 566.6091467729206,
+      "phase_end": "ms_pickup",
+      "arcs": [
+        [
+          1.632,
+          0,
+          16.8,
+          1.472,
+          0.098
+        ],
+        [
+          1.896,
+          1,
+          22.2,
+          1.472,
+          0.138
+        ]
+      ],
+      "releases": [
+        {
+          "t": 1.6320000000000012,
+          "stance": 1,
+          "stance_N": 602.6689574333361,
+          "trailing_N": 23.543361082169234
+        },
+        {
+          "t": 1.8960000000000015,
+          "stance": 0,
+          "stance_N": 848.4215996948171,
+          "trailing_N": 0.0
+        }
+      ],
+      "rejected_contacts": [],
+      "slip_mm": [
+        12.834562718455288,
+        16.89411982142306
+      ],
+      "walk_vx_range": [
+        0.21509754095401187,
+        0.9859307758404129
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "over_speed": 0.01674686087239521,
+      "score": 24.21064286014826
+    },
+    {
+      "seed": 5,
+      "fell": true,
+      "end_s": 3.1799999999998714,
+      "n_steps": 3,
+      "forward_fall": true,
+      "scuff_count": 7,
+      "reach_events": [
+        {
+          "t": 1.5720000000000012,
+          "side": 1,
+          "phase": "swing",
+          "swing_s": 0.2520000000000002,
+          "crossing": false,
+          "planned_descent": true,
+          "scuff": false,
+          "tip_x": 0.07735607529334021,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.15866570785774078,
+          "predicted_capture_x": 0.1893702488197138,
+          "clearance_m": 0.00763984266070852,
+          "shortfall_m": 0.08130963256440057,
+          "goal_gap_m": 0.08535942402320507,
+          "tip_vx": 1.0879899968249895,
+          "capture_vx": 0.4771487915163048
+        },
+        {
+          "t": 1.6200000000000012,
+          "side": 1,
+          "phase": "plant",
+          "swing_s": 0.30000000000000027,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.09065392073507084,
+          "goal_x": 0.16271549931654528,
+          "capture_x": 0.16553557985925327,
+          "predicted_capture_x": 0.1893702488197138,
+          "clearance_m": -0.002254105041950869,
+          "shortfall_m": 0.07488165912418243,
+          "goal_gap_m": 0.07206157858147444,
+          "tip_vx": 0.0467256105847376,
+          "capture_vx": 0.11393307861755111
+        },
+        {
+          "t": 1.9320000000000015,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.20400000000000018,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.20306944615741998,
+          "goal_x": 0.4443429221312728,
+          "capture_x": 0.3108552331428408,
+          "predicted_capture_x": 0.4721749948133986,
+          "clearance_m": -0.003968080056508481,
+          "shortfall_m": 0.10778578698542082,
+          "goal_gap_m": 0.24127347597385282,
+          "tip_vx": 1.4856042874830213,
+          "capture_vx": -1.772688186060322
+        },
+        {
+          "t": 2.0159999999999996,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.023999999999998023,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.10840667809148652,
+          "goal_x": 0.5532043469431069,
+          "capture_x": 0.32101064699340404,
+          "predicted_capture_x": 0.5472052167284037,
+          "clearance_m": -0.0016891784811365641,
+          "shortfall_m": 0.21260396890191752,
+          "goal_gap_m": 0.4447976688516204,
+          "tip_vx": 0.2533891939010085,
+          "capture_vx": -1.0192827858179732
+        },
+        {
+          "t": 2.2439999999999745,
+          "side": 1,
+          "phase": "ms_swing",
+          "swing_s": 0.2519999999999729,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.426986178538769,
+          "goal_x": 0.5540303563757776,
+          "capture_x": 0.48793422227465655,
+          "predicted_capture_x": 0.6359148236568313,
+          "clearance_m": -0.00043350246997173394,
+          "shortfall_m": 0.060948043735887525,
+          "goal_gap_m": 0.12704417783700855,
+          "tip_vx": 3.0201128507933945,
+          "capture_vx": 0.7843730825513441
+        },
+        {
+          "t": 2.3639999999999612,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.011999999999998678,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.21840286411513626,
+          "goal_x": 0.6763379410923829,
+          "capture_x": 0.4815831510180549,
+          "predicted_capture_x": 0.5869448122095309,
+          "clearance_m": -0.0028180553294047984,
+          "shortfall_m": 0.2631802869029186,
+          "goal_gap_m": 0.4579350769772466,
+          "tip_vx": 0.3994479282193713,
+          "capture_vx": -0.14918220084584946
+        },
+        {
+          "t": 2.5439999999999414,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.19199999999997885,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.3341540259825792,
+          "goal_x": 0.767519119987196,
+          "capture_x": 0.5728387711709089,
+          "predicted_capture_x": 0.6980286485189202,
+          "clearance_m": -0.0024611442042250277,
+          "shortfall_m": 0.23868474518832966,
+          "goal_gap_m": 0.4333650940046168,
+          "tip_vx": 2.362028525033344,
+          "capture_vx": -0.9758951558670331
+        },
+        {
+          "t": 2.6519999999999295,
+          "side": 0,
+          "phase": "ms_swing",
+          "swing_s": 0.29999999999996696,
+          "crossing": false,
+          "planned_descent": true,
+          "scuff": false,
+          "tip_x": 0.33418574261190825,
+          "goal_x": 0.7578353265658081,
+          "capture_x": 0.635977612634572,
+          "predicted_capture_x": 0.7127067431116683,
+          "clearance_m": -0.007246203567767593,
+          "shortfall_m": 0.3017918700226637,
+          "goal_gap_m": 0.42364958395389984,
+          "tip_vx": -0.002781352477860017,
+          "capture_vx": 0.5046791860428003
+        },
+        {
+          "t": 2.8079999999999123,
+          "side": 0,
+          "phase": "ms_plant",
+          "swing_s": 0.4559999999999498,
+          "crossing": true,
+          "planned_descent": false,
+          "scuff": true,
+          "tip_x": 0.2558299746209772,
+          "goal_x": 0.7578353265658081,
+          "capture_x": 0.7317430088851723,
+          "predicted_capture_x": 0.7317430088851723,
+          "clearance_m": -0.0030148842156820545,
+          "shortfall_m": 0.4759130342641951,
+          "goal_gap_m": 0.5020053519448309,
+          "tip_vx": -0.6205257224658838,
+          "capture_vx": 2.0899039338047496
+        }
+      ],
+      "attempts": 4,
+      "protected_shortfalls": [
+        0.07488165912418243,
+        0.10778578698542082,
+        0.060948043735887525
+      ],
+      "catch_com_x": [
+        0.07909557935044068,
+        0.17932436917667885,
+        0.3044469853072331
+      ],
+      "com_displacement_xy": [
+        0.9743223362273923,
+        -0.01033661768469731
+      ],
+      "back_tilt_deg": 0.0,
+      "tilt_fail": false,
+      "steps": [
+        [
+          1.62,
+          1,
+          0.091,
+          -99
+        ],
+        [
+          1.932,
+          0,
+          0.203,
+          -269
+        ],
+        [
+          2.244,
+          1,
+          0.427,
+          -209
+        ]
+      ],
+      "peak_vx": 1.5737561531156166,
+      "peak_strap_N": 526.2027811718917,
+      "phase_end": "ms_plant",
+      "arcs": [
+        [
+          1.728,
+          0,
+          16.6,
+          1.472,
+          0.097
+        ],
+        [
+          1.992,
+          1,
+          22.1,
+          1.472,
+          0.137
+        ],
+        [
+          2.352,
+          0,
+          14.7,
+          1.472,
+          0.086
+        ]
+      ],
+      "releases": [
+        {
+          "t": 1.7280000000000013,
+          "stance": 1,
+          "stance_N": 503.34701042747605,
+          "trailing_N": 43.28940907203544
+        },
+        {
+          "t": 1.9920000000000015,
+          "stance": 0,
+          "stance_N": 796.4688994522166,
+          "trailing_N": 0.0
+        },
+        {
+          "t": 2.3519999999999626,
+          "stance": 1,
+          "stance_N": 450.64974528170745,
+          "trailing_N": 0.0
+        }
+      ],
+      "rejected_contacts": [
+        {
+          "t": 2.5439999999999414,
+          "side": 0,
+          "advance_m": -0.08336509400461689
+        },
+        {
+          "t": 2.8079999999999123,
+          "side": 0,
+          "advance_m": -0.0541083222001259
+        }
+      ],
+      "slip_mm": [
+        14.953382547916965,
+        16.637007931301873
+      ],
+      "walk_vx_range": [
+        0.23202999442990493,
+        1.5737561531156166
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "over_speed": 0.09029525120001268,
+      "score": 23.479667016939437
+    }
+  ],
+  "selected_without_shaping": [
+    {
+      "seed": 0,
+      "steps": [
+        [
+          1.548,
+          1,
+          0.094,
+          -101
+        ],
+        [
+          1.86,
+          0,
+          0.195,
+          -256
+        ],
+        [
+          2.184,
+          1,
+          0.454,
+          -123
+        ]
+      ],
+      "n_steps": 3,
+      "end_s": 3.2039999999998687,
+      "fell": true,
+      "forward_fall": true,
+      "scuff_count": 7,
+      "score": 23.376172348835482,
+      "protected_shortfalls": [
+        0.07228511257800607,
+        0.10490069202068392,
+        0.0013339509987884135
+      ],
+      "attempts": 4,
+      "walk_vx_range": [
+        0.22915431261007743,
+        1.647025786283324
+      ]
+    },
+    {
+      "seed": 1,
+      "steps": [
+        [
+          1.368,
+          1,
+          0.085,
+          -101
+        ],
+        [
+          1.716,
+          0,
+          0.201,
+          -278
+        ],
+        [
+          2.076,
+          1,
+          0.52,
+          -82
+        ]
+      ],
+      "n_steps": 3,
+      "end_s": 2.7719999999999163,
+      "fell": true,
+      "forward_fall": true,
+      "scuff_count": 4,
+      "score": 24.21997029573809,
+      "protected_shortfalls": [
+        0.07406078177198441,
+        0.11146277582854344,
+        -0.01882914440619865
+      ],
+      "attempts": 3,
+      "walk_vx_range": [
+        0.22222098906787818,
+        0.9646435160711364
+      ]
+    },
+    {
+      "seed": 2,
+      "steps": [
+        [
+          1.716,
+          1,
+          0.095,
+          -96
+        ],
+        [
+          2.028,
+          0,
+          0.203,
+          -231
+        ],
+        [
+          2.328,
+          1,
+          0.379,
+          -148
+        ],
+        [
+          3.276,
+          0,
+          0.428,
+          -582
+        ]
+      ],
+      "n_steps": 4,
+      "end_s": 3.5039999999998357,
+      "fell": true,
+      "forward_fall": true,
+      "scuff_count": 12,
+      "score": 29.412324552154338,
+      "protected_shortfalls": [
+        0.0676858030636649,
+        0.08810459911739768,
+        0.030006426996171176,
+        0.5816428113763719
+      ],
+      "attempts": 4,
+      "walk_vx_range": [
+        0.22198283603180818,
+        1.293068100471521
+      ]
+    },
+    {
+      "seed": 3,
+      "steps": [
+        [
+          1.548,
+          1,
+          0.094,
+          -99
+        ],
+        [
+          1.86,
+          0,
+          0.203,
+          -247
+        ],
+        [
+          2.172,
+          1,
+          0.411,
+          -138
+        ]
+      ],
+      "n_steps": 3,
+      "end_s": 3.1799999999998714,
+      "fell": true,
+      "forward_fall": true,
+      "scuff_count": 7,
+      "score": 22.904366064773967,
+      "protected_shortfalls": [
+        0.0707092263141843,
+        0.09687314533286345,
+        0.01965819637373678
+      ],
+      "attempts": 4,
+      "walk_vx_range": [
+        0.22605653204579435,
+        1.6067178353729585
+      ]
+    },
+    {
+      "seed": 4,
+      "steps": [
+        [
+          1.488,
+          1,
+          0.093,
+          -98
+        ],
+        [
+          1.836,
+          0,
+          0.202,
+          -239
+        ],
+        [
+          2.16,
+          1,
+          0.428,
+          -111
+        ]
+      ],
+      "n_steps": 3,
+      "end_s": 2.8679999999999057,
+      "fell": true,
+      "forward_fall": true,
+      "scuff_count": 5,
+      "score": 23.727646255385917,
+      "protected_shortfalls": [
+        0.06837520082969645,
+        0.09236075253710796,
+        0.003224623335341348
+      ],
+      "attempts": 4,
+      "walk_vx_range": [
+        0.21509754095401187,
+        0.695919897162856
+      ]
+    },
+    {
+      "seed": 5,
+      "steps": [
+        [
+          1.62,
+          1,
+          0.091,
+          -99
+        ],
+        [
+          1.932,
+          0,
+          0.199,
+          -271
+        ],
+        [
+          2.256,
+          1,
+          0.438,
+          -151
+        ]
+      ],
+      "n_steps": 3,
+      "end_s": 3.19199999999987,
+      "fell": true,
+      "forward_fall": true,
+      "scuff_count": 7,
+      "score": 23.55856940622732,
+      "protected_shortfalls": [
+        0.07488165912418243,
+        0.11053306199983029,
+        0.026877485765238462
+      ],
+      "attempts": 4,
+      "walk_vx_range": [
+        0.23202999442990493,
+        1.6081160679067767
+      ]
+    }
+  ]
+}

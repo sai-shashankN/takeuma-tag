@@ -1,0 +1,18 @@
+pilot {'n': 4, 'first_touches': 3, 'second_touches': 0, 'unload_pass': 0, 'second_catch_pass': 0, 'knee_pose_pass': 3, 'stop_owner': 0, 'fell': 3, 'peak_tension_N': 592.7075077542007}
+round 1 {'n': 4, 'first_touches': 3, 'second_touches': 0, 'unload_pass': 0, 'second_catch_pass': 0, 'knee_pose_pass': 3, 'stop_owner': 0, 'fell': 3, 'peak_tension_N': 499.9811027667377}
+round 2 {'n': 4, 'first_touches': 3, 'second_touches': 0, 'unload_pass': 0, 'second_catch_pass': 0, 'knee_pose_pass': 3, 'stop_owner': 0, 'fell': 3, 'peak_tension_N': 419.511370996421}
+round 3 {'n': 4, 'first_touches': 3, 'second_touches': 0, 'unload_pass': 0, 'second_catch_pass': 0, 'knee_pose_pass': 3, 'stop_owner': 0, 'fell': 3, 'peak_tension_N': 419.511370996421}
+round 4 {'n': 4, 'first_touches': 3, 'second_touches': 0, 'unload_pass': 0, 'second_catch_pass': 0, 'knee_pose_pass': 3, 'stop_owner': 0, 'fell': 3, 'peak_tension_N': 419.511370996421}
+round 5 {'n': 4, 'first_touches': 3, 'second_touches': 0, 'unload_pass': 0, 'second_catch_pass': 0, 'knee_pose_pass': 3, 'stop_owner': 0, 'fell': 3, 'peak_tension_N': 420.58851419136204}
+round 6 {'n': 4, 'first_touches': 3, 'second_touches': 0, 'unload_pass': 0, 'second_catch_pass': 0, 'knee_pose_pass': 3, 'stop_owner': 0, 'fell': 3, 'peak_tension_N': 420.0352184993542}
+round 7 {'n': 4, 'first_touches': 3, 'second_touches': 0, 'unload_pass': 0, 'second_catch_pass': 0, 'knee_pose_pass': 3, 'stop_owner': 0, 'fell': 3, 'peak_tension_N': 419.1002662339437}
+round 8 {'n': 4, 'first_touches': 3, 'second_touches': 0, 'unload_pass': 0, 'second_catch_pass': 0, 'knee_pose_pass': 3, 'stop_owner': 0, 'fell': 3, 'peak_tension_N': 419.1002662339437}
+round 9 {'n': 4, 'first_touches': 3, 'second_touches': 0, 'unload_pass': 0, 'second_catch_pass': 0, 'knee_pose_pass': 3, 'stop_owner': 0, 'fell': 3, 'peak_tension_N': 417.3928046588718}
+round 10 {'n': 4, 'first_touches': 3, 'second_touches': 0, 'unload_pass': 0, 'second_catch_pass': 0, 'knee_pose_pass': 3, 'stop_owner': 0, 'fell': 3, 'peak_tension_N': 417.3928046588718}
+round 11 {'n': 4, 'first_touches': 3, 'second_touches': 0, 'unload_pass': 0, 'second_catch_pass': 0, 'knee_pose_pass': 3, 'stop_owner': 0, 'fell': 3, 'peak_tension_N': 417.3928046588718}
+round 12 {'n': 4, 'first_touches': 3, 'second_touches': 0, 'unload_pass': 0, 'second_catch_pass': 0, 'knee_pose_pass': 3, 'stop_owner': 0, 'fell': 3, 'peak_tension_N': 417.3928046588718}
+round 13 {'n': 4, 'first_touches': 3, 'second_touches': 0, 'unload_pass': 0, 'second_catch_pass': 0, 'knee_pose_pass': 3, 'stop_owner': 0, 'fell': 3, 'peak_tension_N': 417.3928046588718}
+round 14 {'n': 4, 'first_touches': 3, 'second_touches': 0, 'unload_pass': 0, 'second_catch_pass': 0, 'knee_pose_pass': 3, 'stop_owner': 0, 'fell': 3, 'peak_tension_N': 417.3928046588718}
+round 15 {'n': 4, 'first_touches': 3, 'second_touches': 0, 'unload_pass': 0, 'second_catch_pass': 0, 'knee_pose_pass': 3, 'stop_owner': 0, 'fell': 3, 'peak_tension_N': 417.3928046588718}
+round 16 {'n': 4, 'first_touches': 3, 'second_touches': 0, 'unload_pass': 0, 'second_catch_pass': 0, 'knee_pose_pass': 3, 'stop_owner': 0, 'fell': 3, 'peak_tension_N': 417.3928046588718}
+gate converged {'n': 12, 'first_touches': 11, 'second_touches': 0, 'unload_pass': 0, 'second_catch_pass': 0, 'knee_pose_pass': 11, 'stop_owner': 0, 'fell': 11, 'peak_tension_N': 336.7561808933685}

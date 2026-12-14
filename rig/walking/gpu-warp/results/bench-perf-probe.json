@@ -1,0 +1,26 @@
+{
+  "tag": "perf-probe",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "iterations": 10,
+  "ls_iterations": 4,
+  "solver": "newton",
+  "no_nativeccd": true,
+  "nconmax": 32,
+  "njmax": 128,
+  "warp": [
+    {
+      "worlds": 4096,
+      "ticks": 150,
+      "seconds": 5.161412673000086,
+      "steps_per_s": 714223.0690609106,
+      "ticks_per_s": 119037.17817681844,
+      "nacon_last": 31864,
+      "naconmax": 131072,
+      "nefc_max_last": 43,
+      "njmax": 128,
+      "nan_worlds": 0,
+      "fallen_worlds": 0
+    }
+  ],
+  "cpu": []
+}

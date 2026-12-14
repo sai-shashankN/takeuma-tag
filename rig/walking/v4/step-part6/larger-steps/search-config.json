@@ -1,0 +1,69 @@
+{
+  "bounds": {
+    "pole_pitch_deg": [
+      5.0,
+      20.0
+    ],
+    "ankle_share": [
+      0.2,
+      0.85
+    ],
+    "step_m": [
+      0.2,
+      0.4
+    ],
+    "swing_m": [
+      0.008,
+      0.05
+    ],
+    "plant_progress": [
+      0.68,
+      0.95
+    ],
+    "lift_share": [
+      0.45,
+      0.78
+    ],
+    "arm_impedance": [
+      0.16,
+      0.65
+    ],
+    "trigger_vx": [
+      0.1,
+      0.25
+    ],
+    "trigger_ahead_m": [
+      0.012,
+      0.065
+    ]
+  },
+  "initial": {
+    "pole_pitch_deg": 11.0,
+    "ankle_share": 0.55,
+    "step_m": 0.28,
+    "swing_m": 0.024,
+    "plant_progress": 0.85,
+    "lift_share": 0.55,
+    "arm_impedance": 0.36,
+    "trigger_vx": 0.12,
+    "trigger_ahead_m": 0.025
+  },
+  "initial_sigma": 0.24,
+  "height_ceiling_at_step": [
+    [
+      0.2,
+      0.028
+    ],
+    [
+      0.4,
+      0.05
+    ]
+  ],
+  "population": 32,
+  "workers": 12,
+  "seeds": [
+    101,
+    102,
+    103
+  ]
+}

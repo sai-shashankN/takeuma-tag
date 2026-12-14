@@ -1,0 +1,8 @@
+capture delta at touchdown (median mm) {'base': -127.4, 'teacher': -128.5, 'base_extended': -127.4}
+velocity 0.1 hold None contact None fell True
+velocity 0.2 hold None contact None fell True
+velocity 0.3 hold None contact None fell True
+velocity 0.4 hold None contact None fell True
+velocity 0.5 hold None contact None fell True
+velocity 0.6 hold None contact None fell True
+force target end {'t': 0.5, 'target_cap_N': [0.0, 674.9280000000001], 'cap_N': [94.84790009311695, 387.5801765368818], 'com_forward_mm': -94.9410122934376, 'vx': -0.44576978857065264, 'torso_pitch_deg': -24.79008736515502, 'shoe_N': [76.29964097289225, 0.0], 'requested_right_torque_Nm': [-13.271334744470906, 8.614417702184976, 4.127045839758071, 1.9748297946811633, -0.29794519356467497, -9.528221926177356, -112.89374295704626, -132.3403456661389, -8.765163649786412, 7.734340333219333, 6.680998393909877]} zero-k False 0.0

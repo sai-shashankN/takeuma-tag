@@ -1,0 +1,7 @@
+round 1 0 eligible {'n': 4, 'passes': 0, 'falls': 4, 'steps': [1, 1, 1, 1], 'triggered': 0, 'hard_filtered': 4}
+round 2 0 eligible {'n': 4, 'passes': 0, 'falls': 4, 'steps': [1, 1, 1, 1], 'triggered': 0, 'hard_filtered': 4}
+round 3 0 eligible {'n': 4, 'passes': 0, 'falls': 4, 'steps': [1, 1, 1, 1], 'triggered': 0, 'hard_filtered': 4}
+round 4 0 eligible {'n': 4, 'passes': 0, 'falls': 4, 'steps': [1, 1, 1, 1], 'triggered': 0, 'hard_filtered': 4}
+round 5 0 eligible {'n': 4, 'passes': 0, 'falls': 4, 'steps': [1, 1, 1, 1], 'triggered': 0, 'hard_filtered': 4}
+round 6 0 eligible {'n': 4, 'passes': 0, 'falls': 4, 'steps': [1, 1, 1, 1], 'triggered': 0, 'hard_filtered': 4}
+gate {'n': 12, 'passes': 0, 'falls': 11, 'steps': [1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1], 'triggered': 0, 'hard_filtered': 12}

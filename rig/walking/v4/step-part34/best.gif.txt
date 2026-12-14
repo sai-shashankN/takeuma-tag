@@ -1,0 +1,1 @@
+Walker with a forward roll governor records 3 catches in 2.77 seconds before falling.

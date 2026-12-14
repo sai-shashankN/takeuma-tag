@@ -1,0 +1,1 @@
+The previous gravity step at 1 times the force limits ends without a stable transfer.

@@ -1,0 +1,1254 @@
+{
+  "gate": {
+    "force_pass": 0,
+    "slew_pass": 12,
+    "trigger_survival": 8,
+    "rear_load_pass": 0,
+    "passed": 0,
+    "triggers": 8,
+    "touchdowns": 8,
+    "falls": 8
+  },
+  "params": {
+    "pole_pitch_deg": 10.0,
+    "ankle_share": 0.797626006044198,
+    "step_m": 0.23713584781700586,
+    "swing_m": 0.031115134131500362,
+    "plant_progress": 0.7775595657385806,
+    "lift_share": 0.7233960820632888,
+    "arm_impedance": 0.18151067084233594,
+    "trigger_vx": 0.11818088488737519,
+    "trigger_ahead_m": 0.03782956521698683,
+    "transfer_s": 0.5120710093992604
+  },
+  "model_sha256": "4ff98a2d35f3245c1b77ff490e1b87e24cd07b9da637623fda6246abe6b191aa",
+  "mount_hold": {
+    "duration_s": 3.0,
+    "peak_force_N": [
+      0.04777139189588753,
+      0.05314656321688861
+    ]
+  },
+  "near_zero_thresholds": {
+    "translation_mm": 0.25,
+    "rotation_deg": 0.2,
+    "force_N": 100.0
+  },
+  "witness": {
+    "side": 0,
+    "t": 1.2360000000000009,
+    "phase": "swing",
+    "force_N": 232.4874993327937,
+    "translation_mm": 0.24252124154631657,
+    "rotation_deg": 0.18924963440421283,
+    "pose_error_6d": [
+      0.00020435592707082617,
+      0.0001305951715056177,
+      3.2992667109432716e-07,
+      -0.001689289178196732,
+      -0.0025876639772212315,
+      -0.0011663186948979026
+    ],
+    "seed": 6
+  },
+  "best_seed": 6,
+  "cases": [
+    {
+      "seed": 0,
+      "full": false,
+      "fell": true,
+      "no_lean": false,
+      "premature_liftoff": false,
+      "swing": {
+        "t": 1.428000000000001,
+        "vx": 0.12105013177266984,
+        "vx_rise": 0.003926950715741451,
+        "ahead_m": 0.0454821139788323,
+        "leg_drive_s": 1.476000000000001
+      },
+      "touchdown_s": 1.6560000000000012,
+      "touchdown_vx": 0.23994489236427266,
+      "touchdown_x_error_mm": -199.25867824035598,
+      "touchdown_error_mm": 222.63746367480505,
+      "rear_lift": false,
+      "settled": false,
+      "end_s": 2.1239999999999877,
+      "end_right_N": 0.0,
+      "min_tail_right_N": 0.0,
+      "slip_mm": 3.212922124411296,
+      "peak_vx": 0.7070988150454756,
+      "peak_ahead_m": 0.2743615104128639,
+      "peak_pitch_deg": 11.109503413406426,
+      "peak_right_clearance_mm": 7.038414266107098,
+      "peak_right_share": 1.4298256427891067,
+      "ik_failures": 0,
+      "torque_excess": 0.010337979912635532,
+      "peak_strap_tension_N": [
+        158.19305224568382,
+        272.56571567968587
+      ],
+      "strap_excess_integral": 1.3981360716217683,
+      "transfer_peak_arm_ratio": {
+        "left_shoulder_roll": 0.07225500021017789,
+        "left_shoulder_pitch": 0.3971263132001968,
+        "left_elbow": 0.863599381012977,
+        "right_shoulder_roll": 0.07435833808613675,
+        "right_shoulder_pitch": 0.19146762887546323,
+        "right_elbow": 0.08198878033185797,
+        "left_wrist_pitch": 0.3141246259377558,
+        "left_wrist_roll": 0.06211202461057834,
+        "right_wrist_pitch": 0.13190860281508696,
+        "right_wrist_roll": 0.08974502887192726
+      },
+      "straps": [
+        {
+          "peak_N": 626.7144493953953,
+          "peak_s": 1.7380000000000013,
+          "phase": "transfer",
+          "translation_at_peak_mm": 0.8356492849967915,
+          "rotation_at_peak_deg": 0.2169617526193599,
+          "correlation_translation": 0.7695511628845695,
+          "correlation_rotation": 0.7465471645087601
+        },
+        {
+          "peak_N": 952.0691350077175,
+          "peak_s": 1.6520000000000012,
+          "phase": "swing",
+          "translation_at_peak_mm": 0.8330847197813908,
+          "rotation_at_peak_deg": 0.13003673720040418,
+          "correlation_translation": 0.8896012506722751,
+          "correlation_rotation": 0.5849464434235226
+        }
+      ],
+      "max_peak_N": 952.0691350077175,
+      "max_torque_step_fraction": 0.15000000000000044,
+      "reference_max_translation_mm": 1.2354797342210122,
+      "reference_max_rotation_deg": 0.0015242749360978697,
+      "max_rear_after_transfer_N": 600.8479878749415,
+      "min_rear_after_transfer_N": 157.26942039021378,
+      "first_rear_under_150_s": null,
+      "near_zero_high_force": [],
+      "switch_blends": [
+        {
+          "t": 1.428000000000001,
+          "from_phase": "lean",
+          "to_phase": "pull",
+          "blend_ms": 60.0
+        },
+        {
+          "t": 1.476000000000001,
+          "from_phase": "pull",
+          "to_phase": "swing",
+          "blend_ms": 60.0
+        },
+        {
+          "t": 1.6560000000000012,
+          "from_phase": "swing",
+          "to_phase": "transfer",
+          "blend_ms": 60.0
+        }
+      ],
+      "force_pass": false,
+      "slew_pass": true,
+      "trigger_survival": true,
+      "rear_load_pass": false,
+      "passed": false
+    },
+    {
+      "seed": 1,
+      "full": false,
+      "fell": true,
+      "no_lean": false,
+      "premature_liftoff": false,
+      "swing": {
+        "t": 1.1760000000000008,
+        "vx": 0.12140629541911478,
+        "vx_rise": 0.0038598908805453913,
+        "ahead_m": 0.044192125859201514,
+        "leg_drive_s": 1.2240000000000009
+      },
+      "touchdown_s": 1.392000000000001,
+      "touchdown_vx": 0.2233144975444448,
+      "touchdown_x_error_mm": -217.3162575653141,
+      "touchdown_error_mm": 221.72258489568182,
+      "rear_lift": false,
+      "settled": false,
+      "end_s": 1.9680000000000015,
+      "end_right_N": 0.0,
+      "min_tail_right_N": 0.0,
+      "slip_mm": 3.137172401556554,
+      "peak_vx": 0.9242884503419767,
+      "peak_ahead_m": 0.3528762793141611,
+      "peak_pitch_deg": 16.153459287146728,
+      "peak_right_clearance_mm": 3.1855716189151084,
+      "peak_right_share": 1.4388493980924382,
+      "ik_failures": 0,
+      "torque_excess": 0.013206858617164327,
+      "peak_strap_tension_N": [
+        424.18151128745257,
+        276.0018975551003
+      ],
+      "strap_excess_integral": 1.3967714046753357,
+      "transfer_peak_arm_ratio": {
+        "left_shoulder_roll": 0.09196469076523585,
+        "left_shoulder_pitch": 0.35126620386060076,
+        "left_elbow": 0.6875775454570964,
+        "right_shoulder_roll": 0.11991835703856026,
+        "right_shoulder_pitch": 0.279789581773416,
+        "right_elbow": 0.07836426324230596,
+        "left_wrist_pitch": 0.18229475974809758,
+        "left_wrist_roll": 0.0627725762371595,
+        "right_wrist_pitch": 0.1126876718222116,
+        "right_wrist_roll": 0.06234663432267289
+      },
+      "straps": [
+        {
+          "peak_N": 807.000307053951,
+          "peak_s": 1.454000000000001,
+          "phase": "transfer",
+          "translation_at_peak_mm": 1.78678105172263,
+          "rotation_at_peak_deg": 0.4304281205914514,
+          "correlation_translation": 0.8826880798520887,
+          "correlation_rotation": 0.7920834580545838
+        },
+        {
+          "peak_N": 478.608284758128,
+          "peak_s": 1.370000000000001,
+          "phase": "swing",
+          "translation_at_peak_mm": 0.7803313010133025,
+          "rotation_at_peak_deg": 0.11482566316923032,
+          "correlation_translation": 0.9374106204386122,
+          "correlation_rotation": 0.6624329110867682
+        }
+      ],
+      "max_peak_N": 807.000307053951,
+      "max_torque_step_fraction": 0.15000000000000063,
+      "reference_max_translation_mm": 1.4142867667523191,
+      "reference_max_rotation_deg": 0.0029675951269625776,
+      "max_rear_after_transfer_N": 647.8063701307213,
+      "min_rear_after_transfer_N": 0.0,
+      "first_rear_under_150_s": 1.452000000000001,
+      "near_zero_high_force": [
+        {
+          "side": 0,
+          "t": 1.326000000000001,
+          "phase": "swing",
+          "force_N": 131.41596539364738,
+          "translation_mm": 0.21215450344493675,
+          "rotation_deg": 0.19331845800821215,
+          "pose_error_6d": [
+            0.0001682523290262028,
+            0.00011805405703949404,
+            -5.257306083672475e-05,
+            -0.001961824695395641,
+            -0.0025193900803889033,
+            -0.0010899943498256072
+          ]
+        }
+      ],
+      "switch_blends": [
+        {
+          "t": 1.1760000000000008,
+          "from_phase": "lean",
+          "to_phase": "pull",
+          "blend_ms": 60.0
+        },
+        {
+          "t": 1.2240000000000009,
+          "from_phase": "pull",
+          "to_phase": "swing",
+          "blend_ms": 60.0
+        },
+        {
+          "t": 1.392000000000001,
+          "from_phase": "swing",
+          "to_phase": "transfer",
+          "blend_ms": 60.0
+        }
+      ],
+      "force_pass": false,
+      "slew_pass": true,
+      "trigger_survival": true,
+      "rear_load_pass": false,
+      "passed": false
+    },
+    {
+      "seed": 2,
+      "full": false,
+      "fell": false,
+      "no_lean": true,
+      "premature_liftoff": false,
+      "swing": null,
+      "touchdown_s": null,
+      "touchdown_vx": null,
+      "touchdown_x_error_mm": null,
+      "touchdown_error_mm": null,
+      "rear_lift": false,
+      "settled": false,
+      "end_s": 1.500000000000001,
+      "end_right_N": 99.65446323873839,
+      "min_tail_right_N": 0.0,
+      "slip_mm": 0.0,
+      "peak_vx": 0.048258360527219823,
+      "peak_ahead_m": 0.01857407051116705,
+      "peak_pitch_deg": -3.9471151324684635,
+      "peak_right_clearance_mm": 0.0,
+      "peak_right_share": 0.0,
+      "ik_failures": 0,
+      "torque_excess": 0.0,
+      "peak_strap_tension_N": [
+        45.4606782267056,
+        108.5655069434184
+      ],
+      "strap_excess_integral": 0.1426626230712431,
+      "transfer_peak_arm_ratio": {
+        "left_shoulder_roll": 0.0,
+        "left_shoulder_pitch": 0.0,
+        "left_elbow": 0.0,
+        "right_shoulder_roll": 0.0,
+        "right_shoulder_pitch": 0.0,
+        "right_elbow": 0.0,
+        "left_wrist_pitch": 0.0,
+        "left_wrist_roll": 0.0,
+        "right_wrist_pitch": 0.0,
+        "right_wrist_roll": 0.0
+      },
+      "straps": [
+        {
+          "peak_N": 123.95300506183303,
+          "peak_s": 1.498000000000001,
+          "phase": "lean",
+          "translation_at_peak_mm": 0.43605416578603556,
+          "rotation_at_peak_deg": 0.17732605375167415,
+          "correlation_translation": 0.8411349179721493,
+          "correlation_rotation": 0.8928398281181886
+        },
+        {
+          "peak_N": 169.79311767976472,
+          "peak_s": 0.0,
+          "phase": "lean",
+          "translation_at_peak_mm": 0.8608137592730367,
+          "rotation_at_peak_deg": 0.03478937783021772,
+          "correlation_translation": 0.9046921213154279,
+          "correlation_rotation": 0.6989614047174899
+        }
+      ],
+      "max_peak_N": 169.79311767976472,
+      "max_torque_step_fraction": 0.05162145371111223,
+      "reference_max_translation_mm": 8.628078729483512e-06,
+      "reference_max_rotation_deg": 1.2820116821303708e-09,
+      "max_rear_after_transfer_N": null,
+      "min_rear_after_transfer_N": null,
+      "first_rear_under_150_s": null,
+      "near_zero_high_force": [],
+      "switch_blends": [],
+      "force_pass": false,
+      "slew_pass": true,
+      "trigger_survival": false,
+      "rear_load_pass": false,
+      "passed": false
+    },
+    {
+      "seed": 3,
+      "full": false,
+      "fell": true,
+      "no_lean": false,
+      "premature_liftoff": false,
+      "swing": {
+        "t": 1.428000000000001,
+        "vx": 0.11853286810395,
+        "vx_rise": 0.0038653362115997486,
+        "ahead_m": 0.044801239946236304,
+        "leg_drive_s": 1.476000000000001
+      },
+      "touchdown_s": 1.6560000000000012,
+      "touchdown_vx": 0.23375352861650214,
+      "touchdown_x_error_mm": -197.81900528657488,
+      "touchdown_error_mm": 222.56959898744515,
+      "rear_lift": false,
+      "settled": false,
+      "end_s": 2.1239999999999877,
+      "end_right_N": 0.0,
+      "min_tail_right_N": 0.0,
+      "slip_mm": 2.907680005867407,
+      "peak_vx": 0.6920464351425321,
+      "peak_ahead_m": 0.269194741164368,
+      "peak_pitch_deg": 10.971271723196827,
+      "peak_right_clearance_mm": 7.321822623989973,
+      "peak_right_share": 1.422323920632082,
+      "ik_failures": 0,
+      "torque_excess": 0.0069884452406888155,
+      "peak_strap_tension_N": [
+        147.4385307450493,
+        270.48958464854906
+      ],
+      "strap_excess_integral": 1.430020175025744,
+      "transfer_peak_arm_ratio": {
+        "left_shoulder_roll": 0.07596611989184411,
+        "left_shoulder_pitch": 0.41066504992723973,
+        "left_elbow": 0.8889315975417895,
+        "right_shoulder_roll": 0.08090556551238746,
+        "right_shoulder_pitch": 0.17860214693600615,
+        "right_elbow": 0.0834465770525115,
+        "left_wrist_pitch": 0.31768536690730503,
+        "left_wrist_roll": 0.057852538446386985,
+        "right_wrist_pitch": 0.12876386015832425,
+        "right_wrist_roll": 0.09480322056574234
+      },
+      "straps": [
+        {
+          "peak_N": 614.1304587767453,
+          "peak_s": 1.7380000000000013,
+          "phase": "transfer",
+          "translation_at_peak_mm": 0.8605433291625288,
+          "rotation_at_peak_deg": 0.16884934574656554,
+          "correlation_translation": 0.7807305760048789,
+          "correlation_rotation": 0.7553715838881874
+        },
+        {
+          "peak_N": 971.7614503691902,
+          "peak_s": 1.6520000000000012,
+          "phase": "swing",
+          "translation_at_peak_mm": 0.8337780148948241,
+          "rotation_at_peak_deg": 0.12501918088864697,
+          "correlation_translation": 0.8948826656268365,
+          "correlation_rotation": 0.537506555255521
+        }
+      ],
+      "max_peak_N": 971.7614503691902,
+      "max_torque_step_fraction": 0.15000000000000077,
+      "reference_max_translation_mm": 1.1493767361222025,
+      "reference_max_rotation_deg": 0.0016111342990525787,
+      "max_rear_after_transfer_N": 612.8793355080611,
+      "min_rear_after_transfer_N": 174.14999304599988,
+      "first_rear_under_150_s": null,
+      "near_zero_high_force": [],
+      "switch_blends": [
+        {
+          "t": 1.428000000000001,
+          "from_phase": "lean",
+          "to_phase": "pull",
+          "blend_ms": 60.0
+        },
+        {
+          "t": 1.476000000000001,
+          "from_phase": "pull",
+          "to_phase": "swing",
+          "blend_ms": 60.0
+        },
+        {
+          "t": 1.6560000000000012,
+          "from_phase": "swing",
+          "to_phase": "transfer",
+          "blend_ms": 60.0
+        }
+      ],
+      "force_pass": false,
+      "slew_pass": true,
+      "trigger_survival": true,
+      "rear_load_pass": false,
+      "passed": false
+    },
+    {
+      "seed": 4,
+      "full": false,
+      "fell": true,
+      "no_lean": false,
+      "premature_liftoff": false,
+      "swing": {
+        "t": 1.368000000000001,
+        "vx": 0.11995352490064298,
+        "vx_rise": 0.0038349540671971383,
+        "ahead_m": 0.04432515427695165,
+        "leg_drive_s": 1.416000000000001
+      },
+      "touchdown_s": 1.5840000000000012,
+      "touchdown_vx": 0.22596350910062052,
+      "touchdown_x_error_mm": -206.44823162776515,
+      "touchdown_error_mm": 219.88932313967422,
+      "rear_lift": false,
+      "settled": false,
+      "end_s": 2.111999999999989,
+      "end_right_N": 223.45396614651304,
+      "min_tail_right_N": 0.0,
+      "slip_mm": 3.2228434303322673,
+      "peak_vx": 0.8049841164806321,
+      "peak_ahead_m": 0.3095222142978409,
+      "peak_pitch_deg": 12.811620097500649,
+      "peak_right_clearance_mm": 4.639959257440231,
+      "peak_right_share": 1.3983693580911258,
+      "ik_failures": 0,
+      "torque_excess": 0.005560879364146527,
+      "peak_strap_tension_N": [
+        314.232439981017,
+        277.5915727726607
+      ],
+      "strap_excess_integral": 1.3895514666337079,
+      "transfer_peak_arm_ratio": {
+        "left_shoulder_roll": 0.0763800952700474,
+        "left_shoulder_pitch": 0.39804141853798825,
+        "left_elbow": 0.8448551763089988,
+        "right_shoulder_roll": 0.11030114161723173,
+        "right_shoulder_pitch": 0.2190511690659529,
+        "right_elbow": 0.09058942804337546,
+        "left_wrist_pitch": 0.2661812609877165,
+        "left_wrist_roll": 0.04147001205946404,
+        "right_wrist_pitch": 0.135151457958476,
+        "right_wrist_roll": 0.07432042935564262
+      },
+      "straps": [
+        {
+          "peak_N": 684.2267983282329,
+          "peak_s": 1.6540000000000012,
+          "phase": "transfer",
+          "translation_at_peak_mm": 1.7299793478343313,
+          "rotation_at_peak_deg": 0.42344445467327335,
+          "correlation_translation": 0.9257626883263956,
+          "correlation_rotation": 0.8372182504227892
+        },
+        {
+          "peak_N": 842.1220499080904,
+          "peak_s": 1.5820000000000012,
+          "phase": "swing",
+          "translation_at_peak_mm": 0.8353728525071445,
+          "rotation_at_peak_deg": 0.1440855781052322,
+          "correlation_translation": 0.9201125188487222,
+          "correlation_rotation": 0.5942839600995454
+        }
+      ],
+      "max_peak_N": 842.1220499080904,
+      "max_torque_step_fraction": 0.15000000000000113,
+      "reference_max_translation_mm": 1.3514840064675357,
+      "reference_max_rotation_deg": 0.0017365954982362874,
+      "max_rear_after_transfer_N": 623.5925708744355,
+      "min_rear_after_transfer_N": 62.36627861513351,
+      "first_rear_under_150_s": 1.6440000000000012,
+      "near_zero_high_force": [],
+      "switch_blends": [
+        {
+          "t": 1.368000000000001,
+          "from_phase": "lean",
+          "to_phase": "pull",
+          "blend_ms": 60.0
+        },
+        {
+          "t": 1.416000000000001,
+          "from_phase": "pull",
+          "to_phase": "swing",
+          "blend_ms": 60.0
+        },
+        {
+          "t": 1.5840000000000012,
+          "from_phase": "swing",
+          "to_phase": "transfer",
+          "blend_ms": 60.0
+        }
+      ],
+      "force_pass": false,
+      "slew_pass": true,
+      "trigger_survival": true,
+      "rear_load_pass": false,
+      "passed": false
+    },
+    {
+      "seed": 5,
+      "full": false,
+      "fell": false,
+      "no_lean": true,
+      "premature_liftoff": false,
+      "swing": null,
+      "touchdown_s": null,
+      "touchdown_vx": null,
+      "touchdown_x_error_mm": null,
+      "touchdown_error_mm": null,
+      "rear_lift": false,
+      "settled": false,
+      "end_s": 1.500000000000001,
+      "end_right_N": 92.037936238698,
+      "min_tail_right_N": 0.0,
+      "slip_mm": 0.0,
+      "peak_vx": 0.10035958730522748,
+      "peak_ahead_m": 0.03728893803617929,
+      "peak_pitch_deg": -3.9666946589910848,
+      "peak_right_clearance_mm": 0.0,
+      "peak_right_share": 0.0,
+      "ik_failures": 0,
+      "torque_excess": 0.0,
+      "peak_strap_tension_N": [
+        42.921715277385815,
+        111.78903961951748
+      ],
+      "strap_excess_integral": 0.16177265197693838,
+      "transfer_peak_arm_ratio": {
+        "left_shoulder_roll": 0.0,
+        "left_shoulder_pitch": 0.0,
+        "left_elbow": 0.0,
+        "right_shoulder_roll": 0.0,
+        "right_shoulder_pitch": 0.0,
+        "right_elbow": 0.0,
+        "left_wrist_pitch": 0.0,
+        "left_wrist_roll": 0.0,
+        "right_wrist_pitch": 0.0,
+        "right_wrist_roll": 0.0
+      },
+      "straps": [
+        {
+          "peak_N": 126.1394512774409,
+          "peak_s": 1.498000000000001,
+          "phase": "lean",
+          "translation_at_peak_mm": 0.4452482424729775,
+          "rotation_at_peak_deg": 0.1784325273105643,
+          "correlation_translation": 0.8026132877860298,
+          "correlation_rotation": 0.8440518830004063
+        },
+        {
+          "peak_N": 126.94612591905226,
+          "peak_s": 1.498000000000001,
+          "phase": "lean",
+          "translation_at_peak_mm": 0.44944304181279104,
+          "rotation_at_peak_deg": 0.19028153008266463,
+          "correlation_translation": 0.9512615559684949,
+          "correlation_rotation": 0.845863397341947
+        }
+      ],
+      "max_peak_N": 126.94612591905226,
+      "max_torque_step_fraction": 0.0598934096323634,
+      "reference_max_translation_mm": 1.6687416644941147e-06,
+      "reference_max_rotation_deg": 1.2937208076217501e-09,
+      "max_rear_after_transfer_N": null,
+      "min_rear_after_transfer_N": null,
+      "first_rear_under_150_s": null,
+      "near_zero_high_force": [],
+      "switch_blends": [],
+      "force_pass": false,
+      "slew_pass": true,
+      "trigger_survival": false,
+      "rear_load_pass": false,
+      "passed": false
+    },
+    {
+      "seed": 6,
+      "full": false,
+      "fell": true,
+      "no_lean": false,
+      "premature_liftoff": false,
+      "swing": {
+        "t": 1.0800000000000007,
+        "vx": 0.12140922564878558,
+        "vx_rise": 0.003871119213071761,
+        "ahead_m": 0.044251979706336694,
+        "leg_drive_s": 1.1280000000000008
+      },
+      "touchdown_s": 1.272000000000001,
+      "touchdown_vx": 0.19209391123654168,
+      "touchdown_x_error_mm": -222.28277600249118,
+      "touchdown_error_mm": 223.97645245746878,
+      "rear_lift": false,
+      "settled": false,
+      "end_s": 1.9560000000000015,
+      "end_right_N": 0.0,
+      "min_tail_right_N": 0.0,
+      "slip_mm": 4.31183541888518,
+      "peak_vx": 1.164426330481825,
+      "peak_ahead_m": 0.44832464662469973,
+      "peak_pitch_deg": 21.268587312064305,
+      "peak_right_clearance_mm": 2.009898746287566,
+      "peak_right_share": 1.102343718628564,
+      "ik_failures": 0,
+      "torque_excess": 0.016770788507806136,
+      "peak_strap_tension_N": [
+        523.8541242381682,
+        269.63770514463505
+      ],
+      "strap_excess_integral": 1.4386768349397474,
+      "transfer_peak_arm_ratio": {
+        "left_shoulder_roll": 0.1369850855910384,
+        "left_shoulder_pitch": 0.41190520414209447,
+        "left_elbow": 0.7208891468634493,
+        "right_shoulder_roll": 0.14492801322699503,
+        "right_shoulder_pitch": 0.18731743037779325,
+        "right_elbow": 0.0964657684063215,
+        "left_wrist_pitch": 0.2046584583390995,
+        "left_wrist_roll": 0.04169206329584878,
+        "right_wrist_pitch": 0.1161182458457959,
+        "right_wrist_roll": 0.06806076347119187
+      },
+      "straps": [
+        {
+          "peak_N": 1022.0856741255412,
+          "peak_s": 1.344000000000001,
+          "phase": "transfer",
+          "translation_at_peak_mm": 3.2508443291269415,
+          "rotation_at_peak_deg": 0.6922483107091851,
+          "correlation_translation": 0.9404306032681515,
+          "correlation_rotation": 0.776630098876059
+        },
+        {
+          "peak_N": 441.26724385768244,
+          "peak_s": 1.270000000000001,
+          "phase": "swing",
+          "translation_at_peak_mm": 0.8404443155757633,
+          "rotation_at_peak_deg": 0.1049921321055588,
+          "correlation_translation": 0.9361143626629043,
+          "correlation_rotation": 0.5865108831748981
+        }
+      ],
+      "max_peak_N": 1022.0856741255412,
+      "max_torque_step_fraction": 0.15000000000000097,
+      "reference_max_translation_mm": 1.4392493509192223,
+      "reference_max_rotation_deg": 0.004180908212504266,
+      "max_rear_after_transfer_N": 773.2729861779658,
+      "min_rear_after_transfer_N": 82.13376082140127,
+      "first_rear_under_150_s": 1.356000000000001,
+      "near_zero_high_force": [
+        {
+          "side": 0,
+          "t": 1.2360000000000009,
+          "phase": "swing",
+          "force_N": 232.4874993327937,
+          "translation_mm": 0.24252124154631657,
+          "rotation_deg": 0.18924963440421283,
+          "pose_error_6d": [
+            0.00020435592707082617,
+            0.0001305951715056177,
+            3.2992667109432716e-07,
+            -0.001689289178196732,
+            -0.0025876639772212315,
+            -0.0011663186948979026
+          ]
+        },
+        {
+          "side": 1,
+          "t": 1.1700000000000008,
+          "phase": "swing",
+          "force_N": 100.62037344623499,
+          "translation_mm": 0.24845411181619823,
+          "rotation_deg": 0.10868889427914724,
+          "pose_error_6d": [
+            0.0002014022090735812,
+            1.8186933055918883e-05,
+            0.00014434622033387967,
+            -0.001296028299076364,
+            0.0013785965783608164,
+            -0.00013532071961880926
+          ]
+        }
+      ],
+      "switch_blends": [
+        {
+          "t": 1.0800000000000007,
+          "from_phase": "lean",
+          "to_phase": "pull",
+          "blend_ms": 60.0
+        },
+        {
+          "t": 1.1280000000000008,
+          "from_phase": "pull",
+          "to_phase": "swing",
+          "blend_ms": 60.0
+        },
+        {
+          "t": 1.272000000000001,
+          "from_phase": "swing",
+          "to_phase": "transfer",
+          "blend_ms": 60.0
+        }
+      ],
+      "force_pass": false,
+      "slew_pass": true,
+      "trigger_survival": true,
+      "rear_load_pass": false,
+      "passed": false
+    },
+    {
+      "seed": 7,
+      "full": false,
+      "fell": true,
+      "no_lean": false,
+      "premature_liftoff": false,
+      "swing": {
+        "t": 1.332000000000001,
+        "vx": 0.12046299281185971,
+        "vx_rise": 0.0038539352301726754,
+        "ahead_m": 0.04438813475068131,
+        "leg_drive_s": 1.380000000000001
+      },
+      "touchdown_s": 1.5600000000000012,
+      "touchdown_vx": 0.22185962020733463,
+      "touchdown_x_error_mm": -204.0200396222765,
+      "touchdown_error_mm": 221.08927153743602,
+      "rear_lift": false,
+      "settled": false,
+      "end_s": 2.075999999999993,
+      "end_right_N": 0.0,
+      "min_tail_right_N": 0.0,
+      "slip_mm": 2.9784261832087298,
+      "peak_vx": 0.7935515789918915,
+      "peak_ahead_m": 0.3067827510778838,
+      "peak_pitch_deg": 12.68762879336526,
+      "peak_right_clearance_mm": 4.9846538488063326,
+      "peak_right_share": 1.4671057730899104,
+      "ik_failures": 0,
+      "torque_excess": 0.005303263147303093,
+      "peak_strap_tension_N": [
+        369.30001676333103,
+        276.3741440933175
+      ],
+      "strap_excess_integral": 1.3966364872657548,
+      "transfer_peak_arm_ratio": {
+        "left_shoulder_roll": 0.07797816518399044,
+        "left_shoulder_pitch": 0.38181218509225456,
+        "left_elbow": 0.8134495567757818,
+        "right_shoulder_roll": 0.11699585914993185,
+        "right_shoulder_pitch": 0.2542241118404765,
+        "right_elbow": 0.09446604714873653,
+        "left_wrist_pitch": 0.25386041393979464,
+        "left_wrist_roll": 0.06327755222265125,
+        "right_wrist_pitch": 0.12899823924960083,
+        "right_wrist_roll": 0.08241133602743657
+      },
+      "straps": [
+        {
+          "peak_N": 737.947646696383,
+          "peak_s": 1.6240000000000012,
+          "phase": "transfer",
+          "translation_at_peak_mm": 1.9114982282565358,
+          "rotation_at_peak_deg": 0.4990956761570309,
+          "correlation_translation": 0.9260718766230154,
+          "correlation_rotation": 0.825423023216863
+        },
+        {
+          "peak_N": 748.0084740370644,
+          "peak_s": 1.5520000000000012,
+          "phase": "swing",
+          "translation_at_peak_mm": 0.8480771510748757,
+          "rotation_at_peak_deg": 0.13041578975632528,
+          "correlation_translation": 0.9175428029530769,
+          "correlation_rotation": 0.6103112041416203
+        }
+      ],
+      "max_peak_N": 748.0084740370644,
+      "max_torque_step_fraction": 0.1500000000000005,
+      "reference_max_translation_mm": 1.2518377982046016,
+      "reference_max_rotation_deg": 0.0016685934907443762,
+      "max_rear_after_transfer_N": 649.8648238679372,
+      "min_rear_after_transfer_N": 36.751148720345796,
+      "first_rear_under_150_s": 1.6080000000000012,
+      "near_zero_high_force": [],
+      "switch_blends": [
+        {
+          "t": 1.332000000000001,
+          "from_phase": "lean",
+          "to_phase": "pull",
+          "blend_ms": 60.0
+        },
+        {
+          "t": 1.380000000000001,
+          "from_phase": "pull",
+          "to_phase": "swing",
+          "blend_ms": 60.0
+        },
+        {
+          "t": 1.5600000000000012,
+          "from_phase": "swing",
+          "to_phase": "transfer",
+          "blend_ms": 60.0
+        }
+      ],
+      "force_pass": false,
+      "slew_pass": true,
+      "trigger_survival": true,
+      "rear_load_pass": false,
+      "passed": false
+    },
+    {
+      "seed": 8,
+      "full": false,
+      "fell": false,
+      "no_lean": true,
+      "premature_liftoff": false,
+      "swing": null,
+      "touchdown_s": null,
+      "touchdown_vx": null,
+      "touchdown_x_error_mm": null,
+      "touchdown_error_mm": null,
+      "rear_lift": false,
+      "settled": false,
+      "end_s": 1.500000000000001,
+      "end_right_N": 68.06274664972145,
+      "min_tail_right_N": 0.0,
+      "slip_mm": 0.0,
+      "peak_vx": 0.011084479990696755,
+      "peak_ahead_m": 0.0,
+      "peak_pitch_deg": -4.034776962533517,
+      "peak_right_clearance_mm": 0.0,
+      "peak_right_share": 0.0,
+      "ik_failures": 0,
+      "torque_excess": 0.0,
+      "peak_strap_tension_N": [
+        39.60131841081301,
+        122.33469854903389
+      ],
+      "strap_excess_integral": 0.20672522981902144,
+      "transfer_peak_arm_ratio": {
+        "left_shoulder_roll": 0.0,
+        "left_shoulder_pitch": 0.0,
+        "left_elbow": 0.0,
+        "right_shoulder_roll": 0.0,
+        "right_shoulder_pitch": 0.0,
+        "right_elbow": 0.0,
+        "left_wrist_pitch": 0.0,
+        "left_wrist_roll": 0.0,
+        "right_wrist_pitch": 0.0,
+        "right_wrist_roll": 0.0
+      },
+      "straps": [
+        {
+          "peak_N": 141.198434536147,
+          "peak_s": 1.498000000000001,
+          "phase": "lean",
+          "translation_at_peak_mm": 0.5001060939612401,
+          "rotation_at_peak_deg": 0.19809944908832267,
+          "correlation_translation": 0.9420468591205537,
+          "correlation_rotation": 0.9439918765649403
+        },
+        {
+          "peak_N": 138.2282507149896,
+          "peak_s": 1.498000000000001,
+          "phase": "lean",
+          "translation_at_peak_mm": 0.49010232734239034,
+          "rotation_at_peak_deg": 0.21169369288791268,
+          "correlation_translation": 0.9213455995698152,
+          "correlation_rotation": 0.8778268028627016
+        }
+      ],
+      "max_peak_N": 141.198434536147,
+      "max_torque_step_fraction": 0.04427784070899355,
+      "reference_max_translation_mm": 4.0156171552996025e-05,
+      "reference_max_rotation_deg": 1.2683429175914384e-09,
+      "max_rear_after_transfer_N": null,
+      "min_rear_after_transfer_N": null,
+      "first_rear_under_150_s": null,
+      "near_zero_high_force": [],
+      "switch_blends": [],
+      "force_pass": false,
+      "slew_pass": true,
+      "trigger_survival": false,
+      "rear_load_pass": false,
+      "passed": false
+    },
+    {
+      "seed": 9,
+      "full": false,
+      "fell": true,
+      "no_lean": false,
+      "premature_liftoff": false,
+      "swing": {
+        "t": 1.296000000000001,
+        "vx": 0.12014290559649102,
+        "vx_rise": 0.003823806271339006,
+        "ahead_m": 0.04396478368947507,
+        "leg_drive_s": 1.344000000000001
+      },
+      "touchdown_s": 1.5240000000000011,
+      "touchdown_vx": 0.2185179417116112,
+      "touchdown_x_error_mm": -203.64491914791594,
+      "touchdown_error_mm": 218.98392177480258,
+      "rear_lift": false,
+      "settled": false,
+      "end_s": 2.0879999999999916,
+      "end_right_N": 0.0,
+      "min_tail_right_N": 0.0,
+      "slip_mm": 3.094611231492746,
+      "peak_vx": 0.8960189680786164,
+      "peak_ahead_m": 0.3464601370362045,
+      "peak_pitch_deg": 15.109658899615784,
+      "peak_right_clearance_mm": 4.2692813600604635,
+      "peak_right_share": 1.3054765352548157,
+      "ik_failures": 0,
+      "torque_excess": 0.00574079320316189,
+      "peak_strap_tension_N": [
+        503.56328286344234,
+        279.0109274151995
+      ],
+      "strap_excess_integral": 1.4582811998443184,
+      "transfer_peak_arm_ratio": {
+        "left_shoulder_roll": 0.08430501934315875,
+        "left_shoulder_pitch": 0.40714609558813364,
+        "left_elbow": 0.7922879857373463,
+        "right_shoulder_roll": 0.1474245103983333,
+        "right_shoulder_pitch": 0.27618045497257865,
+        "right_elbow": 0.08886789196447167,
+        "left_wrist_pitch": 0.21566288363347516,
+        "left_wrist_roll": 0.07153818177664144,
+        "right_wrist_pitch": 0.12591306336805946,
+        "right_wrist_roll": 0.08225917742866572
+      },
+      "straps": [
+        {
+          "peak_N": 1001.6555619250354,
+          "peak_s": 1.5960000000000012,
+          "phase": "transfer",
+          "translation_at_peak_mm": 2.8989603168011637,
+          "rotation_at_peak_deg": 0.47660268915253934,
+          "correlation_translation": 0.9158881617754604,
+          "correlation_rotation": 0.8075583430889798
+        },
+        {
+          "peak_N": 731.6199635695726,
+          "peak_s": 1.5140000000000011,
+          "phase": "swing",
+          "translation_at_peak_mm": 0.8416430186331159,
+          "rotation_at_peak_deg": 0.11400538286690276,
+          "correlation_translation": 0.9239853894748743,
+          "correlation_rotation": 0.5280085303935765
+        }
+      ],
+      "max_peak_N": 1001.6555619250354,
+      "max_torque_step_fraction": 0.15000000000000038,
+      "reference_max_translation_mm": 1.1980671556265632,
+      "reference_max_rotation_deg": 0.0016914998635854498,
+      "max_rear_after_transfer_N": 672.5559526570478,
+      "min_rear_after_transfer_N": 0.0,
+      "first_rear_under_150_s": 1.5960000000000012,
+      "near_zero_high_force": [
+        {
+          "side": 0,
+          "t": 1.7440000000000013,
+          "phase": "transfer",
+          "force_N": 101.22291650566251,
+          "translation_mm": 0.2476996568737921,
+          "rotation_deg": 0.12283622993426672,
+          "pose_error_6d": [
+            0.00023073225349620752,
+            6.812601311105039e-05,
+            5.896264537441631e-05,
+            -0.0014882047925908037,
+            0.0015355704870265014,
+            -0.00015350125019843394
+          ]
+        }
+      ],
+      "switch_blends": [
+        {
+          "t": 1.296000000000001,
+          "from_phase": "lean",
+          "to_phase": "pull",
+          "blend_ms": 60.0
+        },
+        {
+          "t": 1.344000000000001,
+          "from_phase": "pull",
+          "to_phase": "swing",
+          "blend_ms": 60.0
+        },
+        {
+          "t": 1.5240000000000011,
+          "from_phase": "swing",
+          "to_phase": "transfer",
+          "blend_ms": 60.0
+        }
+      ],
+      "force_pass": false,
+      "slew_pass": true,
+      "trigger_survival": true,
+      "rear_load_pass": false,
+      "passed": false
+    },
+    {
+      "seed": 10,
+      "full": false,
+      "fell": true,
+      "no_lean": false,
+      "premature_liftoff": false,
+      "swing": {
+        "t": 1.1160000000000008,
+        "vx": 0.11990322884318788,
+        "vx_rise": 0.003831846474954881,
+        "ahead_m": 0.04458336807813058,
+        "leg_drive_s": 1.1640000000000008
+      },
+      "touchdown_s": 1.332000000000001,
+      "touchdown_vx": 0.21680956398428203,
+      "touchdown_x_error_mm": -215.38457620188368,
+      "touchdown_error_mm": 220.09427959505024,
+      "rear_lift": false,
+      "settled": false,
+      "end_s": 1.9920000000000015,
+      "end_right_N": 0.0,
+      "min_tail_right_N": 0.0,
+      "slip_mm": 4.632687307448655,
+      "peak_vx": 1.0195978026451988,
+      "peak_ahead_m": 0.38345263971068355,
+      "peak_pitch_deg": 17.587067323035736,
+      "peak_right_clearance_mm": 2.6787305328710675,
+      "peak_right_share": 1.3303567789861532,
+      "ik_failures": 0,
+      "torque_excess": 0.009961394801332664,
+      "peak_strap_tension_N": [
+        703.1482043180318,
+        274.66801417815697
+      ],
+      "strap_excess_integral": 1.6540043195098606,
+      "transfer_peak_arm_ratio": {
+        "left_shoulder_roll": 0.12449751678020847,
+        "left_shoulder_pitch": 0.38400992221851393,
+        "left_elbow": 0.7086994853631905,
+        "right_shoulder_roll": 0.15352047953464454,
+        "right_shoulder_pitch": 0.29547655593992006,
+        "right_elbow": 0.10916391437212208,
+        "left_wrist_pitch": 0.22201605245588094,
+        "left_wrist_roll": 0.0587735187245584,
+        "right_wrist_pitch": 0.1103941468763307,
+        "right_wrist_roll": 0.06064700706894364
+      },
+      "straps": [
+        {
+          "peak_N": 1109.219621652415,
+          "peak_s": 1.442000000000001,
+          "phase": "transfer",
+          "translation_at_peak_mm": 2.274322348584388,
+          "rotation_at_peak_deg": 0.20272196965313344,
+          "correlation_translation": 0.8653529913057889,
+          "correlation_rotation": 0.645269944037163
+        },
+        {
+          "peak_N": 486.0127471537264,
+          "peak_s": 1.310000000000001,
+          "phase": "swing",
+          "translation_at_peak_mm": 0.8219995726611716,
+          "rotation_at_peak_deg": 0.10881474169021334,
+          "correlation_translation": 0.9443788213006155,
+          "correlation_rotation": 0.6413138204341776
+        }
+      ],
+      "max_peak_N": 1109.219621652415,
+      "max_torque_step_fraction": 0.1500000000000006,
+      "reference_max_translation_mm": 1.325870467872257,
+      "reference_max_rotation_deg": 0.0042337587466326505,
+      "max_rear_after_transfer_N": 684.6580839552197,
+      "min_rear_after_transfer_N": 0.0,
+      "first_rear_under_150_s": 1.392000000000001,
+      "near_zero_high_force": [
+        {
+          "side": 0,
+          "t": 1.270000000000001,
+          "phase": "swing",
+          "force_N": 145.82984502032025,
+          "translation_mm": 0.22859078671096733,
+          "rotation_deg": 0.1903165921646918,
+          "pose_error_6d": [
+            0.00018870261526207632,
+            0.00012723144666037037,
+            -2.138293111575429e-05,
+            -0.0018050018765878998,
+            -0.00254497293449746,
+            -0.0011394943527910457
+          ]
+        }
+      ],
+      "switch_blends": [
+        {
+          "t": 1.1160000000000008,
+          "from_phase": "lean",
+          "to_phase": "pull",
+          "blend_ms": 60.0
+        },
+        {
+          "t": 1.1640000000000008,
+          "from_phase": "pull",
+          "to_phase": "swing",
+          "blend_ms": 60.0
+        },
+        {
+          "t": 1.332000000000001,
+          "from_phase": "swing",
+          "to_phase": "transfer",
+          "blend_ms": 60.0
+        }
+      ],
+      "force_pass": false,
+      "slew_pass": true,
+      "trigger_survival": true,
+      "rear_load_pass": false,
+      "passed": false
+    },
+    {
+      "seed": 11,
+      "full": false,
+      "fell": false,
+      "no_lean": true,
+      "premature_liftoff": false,
+      "swing": null,
+      "touchdown_s": null,
+      "touchdown_vx": null,
+      "touchdown_x_error_mm": null,
+      "touchdown_error_mm": null,
+      "rear_lift": false,
+      "settled": false,
+      "end_s": 1.500000000000001,
+      "end_right_N": 91.62230532781776,
+      "min_tail_right_N": 0.0,
+      "slip_mm": 0.0,
+      "peak_vx": 0.05795885854887028,
+      "peak_ahead_m": 0.021188195012195907,
+      "peak_pitch_deg": -3.969228790290457,
+      "peak_right_clearance_mm": 0.0,
+      "peak_right_share": 0.0,
+      "ik_failures": 0,
+      "torque_excess": 0.0,
+      "peak_strap_tension_N": [
+        42.75104991531898,
+        112.07901193526003
+      ],
+      "strap_excess_integral": 0.1618517676713579,
+      "transfer_peak_arm_ratio": {
+        "left_shoulder_roll": 0.0,
+        "left_shoulder_pitch": 0.0,
+        "left_elbow": 0.0,
+        "right_shoulder_roll": 0.0,
+        "right_shoulder_pitch": 0.0,
+        "right_elbow": 0.0,
+        "left_wrist_pitch": 0.0,
+        "left_wrist_roll": 0.0,
+        "right_wrist_pitch": 0.0,
+        "right_wrist_roll": 0.0
+      },
+      "straps": [
+        {
+          "peak_N": 127.92720279929185,
+          "peak_s": 1.498000000000001,
+          "phase": "lean",
+          "translation_at_peak_mm": 0.4511272115277262,
+          "rotation_at_peak_deg": 0.18131111010022843,
+          "correlation_translation": 0.9242020032438247,
+          "correlation_rotation": 0.9255862067085886
+        },
+        {
+          "peak_N": 216.2250930718772,
+          "peak_s": 0.0,
+          "phase": "lean",
+          "translation_at_peak_mm": 1.1255777659400916,
+          "rotation_at_peak_deg": 0.02943716890045899,
+          "correlation_translation": 0.8922522494070342,
+          "correlation_rotation": 0.4378395101760909
+        }
+      ],
+      "max_peak_N": 216.2250930718772,
+      "max_torque_step_fraction": 0.051446998073679834,
+      "reference_max_translation_mm": 4.784964150121075e-06,
+      "reference_max_rotation_deg": 1.2790296825277782e-09,
+      "max_rear_after_transfer_N": null,
+      "min_rear_after_transfer_N": null,
+      "first_rear_under_150_s": null,
+      "near_zero_high_force": [],
+      "switch_blends": [],
+      "force_pass": false,
+      "slew_pass": true,
+      "trigger_survival": false,
+      "rear_load_pass": false,
+      "passed": false
+    }
+  ],
+  "search": false
+}

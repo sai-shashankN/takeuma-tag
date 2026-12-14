@@ -1,0 +1,1 @@
+The clearance controller starts pickup but never clears the descent gate.

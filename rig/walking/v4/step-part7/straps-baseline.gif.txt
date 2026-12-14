@@ -1,0 +1,1 @@
+The straps baseline controller plants the right pole but does not finish the weight transfer.

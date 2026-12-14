@@ -1,0 +1,14 @@
+round 1 best 276.334 progress [(True, True, False), (False, False, False), (False, False, False)] sigma 0.276
+round 2 best 276.334 progress [(True, True, False), (False, False, False), (False, False, False)] sigma 0.274
+round 3 best 276.111 progress [(True, True, False), (False, False, False), (False, False, False)] sigma 0.226
+round 4 best 275.622 progress [(True, True, False), (False, False, False), (False, False, False)] sigma 0.175
+round 5 best 275.554 progress [(True, True, False), (False, False, False), (False, False, False)] sigma 0.186
+round 6 best 275.175 progress [(True, True, False), (False, False, False), (False, False, False)] sigma 0.11
+round 7 best 274.946 progress [(True, True, False), (False, False, False), (False, False, False)] sigma 0.111
+round 8 best 274.946 progress [(True, True, False), (False, False, False), (False, False, False)] sigma 0.116
+round 9 best 274.946 progress [(True, True, False), (False, False, False), (False, False, False)] sigma 0.128
+round 10 best 274.795 progress [(True, True, False), (False, False, False), (False, False, False)] sigma 0.107
+round 11 best 274.795 progress [(True, True, False), (False, False, False), (False, False, False)] sigma 0.093
+round 12 best 274.741 progress [(True, True, False), (False, False, False), (False, False, False)] sigma 0.061
+round 13 best 274.717 progress [(True, True, False), (False, False, False), (False, False, False)] sigma 0.06
+{'params': {'pole_pitch_deg': 9.544206582295478, 'ankle_share': 0.8499999999999999, 'step_m': 0.2697620946622814, 'swing_m': 0.03567383041285095, 'plant_progress': 0.8445275771984724, 'lift_share': 0.5493233809378957, 'arm_impedance': 0.4663821034011435, 'trigger_vx': 0.12284623178359019, 'trigger_ahead_m': 0.03237992882092982}, 'rounds': 13, 'stop': 'converged', 'full': 0, 'falls': 3, 'swings': 3, 'touchdowns': 3, 'best_seed': 1}

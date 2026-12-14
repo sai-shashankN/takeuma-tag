@@ -1,0 +1,1 @@
+First multi-step controller: 3 alternating steps (right, left, right), but the body outruns the poles (speed up to 1.7 m/s) and each pole lands far behind where it was needed; falls at 2.6 s.

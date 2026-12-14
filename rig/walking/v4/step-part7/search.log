@@ -1,0 +1,18 @@
+round 1 best 205.215 progress [(True, True, False), (True, True, False), (True, True, False), (False, False, False)] sigma 0.271
+round 2 best 201.834 progress [(True, True, False), (True, True, False), (True, True, False), (False, False, False)] sigma 0.264
+round 3 best 198.902 progress [(True, True, False), (True, True, False), (True, True, False), (False, False, False)] sigma 0.249
+round 4 best 198.04 progress [(True, True, False), (True, True, False), (True, True, False), (False, False, False)] sigma 0.246
+round 5 best 196.49 progress [(True, True, False), (True, True, False), (True, True, False), (False, False, False)] sigma 0.183
+round 6 best 195.858 progress [(True, True, False), (True, True, False), (True, True, False), (False, False, False)] sigma 0.14
+round 7 best 195.858 progress [(True, True, False), (True, True, False), (True, True, False), (False, False, False)] sigma 0.1
+round 8 best 195.147 progress [(True, True, False), (True, True, False), (True, True, False), (False, False, False)] sigma 0.078
+round 9 best 194.848 progress [(True, True, False), (True, True, False), (True, True, False), (False, False, False)] sigma 0.069
+round 10 best 194.494 progress [(True, True, False), (True, True, False), (True, True, False), (False, False, False)] sigma 0.074
+round 11 best 194.06 progress [(True, True, False), (True, True, False), (True, True, False), (False, False, False)] sigma 0.088
+round 12 best 193.591 progress [(True, True, False), (True, True, False), (True, True, False), (False, False, False)] sigma 0.086
+round 13 best 193.591 progress [(True, True, False), (True, True, False), (True, True, False), (False, False, False)] sigma 0.079
+round 14 best 193.199 progress [(True, True, False), (True, True, False), (True, True, False), (False, False, False)] sigma 0.059
+round 15 best 192.904 progress [(True, True, False), (True, True, False), (True, True, False), (False, False, False)] sigma 0.045
+round 16 best 192.742 progress [(True, True, False), (True, True, False), (True, True, False), (False, False, False)] sigma 0.036
+round 17 best 192.574 progress [(True, True, False), (True, True, False), (True, True, False), (False, False, False)] sigma 0.029
+{'params': {'pole_pitch_deg': 10.0, 'ankle_share': 0.797626006044198, 'step_m': 0.23713584781700586, 'swing_m': 0.031115134131500362, 'plant_progress': 0.7775595657385806, 'lift_share': 0.7233960820632888, 'arm_impedance': 0.18151067084233594, 'trigger_vx': 0.11818088488737519, 'trigger_ahead_m': 0.03782956521698683, 'transfer_s': 0.5120710093992604}, 'rounds': 17, 'stop': 'converged', 'full': 0, 'falls': 11, 'swings': 11, 'touchdowns': 11, 'best_seed': 11}

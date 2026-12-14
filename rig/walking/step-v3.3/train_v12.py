@@ -2,6 +2,7 @@
 
 from collections import Counter, defaultdict, deque
 from functools import partial
+from math import log
 
 import mujoco
 import numpy as np
@@ -10,15 +11,29 @@ from lift_task_v4 import GAMMA
 from lift_task_v8 import policy_digest
 from lift_v10 import LiftTaskV10, PPO_SETTINGS, save_json
 from lift_v7_rules import TEST_SEEDS, VALIDATION_SEEDS, sample_train_seed
-from step_v12 import DISTANCES, NATURAL_LATERAL_BIAS_M, OBS_EXTRA, STRICT_DISTANCES, StepState, StepTaskV12, sample_distance
+from step_v12 import (CARRY_ACTUATORS, DISTANCES, NATURAL_LATERAL_BIAS_M, OBS_EXTRA, STRICT_DISTANCES,
+                      StepState, StepTaskV12, sample_distance)
+
+CARRY_INIT_STD = .05
+
+
+def curriculum_distances(strict_step, rungs):
+    if rungs is None:
+        return STRICT_DISTANCES if strict_step else DISTANCES
+    distances = tuple(rungs)
+    if (not distances or not (1 if strict_step else 0) <= distances[0] <= distances[-1] <= DISTANCES[-1]
+            or any(a >= b for a, b in zip(distances, distances[1:]))):
+        raise ValueError("--rungs must be strictly increasing, within 1–60 mm for strict steps or 0–60 mm otherwise")
+    return distances
 
 
 def make_env(*, training=False, evaluation=False, rsi_mix=0., next_probability=.25,
-             residual_ema=0., action_rate_all=0., torso_rate=0., strict_step=False):
+             residual_ema=0., action_rate_all=0., torso_rate=0., strict_step=False, reach_by_touchdown=False,
+             reach_ticks=None, reach_reward=0., rungs=None, carry_authority=0.):
     import gymnasium as gym
     from lift_env import LiftEnvV8, LiftEvalQueue
 
-    distances = STRICT_DISTANCES if strict_step else DISTANCES
+    distances = curriculum_distances(strict_step, rungs)
 
     class Environment(LiftEnvV8):
         task_type = StepTaskV12
@@ -26,7 +41,10 @@ def make_env(*, training=False, evaluation=False, rsi_mix=0., next_probability=.
 
         def __init__(self):
             super().__init__(residual_ema=residual_ema, action_rate_all=action_rate_all, torso_rate=torso_rate,
-                             strict_step=strict_step)
+                             strict_step=strict_step, reach_by_touchdown=reach_by_touchdown, reach_ticks=reach_ticks,
+                             reach_reward=reach_reward, carry_authority=carry_authority)
+            if carry_authority:
+                self.action_space = gym.spaces.Box(-1., 1., self.task.policy_action_shape, dtype=np.float32)
 
         def set_distance(self, distance):
             self.distance = distance
@@ -109,6 +127,9 @@ def initialize(env, checkpoint, sb3, out=None):
         model = sb3.load(checkpoint, env=env, device="cpu", custom_objects={"seed": None},
                          tensorboard_log=str(out / "tensorboard") if out else None)
         return model, None
+    if (teacher.observation_space.shape == env.observation_space.shape
+            and env.action_space.shape == (teacher.action_space.shape[0] + len(CARRY_ACTUATORS),)):
+        return initialize_carry_policy(env, teacher, sb3, out), None
     if env.observation_space.shape != (width + OBS_EXTRA,) or env.action_space.shape != teacher.action_space.shape:
         raise ValueError("v12 spaces must match the Arm B prefix and actions")
     kwargs = dict(teacher.policy_kwargs)
@@ -126,6 +147,31 @@ def initialize(env, checkpoint, sb3, out=None):
             value.copy_(source[name])
     model.policy.load_state_dict(target)
     return model, teacher
+
+
+def initialize_carry_policy(env, teacher, sb3, out):
+    from step_v12_policy import CarryAuthorityPolicy
+
+    legacy_actions = teacher.action_space.shape[0]
+    kwargs = {**teacher.policy_kwargs, "legacy_actions": legacy_actions}
+    model = sb3(CarryAuthorityPolicy, env, device="cpu", seed=33, gamma=GAMMA, policy_kwargs=kwargs,
+                tensorboard_log=str(out / "tensorboard") if out else None, **PPO_SETTINGS)
+    source = teacher.policy.state_dict()
+    target = model.policy.state_dict()
+    for name, value in source.items():
+        if name == "log_std":
+            target[name][:legacy_actions].copy_(value)
+            target[name][legacy_actions:].fill_(log(CARRY_INIT_STD))
+        else:
+            key = name.replace("action_net.", "action_net.legacy.", 1) if name.startswith("action_net.") else name
+            target[key].copy_(value)
+    model.policy.load_state_dict(target)
+    observations = np.random.default_rng(33).standard_normal((8, *env.observation_space.shape)).astype(np.float32)
+    original = teacher.predict(observations, deterministic=True)[0]
+    widened = model.predict(observations, deterministic=True)[0]
+    np.testing.assert_array_equal(widened[:, :legacy_actions], original)
+    assert not np.any(widened[:, legacy_actions:])
+    return model
 
 
 def parity(candidate, teacher, seeds=VALIDATION_SEEDS[:3]):
@@ -164,9 +210,11 @@ def train(args, policy_api):
     from stable_baselines3.common.vec_env import SubprocVecEnv, VecMonitor
     from lift_v7_train import evaluate_parallel
 
-    distances = STRICT_DISTANCES if args.strict_step else DISTANCES
+    distances = curriculum_distances(args.strict_step, args.rungs)
     task_options = dict(residual_ema=args.residual_ema, action_rate_all=args.action_rate_all, torso_rate=args.torso_rate,
-                        strict_step=args.strict_step)
+                        strict_step=args.strict_step, reach_by_touchdown=args.reach_by_touchdown,
+                        reach_ticks=args.reach_ticks, reach_reward=args.reach_reward, rungs=args.rungs,
+                        carry_authority=args.carry_authority)
     worker = partial(make_env, training=True, rsi_mix=args.rsi_mix, next_probability=args.next_goal_probability,
                      **task_options)
     val_worker = partial(make_env, evaluation=True, **task_options)
@@ -194,6 +242,8 @@ def train(args, policy_api):
 
             def _on_step(self):
                 for info, done in zip(self.locals["infos"], self.locals["dones"]):
+                    if args.carry_authority:
+                        self.logger.record_mean("step/carry_authority_active", float(info["carry_authority_active"]))
                     if done:
                         self.counts[f"{info['distance_mm']}/{int(info['rsi'])}"] += 1
                         self.logger.record_mean("step/success", float(info["step_success"]))
@@ -248,13 +298,20 @@ def save_checkpoint(model, path):
 
 
 def run(args, parser):
+    try:
+        distances = curriculum_distances(args.strict_step, args.rungs)
+    except ValueError as error:
+        parser.error(str(error))
+    if not np.isfinite(args.reach_reward) or args.reach_reward < 0.:
+        parser.error("--reach-reward must be finite and nonnegative")
+    if not np.isfinite(args.carry_authority) or args.carry_authority < 0.:
+        parser.error("--carry-authority must be finite and nonnegative")
     import torch
     from stable_baselines3 import PPO
     from stable_baselines3.common.env_checker import check_env
 
     if not args.init_from or not args.init_from.is_file():
         parser.error("v12 needs --init-from with an Arm B or matching v12 checkpoint")
-    distances = STRICT_DISTANCES if args.strict_step else DISTANCES
     if args.start_distance not in distances:
         parser.error(f"v12 start distance must be one of {distances} mm")
     if not 0 <= args.rsi_mix <= 1 or not 0 <= args.next_goal_probability <= 1:
@@ -279,22 +336,30 @@ def run(args, parser):
               "ppo": PPO_SETTINGS, "residual_ema": args.residual_ema,
               "action_rate_all": args.action_rate_all, "torso_rate": args.torso_rate,
               "strict_step": args.strict_step,
+              "reach_by_touchdown": args.reach_by_touchdown,
+              "reach_ticks": args.reach_ticks,
+              "reach_reward": args.reach_reward,
+              "carry_authority": args.carry_authority,
+              "carry_authority_actuators": CARRY_ACTUATORS if args.carry_authority else (),
+              "carry_authority_init_std": CARRY_INIT_STD if args.carry_authority else None,
               "strict_lateral_bias_m": NATURAL_LATERAL_BIAS_M if args.strict_step else None})
     if args.mode == "train":
         train(args, PPO)
     elif args.mode == "check":
-        for distance in (distances[0], 60):
+        for distance in (distances[0], distances[-1]):
             env = make_env(residual_ema=args.residual_ema, action_rate_all=args.action_rate_all, torso_rate=args.torso_rate,
-                           strict_step=args.strict_step)
+                           strict_step=args.strict_step, reach_by_touchdown=args.reach_by_touchdown,
+                           reach_ticks=args.reach_ticks, reach_reward=args.reach_reward, rungs=args.rungs,
+                           carry_authority=args.carry_authority)
             env.set_distance(distance)
             check_env(env)
         model, teacher = initialize(env, args.init_from, PPO)
         if teacher is None:
-            print(f"check_env passed at {distances[0]}/60 mm, loaded matching v12 checkpoint", flush=True)
+            print(f"check_env passed at {distances[0]}/{distances[-1]} mm, loaded matching v12 checkpoint", flush=True)
         else:
             result = parity(lambda obs: model.predict(obs, deterministic=True)[0],
                             lambda obs: teacher.predict(obs, deterministic=True)[0])
             save_json(args.out / "parity.json", result)
-            print(f"check_env passed at {distances[0]}/60 mm, {result['exact_ticks']} exact parity ticks", flush=True)
+            print(f"check_env passed at {distances[0]}/{distances[-1]} mm, {result['exact_ticks']} exact parity ticks", flush=True)
     else:
         parser.error("v12 supports check and train")

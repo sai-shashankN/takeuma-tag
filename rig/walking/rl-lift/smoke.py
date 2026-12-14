@@ -432,6 +432,14 @@ def main():
     parser.add_argument("--action-rate-all", type=float, help="v12 all-phase raw action-rate penalty weight")
     parser.add_argument("--torso-rate", type=float, help="v12 clamped squared torso-rate penalty weight")
     parser.add_argument("--strict-step", action="store_true", help="v12 decoupled forward and lateral landing gate")
+    reach = parser.add_mutually_exclusive_group()
+    reach.add_argument("--reach-by-touchdown", action="store_true", help="v12 finish hold-first reach in early descent")
+    reach.add_argument("--reach-ticks", type=int, help="v12 hold-first reach duration in control ticks (default 25)")
+    parser.add_argument("--reach-reward", type=float, default=0.,
+                        help="v12 forward shaping as a multiple of the nominal landing bonus")
+    parser.add_argument("--carry-authority", type=float, default=0.,
+                        help="v12 extra residual span in radians on three swing joints after the seated hold")
+    parser.add_argument("--rungs", type=int, nargs="+", help="v12 increasing list of curriculum distances in mm")
     parser.add_argument("--rsi-pool", type=Path, help="v10 locally built reference-state pool")
     parser.add_argument("--rsi-mix", type=float, help="v10 probability of a reference-state reset (default 0.5 with pool)")
     parser.add_argument("--rsi-final-mix", type=float, help="v10 optional probability at end of training")
@@ -445,8 +453,10 @@ def main():
     if args.version == "v12":
         from train_v12 import run
 
+        if args.reach_ticks is not None and args.reach_ticks < 1:
+            parser.error("--reach-ticks must be positive")
         if args.start_distance is None:
-            args.start_distance = 5 if args.strict_step else 0
+            args.start_distance = args.rungs[0] if args.rungs else 5 if args.strict_step else 0
         args.rsi_mix = .25 if args.rsi_mix is None else args.rsi_mix
         args.next_goal_probability = .25 if args.next_goal_probability is None else args.next_goal_probability
         run(args, parser)
@@ -455,6 +465,14 @@ def main():
         parser.error("--start-distance requires v12")
     if args.strict_step:
         parser.error("--strict-step requires v12")
+    if args.reach_by_touchdown:
+        parser.error("--reach-by-touchdown requires v12")
+    if args.reach_ticks is not None:
+        parser.error("--reach-ticks requires v12")
+    if args.reach_reward or args.rungs is not None:
+        parser.error("--reach-reward and --rungs require v12")
+    if args.carry_authority:
+        parser.error("--carry-authority requires v12")
     if any(value is not None for value in (args.residual_ema, args.action_rate_all, args.torso_rate)):
         parser.error("motor EMA and smoothing reward options require v12")
     if args.version == "v10":

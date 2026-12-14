@@ -1,0 +1,188 @@
+{
+  "baseline": {
+    "seeds": 8,
+    "falls": 8,
+    "mean_catches": 3.25,
+    "max_catches": 6,
+    "mean_end_s": 3.0524999999998856,
+    "mean_peak_vx": 1.2665905273544829,
+    "max_peak_vx": 1.6850187127787708,
+    "shortfall_per_catch": [
+      {
+        "catch": 1,
+        "n": 8,
+        "median_mm": 71.99199729239734
+      },
+      {
+        "catch": 2,
+        "n": 8,
+        "median_mm": 105.09627613044822
+      },
+      {
+        "catch": 3,
+        "n": 7,
+        "median_mm": 16.987410634902833
+      },
+      {
+        "catch": 4,
+        "n": 1,
+        "median_mm": 64.19613833978077
+      },
+      {
+        "catch": 5,
+        "n": 1,
+        "median_mm": 18.686831483284983
+      },
+      {
+        "catch": 6,
+        "n": 1,
+        "median_mm": 228.5887120393949
+      }
+    ],
+    "reached": {
+      "4": 1,
+      "8": 0
+    },
+    "milestone": {
+      "4": 0,
+      "8": 0
+    },
+    "best_seed": 2,
+    "pre_catch2_tilt_seeds": [],
+    "tilt_seeds": [
+      6,
+      7
+    ],
+    "speed_floor_seeds": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+    ],
+    "minimum_walking_speed": 0.17039357745829828,
+    "capability_by_catch": {
+      "1": {
+        "launched": 8,
+        "completed": 8,
+        "max_observed_mm": 111.20015628217189,
+        "max_completed_mm": 111.20015628217189
+      },
+      "2": {
+        "launched": 8,
+        "completed": 8,
+        "max_observed_mm": 226.4648732924165,
+        "max_completed_mm": 226.4648732924165
+      },
+      "3": {
+        "launched": 8,
+        "completed": 7,
+        "max_observed_mm": 485.34117785968266,
+        "max_completed_mm": 485.34117785968266
+      },
+      "4": {
+        "launched": 6,
+        "completed": 1,
+        "max_observed_mm": 195.48474218546303,
+        "max_completed_mm": 195.48474218546303
+      },
+      "5": {
+        "launched": 1,
+        "completed": 1,
+        "max_observed_mm": 203.00864227657178,
+        "max_completed_mm": 203.00864227657178
+      },
+      "6": {
+        "launched": 1,
+        "completed": 1,
+        "max_observed_mm": 116.43377431513757,
+        "max_completed_mm": 116.43377431513757
+      }
+    }
+  },
+  "trial": {
+    "seeds": 8,
+    "falls": 8,
+    "mean_catches": 3.0,
+    "max_catches": 3,
+    "mean_end_s": 2.5499999999999408,
+    "mean_peak_vx": 1.425937586318823,
+    "max_peak_vx": 1.6467856657519127,
+    "shortfall_per_catch": [
+      {
+        "catch": 1,
+        "n": 8,
+        "median_mm": 105.78568919891772
+      },
+      {
+        "catch": 2,
+        "n": 8,
+        "median_mm": 157.47408559307013
+      },
+      {
+        "catch": 3,
+        "n": 8,
+        "median_mm": 229.99100242150377
+      }
+    ],
+    "reached": {
+      "4": 0,
+      "8": 0
+    },
+    "milestone": {
+      "4": 0,
+      "8": 0
+    },
+    "best_seed": 2,
+    "pre_catch2_tilt_seeds": [],
+    "tilt_seeds": [],
+    "speed_floor_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "minimum_walking_speed": 0.2115288181543326,
+    "capability_by_catch": {
+      "1": {
+        "launched": 8,
+        "completed": 8,
+        "max_observed_mm": 56.32536915397679,
+        "max_completed_mm": 56.32536915397679
+      },
+      "2": {
+        "launched": 8,
+        "completed": 8,
+        "max_observed_mm": 117.1440125910772,
+        "max_completed_mm": 117.1440125910772
+      },
+      "3": {
+        "launched": 8,
+        "completed": 8,
+        "max_observed_mm": 230.78446299671563,
+        "max_completed_mm": 230.78446299671563
+      },
+      "4": {
+        "launched": 4,
+        "completed": 0,
+        "max_observed_mm": 49.6445849686723,
+        "max_completed_mm": null
+      }
+    }
+  },
+  "gate": {
+    "catch2_shortfall": false,
+    "mean_catches": false,
+    "four_catch_seeds": false,
+    "no_new_pre_catch2_tilt": true,
+    "walking_speed": true
+  },
+  "passed": false,
+  "new_pre_catch2_tilt_seeds": []
+}

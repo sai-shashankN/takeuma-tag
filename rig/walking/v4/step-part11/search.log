@@ -1,0 +1,6 @@
+baseline {'n': 4, 'passed': 0, 'falls': 4, 'steps': [1, 1, 1, 1], 'load_crossings': 4, 'descents': 0, 'second_touchdown': 0}
+round 1 126.45 {'n': 4, 'passed': 0, 'falls': 4, 'steps': [1, 1, 1, 1], 'load_crossings': 4, 'descents': 0, 'second_touchdown': 0}
+round 2 126.4 {'n': 4, 'passed': 0, 'falls': 4, 'steps': [1, 1, 1, 1], 'load_crossings': 4, 'descents': 0, 'second_touchdown': 0}
+round 3 126.4 {'n': 4, 'passed': 0, 'falls': 4, 'steps': [1, 1, 1, 1], 'load_crossings': 4, 'descents': 0, 'second_touchdown': 0}
+round 4 125.85 {'n': 4, 'passed': 0, 'falls': 4, 'steps': [1, 1, 1, 1], 'load_crossings': 4, 'descents': 0, 'second_touchdown': 0}
+gate {'n': 12, 'passed': 0, 'falls': 11, 'steps': [1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1], 'load_crossings': 11, 'descents': 0, 'second_touchdown': 0}

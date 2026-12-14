@@ -1,0 +1,145 @@
+{
+ "population": 2048,
+ "seeds": [
+  101,
+  102,
+  103,
+  104
+ ],
+ "chunk": 8192,
+ "domain_randomization": {
+  "friction": 0.2,
+  "mass": 0.05,
+  "push_N": 25.0,
+  "push_s": 0.1,
+  "push_window": [
+   0.3,
+   2.0
+  ]
+ },
+ "names": [
+  "pole_pitch_deg",
+  "ankle_share",
+  "step_m",
+  "swing_m",
+  "plant_progress",
+  "lift_share",
+  "arm_impedance",
+  "trigger_vx",
+  "trigger_ahead_m",
+  "transfer_s",
+  "margin_m",
+  "k_theta_rad_per_m",
+  "trim_deg",
+  "knee_flex_deg",
+  "knee_s",
+  "brace_share",
+  "brace_decay_m",
+  "descent_s"
+ ],
+ "bounds": {
+  "pole_pitch_deg": [
+   10.0,
+   28.0
+  ],
+  "ankle_share": [
+   0.2,
+   0.85
+  ],
+  "step_m": [
+   0.2,
+   0.4
+  ],
+  "swing_m": [
+   0.008,
+   0.05
+  ],
+  "plant_progress": [
+   0.68,
+   0.95
+  ],
+  "lift_share": [
+   0.45,
+   0.78
+  ],
+  "arm_impedance": [
+   0.16,
+   0.65
+  ],
+  "trigger_vx": [
+   0.105,
+   0.155
+  ],
+  "trigger_ahead_m": [
+   0.015,
+   0.045
+  ],
+  "transfer_s": [
+   0.2,
+   0.55
+  ],
+  "margin_m": [
+   0.0,
+   0.06
+  ],
+  "k_theta_rad_per_m": [
+   0.5,
+   4.0
+  ],
+  "trim_deg": [
+   -10.0,
+   3.0
+  ],
+  "knee_flex_deg": [
+   10.0,
+   35.0
+  ],
+  "knee_s": [
+   0.12,
+   0.3
+  ],
+  "brace_share": [
+   0.0,
+   0.25
+  ],
+  "brace_decay_m": [
+   0.04,
+   0.15
+  ],
+  "descent_s": [
+   0.04,
+   0.12
+  ]
+ },
+ "initial": {
+  "pole_pitch_deg": 10.0,
+  "ankle_share": 0.797626006044198,
+  "step_m": 0.23713584781700586,
+  "swing_m": 0.031115134131500362,
+  "plant_progress": 0.7775595657385806,
+  "lift_share": 0.7233960820632888,
+  "arm_impedance": 0.18151067084233594,
+  "trigger_vx": 0.11818088488737519,
+  "trigger_ahead_m": 0.03782956521698683,
+  "transfer_s": 0.5120710093992604,
+  "margin_m": 0.03,
+  "k_theta_rad_per_m": 2.0,
+  "trim_deg": -4.0,
+  "knee_flex_deg": 22.0,
+  "knee_s": 0.2,
+  "brace_share": 0.15,
+  "brace_decay_m": 0.1,
+  "descent_s": 0.08
+ },
+ "gates": [
+  "strap",
+  "touchdown",
+  "place",
+  "ahead",
+  "vx",
+  "settle",
+  "full",
+  "upright"
+ ],
+ "score": "100 x failed gates + shaping (dcm.dcm_objective)"
+}

@@ -1,0 +1,1 @@
+Part 3: real physics, best landing fix. The step lands but the weight never moves onto the new pole, and the rider falls during transfer.

@@ -3,12 +3,14 @@
 # Run from the project root (the folder containing rig/):  bash rig/walking/rl-lift/linux-setup.sh
 set -euo pipefail
 PY=${PY:-python3.13}
-command -v "$PY" >/dev/null || { echo "Need Python 3.13 (Windows used 3.13.3). Set PY=/path/to/python3.13"; exit 1; }
+# no system 3.13 on Ubuntu 24.04: install it without sudo via uv (~/.local/bin/uv)
+command -v "$PY" >/dev/null || { command -v uv >/dev/null && uv python install 3.13 && PY=$(uv python find 3.13); }
+command -v "$PY" >/dev/null || [ -x "$PY" ] || { echo "Need Python 3.13 (Windows used 3.13.3). Set PY=/path/to/python3.13"; exit 1; }
 "$PY" -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
-# RTX 5070 (Blackwell) needs a CUDA 12.8+ torch build. Training here is CPU (SB3), the GPU matters for the Warp port.
-pip install "torch==2.14.1" --index-url https://download.pytorch.org/whl/cu128
+# RTX 5070 (Blackwell): the PyPI Linux build of 2.14.1 ships CUDA 13.0 (the cu128 index stops at 2.11). Training here is CPU (SB3), the GPU matters for the Warp port.
+pip install "torch==2.14.1"
 pip install "numpy==2.5.5" "mujoco==3.17.0" "gymnasium==1.4.0" "stable-baselines3==2.9.2" "tensorboard==2.22.0" "pillow==13.0.0"
 python - <<'PY'
 import torch, mujoco, gymnasium, stable_baselines3, numpy

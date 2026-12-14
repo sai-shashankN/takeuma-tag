@@ -6,7 +6,7 @@ from train_v12 import make_env
 from lift_v7_rules import VALIDATION_SEEDS
 pol, out, dist = sys.argv[1], sys.argv[2], float(sys.argv[3])
 seeds = [int(s) for s in sys.argv[4:]] or list(VALIDATION_SEEDS)
-model = PPO.load(pol, device="cpu"); env = make_env(); env.set_distance(dist); font = ImageFont.load_default(size=15)
+model = PPO.load(pol, device="cpu"); import os; env = make_env(strict_step=os.environ.get("STRICT") == "1"); env.set_distance(dist); font = ImageFont.load_default(size=15)
 def run(seed, render):
     obs, _ = env.reset(seed=seed); t = env.task; r = mujoco.Renderer(t.m, width=640, height=450) if render else None
     frames, k, done, info = [], 0, False, {}
@@ -16,7 +16,7 @@ def run(seed, render):
             r.update_scene(t.d, camera="profile"); fr = Image.fromarray(r.render()); dr = ImageDraw.Draw(fr)
             dr.rectangle((0, 0, fr.width, 50), fill="#18252b")
             dr.text((10, 6), f"t {k*.012:4.2f}s  caps L/R {t.caps[0]:4.0f}/{t.caps[1]:4.0f} N  shoes {t.shoes[0]:3.0f}/{t.shoes[1]:3.0f} N", font=font, fill="white")
-            dr.text((10, 28), f"v12 forward step, command {dist:.0f} mm, seed {seed}", font=font, fill="#9fe0a0")
+            dr.text((10, 28), f"forward step, command {dist:.0f} mm, seed {seed}, pole moved {1000*info.get('forward_m',0):+.1f} mm", font=font, fill="#9fe0a0")
             frames.append(fr)
         k += 1
     return info, frames

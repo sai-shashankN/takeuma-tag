@@ -1,0 +1,1 @@
+The rear-leg controller waits for the plate and strap to unload before starting the lift.

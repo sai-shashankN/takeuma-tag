@@ -1,0 +1,73 @@
+{
+  "selected": "forward_press",
+  "variants": {
+    "forward": {
+      "summary": {
+        "full": 0,
+        "total": 3,
+        "falls": 3,
+        "contact": 3,
+        "touchdown_mm": 62.938914740584536,
+        "end_cap_N": 0.0,
+        "peak_com": -0.16687527217031908,
+        "min_tail_load_N": 0.0
+      },
+      "reference_end": {
+        "com_ref_fraction_x": 0.8698719387544228,
+        "com_ref_right_fraction_y": 0.617368203422534,
+        "torso_ref_pitch_deg": 3.782271725847463
+      }
+    },
+    "forward_later": {
+      "summary": {
+        "full": 0,
+        "total": 3,
+        "falls": 3,
+        "contact": 3,
+        "touchdown_mm": 65.05832649632178,
+        "end_cap_N": 0.0,
+        "peak_com": -0.1831639216693417,
+        "min_tail_load_N": 0.0
+      },
+      "reference_end": {
+        "com_ref_fraction_x": 0.9437904777511638,
+        "com_ref_right_fraction_y": 0.5166826515692301,
+        "torso_ref_pitch_deg": 4.756156536988867
+      }
+    },
+    "forward_press": {
+      "summary": {
+        "full": 0,
+        "total": 3,
+        "falls": 3,
+        "contact": 3,
+        "touchdown_mm": 58.96359610159697,
+        "end_cap_N": 0.0,
+        "peak_com": -0.1656947368109096,
+        "min_tail_load_N": 0.0
+      },
+      "reference_end": {
+        "com_ref_fraction_x": 0.8550807986129962,
+        "com_ref_right_fraction_y": 0.659442375259847,
+        "torso_ref_pitch_deg": 3.790491019902324
+      }
+    },
+    "forward_both": {
+      "summary": {
+        "full": 0,
+        "total": 3,
+        "falls": 3,
+        "contact": 3,
+        "touchdown_mm": 71.98829694506782,
+        "end_cap_N": 0.0,
+        "peak_com": -0.1875739656504652,
+        "min_tail_load_N": 0.0
+      },
+      "reference_end": {
+        "com_ref_fraction_x": 0.9112494387271408,
+        "com_ref_right_fraction_y": 0.5960561861206195,
+        "torso_ref_pitch_deg": 4.761184590403849
+      }
+    }
+  }
+}

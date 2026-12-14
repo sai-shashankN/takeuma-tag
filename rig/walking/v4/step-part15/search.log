@@ -1,0 +1,11 @@
+round 1 {'n': 3, 'first_touches': 3, 'peak_strap_N': 338.30380463864367, 'stance_gate': 0, 'unload_pass': 0, 'second_pass': 0, 'lift_pass': 0, 'failed_fast': 3, 'fell': 0}
+round 2 {'n': 3, 'first_touches': 3, 'peak_strap_N': 338.30380463864367, 'stance_gate': 0, 'unload_pass': 0, 'second_pass': 0, 'lift_pass': 0, 'failed_fast': 3, 'fell': 0}
+round 3 {'n': 3, 'first_touches': 3, 'peak_strap_N': 338.30380463864367, 'stance_gate': 0, 'unload_pass': 0, 'second_pass': 0, 'lift_pass': 0, 'failed_fast': 3, 'fell': 0}
+round 4 {'n': 3, 'first_touches': 3, 'peak_strap_N': 338.18862988471835, 'stance_gate': 0, 'unload_pass': 0, 'second_pass': 0, 'lift_pass': 0, 'failed_fast': 3, 'fell': 0}
+round 5 {'n': 3, 'first_touches': 3, 'peak_strap_N': 338.23356182830196, 'stance_gate': 0, 'unload_pass': 0, 'second_pass': 0, 'lift_pass': 0, 'failed_fast': 3, 'fell': 0}
+round 6 {'n': 3, 'first_touches': 3, 'peak_strap_N': 338.2442114749775, 'stance_gate': 0, 'unload_pass': 0, 'second_pass': 0, 'lift_pass': 0, 'failed_fast': 3, 'fell': 0}
+round 7 {'n': 3, 'first_touches': 3, 'peak_strap_N': 338.2442114749775, 'stance_gate': 0, 'unload_pass': 0, 'second_pass': 0, 'lift_pass': 0, 'failed_fast': 3, 'fell': 0}
+round 8 {'n': 3, 'first_touches': 3, 'peak_strap_N': 338.2442114749775, 'stance_gate': 0, 'unload_pass': 0, 'second_pass': 0, 'lift_pass': 0, 'failed_fast': 3, 'fell': 0}
+round 9 {'n': 3, 'first_touches': 3, 'peak_strap_N': 338.1724083810727, 'stance_gate': 0, 'unload_pass': 0, 'second_pass': 0, 'lift_pass': 0, 'failed_fast': 3, 'fell': 0}
+round 10 {'n': 3, 'first_touches': 3, 'peak_strap_N': 338.2578586672057, 'stance_gate': 0, 'unload_pass': 0, 'second_pass': 0, 'lift_pass': 0, 'failed_fast': 3, 'fell': 0}
+gate {'n': 12, 'first_touches': 11, 'peak_strap_N': 348.3227441470769, 'stance_gate': 0, 'unload_pass': 0, 'second_pass': 0, 'lift_pass': 0, 'failed_fast': 11, 'fell': 0} minimum arm {'n': 12, 'first_touches': 11, 'peak_strap_N': 402.58119489071345, 'stance_gate': 10, 'unload_pass': 0, 'second_pass': 0, 'lift_pass': 0, 'failed_fast': 0, 'fell': 11}

@@ -1,0 +1,26 @@
+{
+  "tag": "sweep-cg-it60",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "iterations": 60,
+  "ls_iterations": 4,
+  "solver": "cg",
+  "no_nativeccd": true,
+  "nconmax": 32,
+  "njmax": 128,
+  "warp": [
+    {
+      "worlds": 4096,
+      "ticks": 150,
+      "seconds": 11.730240484999968,
+      "steps_per_s": 314264.65678295173,
+      "ticks_per_s": 52377.44279715862,
+      "nacon_last": 32017,
+      "naconmax": 131072,
+      "nefc_max_last": 43,
+      "njmax": 128,
+      "nan_worlds": 0,
+      "fallen_worlds": 0
+    }
+  ],
+  "cpu": []
+}

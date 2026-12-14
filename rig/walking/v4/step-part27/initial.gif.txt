@@ -1,0 +1,1 @@
+The live capture-point controller makes 3 catches on seed 11 before the run ends at 2.80 seconds.

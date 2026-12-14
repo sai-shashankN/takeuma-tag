@@ -1,0 +1,1 @@
+The grip-only controller starts the trailing swing but fails to plant it.

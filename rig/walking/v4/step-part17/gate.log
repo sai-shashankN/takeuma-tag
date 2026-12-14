@@ -1,0 +1,13 @@
+0 True None None 0.0 420.4
+1 True None None 0.0 468.0
+2 False None None 0.0 47.4
+3 True None None 0.0 423.5
+4 True None None 0.0 421.3
+5 False None None 0.0 45.7
+6 True None None 0.0 453.9
+7 True None None 0.0 422.8
+8 False None None 0.0 60.7
+9 True None None 0.0 423.8
+10 True None None 0.0 453.7
+11 False None None 0.0 48.5
+gate {'n': 12, 'triggered': 8, 'commanded': 0, 'liftoffs': 0, 'unload_gate': 0, 'clearance_gate': 0, 'cross_gate': 0, 'strap_and_hip_gate': 4, 'fell': 8, 'peak_strap_N': 467.95068342582766}

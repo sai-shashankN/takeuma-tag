@@ -1,0 +1,16 @@
+touchdown diagnosis {'result': {'seed': 0, 'fall': False, 'standing': False, 'full': False, 'end_s': 2.255999999999973, 'touchdown_mm': 86.53658631539554, 'touchdown_s': 1.6360000000000012, 'post_touch_drift_mm': 117.81737611670391, 'post_touch_slip_mm': 0.7444738179625846, 'end_right_cap_N': 0.0, 'swing_shoe_min_N': 86.60734286446973, 'band_ms': 300.0, 'peak_clearance_mm': 18.50787786581989, 'signed_touch_shortfall_mm': 46.508888005495656}, 'touchdown_tip_error_mm': [-46.44182448444827, 73.11242877707785], 'touchdown_hand_error_mm': [-145.96199722127722, 106.2857656282144], 'touchdown_pole_relative_error_mm': [99.52017273682897, -33.17333685113655], 'joint_error_at_touchdown_deg': {'right_hip_roll': -0.2723402229453672, 'right_hip_pitch': -1.1620135637462146, 'right_knee': 0.59900447111404, 'right_ankle_pitch': -1.2565754192906455, 'right_ankle_roll': 0.17180293107347872, 'right_shoulder_roll': -0.17743189907882204, 'right_shoulder_pitch': -0.37580626676416934, 'right_elbow': -1.5600520379231597, 'right_wrist_pitch': 0.8565771585506796, 'right_wrist_roll': -0.22817080635853196, 'right_hip_yaw': -0.25139233731521327}, 'swing_saturation_fraction': {'left_hip_roll': 0.0, 'left_hip_pitch': 0.0, 'left_knee': 0.0, 'left_ankle_pitch': 0.0, 'left_ankle_roll': 0.0, 'left_shoulder_roll': 0.0, 'left_shoulder_pitch': 0.0, 'left_elbow': 0.0, 'right_hip_roll': 0.0, 'right_hip_pitch': 0.0, 'right_knee': 0.0, 'right_ankle_pitch': 0.0, 'right_ankle_roll': 0.0, 'right_shoulder_roll': 0.0, 'right_shoulder_pitch': 0.0, 'right_elbow': 0.0, 'left_wrist_pitch': 0.62, 'left_wrist_roll': 0.0, 'right_wrist_pitch': 0.0, 'right_wrist_roll': 0.0, 'left_hip_yaw': 0.0, 'right_hip_yaw': 0.0}, 'right_cap_at_farthest_post_touch_N': 0.0}
+baseline (0, 0, 2, -69.6443141414688, -74.04780932902612, 0.0)
+torque_cap (0, 0, 2, -69.64486493096891, -74.04890908669229, 0.0)
+velocity (0, -2, 2, -332.31715957350224, -272.2189871294024, 0.0)
+press (0, 0, 2, -69.81413024809697, -108.17884387415648, 0.0)
+lead (0, 0, 2, -21.287217299417755, -84.78373397894231, 0.0)
+lead_press (0, 0, 2, -21.863155134431302, -85.42561384042955, 0.0)
+lead_press_velocity (0, -2, 2, -296.85401755313603, -296.9003764292103, 0.0)
+press_more (0, -1, 2, -69.89735969871589, -221.38508004306289, 0.0)
+long_lead (0, -2, 2, -45.33784266013572, -67.38021906139628, 0.0)
+touch_press (0, -1, 2, -19.078124039981287, -92.32385652632686, 0.0)
+touch_press_deep (0, -2, 2, -17.663886751920998, -91.54572202007844, 0.0)
+touch_press_small_lead (0, -2, 2, -17.267853624516135, -92.65965909535922, 0.0)
+gentle_lead (0, 0, 2, -20.469457515992914, -88.19513306843803, 0.0)
+force_lead (0, -1, 2, -38.57981327365352, -66.82025307611312, 0.0)
+repair panel {'baseline': (0, -1, 12, -78.19637059762863, -92.51644344725173, 0.0), 'gentle_lead': (0, -2, 12, -30.78020845252062, -110.42715895272826, 0.0), 'lead': (0, -2, 12, -27.862212896156702, -109.56495234818962, 0.0), 'lead_press': (0, -3, 12, -27.62946149166774, -112.06065524436842, 0.0), 'touch_press': (0, -5, 12, -20.682091782107655, -113.75562144682024, 0.0)} selected baseline

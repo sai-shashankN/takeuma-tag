@@ -1,0 +1,1 @@
+The hand-led controller starts the hand-led lift but misses the second catch.

@@ -1,0 +1,1 @@
+The load-gated controller waits for a sustained load handoff without lifting the trailing pole.

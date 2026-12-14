@@ -1,0 +1,171 @@
+{
+ "rounds": 21,
+ "stop": "converged",
+ "params": {
+  "pole_pitch_deg": 10.186373907309697,
+  "ankle_share": 0.7922693814433812,
+  "step_m": 0.23944533344334262,
+  "swing_m": 0.03042242358721586,
+  "plant_progress": 0.7433736238209889,
+  "lift_share": 0.6837947850026337,
+  "arm_impedance": 0.35384224055427693,
+  "trigger_vx": 0.10638868034257616,
+  "trigger_ahead_m": 0.041811850127408456,
+  "transfer_s": 0.55,
+  "margin_m": 0.04124682651153706,
+  "k_theta_rad_per_m": 1.6509830342376213,
+  "trim_deg": -2.0847621200443474,
+  "knee_flex_deg": 12.403939187570693,
+  "knee_s": 0.2604021544492773,
+  "brace_share": 0.07110397500390368,
+  "brace_decay_m": 0.13168128894805875,
+  "descent_s": 0.11024497812671127
+ },
+ "score": 728.5017247751823,
+ "mean_candidates_per_s": 45.70622030946651,
+ "mean_rollouts_per_s": 182.82488123786604,
+ "gate12_cpu_nominal": {
+  "passed": 0,
+  "gate_strap": 0,
+  "gate_touchdown": 11,
+  "gate_place": 11,
+  "gate_ahead": 1,
+  "gate_vx": 1,
+  "gate_settle": 0,
+  "gate_full": 0,
+  "gate_upright": 1
+ },
+ "gate12_gpu_randomized": {
+  "passed": 0,
+  "gate_strap": 0,
+  "gate_touchdown": 11,
+  "gate_place": 11,
+  "gate_ahead": 3,
+  "gate_vx": 2,
+  "gate_settle": 0,
+  "gate_full": 0,
+  "gate_upright": 1
+ },
+ "end_pose_cpu": [
+  {
+   "seed": 0,
+   "end_pitch_deg": NaN,
+   "end_knee_deg": NaN,
+   "end_ahead_m": NaN,
+   "end_vx": NaN,
+   "settle": 0,
+   "passed": false,
+   "gates_failed": 6
+  },
+  {
+   "seed": 1,
+   "end_pitch_deg": NaN,
+   "end_knee_deg": NaN,
+   "end_ahead_m": NaN,
+   "end_vx": NaN,
+   "settle": 0,
+   "passed": false,
+   "gates_failed": 6
+  },
+  {
+   "seed": 2,
+   "end_pitch_deg": NaN,
+   "end_knee_deg": NaN,
+   "end_ahead_m": NaN,
+   "end_vx": NaN,
+   "settle": 0,
+   "passed": false,
+   "gates_failed": 4
+  },
+  {
+   "seed": 3,
+   "end_pitch_deg": NaN,
+   "end_knee_deg": NaN,
+   "end_ahead_m": NaN,
+   "end_vx": NaN,
+   "settle": 0,
+   "passed": false,
+   "gates_failed": 6
+  },
+  {
+   "seed": 4,
+   "end_pitch_deg": NaN,
+   "end_knee_deg": NaN,
+   "end_ahead_m": NaN,
+   "end_vx": NaN,
+   "settle": 0,
+   "passed": false,
+   "gates_failed": 6
+  },
+  {
+   "seed": 5,
+   "end_pitch_deg": NaN,
+   "end_knee_deg": NaN,
+   "end_ahead_m": NaN,
+   "end_vx": NaN,
+   "settle": 0,
+   "passed": false,
+   "gates_failed": 6
+  },
+  {
+   "seed": 6,
+   "end_pitch_deg": NaN,
+   "end_knee_deg": NaN,
+   "end_ahead_m": NaN,
+   "end_vx": NaN,
+   "settle": 0,
+   "passed": false,
+   "gates_failed": 6
+  },
+  {
+   "seed": 7,
+   "end_pitch_deg": NaN,
+   "end_knee_deg": NaN,
+   "end_ahead_m": NaN,
+   "end_vx": NaN,
+   "settle": 0,
+   "passed": false,
+   "gates_failed": 6
+  },
+  {
+   "seed": 8,
+   "end_pitch_deg": NaN,
+   "end_knee_deg": NaN,
+   "end_ahead_m": NaN,
+   "end_vx": NaN,
+   "settle": 0,
+   "passed": false,
+   "gates_failed": 7
+  },
+  {
+   "seed": 9,
+   "end_pitch_deg": NaN,
+   "end_knee_deg": NaN,
+   "end_ahead_m": NaN,
+   "end_vx": NaN,
+   "settle": 0,
+   "passed": false,
+   "gates_failed": 6
+  },
+  {
+   "seed": 10,
+   "end_pitch_deg": NaN,
+   "end_knee_deg": NaN,
+   "end_ahead_m": NaN,
+   "end_vx": NaN,
+   "settle": 0,
+   "passed": false,
+   "gates_failed": 6
+  },
+  {
+   "seed": 11,
+   "end_pitch_deg": NaN,
+   "end_knee_deg": NaN,
+   "end_ahead_m": NaN,
+   "end_vx": NaN,
+   "settle": 0,
+   "passed": false,
+   "gates_failed": 6
+  }
+ ]
+}

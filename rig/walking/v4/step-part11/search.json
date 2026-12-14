@@ -1,0 +1,1854 @@
+[
+  {
+    "round": 1,
+    "score": 126.44520095011309,
+    "params": {
+      "margin": 0.033673607568519316,
+      "swing_s": 0.34532842188539703,
+      "arc_gain": 1.3978041422589824,
+      "arc_clear": 0.021237047908719872,
+      "lift_m": 0.0919781249844593,
+      "hand_pull": 63.1625586580895,
+      "load_share": 0.47538705751218274,
+      "knee_drop": 0.01732307648995808,
+      "body_lean": 1.0228498119815024,
+      "land_pitch": -0.2190473046403225,
+      "pitch_amplitude": 0.2861973719579023,
+      "lift_rate": 0.7974158895962465
+    },
+    "counts": {
+      "n": 4,
+      "passed": 0,
+      "falls": 4,
+      "steps": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "load_crossings": 4,
+      "descents": 0,
+      "second_touchdown": 0
+    },
+    "cases": [
+      {
+        "seed": 0,
+        "fell": true,
+        "end_s": 2.639999999999931,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.68,
+            1,
+            0.283,
+            -32
+          ]
+        ],
+        "peak_vx": 1.2263781853684907,
+        "peak_strap_N": 382.8758118065508,
+        "phase_end": "ms_swing",
+        "arcs": [
+          [
+            2.04,
+            0,
+            19.4,
+            1.472,
+            0.138
+          ]
+        ],
+        "releases": [
+          {
+            "t": 2.039999999999997,
+            "stance": 1,
+            "stance_N": 742.5658359639913,
+            "trailing_N": 0.0
+          }
+        ],
+        "rejected_contacts": [],
+        "slip_mm": [
+          5.251598186894969,
+          11.015222388400485
+        ],
+        "walk_vx_range": [
+          0.3337965651563503,
+          1.2263781853684907
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "events": [
+          {
+            "t": 2.004000000000001,
+            "phase": "ms_pickup",
+            "stance": 1,
+            "com_x": 0.2912873623907644,
+            "vx": 0.4775377508035864,
+            "stance_x": 0.2874831257360331,
+            "cap_x": 0.0002531843712232362,
+            "clearance_mm": -0.022307069093428084,
+            "stance_N": 576.399605702671,
+            "swing_N": 84.65958152667096,
+            "strap_N": [
+              124.39241636192503,
+              47.487450476710414
+            ],
+            "prior_touches": 1,
+            "kind": "lift",
+            "step": 2,
+            "com_ahead_mm": 3.804236654731341,
+            "cap_ahead_mm": -287.22994136480986,
+            "capture_error_mm": null
+          },
+          {
+            "t": 2.039999999999997,
+            "phase": "ms_swing",
+            "stance": 1,
+            "com_x": 0.30807396664692444,
+            "vx": 0.46021888452178933,
+            "stance_x": 0.2879288714810986,
+            "cap_x": 0.000851414645061388,
+            "clearance_mm": 0.035910979044897345,
+            "stance_N": 742.5658359639913,
+            "swing_N": 0.0,
+            "strap_N": [
+              73.57692029618514,
+              -64.30106688470661
+            ],
+            "prior_touches": 1,
+            "kind": "swing",
+            "step": 2,
+            "com_ahead_mm": 20.145095165825854,
+            "cap_ahead_mm": -287.0774568360372,
+            "capture_error_mm": null
+          }
+        ],
+        "load_crossings": [
+          {
+            "step": 2,
+            "t": 2.004000000000001,
+            "share": 0.8719334317377848,
+            "front_N": 576.399605702671,
+            "rear_N": 84.65958152667096,
+            "com_ahead_mm": 3.804236654731341
+          }
+        ],
+        "peak_swing_clearance_mm": 60.24063973534613,
+        "step2_td": null,
+        "step2_descent": null,
+        "peak_shoe_offset_mm": 1.0400170960342403,
+        "peak_target_clearance_mm": 146.41344264079294,
+        "passed": false
+      },
+      {
+        "seed": 1,
+        "fell": true,
+        "end_s": 2.4239999999999546,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.536,
+            1,
+            0.265,
+            -49
+          ]
+        ],
+        "peak_vx": 1.210786550458745,
+        "peak_strap_N": 361.665831876284,
+        "phase_end": "ms_swing",
+        "arcs": [
+          [
+            1.848,
+            0,
+            20.1,
+            1.472,
+            0.147
+          ]
+        ],
+        "releases": [
+          {
+            "t": 1.8480000000000014,
+            "stance": 1,
+            "stance_N": 724.1479257908587,
+            "trailing_N": 0.0
+          }
+        ],
+        "rejected_contacts": [],
+        "slip_mm": [
+          5.457232257673081,
+          11.869863364421859
+        ],
+        "walk_vx_range": [
+          0.3398999279374069,
+          1.210786550458745
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "events": [
+          {
+            "t": 1.8120000000000014,
+            "phase": "ms_pickup",
+            "stance": 1,
+            "com_x": 0.27215669930696446,
+            "vx": 0.5180914374008655,
+            "stance_x": 0.2687031603837886,
+            "cap_x": -0.009862404312104944,
+            "clearance_mm": 0.850900206184748,
+            "stance_N": 557.0965763782435,
+            "swing_N": 0.0,
+            "strap_N": [
+              159.80698401562984,
+              35.54201453627277
+            ],
+            "prior_touches": 1,
+            "kind": "lift",
+            "step": 2,
+            "com_ahead_mm": 3.4535389231758473,
+            "cap_ahead_mm": -278.56556469589356,
+            "capture_error_mm": null
+          },
+          {
+            "t": 1.8480000000000014,
+            "phase": "ms_swing",
+            "stance": 1,
+            "com_x": 0.2904789429102571,
+            "vx": 0.497925285676659,
+            "stance_x": 0.2692030538831328,
+            "cap_x": -0.0006475486203605385,
+            "clearance_mm": 0.062214002730234114,
+            "stance_N": 724.1479257908587,
+            "swing_N": 0.0,
+            "strap_N": [
+              47.34229776975278,
+              -55.84866858258567
+            ],
+            "prior_touches": 1,
+            "kind": "swing",
+            "step": 2,
+            "com_ahead_mm": 21.275889027124293,
+            "cap_ahead_mm": -269.85060250349335,
+            "capture_error_mm": null
+          }
+        ],
+        "load_crossings": [
+          {
+            "step": 2,
+            "t": 1.8120000000000014,
+            "share": 1.0,
+            "front_N": 557.0965763782435,
+            "rear_N": 0.0,
+            "com_ahead_mm": 3.4535389231758473
+          }
+        ],
+        "peak_swing_clearance_mm": 52.248528067334846,
+        "step2_td": null,
+        "step2_descent": null,
+        "peak_shoe_offset_mm": 1.1790694464551832,
+        "peak_target_clearance_mm": 149.9982219495618,
+        "passed": false
+      },
+      {
+        "seed": 2,
+        "fell": true,
+        "end_s": 2.8439999999999084,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.824,
+            1,
+            0.283,
+            -31
+          ]
+        ],
+        "peak_vx": 1.2874398871148818,
+        "peak_strap_N": 372.0854943164731,
+        "phase_end": "ms_swing",
+        "arcs": [
+          [
+            2.22,
+            0,
+            18.1,
+            1.472,
+            0.123
+          ]
+        ],
+        "releases": [
+          {
+            "t": 2.219999999999977,
+            "stance": 1,
+            "stance_N": 681.6460335199203,
+            "trailing_N": 0.0
+          }
+        ],
+        "rejected_contacts": [],
+        "slip_mm": [
+          5.443709512035016,
+          10.696115882564083
+        ],
+        "walk_vx_range": [
+          0.33203640591940387,
+          1.2874398871148818
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "events": [
+          {
+            "t": 2.1599999999999837,
+            "phase": "ms_pickup",
+            "stance": 1,
+            "com_x": 0.2911803892780807,
+            "vx": 0.4450220653793866,
+            "stance_x": 0.2877936967696668,
+            "cap_x": 0.0048289911606824165,
+            "clearance_mm": 0.009669624875276867,
+            "stance_N": 587.8926215522896,
+            "swing_N": 0.0,
+            "strap_N": [
+              159.8208115262325,
+              41.87168089053807
+            ],
+            "prior_touches": 1,
+            "kind": "lift",
+            "step": 2,
+            "com_ahead_mm": 3.386692508413891,
+            "cap_ahead_mm": -282.9647056089844,
+            "capture_error_mm": null
+          },
+          {
+            "t": 2.219999999999977,
+            "phase": "ms_swing",
+            "stance": 1,
+            "com_x": 0.316953195790557,
+            "vx": 0.4236419701629714,
+            "stance_x": 0.2884005756090252,
+            "cap_x": 0.007720318287173622,
+            "clearance_mm": 0.1548008293048818,
+            "stance_N": 681.6460335199203,
+            "swing_N": 0.0,
+            "strap_N": [
+              30.122246407228886,
+              -81.19185418041616
+            ],
+            "prior_touches": 1,
+            "kind": "swing",
+            "step": 2,
+            "com_ahead_mm": 28.55262018153176,
+            "cap_ahead_mm": -280.68025732185157,
+            "capture_error_mm": null
+          }
+        ],
+        "load_crossings": [
+          {
+            "step": 2,
+            "t": 2.1599999999999837,
+            "share": 1.0,
+            "front_N": 587.8926215522896,
+            "rear_N": 0.0,
+            "com_ahead_mm": 3.386692508413891
+          }
+        ],
+        "peak_swing_clearance_mm": 74.10203016012942,
+        "step2_td": null,
+        "step2_descent": null,
+        "peak_shoe_offset_mm": 1.116394772536826,
+        "peak_target_clearance_mm": 172.1301740816974,
+        "passed": false
+      },
+      {
+        "seed": 3,
+        "fell": true,
+        "end_s": 2.675999999999927,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.692,
+            1,
+            0.295,
+            -29
+          ]
+        ],
+        "peak_vx": 1.2885476483903193,
+        "peak_strap_N": 395.9903869789048,
+        "phase_end": "ms_swing",
+        "arcs": [
+          [
+            2.1,
+            0,
+            18.9,
+            1.472,
+            0.133
+          ]
+        ],
+        "releases": [
+          {
+            "t": 2.0999999999999903,
+            "stance": 1,
+            "stance_N": 695.3770282255038,
+            "trailing_N": 0.0
+          }
+        ],
+        "rejected_contacts": [],
+        "slip_mm": [
+          5.284876633157488,
+          11.048276435800116
+        ],
+        "walk_vx_range": [
+          0.33786326008801604,
+          1.2885476483903193
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "events": [
+          {
+            "t": 2.0279999999999982,
+            "phase": "ms_pickup",
+            "stance": 1,
+            "com_x": 0.3048148573870771,
+            "vx": 0.4845565661383021,
+            "stance_x": 0.29936469710437974,
+            "cap_x": 0.004373572630614331,
+            "clearance_mm": -0.02175484897179794,
+            "stance_N": 585.9807461238532,
+            "swing_N": 81.21814036472709,
+            "strap_N": [
+              133.35741221910052,
+              48.06002696564424
+            ],
+            "prior_touches": 1,
+            "kind": "lift",
+            "step": 2,
+            "com_ahead_mm": 5.450160282697347,
+            "cap_ahead_mm": -294.9911244737654,
+            "capture_error_mm": null
+          },
+          {
+            "t": 2.0999999999999903,
+            "phase": "ms_swing",
+            "stance": 1,
+            "com_x": 0.3386493019496275,
+            "vx": 0.4694189050801174,
+            "stance_x": 0.30014554702965734,
+            "cap_x": 0.009065960515703575,
+            "clearance_mm": 0.16658783120806694,
+            "stance_N": 695.3770282255038,
+            "swing_N": 0.0,
+            "strap_N": [
+              19.25065771679578,
+              -87.05325766731494
+            ],
+            "prior_touches": 1,
+            "kind": "swing",
+            "step": 2,
+            "com_ahead_mm": 38.503754919970156,
+            "cap_ahead_mm": -291.07958651395376,
+            "capture_error_mm": null
+          }
+        ],
+        "load_crossings": [
+          {
+            "step": 2,
+            "t": 2.0279999999999982,
+            "share": 0.8782699701551178,
+            "front_N": 585.9807461238532,
+            "rear_N": 81.21814036472709,
+            "com_ahead_mm": 5.450160282697347
+          }
+        ],
+        "peak_swing_clearance_mm": 73.02430214198277,
+        "step2_td": null,
+        "step2_descent": null,
+        "peak_shoe_offset_mm": 1.1816205371408193,
+        "peak_target_clearance_mm": 187.04964155471347,
+        "passed": false
+      }
+    ],
+    "best_seed": 2
+  },
+  {
+    "round": 2,
+    "score": 126.40282811287759,
+    "params": {
+      "margin": 0.024940395625940717,
+      "swing_s": 0.2681991924002742,
+      "arc_gain": 1.4459495663868935,
+      "arc_clear": 0.029322512651904643,
+      "lift_m": 0.08456856668879192,
+      "hand_pull": 65.0,
+      "load_share": 0.44030033286000547,
+      "knee_drop": 0.025591439496317113,
+      "body_lean": 0.9426634937455988,
+      "land_pitch": -0.16979496227807545,
+      "pitch_amplitude": 0.43242557718883884,
+      "lift_rate": 0.8831669504695292
+    },
+    "counts": {
+      "n": 4,
+      "passed": 0,
+      "falls": 4,
+      "steps": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "load_crossings": 4,
+      "descents": 0,
+      "second_touchdown": 0
+    },
+    "cases": [
+      {
+        "seed": 0,
+        "fell": true,
+        "end_s": 2.591999999999936,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.68,
+            1,
+            0.267,
+            -45
+          ]
+        ],
+        "peak_vx": 1.1207308906232145,
+        "peak_strap_N": 368.1604596783188,
+        "phase_end": "ms_swing",
+        "arcs": [
+          [
+            2.016,
+            0,
+            19.5,
+            1.472,
+            0.151
+          ]
+        ],
+        "releases": [
+          {
+            "t": 2.0159999999999996,
+            "stance": 1,
+            "stance_N": 724.742465862262,
+            "trailing_N": 0.0
+          }
+        ],
+        "rejected_contacts": [],
+        "slip_mm": [
+          4.491680283962288,
+          12.077207514700758
+        ],
+        "walk_vx_range": [
+          0.33754576670922065,
+          1.1207308906232145
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "events": [
+          {
+            "t": 1.9800000000000015,
+            "phase": "ms_pickup",
+            "stance": 1,
+            "com_x": 0.27373881931899013,
+            "vx": 0.44751958074929166,
+            "stance_x": 0.2714129123295529,
+            "cap_x": -0.010673381814238936,
+            "clearance_mm": 0.3809914005659353,
+            "stance_N": 558.7998341385069,
+            "swing_N": 0.0,
+            "strap_N": [
+              196.04904950182166,
+              32.47489540482115
+            ],
+            "prior_touches": 1,
+            "kind": "lift",
+            "step": 2,
+            "com_ahead_mm": 2.325906989437243,
+            "cap_ahead_mm": -282.0862941437918,
+            "capture_error_mm": null
+          },
+          {
+            "t": 2.0159999999999996,
+            "phase": "ms_swing",
+            "stance": 1,
+            "com_x": 0.2896664030346068,
+            "vx": 0.4388439082726393,
+            "stance_x": 0.27187232342841394,
+            "cap_x": -0.004937257910890447,
+            "clearance_mm": 1.0198648722164159,
+            "stance_N": 724.742465862262,
+            "swing_N": 0.0,
+            "strap_N": [
+              65.95580322171145,
+              -63.7948530317829
+            ],
+            "prior_touches": 1,
+            "kind": "swing",
+            "step": 2,
+            "com_ahead_mm": 17.794079606192838,
+            "cap_ahead_mm": -276.8095813393044,
+            "capture_error_mm": null
+          }
+        ],
+        "load_crossings": [
+          {
+            "step": 2,
+            "t": 1.9800000000000015,
+            "share": 1.0,
+            "front_N": 558.7998341385069,
+            "rear_N": 0.0,
+            "com_ahead_mm": 2.325906989437243
+          }
+        ],
+        "peak_swing_clearance_mm": 62.26029201328201,
+        "step2_td": null,
+        "step2_descent": null,
+        "peak_shoe_offset_mm": 1.1257035166564386,
+        "peak_target_clearance_mm": 237.0994116664167,
+        "passed": false
+      },
+      {
+        "seed": 1,
+        "fell": true,
+        "end_s": 2.411999999999956,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.536,
+            1,
+            0.257,
+            -55
+          ]
+        ],
+        "peak_vx": 1.168405483136722,
+        "peak_strap_N": 373.1210076308094,
+        "phase_end": "ms_swing",
+        "arcs": [
+          [
+            1.836,
+            0,
+            20.3,
+            1.472,
+            0.162
+          ]
+        ],
+        "releases": [
+          {
+            "t": 1.8360000000000014,
+            "stance": 1,
+            "stance_N": 695.5260946305989,
+            "trailing_N": 0.0
+          }
+        ],
+        "rejected_contacts": [],
+        "slip_mm": [
+          4.326727071934349,
+          12.103031348054273
+        ],
+        "walk_vx_range": [
+          0.34228089724414984,
+          1.168405483136722
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "events": [
+          {
+            "t": 1.8000000000000014,
+            "phase": "ms_pickup",
+            "stance": 1,
+            "com_x": 0.2621550341625079,
+            "vx": 0.47539441818206196,
+            "stance_x": 0.261366608836055,
+            "cap_x": -0.010766849405009937,
+            "clearance_mm": -1.4187877627715764,
+            "stance_N": 519.7845031510694,
+            "swing_N": 76.73916679873234,
+            "strap_N": [
+              194.11385269897428,
+              38.10472721424743
+            ],
+            "prior_touches": 1,
+            "kind": "lift",
+            "step": 2,
+            "com_ahead_mm": 0.7884253264529018,
+            "cap_ahead_mm": -272.13345824106494,
+            "capture_error_mm": null
+          },
+          {
+            "t": 1.8360000000000014,
+            "phase": "ms_swing",
+            "stance": 1,
+            "com_x": 0.2792135033994353,
+            "vx": 0.47199606634042907,
+            "stance_x": 0.2618541362445056,
+            "cap_x": -0.009680592802052024,
+            "clearance_mm": 1.4379880336179671,
+            "stance_N": 695.5260946305989,
+            "swing_N": 0.0,
+            "strap_N": [
+              70.77218894872267,
+              -48.702104582842004
+            ],
+            "prior_touches": 1,
+            "kind": "swing",
+            "step": 2,
+            "com_ahead_mm": 17.359367154929693,
+            "cap_ahead_mm": -271.53472904655763,
+            "capture_error_mm": null
+          }
+        ],
+        "load_crossings": [
+          {
+            "step": 2,
+            "t": 1.8000000000000014,
+            "share": 0.8713560405655152,
+            "front_N": 519.7845031510694,
+            "rear_N": 76.73916679873234,
+            "com_ahead_mm": 0.7884253264529018
+          }
+        ],
+        "peak_swing_clearance_mm": 63.76706824905368,
+        "step2_td": null,
+        "step2_descent": null,
+        "peak_shoe_offset_mm": 1.105760735528448,
+        "peak_target_clearance_mm": 240.22472435593343,
+        "passed": false
+      },
+      {
+        "seed": 2,
+        "fell": true,
+        "end_s": 2.8079999999999123,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.824,
+            1,
+            0.28,
+            -33
+          ]
+        ],
+        "peak_vx": 1.1241673400020125,
+        "peak_strap_N": 443.7627254699098,
+        "phase_end": "ms_swing",
+        "arcs": [
+          [
+            2.232,
+            0,
+            18.6,
+            1.472,
+            0.14
+          ]
+        ],
+        "releases": [
+          {
+            "t": 2.231999999999976,
+            "stance": 1,
+            "stance_N": 735.6785088213193,
+            "trailing_N": 0.0
+          }
+        ],
+        "rejected_contacts": [],
+        "slip_mm": [
+          5.416184001158032,
+          12.014990988989782
+        ],
+        "walk_vx_range": [
+          0.33621850149580707,
+          1.1241673400020125
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "events": [
+          {
+            "t": 2.1719999999999824,
+            "phase": "ms_pickup",
+            "stance": 1,
+            "com_x": 0.2897437201028858,
+            "vx": 0.4182367200391866,
+            "stance_x": 0.2852382041549102,
+            "cap_x": -0.004545332851090045,
+            "clearance_mm": -0.014857936131849186,
+            "stance_N": 570.2346639924726,
+            "swing_N": 107.44753442051861,
+            "strap_N": [
+              131.79410638309653,
+              26.18919666064898
+            ],
+            "prior_touches": 1,
+            "kind": "lift",
+            "step": 2,
+            "com_ahead_mm": 4.505515947975603,
+            "cap_ahead_mm": -289.78353700600024,
+            "capture_error_mm": null
+          },
+          {
+            "t": 2.231999999999976,
+            "phase": "ms_swing",
+            "stance": 1,
+            "com_x": 0.31387940868909375,
+            "vx": 0.40079972530965075,
+            "stance_x": 0.2858455926943312,
+            "cap_x": 0.0017514195672717059,
+            "clearance_mm": 0.5233657292287551,
+            "stance_N": 735.6785088213193,
+            "swing_N": 0.0,
+            "strap_N": [
+              6.419914870677983,
+              -108.57505453862298
+            ],
+            "prior_touches": 1,
+            "kind": "swing",
+            "step": 2,
+            "com_ahead_mm": 28.033815994762566,
+            "cap_ahead_mm": -284.0941731270595,
+            "capture_error_mm": null
+          }
+        ],
+        "load_crossings": [
+          {
+            "step": 2,
+            "t": 2.1719999999999824,
+            "share": 0.8414484921219101,
+            "front_N": 570.2346639924726,
+            "rear_N": 107.44753442051861,
+            "com_ahead_mm": 4.505515947975603
+          }
+        ],
+        "peak_swing_clearance_mm": 82.7157965071246,
+        "step2_td": null,
+        "step2_descent": null,
+        "peak_shoe_offset_mm": 1.1566468858611039,
+        "peak_target_clearance_mm": 290.9972702223893,
+        "passed": false
+      },
+      {
+        "seed": 3,
+        "fell": true,
+        "end_s": 2.6519999999999295,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.692,
+            1,
+            0.286,
+            -37
+          ]
+        ],
+        "peak_vx": 1.1942306526865782,
+        "peak_strap_N": 384.09608392119355,
+        "phase_end": "ms_swing",
+        "arcs": [
+          [
+            2.064,
+            0,
+            19.4,
+            1.472,
+            0.15
+          ]
+        ],
+        "releases": [
+          {
+            "t": 2.0639999999999943,
+            "stance": 1,
+            "stance_N": 719.9512059031964,
+            "trailing_N": 0.0
+          }
+        ],
+        "rejected_contacts": [],
+        "slip_mm": [
+          5.517178623274267,
+          12.152935696243507
+        ],
+        "walk_vx_range": [
+          0.3488669573661034,
+          1.1942306526865782
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "events": [
+          {
+            "t": 2.0159999999999996,
+            "phase": "ms_pickup",
+            "stance": 1,
+            "com_x": 0.2945664962455522,
+            "vx": 0.4603961959290735,
+            "stance_x": 0.2904485609274161,
+            "cap_x": -0.0038779479278995277,
+            "clearance_mm": 0.09629312219508121,
+            "stance_N": 558.3627445643313,
+            "swing_N": 0.0,
+            "strap_N": [
+              161.12885738056826,
+              40.54309342051354
+            ],
+            "prior_touches": 1,
+            "kind": "lift",
+            "step": 2,
+            "com_ahead_mm": 4.11793531813609,
+            "cap_ahead_mm": -294.32650885531564,
+            "capture_error_mm": null
+          },
+          {
+            "t": 2.0639999999999943,
+            "phase": "ms_swing",
+            "stance": 1,
+            "com_x": 0.31599757283088153,
+            "vx": 0.4369669060270592,
+            "stance_x": 0.29100774612600866,
+            "cap_x": 0.002250179186956025,
+            "clearance_mm": 0.09135606032264695,
+            "stance_N": 719.9512059031964,
+            "swing_N": 0.0,
+            "strap_N": [
+              25.83450948471053,
+              -92.30187967470113
+            ],
+            "prior_touches": 1,
+            "kind": "swing",
+            "step": 2,
+            "com_ahead_mm": 24.989826704872875,
+            "cap_ahead_mm": -288.75756693905265,
+            "capture_error_mm": null
+          }
+        ],
+        "load_crossings": [
+          {
+            "step": 2,
+            "t": 2.0159999999999996,
+            "share": 1.0,
+            "front_N": 558.3627445643313,
+            "rear_N": 0.0,
+            "com_ahead_mm": 4.11793531813609
+          }
+        ],
+        "peak_swing_clearance_mm": 89.28820888842773,
+        "step2_td": null,
+        "step2_descent": null,
+        "peak_shoe_offset_mm": 1.2011147220024472,
+        "peak_target_clearance_mm": 270.576658524994,
+        "passed": false
+      }
+    ],
+    "best_seed": 0
+  },
+  {
+    "round": 3,
+    "score": 126.40282811287759,
+    "params": {
+      "margin": 0.024940395625940717,
+      "swing_s": 0.2681991924002742,
+      "arc_gain": 1.4459495663868935,
+      "arc_clear": 0.029322512651904643,
+      "lift_m": 0.08456856668879192,
+      "hand_pull": 65.0,
+      "load_share": 0.44030033286000547,
+      "knee_drop": 0.025591439496317113,
+      "body_lean": 0.9426634937455988,
+      "land_pitch": -0.16979496227807545,
+      "pitch_amplitude": 0.43242557718883884,
+      "lift_rate": 0.8831669504695292
+    },
+    "counts": {
+      "n": 4,
+      "passed": 0,
+      "falls": 4,
+      "steps": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "load_crossings": 4,
+      "descents": 0,
+      "second_touchdown": 0
+    },
+    "cases": [
+      {
+        "seed": 0,
+        "fell": true,
+        "end_s": 2.591999999999936,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.68,
+            1,
+            0.267,
+            -45
+          ]
+        ],
+        "peak_vx": 1.1207308906232145,
+        "peak_strap_N": 368.1604596783188,
+        "phase_end": "ms_swing",
+        "arcs": [
+          [
+            2.016,
+            0,
+            19.5,
+            1.472,
+            0.151
+          ]
+        ],
+        "releases": [
+          {
+            "t": 2.0159999999999996,
+            "stance": 1,
+            "stance_N": 724.742465862262,
+            "trailing_N": 0.0
+          }
+        ],
+        "rejected_contacts": [],
+        "slip_mm": [
+          4.491680283962288,
+          12.077207514700758
+        ],
+        "walk_vx_range": [
+          0.33754576670922065,
+          1.1207308906232145
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "events": [
+          {
+            "t": 1.9800000000000015,
+            "phase": "ms_pickup",
+            "stance": 1,
+            "com_x": 0.27373881931899013,
+            "vx": 0.44751958074929166,
+            "stance_x": 0.2714129123295529,
+            "cap_x": -0.010673381814238936,
+            "clearance_mm": 0.3809914005659353,
+            "stance_N": 558.7998341385069,
+            "swing_N": 0.0,
+            "strap_N": [
+              196.04904950182166,
+              32.47489540482115
+            ],
+            "prior_touches": 1,
+            "kind": "lift",
+            "step": 2,
+            "com_ahead_mm": 2.325906989437243,
+            "cap_ahead_mm": -282.0862941437918,
+            "capture_error_mm": null
+          },
+          {
+            "t": 2.0159999999999996,
+            "phase": "ms_swing",
+            "stance": 1,
+            "com_x": 0.2896664030346068,
+            "vx": 0.4388439082726393,
+            "stance_x": 0.27187232342841394,
+            "cap_x": -0.004937257910890447,
+            "clearance_mm": 1.0198648722164159,
+            "stance_N": 724.742465862262,
+            "swing_N": 0.0,
+            "strap_N": [
+              65.95580322171145,
+              -63.7948530317829
+            ],
+            "prior_touches": 1,
+            "kind": "swing",
+            "step": 2,
+            "com_ahead_mm": 17.794079606192838,
+            "cap_ahead_mm": -276.8095813393044,
+            "capture_error_mm": null
+          }
+        ],
+        "load_crossings": [
+          {
+            "step": 2,
+            "t": 1.9800000000000015,
+            "share": 1.0,
+            "front_N": 558.7998341385069,
+            "rear_N": 0.0,
+            "com_ahead_mm": 2.325906989437243
+          }
+        ],
+        "peak_swing_clearance_mm": 62.26029201328201,
+        "step2_td": null,
+        "step2_descent": null,
+        "peak_shoe_offset_mm": 1.1257035166564386,
+        "peak_target_clearance_mm": 237.0994116664167,
+        "passed": false
+      },
+      {
+        "seed": 1,
+        "fell": true,
+        "end_s": 2.411999999999956,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.536,
+            1,
+            0.257,
+            -55
+          ]
+        ],
+        "peak_vx": 1.168405483136722,
+        "peak_strap_N": 373.1210076308094,
+        "phase_end": "ms_swing",
+        "arcs": [
+          [
+            1.836,
+            0,
+            20.3,
+            1.472,
+            0.162
+          ]
+        ],
+        "releases": [
+          {
+            "t": 1.8360000000000014,
+            "stance": 1,
+            "stance_N": 695.5260946305989,
+            "trailing_N": 0.0
+          }
+        ],
+        "rejected_contacts": [],
+        "slip_mm": [
+          4.326727071934349,
+          12.103031348054273
+        ],
+        "walk_vx_range": [
+          0.34228089724414984,
+          1.168405483136722
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "events": [
+          {
+            "t": 1.8000000000000014,
+            "phase": "ms_pickup",
+            "stance": 1,
+            "com_x": 0.2621550341625079,
+            "vx": 0.47539441818206196,
+            "stance_x": 0.261366608836055,
+            "cap_x": -0.010766849405009937,
+            "clearance_mm": -1.4187877627715764,
+            "stance_N": 519.7845031510694,
+            "swing_N": 76.73916679873234,
+            "strap_N": [
+              194.11385269897428,
+              38.10472721424743
+            ],
+            "prior_touches": 1,
+            "kind": "lift",
+            "step": 2,
+            "com_ahead_mm": 0.7884253264529018,
+            "cap_ahead_mm": -272.13345824106494,
+            "capture_error_mm": null
+          },
+          {
+            "t": 1.8360000000000014,
+            "phase": "ms_swing",
+            "stance": 1,
+            "com_x": 0.2792135033994353,
+            "vx": 0.47199606634042907,
+            "stance_x": 0.2618541362445056,
+            "cap_x": -0.009680592802052024,
+            "clearance_mm": 1.4379880336179671,
+            "stance_N": 695.5260946305989,
+            "swing_N": 0.0,
+            "strap_N": [
+              70.77218894872267,
+              -48.702104582842004
+            ],
+            "prior_touches": 1,
+            "kind": "swing",
+            "step": 2,
+            "com_ahead_mm": 17.359367154929693,
+            "cap_ahead_mm": -271.53472904655763,
+            "capture_error_mm": null
+          }
+        ],
+        "load_crossings": [
+          {
+            "step": 2,
+            "t": 1.8000000000000014,
+            "share": 0.8713560405655152,
+            "front_N": 519.7845031510694,
+            "rear_N": 76.73916679873234,
+            "com_ahead_mm": 0.7884253264529018
+          }
+        ],
+        "peak_swing_clearance_mm": 63.76706824905368,
+        "step2_td": null,
+        "step2_descent": null,
+        "peak_shoe_offset_mm": 1.105760735528448,
+        "peak_target_clearance_mm": 240.22472435593343,
+        "passed": false
+      },
+      {
+        "seed": 2,
+        "fell": true,
+        "end_s": 2.8079999999999123,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.824,
+            1,
+            0.28,
+            -33
+          ]
+        ],
+        "peak_vx": 1.1241673400020125,
+        "peak_strap_N": 443.7627254699098,
+        "phase_end": "ms_swing",
+        "arcs": [
+          [
+            2.232,
+            0,
+            18.6,
+            1.472,
+            0.14
+          ]
+        ],
+        "releases": [
+          {
+            "t": 2.231999999999976,
+            "stance": 1,
+            "stance_N": 735.6785088213193,
+            "trailing_N": 0.0
+          }
+        ],
+        "rejected_contacts": [],
+        "slip_mm": [
+          5.416184001158032,
+          12.014990988989782
+        ],
+        "walk_vx_range": [
+          0.33621850149580707,
+          1.1241673400020125
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "events": [
+          {
+            "t": 2.1719999999999824,
+            "phase": "ms_pickup",
+            "stance": 1,
+            "com_x": 0.2897437201028858,
+            "vx": 0.4182367200391866,
+            "stance_x": 0.2852382041549102,
+            "cap_x": -0.004545332851090045,
+            "clearance_mm": -0.014857936131849186,
+            "stance_N": 570.2346639924726,
+            "swing_N": 107.44753442051861,
+            "strap_N": [
+              131.79410638309653,
+              26.18919666064898
+            ],
+            "prior_touches": 1,
+            "kind": "lift",
+            "step": 2,
+            "com_ahead_mm": 4.505515947975603,
+            "cap_ahead_mm": -289.78353700600024,
+            "capture_error_mm": null
+          },
+          {
+            "t": 2.231999999999976,
+            "phase": "ms_swing",
+            "stance": 1,
+            "com_x": 0.31387940868909375,
+            "vx": 0.40079972530965075,
+            "stance_x": 0.2858455926943312,
+            "cap_x": 0.0017514195672717059,
+            "clearance_mm": 0.5233657292287551,
+            "stance_N": 735.6785088213193,
+            "swing_N": 0.0,
+            "strap_N": [
+              6.419914870677983,
+              -108.57505453862298
+            ],
+            "prior_touches": 1,
+            "kind": "swing",
+            "step": 2,
+            "com_ahead_mm": 28.033815994762566,
+            "cap_ahead_mm": -284.0941731270595,
+            "capture_error_mm": null
+          }
+        ],
+        "load_crossings": [
+          {
+            "step": 2,
+            "t": 2.1719999999999824,
+            "share": 0.8414484921219101,
+            "front_N": 570.2346639924726,
+            "rear_N": 107.44753442051861,
+            "com_ahead_mm": 4.505515947975603
+          }
+        ],
+        "peak_swing_clearance_mm": 82.7157965071246,
+        "step2_td": null,
+        "step2_descent": null,
+        "peak_shoe_offset_mm": 1.1566468858611039,
+        "peak_target_clearance_mm": 290.9972702223893,
+        "passed": false
+      },
+      {
+        "seed": 3,
+        "fell": true,
+        "end_s": 2.6519999999999295,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.692,
+            1,
+            0.286,
+            -37
+          ]
+        ],
+        "peak_vx": 1.1942306526865782,
+        "peak_strap_N": 384.09608392119355,
+        "phase_end": "ms_swing",
+        "arcs": [
+          [
+            2.064,
+            0,
+            19.4,
+            1.472,
+            0.15
+          ]
+        ],
+        "releases": [
+          {
+            "t": 2.0639999999999943,
+            "stance": 1,
+            "stance_N": 719.9512059031964,
+            "trailing_N": 0.0
+          }
+        ],
+        "rejected_contacts": [],
+        "slip_mm": [
+          5.517178623274267,
+          12.152935696243507
+        ],
+        "walk_vx_range": [
+          0.3488669573661034,
+          1.1942306526865782
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "events": [
+          {
+            "t": 2.0159999999999996,
+            "phase": "ms_pickup",
+            "stance": 1,
+            "com_x": 0.2945664962455522,
+            "vx": 0.4603961959290735,
+            "stance_x": 0.2904485609274161,
+            "cap_x": -0.0038779479278995277,
+            "clearance_mm": 0.09629312219508121,
+            "stance_N": 558.3627445643313,
+            "swing_N": 0.0,
+            "strap_N": [
+              161.12885738056826,
+              40.54309342051354
+            ],
+            "prior_touches": 1,
+            "kind": "lift",
+            "step": 2,
+            "com_ahead_mm": 4.11793531813609,
+            "cap_ahead_mm": -294.32650885531564,
+            "capture_error_mm": null
+          },
+          {
+            "t": 2.0639999999999943,
+            "phase": "ms_swing",
+            "stance": 1,
+            "com_x": 0.31599757283088153,
+            "vx": 0.4369669060270592,
+            "stance_x": 0.29100774612600866,
+            "cap_x": 0.002250179186956025,
+            "clearance_mm": 0.09135606032264695,
+            "stance_N": 719.9512059031964,
+            "swing_N": 0.0,
+            "strap_N": [
+              25.83450948471053,
+              -92.30187967470113
+            ],
+            "prior_touches": 1,
+            "kind": "swing",
+            "step": 2,
+            "com_ahead_mm": 24.989826704872875,
+            "cap_ahead_mm": -288.75756693905265,
+            "capture_error_mm": null
+          }
+        ],
+        "load_crossings": [
+          {
+            "step": 2,
+            "t": 2.0159999999999996,
+            "share": 1.0,
+            "front_N": 558.3627445643313,
+            "rear_N": 0.0,
+            "com_ahead_mm": 4.11793531813609
+          }
+        ],
+        "peak_swing_clearance_mm": 89.28820888842773,
+        "step2_td": null,
+        "step2_descent": null,
+        "peak_shoe_offset_mm": 1.2011147220024472,
+        "peak_target_clearance_mm": 270.576658524994,
+        "passed": false
+      }
+    ],
+    "best_seed": 0
+  },
+  {
+    "round": 4,
+    "score": 125.84968849311893,
+    "params": {
+      "margin": 0.02940284835663637,
+      "swing_s": 0.24466652825820356,
+      "arc_gain": 1.4356071294254245,
+      "arc_clear": 0.02464015358640954,
+      "lift_m": 0.09441704630583556,
+      "hand_pull": 63.97833852957018,
+      "load_share": 0.4396807193563999,
+      "knee_drop": 0.015,
+      "body_lean": 1.0001035628248711,
+      "land_pitch": -0.2054078602066854,
+      "pitch_amplitude": 0.45047187233228486,
+      "lift_rate": 0.8444537597639854
+    },
+    "counts": {
+      "n": 4,
+      "passed": 0,
+      "falls": 4,
+      "steps": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "load_crossings": 4,
+      "descents": 0,
+      "second_touchdown": 0
+    },
+    "cases": [
+      {
+        "seed": 0,
+        "fell": true,
+        "end_s": 2.639999999999931,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.68,
+            1,
+            0.276,
+            -38
+          ]
+        ],
+        "peak_vx": 1.2827065816297822,
+        "peak_strap_N": 369.6334740256388,
+        "phase_end": "ms_swing",
+        "arcs": [
+          [
+            2.016,
+            0,
+            19.6,
+            1.472,
+            0.147
+          ]
+        ],
+        "releases": [
+          {
+            "t": 2.0159999999999996,
+            "stance": 1,
+            "stance_N": 742.3195165058593,
+            "trailing_N": 0.0
+          }
+        ],
+        "rejected_contacts": [],
+        "slip_mm": [
+          5.139934448148885,
+          11.325267017880256
+        ],
+        "walk_vx_range": [
+          0.33535297200355185,
+          1.2827065816297822
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "events": [
+          {
+            "t": 1.9800000000000015,
+            "phase": "ms_pickup",
+            "stance": 1,
+            "com_x": 0.2803692010256975,
+            "vx": 0.4876288087568662,
+            "stance_x": 0.27991705055224436,
+            "cap_x": -0.0006778625443590869,
+            "clearance_mm": 0.016831156952858833,
+            "stance_N": 572.7583161073464,
+            "swing_N": 0.0,
+            "strap_N": [
+              135.12851886777824,
+              40.855884347901025
+            ],
+            "prior_touches": 1,
+            "kind": "lift",
+            "step": 2,
+            "com_ahead_mm": 0.45215047345315007,
+            "cap_ahead_mm": -280.5949130966035,
+            "capture_error_mm": null
+          },
+          {
+            "t": 2.0159999999999996,
+            "phase": "ms_swing",
+            "stance": 1,
+            "com_x": 0.2974862867301899,
+            "vx": 0.4671411425901513,
+            "stance_x": 0.28036424610446,
+            "cap_x": 0.0020210356772055738,
+            "clearance_mm": 0.10002030782587865,
+            "stance_N": 742.3195165058593,
+            "swing_N": 0.0,
+            "strap_N": [
+              79.98175980836514,
+              -62.931521555187715
+            ],
+            "prior_touches": 1,
+            "kind": "swing",
+            "step": 2,
+            "com_ahead_mm": 17.122040625729916,
+            "cap_ahead_mm": -278.3432104272544,
+            "capture_error_mm": null
+          }
+        ],
+        "load_crossings": [
+          {
+            "step": 2,
+            "t": 1.9800000000000015,
+            "share": 1.0,
+            "front_N": 572.7583161073464,
+            "rear_N": 0.0,
+            "com_ahead_mm": 0.45215047345315007
+          }
+        ],
+        "peak_swing_clearance_mm": 64.2038997808603,
+        "step2_td": null,
+        "step2_descent": null,
+        "peak_shoe_offset_mm": 1.0312348238130236,
+        "peak_target_clearance_mm": 216.57098195060487,
+        "passed": false
+      },
+      {
+        "seed": 1,
+        "fell": true,
+        "end_s": 2.4239999999999546,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.536,
+            1,
+            0.261,
+            -52
+          ]
+        ],
+        "peak_vx": 1.1682201654648692,
+        "peak_strap_N": 360.2598996751485,
+        "phase_end": "ms_swing",
+        "arcs": [
+          [
+            1.836,
+            0,
+            20.7,
+            1.472,
+            0.162
+          ]
+        ],
+        "releases": [
+          {
+            "t": 1.8360000000000014,
+            "stance": 1,
+            "stance_N": 746.9831731923305,
+            "trailing_N": 0.0
+          }
+        ],
+        "rejected_contacts": [],
+        "slip_mm": [
+          3.789262581345742,
+          11.975615220620924
+        ],
+        "walk_vx_range": [
+          0.34101435568230026,
+          1.1682201654648692
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "events": [
+          {
+            "t": 1.8000000000000014,
+            "phase": "ms_pickup",
+            "stance": 1,
+            "com_x": 0.26653325299759123,
+            "vx": 0.5200106423610755,
+            "stance_x": 0.26458425419555764,
+            "cap_x": -0.009782015916099285,
+            "clearance_mm": 0.3598042686183932,
+            "stance_N": 565.3069775590635,
+            "swing_N": 0.0,
+            "strap_N": [
+              159.24276315840513,
+              15.681230173536461
+            ],
+            "prior_touches": 1,
+            "kind": "lift",
+            "step": 2,
+            "com_ahead_mm": 1.9489988020335858,
+            "cap_ahead_mm": -274.36627011165695,
+            "capture_error_mm": null
+          },
+          {
+            "t": 1.8360000000000014,
+            "phase": "ms_swing",
+            "stance": 1,
+            "com_x": 0.28486396448043816,
+            "vx": 0.502885237859603,
+            "stance_x": 0.26507904088814427,
+            "cap_x": -0.002463261803385852,
+            "clearance_mm": 0.4531704212758191,
+            "stance_N": 746.9831731923305,
+            "swing_N": 0.0,
+            "strap_N": [
+              72.27389660780953,
+              -67.19401736962087
+            ],
+            "prior_touches": 1,
+            "kind": "swing",
+            "step": 2,
+            "com_ahead_mm": 19.78492359229389,
+            "cap_ahead_mm": -267.5423026915301,
+            "capture_error_mm": null
+          }
+        ],
+        "load_crossings": [
+          {
+            "step": 2,
+            "t": 1.8000000000000014,
+            "share": 1.0,
+            "front_N": 565.3069775590635,
+            "rear_N": 0.0,
+            "com_ahead_mm": 1.9489988020335858
+          }
+        ],
+        "peak_swing_clearance_mm": 56.61730522826128,
+        "step2_td": null,
+        "step2_descent": null,
+        "peak_shoe_offset_mm": 1.1632048023087551,
+        "peak_target_clearance_mm": 222.2646732241191,
+        "passed": false
+      },
+      {
+        "seed": 2,
+        "fell": true,
+        "end_s": 2.8319999999999097,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.824,
+            1,
+            0.281,
+            -33
+          ]
+        ],
+        "peak_vx": 1.2641463215099682,
+        "peak_strap_N": 384.5809396654286,
+        "phase_end": "ms_swing",
+        "arcs": [
+          [
+            2.208,
+            0,
+            18.7,
+            1.472,
+            0.136
+          ]
+        ],
+        "releases": [
+          {
+            "t": 2.2079999999999784,
+            "stance": 1,
+            "stance_N": 681.249450581523,
+            "trailing_N": 0.0
+          }
+        ],
+        "rejected_contacts": [],
+        "slip_mm": [
+          5.160640360482203,
+          11.009381251695707
+        ],
+        "walk_vx_range": [
+          0.3308921375496921,
+          1.2641463215099682
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "events": [
+          {
+            "t": 2.1599999999999837,
+            "phase": "ms_pickup",
+            "stance": 1,
+            "com_x": 0.2909020564781378,
+            "vx": 0.44643268322333957,
+            "stance_x": 0.28576927266344754,
+            "cap_x": 0.004762674506970099,
+            "clearance_mm": -0.01057173301674888,
+            "stance_N": 590.320706400569,
+            "swing_N": 78.03093485432431,
+            "strap_N": [
+              138.50373784505697,
+              38.886983650772315
+            ],
+            "prior_touches": 1,
+            "kind": "lift",
+            "step": 2,
+            "com_ahead_mm": 5.132783814690289,
+            "cap_ahead_mm": -281.0065981564774,
+            "capture_error_mm": null
+          },
+          {
+            "t": 2.2079999999999784,
+            "phase": "ms_swing",
+            "stance": 1,
+            "com_x": 0.31162088816196754,
+            "vx": 0.4227288039803091,
+            "stance_x": 0.2862637382801839,
+            "cap_x": 0.005834721263342391,
+            "clearance_mm": 0.0786249690385675,
+            "stance_N": 681.249450581523,
+            "swing_N": 0.0,
+            "strap_N": [
+              46.86996188568791,
+              -69.68389711026303
+            ],
+            "prior_touches": 1,
+            "kind": "swing",
+            "step": 2,
+            "com_ahead_mm": 25.357149881783613,
+            "cap_ahead_mm": -280.42901701684156,
+            "capture_error_mm": null
+          }
+        ],
+        "load_crossings": [
+          {
+            "step": 2,
+            "t": 2.1599999999999837,
+            "share": 0.8832486822239056,
+            "front_N": 590.320706400569,
+            "rear_N": 78.03093485432431,
+            "com_ahead_mm": 5.132783814690289
+          }
+        ],
+        "peak_swing_clearance_mm": 86.85678656367715,
+        "step2_td": null,
+        "step2_descent": null,
+        "peak_shoe_offset_mm": 1.069705926311018,
+        "peak_target_clearance_mm": 249.61560347891296,
+        "passed": false
+      },
+      {
+        "seed": 3,
+        "fell": true,
+        "end_s": 2.675999999999927,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.692,
+            1,
+            0.291,
+            -32
+          ]
+        ],
+        "peak_vx": 1.300925270568285,
+        "peak_strap_N": 379.18814890860926,
+        "phase_end": "ms_swing",
+        "arcs": [
+          [
+            2.064,
+            0,
+            19.6,
+            1.472,
+            0.147
+          ]
+        ],
+        "releases": [
+          {
+            "t": 2.0639999999999943,
+            "stance": 1,
+            "stance_N": 688.4501636072946,
+            "trailing_N": 0.0
+          }
+        ],
+        "rejected_contacts": [],
+        "slip_mm": [
+          5.341196993184288,
+          11.724697339117457
+        ],
+        "walk_vx_range": [
+          0.3395865299297405,
+          1.300925270568285
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "events": [
+          {
+            "t": 2.0159999999999996,
+            "phase": "ms_pickup",
+            "stance": 1,
+            "com_x": 0.29882421911111573,
+            "vx": 0.4841068174771802,
+            "stance_x": 0.29538403253191736,
+            "cap_x": 0.0030682382983104883,
+            "clearance_mm": 0.005358387548361904,
+            "stance_N": 587.0149512960645,
+            "swing_N": 0.0,
+            "strap_N": [
+              157.63513113029865,
+              47.507035268858466
+            ],
+            "prior_touches": 1,
+            "kind": "lift",
+            "step": 2,
+            "com_ahead_mm": 3.4401865791983677,
+            "cap_ahead_mm": -292.3157942336069,
+            "capture_error_mm": null
+          },
+          {
+            "t": 2.0639999999999943,
+            "phase": "ms_swing",
+            "stance": 1,
+            "com_x": 0.32133646955585327,
+            "vx": 0.45926143394718977,
+            "stance_x": 0.2959304258162867,
+            "cap_x": 0.004766477238489886,
+            "clearance_mm": 0.10733037816870392,
+            "stance_N": 688.4501636072946,
+            "swing_N": 0.0,
+            "strap_N": [
+              57.59235651050757,
+              -72.15355985911775
+            ],
+            "prior_touches": 1,
+            "kind": "swing",
+            "step": 2,
+            "com_ahead_mm": 25.406043739566563,
+            "cap_ahead_mm": -291.1639485777968,
+            "capture_error_mm": null
+          }
+        ],
+        "load_crossings": [
+          {
+            "step": 2,
+            "t": 2.0159999999999996,
+            "share": 1.0,
+            "front_N": 587.0149512960645,
+            "rear_N": 0.0,
+            "com_ahead_mm": 3.4401865791983677
+          }
+        ],
+        "peak_swing_clearance_mm": 87.24572254126598,
+        "step2_td": null,
+        "step2_descent": null,
+        "peak_shoe_offset_mm": 1.26154147649591,
+        "peak_target_clearance_mm": 254.8927103535122,
+        "passed": false
+      }
+    ],
+    "best_seed": 0
+  }
+]

@@ -11,10 +11,19 @@ def main():
     parser.add_argument("policy")
     parser.add_argument("distances", type=float, nargs="+")
     parser.add_argument("--strict-step", action="store_true")
+    reach = parser.add_mutually_exclusive_group()
+    reach.add_argument("--reach-by-touchdown", action="store_true")
+    reach.add_argument("--reach-ticks", type=int)
+    parser.add_argument("--reach-reward", type=float, default=0.)
+    parser.add_argument("--carry-authority", type=float, default=0.)
     parser.add_argument("--workers", type=int, default=6)
     args = parser.parse_args()
+    if args.reach_ticks is not None and args.reach_ticks < 1:
+        parser.error("--reach-ticks must be positive")
     model = PPO.load(args.policy, device="cpu")
-    factory = partial(make_env, evaluation=True, strict_step=args.strict_step)
+    factory = partial(make_env, evaluation=True, strict_step=args.strict_step,
+                      reach_by_touchdown=args.reach_by_touchdown, reach_ticks=args.reach_ticks,
+                      reach_reward=args.reach_reward, carry_authority=args.carry_authority)
     pool = SubprocVecEnv([factory] * args.workers, start_method="spawn")
     try:
         for distance in args.distances:

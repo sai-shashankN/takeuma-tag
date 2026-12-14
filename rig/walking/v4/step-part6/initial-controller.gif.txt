@@ -1,0 +1,1 @@
+The initial state-triggered step plants the right pole but does not finish the weight transfer.

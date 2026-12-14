@@ -1,0 +1,36 @@
+[
+ {
+  "tag": "fp32",
+  "precision": "fp32",
+  "worlds": 4096,
+  "seconds": 14.9114639169984,
+  "ticks": 240,
+  "world_ticks_per_s": 65925.11677403977,
+  "active_world_ticks_per_s": 44554.176819799046,
+  "rollouts_per_s": 274.68798655849906,
+  "mean_end_s": 1.9463906288146973,
+  "gpu_util_pct": 100.0,
+  "power_W": 76.554,
+  "ik_passes_mean": 1.7127621173858643,
+  "ik_passes_max": 3,
+  "ik_failures": 0,
+  "peak_mem_GB": 0.208861696
+ },
+ {
+  "tag": "fp32",
+  "precision": "fp32",
+  "worlds": 8192,
+  "seconds": 30.457719089999955,
+  "ticks": 240,
+  "world_ticks_per_s": 64551.12394301102,
+  "active_world_ticks_per_s": 43754.49113776701,
+  "rollouts_per_s": 268.9630164292126,
+  "mean_end_s": 1.9521417617797852,
+  "gpu_util_pct": 100.0,
+  "power_W": 82.81833333333334,
+  "ik_passes_mean": 1.7125160694122314,
+  "ik_passes_max": 3,
+  "ik_failures": 0,
+  "peak_mem_GB": 0.344402432
+ }
+]

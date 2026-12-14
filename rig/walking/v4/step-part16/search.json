@@ -1,0 +1,1521 @@
+[
+  {
+    "round": 1,
+    "params": {
+      "knee_deg": 32.098265709859476,
+      "hip_gain": 1.5046690971661008,
+      "hand_lift_N": 11.936214065504185,
+      "swing_s": 0.2258368659660255,
+      "margin": 0.01978170593697445,
+      "cross_target_m": 0.0788016952737661,
+      "lift_threshold_m": 0.02950972982413789,
+      "arm_clip": 0.04920116212455551,
+      "swing_start_vx": 0.15663404019981905
+    },
+    "counts": {
+      "n": 4,
+      "first_touches": 2,
+      "second_touches": 0,
+      "lift": 2,
+      "cross_pass": 0,
+      "clearance_pass": 0,
+      "second_pass": 0,
+      "strap_pass": 2,
+      "fell": 2,
+      "failed_fast": 0,
+      "peak_strap_N": 448.48664141639796,
+      "peak_arm_ratio": 0.04920116212455692
+    },
+    "cases": [
+      {
+        "seed": 101,
+        "fell": true,
+        "end_s": 1.7280000000000013,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.488,
+            1,
+            0.204,
+            -101
+          ]
+        ],
+        "peak_vx": 0.3998549387581757,
+        "peak_strap_N": 448.48664141639796,
+        "phase_end": "ms_swing",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          2.0255283418613956,
+          1.301427620616751
+        ],
+        "walk_vx_range": [
+          0.29723842817911605,
+          0.3998549387581757
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": false,
+        "lift_samples": [
+          {
+            "t": 1.7040000000000013,
+            "age_s": 0.2160000000000002,
+            "phase": "ms_load",
+            "step": 2,
+            "stance": 1,
+            "com_from_tip_mm": -27.14294548639906,
+            "vx": 0.3838374017376951,
+            "front_cap_N": 153.19154727723762,
+            "rear_cap_N": 463.11099245603975,
+            "rear_clearance_mm": -4.495461279766498,
+            "pitch_deg": 9.57990425716973,
+            "pitch_rate_rad_s": 0.4969973378775743,
+            "strap_signed_N": [
+              50.543313921597814,
+              223.06056268103654
+            ]
+          }
+        ],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.04920116212455682,
+        "peak_servo_arm_ratio": 0.4384639626034019
+      },
+      {
+        "seed": 102,
+        "fell": false,
+        "end_s": 1.500000000000001,
+        "n_steps": 0,
+        "steps": [],
+        "peak_vx": 0.10262326276606829,
+        "peak_strap_N": 47.01011912829769,
+        "phase_end": "lean",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.0,
+          0.0
+        ],
+        "walk_vx_range": null,
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": true,
+        "lift_samples": [],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.04920116212455649,
+        "peak_servo_arm_ratio": 0.09300967119089772
+      },
+      {
+        "seed": 103,
+        "fell": true,
+        "end_s": 1.9800000000000015,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.728,
+            1,
+            0.24,
+            -60
+          ]
+        ],
+        "peak_vx": 0.5141650831331548,
+        "peak_strap_N": 417.97331053531974,
+        "phase_end": "ms_swing",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          2.5164192987606113,
+          1.015939069873036
+        ],
+        "walk_vx_range": [
+          0.3491065266457547,
+          0.5141650831331548
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": false,
+        "lift_samples": [
+          {
+            "t": 1.9440000000000015,
+            "age_s": 0.2160000000000002,
+            "phase": "ms_load",
+            "step": 2,
+            "stance": 1,
+            "com_from_tip_mm": -26.686037365512504,
+            "vx": 0.4705711096474211,
+            "front_cap_N": 114.69079917647461,
+            "rear_cap_N": 537.5647746429631,
+            "rear_clearance_mm": -4.8388408049200065,
+            "pitch_deg": 9.243508806419,
+            "pitch_rate_rad_s": 0.5571493739949973,
+            "strap_signed_N": [
+              -17.088268073464874,
+              251.25098957399817
+            ]
+          }
+        ],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.04920116212455692,
+        "peak_servo_arm_ratio": 0.3532915711823125
+      },
+      {
+        "seed": 104,
+        "fell": false,
+        "end_s": 1.500000000000001,
+        "n_steps": 0,
+        "steps": [],
+        "peak_vx": 0.028657814219225614,
+        "peak_strap_N": 54.17781150931827,
+        "phase_end": "lean",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.0,
+          0.0
+        ],
+        "walk_vx_range": null,
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": true,
+        "lift_samples": [],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.04920116212455628,
+        "peak_servo_arm_ratio": 0.08825782066380605
+      }
+    ],
+    "replay_seed": 103
+  },
+  {
+    "round": 2,
+    "params": {
+      "knee_deg": 32.098265709859476,
+      "hip_gain": 1.5046690971661008,
+      "hand_lift_N": 11.936214065504185,
+      "swing_s": 0.2258368659660255,
+      "margin": 0.01978170593697445,
+      "cross_target_m": 0.0788016952737661,
+      "lift_threshold_m": 0.02950972982413789,
+      "arm_clip": 0.04920116212455551,
+      "swing_start_vx": 0.15663404019981905
+    },
+    "counts": {
+      "n": 4,
+      "first_touches": 2,
+      "second_touches": 0,
+      "lift": 2,
+      "cross_pass": 0,
+      "clearance_pass": 0,
+      "second_pass": 0,
+      "strap_pass": 2,
+      "fell": 2,
+      "failed_fast": 0,
+      "peak_strap_N": 448.48664141639796,
+      "peak_arm_ratio": 0.04920116212455692
+    },
+    "cases": [
+      {
+        "seed": 101,
+        "fell": true,
+        "end_s": 1.7280000000000013,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.488,
+            1,
+            0.204,
+            -101
+          ]
+        ],
+        "peak_vx": 0.3998549387581757,
+        "peak_strap_N": 448.48664141639796,
+        "phase_end": "ms_swing",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          2.0255283418613956,
+          1.301427620616751
+        ],
+        "walk_vx_range": [
+          0.29723842817911605,
+          0.3998549387581757
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": false,
+        "lift_samples": [
+          {
+            "t": 1.7040000000000013,
+            "age_s": 0.2160000000000002,
+            "phase": "ms_load",
+            "step": 2,
+            "stance": 1,
+            "com_from_tip_mm": -27.14294548639906,
+            "vx": 0.3838374017376951,
+            "front_cap_N": 153.19154727723762,
+            "rear_cap_N": 463.11099245603975,
+            "rear_clearance_mm": -4.495461279766498,
+            "pitch_deg": 9.57990425716973,
+            "pitch_rate_rad_s": 0.4969973378775743,
+            "strap_signed_N": [
+              50.543313921597814,
+              223.06056268103654
+            ]
+          }
+        ],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.04920116212455682,
+        "peak_servo_arm_ratio": 0.4384639626034019
+      },
+      {
+        "seed": 102,
+        "fell": false,
+        "end_s": 1.500000000000001,
+        "n_steps": 0,
+        "steps": [],
+        "peak_vx": 0.10262326276606829,
+        "peak_strap_N": 47.01011912829769,
+        "phase_end": "lean",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.0,
+          0.0
+        ],
+        "walk_vx_range": null,
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": true,
+        "lift_samples": [],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.04920116212455649,
+        "peak_servo_arm_ratio": 0.09300967119089772
+      },
+      {
+        "seed": 103,
+        "fell": true,
+        "end_s": 1.9800000000000015,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.728,
+            1,
+            0.24,
+            -60
+          ]
+        ],
+        "peak_vx": 0.5141650831331548,
+        "peak_strap_N": 417.97331053531974,
+        "phase_end": "ms_swing",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          2.5164192987606113,
+          1.015939069873036
+        ],
+        "walk_vx_range": [
+          0.3491065266457547,
+          0.5141650831331548
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": false,
+        "lift_samples": [
+          {
+            "t": 1.9440000000000015,
+            "age_s": 0.2160000000000002,
+            "phase": "ms_load",
+            "step": 2,
+            "stance": 1,
+            "com_from_tip_mm": -26.686037365512504,
+            "vx": 0.4705711096474211,
+            "front_cap_N": 114.69079917647461,
+            "rear_cap_N": 537.5647746429631,
+            "rear_clearance_mm": -4.8388408049200065,
+            "pitch_deg": 9.243508806419,
+            "pitch_rate_rad_s": 0.5571493739949973,
+            "strap_signed_N": [
+              -17.088268073464874,
+              251.25098957399817
+            ]
+          }
+        ],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.04920116212455692,
+        "peak_servo_arm_ratio": 0.3532915711823125
+      },
+      {
+        "seed": 104,
+        "fell": false,
+        "end_s": 1.500000000000001,
+        "n_steps": 0,
+        "steps": [],
+        "peak_vx": 0.028657814219225614,
+        "peak_strap_N": 54.17781150931827,
+        "phase_end": "lean",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.0,
+          0.0
+        ],
+        "walk_vx_range": null,
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": true,
+        "lift_samples": [],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.04920116212455628,
+        "peak_servo_arm_ratio": 0.08825782066380605
+      }
+    ],
+    "replay_seed": 103
+  },
+  {
+    "round": 3,
+    "params": {
+      "knee_deg": 32.098265709859476,
+      "hip_gain": 1.5046690971661008,
+      "hand_lift_N": 11.936214065504185,
+      "swing_s": 0.2258368659660255,
+      "margin": 0.01978170593697445,
+      "cross_target_m": 0.0788016952737661,
+      "lift_threshold_m": 0.02950972982413789,
+      "arm_clip": 0.04920116212455551,
+      "swing_start_vx": 0.15663404019981905
+    },
+    "counts": {
+      "n": 4,
+      "first_touches": 2,
+      "second_touches": 0,
+      "lift": 2,
+      "cross_pass": 0,
+      "clearance_pass": 0,
+      "second_pass": 0,
+      "strap_pass": 2,
+      "fell": 2,
+      "failed_fast": 0,
+      "peak_strap_N": 448.48664141639796,
+      "peak_arm_ratio": 0.04920116212455692
+    },
+    "cases": [
+      {
+        "seed": 101,
+        "fell": true,
+        "end_s": 1.7280000000000013,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.488,
+            1,
+            0.204,
+            -101
+          ]
+        ],
+        "peak_vx": 0.3998549387581757,
+        "peak_strap_N": 448.48664141639796,
+        "phase_end": "ms_swing",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          2.0255283418613956,
+          1.301427620616751
+        ],
+        "walk_vx_range": [
+          0.29723842817911605,
+          0.3998549387581757
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": false,
+        "lift_samples": [
+          {
+            "t": 1.7040000000000013,
+            "age_s": 0.2160000000000002,
+            "phase": "ms_load",
+            "step": 2,
+            "stance": 1,
+            "com_from_tip_mm": -27.14294548639906,
+            "vx": 0.3838374017376951,
+            "front_cap_N": 153.19154727723762,
+            "rear_cap_N": 463.11099245603975,
+            "rear_clearance_mm": -4.495461279766498,
+            "pitch_deg": 9.57990425716973,
+            "pitch_rate_rad_s": 0.4969973378775743,
+            "strap_signed_N": [
+              50.543313921597814,
+              223.06056268103654
+            ]
+          }
+        ],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.04920116212455682,
+        "peak_servo_arm_ratio": 0.4384639626034019
+      },
+      {
+        "seed": 102,
+        "fell": false,
+        "end_s": 1.500000000000001,
+        "n_steps": 0,
+        "steps": [],
+        "peak_vx": 0.10262326276606829,
+        "peak_strap_N": 47.01011912829769,
+        "phase_end": "lean",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.0,
+          0.0
+        ],
+        "walk_vx_range": null,
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": true,
+        "lift_samples": [],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.04920116212455649,
+        "peak_servo_arm_ratio": 0.09300967119089772
+      },
+      {
+        "seed": 103,
+        "fell": true,
+        "end_s": 1.9800000000000015,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.728,
+            1,
+            0.24,
+            -60
+          ]
+        ],
+        "peak_vx": 0.5141650831331548,
+        "peak_strap_N": 417.97331053531974,
+        "phase_end": "ms_swing",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          2.5164192987606113,
+          1.015939069873036
+        ],
+        "walk_vx_range": [
+          0.3491065266457547,
+          0.5141650831331548
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": false,
+        "lift_samples": [
+          {
+            "t": 1.9440000000000015,
+            "age_s": 0.2160000000000002,
+            "phase": "ms_load",
+            "step": 2,
+            "stance": 1,
+            "com_from_tip_mm": -26.686037365512504,
+            "vx": 0.4705711096474211,
+            "front_cap_N": 114.69079917647461,
+            "rear_cap_N": 537.5647746429631,
+            "rear_clearance_mm": -4.8388408049200065,
+            "pitch_deg": 9.243508806419,
+            "pitch_rate_rad_s": 0.5571493739949973,
+            "strap_signed_N": [
+              -17.088268073464874,
+              251.25098957399817
+            ]
+          }
+        ],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.04920116212455692,
+        "peak_servo_arm_ratio": 0.3532915711823125
+      },
+      {
+        "seed": 104,
+        "fell": false,
+        "end_s": 1.500000000000001,
+        "n_steps": 0,
+        "steps": [],
+        "peak_vx": 0.028657814219225614,
+        "peak_strap_N": 54.17781150931827,
+        "phase_end": "lean",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.0,
+          0.0
+        ],
+        "walk_vx_range": null,
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": true,
+        "lift_samples": [],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.04920116212455628,
+        "peak_servo_arm_ratio": 0.08825782066380605
+      }
+    ],
+    "replay_seed": 103
+  },
+  {
+    "round": 4,
+    "params": {
+      "knee_deg": 30.780404817955127,
+      "hip_gain": 1.5550034754683548,
+      "hand_lift_N": 9.604109718044207,
+      "swing_s": 0.2567636448394059,
+      "margin": 0.018785979602273063,
+      "cross_target_m": 0.0966138396936631,
+      "lift_threshold_m": 0.03,
+      "arm_clip": 0.049552566284242386,
+      "swing_start_vx": 0.1509975160769845
+    },
+    "counts": {
+      "n": 4,
+      "first_touches": 2,
+      "second_touches": 0,
+      "lift": 2,
+      "cross_pass": 0,
+      "clearance_pass": 0,
+      "second_pass": 0,
+      "strap_pass": 2,
+      "fell": 2,
+      "failed_fast": 0,
+      "peak_strap_N": 447.2485775245897,
+      "peak_arm_ratio": 0.049552566284243996
+    },
+    "cases": [
+      {
+        "seed": 101,
+        "fell": true,
+        "end_s": 1.7280000000000013,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.488,
+            1,
+            0.2,
+            -104
+          ]
+        ],
+        "peak_vx": 0.3924386896957347,
+        "peak_strap_N": 447.2485775245897,
+        "phase_end": "ms_swing",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          1.986587823592294,
+          0.9702111576615502
+        ],
+        "walk_vx_range": [
+          0.29787629294547774,
+          0.3924386896957347
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": false,
+        "lift_samples": [
+          {
+            "t": 1.6920000000000013,
+            "age_s": 0.20400000000000018,
+            "phase": "ms_load",
+            "step": 2,
+            "stance": 1,
+            "com_from_tip_mm": -27.865717686970882,
+            "vx": 0.3597231939323994,
+            "front_cap_N": 169.76476353108032,
+            "rear_cap_N": 449.504974442606,
+            "rear_clearance_mm": -4.292545589366735,
+            "pitch_deg": 9.58670398462453,
+            "pitch_rate_rad_s": 0.49593791917835023,
+            "strap_signed_N": [
+              84.39134242831304,
+              235.37579939476456
+            ]
+          }
+        ],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.0495525662842433,
+        "peak_servo_arm_ratio": 0.41230314399429707
+      },
+      {
+        "seed": 102,
+        "fell": false,
+        "end_s": 1.500000000000001,
+        "n_steps": 0,
+        "steps": [],
+        "peak_vx": 0.1026783852577593,
+        "peak_strap_N": 46.961784788810895,
+        "phase_end": "lean",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.0,
+          0.0
+        ],
+        "walk_vx_range": null,
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": true,
+        "lift_samples": [],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.04955256628424341,
+        "peak_servo_arm_ratio": 0.10106187618607333
+      },
+      {
+        "seed": 103,
+        "fell": true,
+        "end_s": 1.9680000000000015,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.728,
+            1,
+            0.237,
+            -64
+          ]
+        ],
+        "peak_vx": 0.4825902189124832,
+        "peak_strap_N": 417.53744902866833,
+        "phase_end": "ms_swing",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          2.2963523217937087,
+          0.9850335937320184
+        ],
+        "walk_vx_range": [
+          0.3488888376886923,
+          0.4825902189124832
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": false,
+        "lift_samples": [
+          {
+            "t": 1.9320000000000015,
+            "age_s": 0.20400000000000018,
+            "phase": "ms_load",
+            "step": 2,
+            "stance": 1,
+            "com_from_tip_mm": -28.819106185960287,
+            "vx": 0.4464681023129276,
+            "front_cap_N": 115.4806264038155,
+            "rear_cap_N": 462.2125320943492,
+            "rear_clearance_mm": -4.768834259766684,
+            "pitch_deg": 9.090775008297785,
+            "pitch_rate_rad_s": 0.5487874032552594,
+            "strap_signed_N": [
+              -0.5858902020669428,
+              264.81457471960823
+            ]
+          }
+        ],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.049552566284243996,
+        "peak_servo_arm_ratio": 0.3479752886690889
+      },
+      {
+        "seed": 104,
+        "fell": false,
+        "end_s": 1.500000000000001,
+        "n_steps": 0,
+        "steps": [],
+        "peak_vx": 0.0286563701862637,
+        "peak_strap_N": 54.16026195154548,
+        "phase_end": "lean",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.0,
+          0.0
+        ],
+        "walk_vx_range": null,
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": true,
+        "lift_samples": [],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.04955256628424377,
+        "peak_servo_arm_ratio": 0.0881108259425769
+      }
+    ],
+    "replay_seed": 103
+  },
+  {
+    "round": 5,
+    "params": {
+      "knee_deg": 30.780404817955127,
+      "hip_gain": 1.5550034754683548,
+      "hand_lift_N": 9.604109718044207,
+      "swing_s": 0.2567636448394059,
+      "margin": 0.018785979602273063,
+      "cross_target_m": 0.0966138396936631,
+      "lift_threshold_m": 0.03,
+      "arm_clip": 0.049552566284242386,
+      "swing_start_vx": 0.1509975160769845
+    },
+    "counts": {
+      "n": 4,
+      "first_touches": 2,
+      "second_touches": 0,
+      "lift": 2,
+      "cross_pass": 0,
+      "clearance_pass": 0,
+      "second_pass": 0,
+      "strap_pass": 2,
+      "fell": 2,
+      "failed_fast": 0,
+      "peak_strap_N": 447.2485775245897,
+      "peak_arm_ratio": 0.049552566284243996
+    },
+    "cases": [
+      {
+        "seed": 101,
+        "fell": true,
+        "end_s": 1.7280000000000013,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.488,
+            1,
+            0.2,
+            -104
+          ]
+        ],
+        "peak_vx": 0.3924386896957347,
+        "peak_strap_N": 447.2485775245897,
+        "phase_end": "ms_swing",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          1.986587823592294,
+          0.9702111576615502
+        ],
+        "walk_vx_range": [
+          0.29787629294547774,
+          0.3924386896957347
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": false,
+        "lift_samples": [
+          {
+            "t": 1.6920000000000013,
+            "age_s": 0.20400000000000018,
+            "phase": "ms_load",
+            "step": 2,
+            "stance": 1,
+            "com_from_tip_mm": -27.865717686970882,
+            "vx": 0.3597231939323994,
+            "front_cap_N": 169.76476353108032,
+            "rear_cap_N": 449.504974442606,
+            "rear_clearance_mm": -4.292545589366735,
+            "pitch_deg": 9.58670398462453,
+            "pitch_rate_rad_s": 0.49593791917835023,
+            "strap_signed_N": [
+              84.39134242831304,
+              235.37579939476456
+            ]
+          }
+        ],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.0495525662842433,
+        "peak_servo_arm_ratio": 0.41230314399429707
+      },
+      {
+        "seed": 102,
+        "fell": false,
+        "end_s": 1.500000000000001,
+        "n_steps": 0,
+        "steps": [],
+        "peak_vx": 0.1026783852577593,
+        "peak_strap_N": 46.961784788810895,
+        "phase_end": "lean",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.0,
+          0.0
+        ],
+        "walk_vx_range": null,
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": true,
+        "lift_samples": [],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.04955256628424341,
+        "peak_servo_arm_ratio": 0.10106187618607333
+      },
+      {
+        "seed": 103,
+        "fell": true,
+        "end_s": 1.9680000000000015,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.728,
+            1,
+            0.237,
+            -64
+          ]
+        ],
+        "peak_vx": 0.4825902189124832,
+        "peak_strap_N": 417.53744902866833,
+        "phase_end": "ms_swing",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          2.2963523217937087,
+          0.9850335937320184
+        ],
+        "walk_vx_range": [
+          0.3488888376886923,
+          0.4825902189124832
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": false,
+        "lift_samples": [
+          {
+            "t": 1.9320000000000015,
+            "age_s": 0.20400000000000018,
+            "phase": "ms_load",
+            "step": 2,
+            "stance": 1,
+            "com_from_tip_mm": -28.819106185960287,
+            "vx": 0.4464681023129276,
+            "front_cap_N": 115.4806264038155,
+            "rear_cap_N": 462.2125320943492,
+            "rear_clearance_mm": -4.768834259766684,
+            "pitch_deg": 9.090775008297785,
+            "pitch_rate_rad_s": 0.5487874032552594,
+            "strap_signed_N": [
+              -0.5858902020669428,
+              264.81457471960823
+            ]
+          }
+        ],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.049552566284243996,
+        "peak_servo_arm_ratio": 0.3479752886690889
+      },
+      {
+        "seed": 104,
+        "fell": false,
+        "end_s": 1.500000000000001,
+        "n_steps": 0,
+        "steps": [],
+        "peak_vx": 0.0286563701862637,
+        "peak_strap_N": 54.16026195154548,
+        "phase_end": "lean",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.0,
+          0.0
+        ],
+        "walk_vx_range": null,
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": true,
+        "lift_samples": [],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.04955256628424377,
+        "peak_servo_arm_ratio": 0.0881108259425769
+      }
+    ],
+    "replay_seed": 103
+  },
+  {
+    "round": 6,
+    "params": {
+      "knee_deg": 30.09575635369979,
+      "hip_gain": 1.5151039225737377,
+      "hand_lift_N": 9.397224055134599,
+      "swing_s": 0.26204961528327186,
+      "margin": 0.017491889385667533,
+      "cross_target_m": 0.05350779709348486,
+      "lift_threshold_m": 0.029645870021185974,
+      "arm_clip": 0.04959011464744287,
+      "swing_start_vx": 0.15663839339967187
+    },
+    "counts": {
+      "n": 4,
+      "first_touches": 2,
+      "second_touches": 0,
+      "lift": 2,
+      "cross_pass": 0,
+      "clearance_pass": 0,
+      "second_pass": 0,
+      "strap_pass": 2,
+      "fell": 2,
+      "failed_fast": 0,
+      "peak_strap_N": 447.1006368692098,
+      "peak_arm_ratio": 0.049590114647444186
+    },
+    "cases": [
+      {
+        "seed": 101,
+        "fell": true,
+        "end_s": 1.7280000000000013,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.488,
+            1,
+            0.197,
+            -107
+          ]
+        ],
+        "peak_vx": 0.38762654252764756,
+        "peak_strap_N": 447.1006368692098,
+        "phase_end": "ms_swing",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          1.9627161336583976,
+          0.9644588246322118
+        ],
+        "walk_vx_range": [
+          0.29801445778120694,
+          0.38762654252764756
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": false,
+        "lift_samples": [
+          {
+            "t": 1.6800000000000013,
+            "age_s": 0.19200000000000017,
+            "phase": "ms_load",
+            "step": 2,
+            "stance": 1,
+            "com_from_tip_mm": -29.08407959737208,
+            "vx": 0.34619605833733635,
+            "front_cap_N": 195.9415879948839,
+            "rear_cap_N": 371.069991455259,
+            "rear_clearance_mm": -4.113947100355484,
+            "pitch_deg": 9.371257344512102,
+            "pitch_rate_rad_s": 0.4676885897712848,
+            "strap_signed_N": [
+              67.01146216056641,
+              227.08472777741343
+            ]
+          }
+        ],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.049590114647444186,
+        "peak_servo_arm_ratio": 0.40429172078354997
+      },
+      {
+        "seed": 102,
+        "fell": false,
+        "end_s": 1.500000000000001,
+        "n_steps": 0,
+        "steps": [],
+        "peak_vx": 0.10268766905651378,
+        "peak_strap_N": 46.95661349584566,
+        "phase_end": "lean",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.0,
+          0.0
+        ],
+        "walk_vx_range": null,
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": true,
+        "lift_samples": [],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.04959011464744367,
+        "peak_servo_arm_ratio": 0.10104221028826654
+      },
+      {
+        "seed": 103,
+        "fell": true,
+        "end_s": 1.9680000000000015,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.728,
+            1,
+            0.236,
+            -64
+          ]
+        ],
+        "peak_vx": 0.47964122397069914,
+        "peak_strap_N": 417.0628552129287,
+        "phase_end": "ms_swing",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          2.2598173626160523,
+          0.9871462535585223
+        ],
+        "walk_vx_range": [
+          0.34819391401427113,
+          0.47964122397069914
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": false,
+        "lift_samples": [
+          {
+            "t": 1.9320000000000015,
+            "age_s": 0.20400000000000018,
+            "phase": "ms_load",
+            "step": 2,
+            "stance": 1,
+            "com_from_tip_mm": -28.540361189259205,
+            "vx": 0.4428068105739006,
+            "front_cap_N": 141.03125848397127,
+            "rear_cap_N": 445.2875308672338,
+            "rear_clearance_mm": -4.612157718026453,
+            "pitch_deg": 9.105637763155777,
+            "pitch_rate_rad_s": 0.5364438170231035,
+            "strap_signed_N": [
+              3.112855237327657,
+              251.5728035759051
+            ]
+          }
+        ],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.04959011464744411,
+        "peak_servo_arm_ratio": 0.34774201031474955
+      },
+      {
+        "seed": 104,
+        "fell": false,
+        "end_s": 1.500000000000001,
+        "n_steps": 0,
+        "steps": [],
+        "peak_vx": 0.028656215707691154,
+        "peak_strap_N": 54.15917284187015,
+        "phase_end": "lean",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.0,
+          0.0
+        ],
+        "walk_vx_range": null,
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": true,
+        "lift_samples": [],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.04959011464744375,
+        "peak_servo_arm_ratio": 0.08809512059973067
+      }
+    ],
+    "replay_seed": 103
+  },
+  {
+    "round": 7,
+    "params": {
+      "knee_deg": 30.09575635369979,
+      "hip_gain": 1.5151039225737377,
+      "hand_lift_N": 9.397224055134599,
+      "swing_s": 0.26204961528327186,
+      "margin": 0.017491889385667533,
+      "cross_target_m": 0.05350779709348486,
+      "lift_threshold_m": 0.029645870021185974,
+      "arm_clip": 0.04959011464744287,
+      "swing_start_vx": 0.15663839339967187
+    },
+    "counts": {
+      "n": 4,
+      "first_touches": 2,
+      "second_touches": 0,
+      "lift": 2,
+      "cross_pass": 0,
+      "clearance_pass": 0,
+      "second_pass": 0,
+      "strap_pass": 2,
+      "fell": 2,
+      "failed_fast": 0,
+      "peak_strap_N": 447.1006368692098,
+      "peak_arm_ratio": 0.049590114647444186
+    },
+    "cases": [
+      {
+        "seed": 101,
+        "fell": true,
+        "end_s": 1.7280000000000013,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.488,
+            1,
+            0.197,
+            -107
+          ]
+        ],
+        "peak_vx": 0.38762654252764756,
+        "peak_strap_N": 447.1006368692098,
+        "phase_end": "ms_swing",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          1.9627161336583976,
+          0.9644588246322118
+        ],
+        "walk_vx_range": [
+          0.29801445778120694,
+          0.38762654252764756
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": false,
+        "lift_samples": [
+          {
+            "t": 1.6800000000000013,
+            "age_s": 0.19200000000000017,
+            "phase": "ms_load",
+            "step": 2,
+            "stance": 1,
+            "com_from_tip_mm": -29.08407959737208,
+            "vx": 0.34619605833733635,
+            "front_cap_N": 195.9415879948839,
+            "rear_cap_N": 371.069991455259,
+            "rear_clearance_mm": -4.113947100355484,
+            "pitch_deg": 9.371257344512102,
+            "pitch_rate_rad_s": 0.4676885897712848,
+            "strap_signed_N": [
+              67.01146216056641,
+              227.08472777741343
+            ]
+          }
+        ],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.049590114647444186,
+        "peak_servo_arm_ratio": 0.40429172078354997
+      },
+      {
+        "seed": 102,
+        "fell": false,
+        "end_s": 1.500000000000001,
+        "n_steps": 0,
+        "steps": [],
+        "peak_vx": 0.10268766905651378,
+        "peak_strap_N": 46.95661349584566,
+        "phase_end": "lean",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.0,
+          0.0
+        ],
+        "walk_vx_range": null,
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": true,
+        "lift_samples": [],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.04959011464744367,
+        "peak_servo_arm_ratio": 0.10104221028826654
+      },
+      {
+        "seed": 103,
+        "fell": true,
+        "end_s": 1.9680000000000015,
+        "n_steps": 1,
+        "steps": [
+          [
+            1.728,
+            1,
+            0.236,
+            -64
+          ]
+        ],
+        "peak_vx": 0.47964122397069914,
+        "peak_strap_N": 417.0628552129287,
+        "phase_end": "ms_swing",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          2.2598173626160523,
+          0.9871462535585223
+        ],
+        "walk_vx_range": [
+          0.34819391401427113,
+          0.47964122397069914
+        ],
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": false,
+        "lift_samples": [
+          {
+            "t": 1.9320000000000015,
+            "age_s": 0.20400000000000018,
+            "phase": "ms_load",
+            "step": 2,
+            "stance": 1,
+            "com_from_tip_mm": -28.540361189259205,
+            "vx": 0.4428068105739006,
+            "front_cap_N": 141.03125848397127,
+            "rear_cap_N": 445.2875308672338,
+            "rear_clearance_mm": -4.612157718026453,
+            "pitch_deg": 9.105637763155777,
+            "pitch_rate_rad_s": 0.5364438170231035,
+            "strap_signed_N": [
+              3.112855237327657,
+              251.5728035759051
+            ]
+          }
+        ],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.04959011464744411,
+        "peak_servo_arm_ratio": 0.34774201031474955
+      },
+      {
+        "seed": 104,
+        "fell": false,
+        "end_s": 1.500000000000001,
+        "n_steps": 0,
+        "steps": [],
+        "peak_vx": 0.028656215707691154,
+        "peak_strap_N": 54.15917284187015,
+        "phase_end": "lean",
+        "arcs": [],
+        "releases": [],
+        "rejected_contacts": [],
+        "slip_mm": [
+          0.0,
+          0.0
+        ],
+        "walk_vx_range": null,
+        "gate_2": false,
+        "gate_4": false,
+        "cross_pass": false,
+        "cross_sample": null,
+        "clearance_pass": false,
+        "clearance_sample": null,
+        "second_pass": false,
+        "second_error_mm": null,
+        "strap_pass": true,
+        "lift_samples": [],
+        "failed_fast": false,
+        "deadline": null,
+        "peak_actual_arm_ratio": 0.04959011464744375,
+        "peak_servo_arm_ratio": 0.08809512059973067
+      }
+    ],
+    "replay_seed": 103
+  }
+]

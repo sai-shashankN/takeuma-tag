@@ -1,0 +1,1044 @@
+{
+  "ls_iterations": 4,
+  "control_tick_s": 0.012,
+  "standing_duration_s": 3.0,
+  "lift_duration_s": 4.2,
+  "lift_knots": [
+    {
+      "shift": 0.1,
+      "solve_cost": 3.7937637314458765,
+      "shoe_N": [
+        302.83095545126014,
+        239.79904928868376
+      ],
+      "cap_N": [
+        369.81302520222494,
+        413.1788353562218
+      ],
+      "cop_mm": [
+        112.85718647378403,
+        98.92686914769804
+      ],
+      "cap_xyz_m": [
+        [
+          -0.013000299277453083,
+          0.1585714616172999,
+          -0.0035065702493735917
+        ],
+        [
+          -0.01295465610810176,
+          -0.16559668811481085,
+          -0.0030150990908599934
+        ]
+      ],
+      "minimum_shaft_leg_gap_mm": 79.05307568918502,
+      "toe_shaft_gap_mm": [
+        10.0671722603333,
+        -5.809572352151694
+      ],
+      "sole_tilt_deg": [
+        [
+          -0.0018698696866216316,
+          0.1967439183639612
+        ],
+        [
+          -0.061077384568220705,
+          0.18587838687890226
+        ]
+      ],
+      "com_m": [
+        -0.012968549764680584,
+        0.008607257095153125,
+        1.2159739274368666
+      ],
+      "force_residual_max": 108.06386055844654,
+      "ctrl_margin_rad": -8.440339300275213e-05,
+      "gain_source": "local"
+    },
+    {
+      "shift": 0.2,
+      "solve_cost": 8.83988460494207,
+      "shoe_N": [
+        290.7041605660455,
+        242.26602634032665
+      ],
+      "cap_N": [
+        360.6443768060515,
+        399.5365436931818
+      ],
+      "cop_mm": [
+        107.91202024811945,
+        107.85456156882404
+      ],
+      "cap_xyz_m": [
+        [
+          -0.012934020958615873,
+          0.15253851650919775,
+          -0.003723806376115732
+        ],
+        [
+          -0.012963331684138879,
+          -0.16881928991814008,
+          -0.002821951033466469
+        ]
+      ],
+      "minimum_shaft_leg_gap_mm": 79.80616258138897,
+      "toe_shaft_gap_mm": [
+        15.07790348497835,
+        -5.213960458600431
+      ],
+      "sole_tilt_deg": [
+        [
+          0.012669160892388577,
+          0.4335716055427427
+        ],
+        [
+          -0.03706867667839258,
+          0.43044637404317704
+        ]
+      ],
+      "com_m": [
+        -0.012897795268170526,
+        0.014499303287038382,
+        1.2145774572927555
+      ],
+      "force_residual_max": 85.25292049923308,
+      "ctrl_margin_rad": 4.363788987993278e-05,
+      "gain_source": "local"
+    },
+    {
+      "shift": 0.30000000000000004,
+      "solve_cost": 7.617464537351946,
+      "shoe_N": [
+        334.5108973835946,
+        209.59029753467556
+      ],
+      "cap_N": [
+        422.3611908807703,
+        252.59992819419034
+      ],
+      "cop_mm": [
+        121.21653224189706,
+        95.01158455605739
+      ],
+      "cap_xyz_m": [
+        [
+          -0.012860258055654019,
+          0.15343178069002392,
+          -0.00408131437226146
+        ],
+        [
+          -0.012936629771863077,
+          -0.1669970607647569,
+          -0.0025661613935513486
+        ]
+      ],
+      "minimum_shaft_leg_gap_mm": 68.85847426851049,
+      "toe_shaft_gap_mm": [
+        47.71393911861603,
+        27.590483057551396
+      ],
+      "sole_tilt_deg": [
+        [
+          0.02608247301440548,
+          0.32695040301283745
+        ],
+        [
+          0.016417230860909737,
+          0.334133066506832
+        ]
+      ],
+      "com_m": [
+        -0.01281309932413381,
+        0.03333643888120653,
+        1.2079694020165876
+      ],
+      "force_residual_max": 0.12443292891860991,
+      "ctrl_margin_rad": 0.20623847063988798,
+      "gain_source": "local"
+    },
+    {
+      "shift": 0.4,
+      "solve_cost": 17.08485982713879,
+      "shoe_N": [
+        344.5695636666423,
+        183.84067480082683
+      ],
+      "cap_N": [
+        420.79723844891276,
+        253.95692880669108
+      ],
+      "cop_mm": [
+        121.69218808803832,
+        94.92111510478534
+      ],
+      "cap_xyz_m": [
+        [
+          -0.013018705119564017,
+          0.15324912475462882,
+          -0.004065232665455928
+        ],
+        [
+          -0.012727907419049974,
+          -0.1672985282052571,
+          -0.0025765768754993645
+        ]
+      ],
+      "minimum_shaft_leg_gap_mm": 68.98121574126506,
+      "toe_shaft_gap_mm": [
+        47.62677355336897,
+        27.736356432816887
+      ],
+      "sole_tilt_deg": [
+        [
+          0.03269907302536415,
+          0.32649906277076596
+        ],
+        [
+          0.01418794524210443,
+          0.33929272439630964
+        ]
+      ],
+      "com_m": [
+        -0.0128106462280881,
+        0.033333070395695975,
+        1.2079747387188833
+      ],
+      "force_residual_max": 0.5256282850554456,
+      "ctrl_margin_rad": 0.20797466325450084,
+      "gain_source": "local"
+    },
+    {
+      "shift": 0.5,
+      "solve_cost": 29.60600319119053,
+      "shoe_N": [
+        344.5695636666423,
+        183.84067480082683
+      ],
+      "cap_N": [
+        420.79723844891276,
+        253.95692880669108
+      ],
+      "cop_mm": [
+        121.69218808803832,
+        94.92111510478534
+      ],
+      "cap_xyz_m": [
+        [
+          -0.013018705119564017,
+          0.15324912475462882,
+          -0.004065232665455928
+        ],
+        [
+          -0.012727907419049974,
+          -0.1672985282052571,
+          -0.0025765768754993645
+        ]
+      ],
+      "minimum_shaft_leg_gap_mm": 68.98121574126506,
+      "toe_shaft_gap_mm": [
+        47.62677355336897,
+        27.736356432816887
+      ],
+      "sole_tilt_deg": [
+        [
+          0.03269907302536415,
+          0.32649906277076596
+        ],
+        [
+          0.01418794524210443,
+          0.33929272439630964
+        ]
+      ],
+      "com_m": [
+        -0.0128106462280881,
+        0.033333070395695975,
+        1.2079747387188833
+      ],
+      "force_residual_max": 0.5256282850554456,
+      "ctrl_margin_rad": 0.20797466325450084,
+      "gain_source": "local"
+    },
+    {
+      "shift": 0.6,
+      "solve_cost": 43.5348292554578,
+      "shoe_N": [
+        344.5695636666423,
+        183.84067480082683
+      ],
+      "cap_N": [
+        420.79723844891276,
+        253.95692880669108
+      ],
+      "cop_mm": [
+        121.69218808803832,
+        94.92111510478534
+      ],
+      "cap_xyz_m": [
+        [
+          -0.013018705119564017,
+          0.15324912475462882,
+          -0.004065232665455928
+        ],
+        [
+          -0.012727907419049974,
+          -0.1672985282052571,
+          -0.0025765768754993645
+        ]
+      ],
+      "minimum_shaft_leg_gap_mm": 68.98121574126506,
+      "toe_shaft_gap_mm": [
+        47.62677355336897,
+        27.736356432816887
+      ],
+      "sole_tilt_deg": [
+        [
+          0.03269907302536415,
+          0.32649906277076596
+        ],
+        [
+          0.01418794524210443,
+          0.33929272439630964
+        ]
+      ],
+      "com_m": [
+        -0.0128106462280881,
+        0.033333070395695975,
+        1.2079747387188833
+      ],
+      "force_residual_max": 0.5256282850554456,
+      "ctrl_margin_rad": 0.20797466325450084,
+      "gain_source": "local"
+    },
+    {
+      "shift": 0.7000000000000001,
+      "solve_cost": 57.86354841369589,
+      "shoe_N": [
+        344.5695636666423,
+        183.84067480082683
+      ],
+      "cap_N": [
+        420.79723844891276,
+        253.95692880669108
+      ],
+      "cop_mm": [
+        121.69218808803832,
+        94.92111510478534
+      ],
+      "cap_xyz_m": [
+        [
+          -0.013018705119564017,
+          0.15324912475462882,
+          -0.004065232665455928
+        ],
+        [
+          -0.012727907419049974,
+          -0.1672985282052571,
+          -0.0025765768754993645
+        ]
+      ],
+      "minimum_shaft_leg_gap_mm": 68.98121574126506,
+      "toe_shaft_gap_mm": [
+        47.62677355336897,
+        27.736356432816887
+      ],
+      "sole_tilt_deg": [
+        [
+          0.03269907302536415,
+          0.32649906277076596
+        ],
+        [
+          0.01418794524210443,
+          0.33929272439630964
+        ]
+      ],
+      "com_m": [
+        -0.0128106462280881,
+        0.033333070395695975,
+        1.2079747387188833
+      ],
+      "force_residual_max": 0.5256282850554456,
+      "ctrl_margin_rad": 0.20797466325450084,
+      "gain_source": "local"
+    },
+    {
+      "shift": 0.8,
+      "solve_cost": 73.13831260200142,
+      "shoe_N": [
+        344.5695636666423,
+        183.84067480082683
+      ],
+      "cap_N": [
+        420.79723844891276,
+        253.95692880669108
+      ],
+      "cop_mm": [
+        121.69218808803832,
+        94.92111510478534
+      ],
+      "cap_xyz_m": [
+        [
+          -0.013018705119564017,
+          0.15324912475462882,
+          -0.004065232665455928
+        ],
+        [
+          -0.012727907419049974,
+          -0.1672985282052571,
+          -0.0025765768754993645
+        ]
+      ],
+      "minimum_shaft_leg_gap_mm": 68.98121574126506,
+      "toe_shaft_gap_mm": [
+        47.62677355336897,
+        27.736356432816887
+      ],
+      "sole_tilt_deg": [
+        [
+          0.03269907302536415,
+          0.32649906277076596
+        ],
+        [
+          0.01418794524210443,
+          0.33929272439630964
+        ]
+      ],
+      "com_m": [
+        -0.0128106462280881,
+        0.033333070395695975,
+        1.2079747387188833
+      ],
+      "force_residual_max": 0.5256282850554456,
+      "ctrl_margin_rad": 0.20797466325450084,
+      "gain_source": "local"
+    },
+    {
+      "shift": 0.9,
+      "solve_cost": 71.57132340048474,
+      "shoe_N": [
+        417.0720144027821,
+        63.53443986208365
+      ],
+      "cap_N": [
+        416.11942230466275,
+        257.8034103436037
+      ],
+      "cop_mm": [
+        124.12788192163612,
+        92.77766692320725
+      ],
+      "cap_xyz_m": [
+        [
+          -0.014042625281033314,
+          0.15154498907400682,
+          -0.00401595927907266
+        ],
+        [
+          -0.011586822240543217,
+          -0.16911236472585123,
+          -0.0026079393290782196
+        ]
+      ],
+      "minimum_shaft_leg_gap_mm": 69.60521876603975,
+      "toe_shaft_gap_mm": [
+        47.04790765024428,
+        28.372362159819527
+      ],
+      "sole_tilt_deg": [
+        [
+          0.07766032560393213,
+          0.3196683194741666
+        ],
+        [
+          0.007414082866599192,
+          0.3595089703560653
+        ]
+      ],
+      "com_m": [
+        -0.012795647641885214,
+        0.03330233027449532,
+        1.2079663151432012
+      ],
+      "force_residual_max": 3.1640687722223944,
+      "ctrl_margin_rad": 0.21605695512200776,
+      "gain_source": "local"
+    },
+    {
+      "shift": 1.0,
+      "solve_cost": 84.88605292468003,
+      "shoe_N": [
+        417.0720144027821,
+        63.53443986208365
+      ],
+      "cap_N": [
+        416.11942230466275,
+        257.8034103436037
+      ],
+      "cop_mm": [
+        124.12788192163612,
+        92.77766692320725
+      ],
+      "cap_xyz_m": [
+        [
+          -0.014042625281033314,
+          0.15154498907400682,
+          -0.00401595927907266
+        ],
+        [
+          -0.011586822240543217,
+          -0.16911236472585123,
+          -0.0026079393290782196
+        ]
+      ],
+      "minimum_shaft_leg_gap_mm": 69.60521876603975,
+      "toe_shaft_gap_mm": [
+        47.04790765024428,
+        28.372362159819527
+      ],
+      "sole_tilt_deg": [
+        [
+          0.07766032560393213,
+          0.3196683194741666
+        ],
+        [
+          0.007414082866599192,
+          0.3595089703560653
+        ]
+      ],
+      "com_m": [
+        -0.012795647641885214,
+        0.03330233027449532,
+        1.2079663151432012
+      ],
+      "force_residual_max": 3.1640687722223944,
+      "ctrl_margin_rad": 0.21605695512200776,
+      "gain_source": "local"
+    }
+  ],
+  "cases": [
+    {
+      "case": "standing-60iter-2ms",
+      "iterations": 60,
+      "timestep_ms": 2.0,
+      "duration_s": 2.999999999999891,
+      "compared_s": 2.999999999999891,
+      "peak_tilt_deg": 3.8570092133086997,
+      "max_right_clearance_mm": -3.2608660581672706,
+      "left_cap_max_travel_mm": 9.851468178822973e-06,
+      "max_cap_drift_vs_baseline_mm": 0.0,
+      "rms_cap_drift_vs_baseline_mm": 0.0,
+      "shoe_force_rms_vs_baseline_N": [
+        0.0,
+        0.0
+      ],
+      "shoe_force_min_N": [
+        286.50000299679266,
+        286.50000298801683
+      ],
+      "shoe_force_max_N": [
+        286.50105043072034,
+        286.50105041469413
+      ],
+      "unloaded_s": 0.0,
+      "longest_unloaded_s": 0.0,
+      "right_shoe_unloaded_range_N": null,
+      "unloaded_in_20_40_N_s": 0.0,
+      "longest_in_20_40_N_s": 0.0,
+      "longest_below_20_N_s": 0.0,
+      "longest_below_1_N_s": 0.0,
+      "max_solver_iterations": 1
+    },
+    {
+      "case": "standing-10iter-2ms",
+      "iterations": 10,
+      "timestep_ms": 2.0,
+      "duration_s": 2.999999999999891,
+      "compared_s": 2.999999999999891,
+      "peak_tilt_deg": 3.8570092133086997,
+      "max_right_clearance_mm": -3.2608660581672706,
+      "left_cap_max_travel_mm": 9.851468178822973e-06,
+      "max_cap_drift_vs_baseline_mm": 0.0,
+      "rms_cap_drift_vs_baseline_mm": 0.0,
+      "shoe_force_rms_vs_baseline_N": [
+        0.0,
+        0.0
+      ],
+      "shoe_force_min_N": [
+        286.50000299679266,
+        286.50000298801683
+      ],
+      "shoe_force_max_N": [
+        286.50105043072034,
+        286.50105041469413
+      ],
+      "unloaded_s": 0.0,
+      "longest_unloaded_s": 0.0,
+      "right_shoe_unloaded_range_N": null,
+      "unloaded_in_20_40_N_s": 0.0,
+      "longest_in_20_40_N_s": 0.0,
+      "longest_below_20_N_s": 0.0,
+      "longest_below_1_N_s": 0.0,
+      "max_solver_iterations": 1
+    },
+    {
+      "case": "standing-6iter-2ms",
+      "iterations": 6,
+      "timestep_ms": 2.0,
+      "duration_s": 2.999999999999891,
+      "compared_s": 2.999999999999891,
+      "peak_tilt_deg": 3.8570092133086997,
+      "max_right_clearance_mm": -3.2608660581672706,
+      "left_cap_max_travel_mm": 9.851468178822973e-06,
+      "max_cap_drift_vs_baseline_mm": 0.0,
+      "rms_cap_drift_vs_baseline_mm": 0.0,
+      "shoe_force_rms_vs_baseline_N": [
+        0.0,
+        0.0
+      ],
+      "shoe_force_min_N": [
+        286.50000299679266,
+        286.50000298801683
+      ],
+      "shoe_force_max_N": [
+        286.50105043072034,
+        286.50105041469413
+      ],
+      "unloaded_s": 0.0,
+      "longest_unloaded_s": 0.0,
+      "right_shoe_unloaded_range_N": null,
+      "unloaded_in_20_40_N_s": 0.0,
+      "longest_in_20_40_N_s": 0.0,
+      "longest_below_20_N_s": 0.0,
+      "longest_below_1_N_s": 0.0,
+      "max_solver_iterations": 1
+    },
+    {
+      "case": "standing-4iter-2ms",
+      "iterations": 4,
+      "timestep_ms": 2.0,
+      "duration_s": 2.999999999999891,
+      "compared_s": 2.999999999999891,
+      "peak_tilt_deg": 3.8570092133086997,
+      "max_right_clearance_mm": -3.2608660581672706,
+      "left_cap_max_travel_mm": 9.851468178822973e-06,
+      "max_cap_drift_vs_baseline_mm": 0.0,
+      "rms_cap_drift_vs_baseline_mm": 0.0,
+      "shoe_force_rms_vs_baseline_N": [
+        0.0,
+        0.0
+      ],
+      "shoe_force_min_N": [
+        286.50000299679266,
+        286.50000298801683
+      ],
+      "shoe_force_max_N": [
+        286.50105043072034,
+        286.50105041469413
+      ],
+      "unloaded_s": 0.0,
+      "longest_unloaded_s": 0.0,
+      "right_shoe_unloaded_range_N": null,
+      "unloaded_in_20_40_N_s": 0.0,
+      "longest_in_20_40_N_s": 0.0,
+      "longest_below_20_N_s": 0.0,
+      "longest_below_1_N_s": 0.0,
+      "max_solver_iterations": 1
+    },
+    {
+      "case": "standing-60iter-4ms",
+      "iterations": 60,
+      "timestep_ms": 4.0,
+      "duration_s": 3.000000000000002,
+      "compared_s": 3.000000000000002,
+      "peak_tilt_deg": 3.857009233401984,
+      "max_right_clearance_mm": -3.2608660710642665,
+      "left_cap_max_travel_mm": 1.3929845232710755e-05,
+      "max_cap_drift_vs_baseline_mm": 5.448829436432692e-06,
+      "rms_cap_drift_vs_baseline_mm": 3.6148920004349418e-06,
+      "shoe_force_rms_vs_baseline_N": [
+        6.142713050961233e-06,
+        6.142607187601013e-06
+      ],
+      "shoe_force_min_N": [
+        286.500001328161,
+        286.5000013197969
+      ],
+      "shoe_force_max_N": [
+        286.5010494121885,
+        286.5010494002704
+      ],
+      "unloaded_s": 0.0,
+      "longest_unloaded_s": 0.0,
+      "right_shoe_unloaded_range_N": null,
+      "unloaded_in_20_40_N_s": 0.0,
+      "longest_in_20_40_N_s": 0.0,
+      "longest_below_20_N_s": 0.0,
+      "longest_below_1_N_s": 0.0,
+      "max_solver_iterations": 1
+    },
+    {
+      "case": "standing-10iter-4ms",
+      "iterations": 10,
+      "timestep_ms": 4.0,
+      "duration_s": 3.000000000000002,
+      "compared_s": 3.000000000000002,
+      "peak_tilt_deg": 3.857009233401984,
+      "max_right_clearance_mm": -3.2608660710642665,
+      "left_cap_max_travel_mm": 1.3929845232710755e-05,
+      "max_cap_drift_vs_baseline_mm": 5.448829436432692e-06,
+      "rms_cap_drift_vs_baseline_mm": 3.6148920004349418e-06,
+      "shoe_force_rms_vs_baseline_N": [
+        6.142713050961233e-06,
+        6.142607187601013e-06
+      ],
+      "shoe_force_min_N": [
+        286.500001328161,
+        286.5000013197969
+      ],
+      "shoe_force_max_N": [
+        286.5010494121885,
+        286.5010494002704
+      ],
+      "unloaded_s": 0.0,
+      "longest_unloaded_s": 0.0,
+      "right_shoe_unloaded_range_N": null,
+      "unloaded_in_20_40_N_s": 0.0,
+      "longest_in_20_40_N_s": 0.0,
+      "longest_below_20_N_s": 0.0,
+      "longest_below_1_N_s": 0.0,
+      "max_solver_iterations": 1
+    },
+    {
+      "case": "standing-6iter-4ms",
+      "iterations": 6,
+      "timestep_ms": 4.0,
+      "duration_s": 3.000000000000002,
+      "compared_s": 3.000000000000002,
+      "peak_tilt_deg": 3.857009233401984,
+      "max_right_clearance_mm": -3.2608660710642665,
+      "left_cap_max_travel_mm": 1.3929845232710755e-05,
+      "max_cap_drift_vs_baseline_mm": 5.448829436432692e-06,
+      "rms_cap_drift_vs_baseline_mm": 3.6148920004349418e-06,
+      "shoe_force_rms_vs_baseline_N": [
+        6.142713050961233e-06,
+        6.142607187601013e-06
+      ],
+      "shoe_force_min_N": [
+        286.500001328161,
+        286.5000013197969
+      ],
+      "shoe_force_max_N": [
+        286.5010494121885,
+        286.5010494002704
+      ],
+      "unloaded_s": 0.0,
+      "longest_unloaded_s": 0.0,
+      "right_shoe_unloaded_range_N": null,
+      "unloaded_in_20_40_N_s": 0.0,
+      "longest_in_20_40_N_s": 0.0,
+      "longest_below_20_N_s": 0.0,
+      "longest_below_1_N_s": 0.0,
+      "max_solver_iterations": 1
+    },
+    {
+      "case": "standing-4iter-4ms",
+      "iterations": 4,
+      "timestep_ms": 4.0,
+      "duration_s": 3.000000000000002,
+      "compared_s": 3.000000000000002,
+      "peak_tilt_deg": 3.857009233401984,
+      "max_right_clearance_mm": -3.2608660710642665,
+      "left_cap_max_travel_mm": 1.3929845232710755e-05,
+      "max_cap_drift_vs_baseline_mm": 5.448829436432692e-06,
+      "rms_cap_drift_vs_baseline_mm": 3.6148920004349418e-06,
+      "shoe_force_rms_vs_baseline_N": [
+        6.142713050961233e-06,
+        6.142607187601013e-06
+      ],
+      "shoe_force_min_N": [
+        286.500001328161,
+        286.5000013197969
+      ],
+      "shoe_force_max_N": [
+        286.5010494121885,
+        286.5010494002704
+      ],
+      "unloaded_s": 0.0,
+      "longest_unloaded_s": 0.0,
+      "right_shoe_unloaded_range_N": null,
+      "unloaded_in_20_40_N_s": 0.0,
+      "longest_in_20_40_N_s": 0.0,
+      "longest_below_20_N_s": 0.0,
+      "longest_below_1_N_s": 0.0,
+      "max_solver_iterations": 1
+    },
+    {
+      "case": "lift-60iter-2ms",
+      "iterations": 60,
+      "timestep_ms": 2.0,
+      "duration_s": 2.183999999999981,
+      "compared_s": 2.183999999999981,
+      "peak_tilt_deg": 45.61726542082808,
+      "max_right_clearance_mm": 6.7724570459489,
+      "left_cap_max_travel_mm": 20.019193697559693,
+      "max_cap_drift_vs_baseline_mm": 0.0,
+      "rms_cap_drift_vs_baseline_mm": 0.0,
+      "shoe_force_rms_vs_baseline_N": [
+        0.0,
+        0.0
+      ],
+      "shoe_force_min_N": [
+        171.302865484032,
+        0.0
+      ],
+      "shoe_force_max_N": [
+        908.0271018758946,
+        619.8062434502492
+      ],
+      "unloaded_s": 0.02,
+      "longest_unloaded_s": 0.02,
+      "right_shoe_unloaded_range_N": [
+        0.0,
+        0.0
+      ],
+      "unloaded_in_20_40_N_s": 0.0,
+      "longest_in_20_40_N_s": 0.0,
+      "longest_below_20_N_s": 0.02,
+      "longest_below_1_N_s": 0.02,
+      "max_solver_iterations": 6
+    },
+    {
+      "case": "lift-10iter-2ms",
+      "iterations": 10,
+      "timestep_ms": 2.0,
+      "duration_s": 2.183999999999981,
+      "compared_s": 2.183999999999981,
+      "peak_tilt_deg": 45.61726542082808,
+      "max_right_clearance_mm": 6.7724570459489,
+      "left_cap_max_travel_mm": 20.019193697559693,
+      "max_cap_drift_vs_baseline_mm": 0.0,
+      "rms_cap_drift_vs_baseline_mm": 0.0,
+      "shoe_force_rms_vs_baseline_N": [
+        0.0,
+        0.0
+      ],
+      "shoe_force_min_N": [
+        171.302865484032,
+        0.0
+      ],
+      "shoe_force_max_N": [
+        908.0271018758946,
+        619.8062434502492
+      ],
+      "unloaded_s": 0.02,
+      "longest_unloaded_s": 0.02,
+      "right_shoe_unloaded_range_N": [
+        0.0,
+        0.0
+      ],
+      "unloaded_in_20_40_N_s": 0.0,
+      "longest_in_20_40_N_s": 0.0,
+      "longest_below_20_N_s": 0.02,
+      "longest_below_1_N_s": 0.02,
+      "max_solver_iterations": 6
+    },
+    {
+      "case": "lift-6iter-2ms",
+      "iterations": 6,
+      "timestep_ms": 2.0,
+      "duration_s": 2.183999999999981,
+      "compared_s": 2.183999999999981,
+      "peak_tilt_deg": 45.61726542082808,
+      "max_right_clearance_mm": 6.7724570459489,
+      "left_cap_max_travel_mm": 20.019193697559693,
+      "max_cap_drift_vs_baseline_mm": 0.0,
+      "rms_cap_drift_vs_baseline_mm": 0.0,
+      "shoe_force_rms_vs_baseline_N": [
+        0.0,
+        0.0
+      ],
+      "shoe_force_min_N": [
+        171.302865484032,
+        0.0
+      ],
+      "shoe_force_max_N": [
+        908.0271018758946,
+        619.8062434502492
+      ],
+      "unloaded_s": 0.02,
+      "longest_unloaded_s": 0.02,
+      "right_shoe_unloaded_range_N": [
+        0.0,
+        0.0
+      ],
+      "unloaded_in_20_40_N_s": 0.0,
+      "longest_in_20_40_N_s": 0.0,
+      "longest_below_20_N_s": 0.02,
+      "longest_below_1_N_s": 0.02,
+      "max_solver_iterations": 6
+    },
+    {
+      "case": "lift-4iter-2ms",
+      "iterations": 4,
+      "timestep_ms": 2.0,
+      "duration_s": 2.183999999999981,
+      "compared_s": 2.183999999999981,
+      "peak_tilt_deg": 45.340416686374105,
+      "max_right_clearance_mm": 4.111479192440252,
+      "left_cap_max_travel_mm": 19.805396555371885,
+      "max_cap_drift_vs_baseline_mm": 6.536073188220686,
+      "rms_cap_drift_vs_baseline_mm": 0.6939248540133176,
+      "shoe_force_rms_vs_baseline_N": [
+        1.2588398258715132,
+        3.945804898783378
+      ],
+      "shoe_force_min_N": [
+        171.302865484032,
+        0.0
+      ],
+      "shoe_force_max_N": [
+        908.7798911387614,
+        623.9671518391739
+      ],
+      "unloaded_s": 0.01,
+      "longest_unloaded_s": 0.01,
+      "right_shoe_unloaded_range_N": [
+        0.0,
+        0.0
+      ],
+      "unloaded_in_20_40_N_s": 0.0,
+      "longest_in_20_40_N_s": 0.0,
+      "longest_below_20_N_s": 0.01,
+      "longest_below_1_N_s": 0.01,
+      "max_solver_iterations": 4
+    },
+    {
+      "case": "lift-60iter-4ms",
+      "iterations": 60,
+      "timestep_ms": 4.0,
+      "duration_s": 2.1360000000000015,
+      "compared_s": 2.1360000000000015,
+      "peak_tilt_deg": 45.57383822346598,
+      "max_right_clearance_mm": 1.519849587709926,
+      "left_cap_max_travel_mm": 14.388139105057864,
+      "max_cap_drift_vs_baseline_mm": 41.660135425139195,
+      "rms_cap_drift_vs_baseline_mm": 11.375288162432682,
+      "shoe_force_rms_vs_baseline_N": [
+        22.82257847800719,
+        28.146027545626616
+      ],
+      "shoe_force_min_N": [
+        201.93111610128463,
+        0.0
+      ],
+      "shoe_force_max_N": [
+        892.9262622298305,
+        600.8197662865882
+      ],
+      "unloaded_s": 0.0,
+      "longest_unloaded_s": 0.0,
+      "right_shoe_unloaded_range_N": null,
+      "unloaded_in_20_40_N_s": 0.0,
+      "longest_in_20_40_N_s": 0.0,
+      "longest_below_20_N_s": 0.0,
+      "longest_below_1_N_s": 0.0,
+      "max_solver_iterations": 5
+    },
+    {
+      "case": "lift-10iter-4ms",
+      "iterations": 10,
+      "timestep_ms": 4.0,
+      "duration_s": 2.1360000000000015,
+      "compared_s": 2.1360000000000015,
+      "peak_tilt_deg": 45.57383822346598,
+      "max_right_clearance_mm": 1.519849587709926,
+      "left_cap_max_travel_mm": 14.388139105057864,
+      "max_cap_drift_vs_baseline_mm": 41.660135425139195,
+      "rms_cap_drift_vs_baseline_mm": 11.375288162432682,
+      "shoe_force_rms_vs_baseline_N": [
+        22.82257847800719,
+        28.146027545626616
+      ],
+      "shoe_force_min_N": [
+        201.93111610128463,
+        0.0
+      ],
+      "shoe_force_max_N": [
+        892.9262622298305,
+        600.8197662865882
+      ],
+      "unloaded_s": 0.0,
+      "longest_unloaded_s": 0.0,
+      "right_shoe_unloaded_range_N": null,
+      "unloaded_in_20_40_N_s": 0.0,
+      "longest_in_20_40_N_s": 0.0,
+      "longest_below_20_N_s": 0.0,
+      "longest_below_1_N_s": 0.0,
+      "max_solver_iterations": 5
+    },
+    {
+      "case": "lift-6iter-4ms",
+      "iterations": 6,
+      "timestep_ms": 4.0,
+      "duration_s": 2.1360000000000015,
+      "compared_s": 2.1360000000000015,
+      "peak_tilt_deg": 45.57383822346598,
+      "max_right_clearance_mm": 1.519849587709926,
+      "left_cap_max_travel_mm": 14.388139105057864,
+      "max_cap_drift_vs_baseline_mm": 41.660135425139195,
+      "rms_cap_drift_vs_baseline_mm": 11.375288162432682,
+      "shoe_force_rms_vs_baseline_N": [
+        22.82257847800719,
+        28.146027545626616
+      ],
+      "shoe_force_min_N": [
+        201.93111610128463,
+        0.0
+      ],
+      "shoe_force_max_N": [
+        892.9262622298305,
+        600.8197662865882
+      ],
+      "unloaded_s": 0.0,
+      "longest_unloaded_s": 0.0,
+      "right_shoe_unloaded_range_N": null,
+      "unloaded_in_20_40_N_s": 0.0,
+      "longest_in_20_40_N_s": 0.0,
+      "longest_below_20_N_s": 0.0,
+      "longest_below_1_N_s": 0.0,
+      "max_solver_iterations": 5
+    },
+    {
+      "case": "lift-4iter-4ms",
+      "iterations": 4,
+      "timestep_ms": 4.0,
+      "duration_s": 2.1360000000000015,
+      "compared_s": 2.1360000000000015,
+      "peak_tilt_deg": 45.573465442273545,
+      "max_right_clearance_mm": 1.51940753570335,
+      "left_cap_max_travel_mm": 14.387461323254225,
+      "max_cap_drift_vs_baseline_mm": 41.66023639613844,
+      "rms_cap_drift_vs_baseline_mm": 11.375653533609485,
+      "shoe_force_rms_vs_baseline_N": [
+        22.825026334303363,
+        28.144669964036826
+      ],
+      "shoe_force_min_N": [
+        201.93111610128463,
+        0.0
+      ],
+      "shoe_force_max_N": [
+        892.9359166585795,
+        600.8144467329463
+      ],
+      "unloaded_s": 0.0,
+      "longest_unloaded_s": 0.0,
+      "right_shoe_unloaded_range_N": null,
+      "unloaded_in_20_40_N_s": 0.0,
+      "longest_in_20_40_N_s": 0.0,
+      "longest_below_20_N_s": 0.0,
+      "longest_below_1_N_s": 0.0,
+      "max_solver_iterations": 4
+    }
+  ]
+}

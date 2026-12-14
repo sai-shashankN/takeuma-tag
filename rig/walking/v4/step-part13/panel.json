@@ -1,0 +1,899 @@
+{
+  "rounds": 8,
+  "reason": "converged",
+  "params": {
+    "knee_deg": 30.604622891202233,
+    "hip_gain": 0.6328997559775713,
+    "ramp_s": 0.14913777699621855,
+    "hold_s": 0.02900440526695094,
+    "pitch_deg": 6.512104047276685
+  },
+  "train_seeds": [
+    101,
+    102,
+    103,
+    104
+  ],
+  "gate": {
+    "n": 12,
+    "midpoint_pass": 11,
+    "unload_pass": 11,
+    "transfer_pass": 11,
+    "lift_pass": 0,
+    "second_catch": 0,
+    "fell": 11,
+    "peak_tension_N": 374.1911586700381
+  },
+  "cases": [
+    {
+      "seed": 0,
+      "fell": true,
+      "end_s": 2.5799999999999375,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.68,
+          1,
+          0.29,
+          -26
+        ]
+      ],
+      "peak_vx": 0.7449143248663992,
+      "peak_strap_N": 374.1911586700381,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        5.446368084371515,
+        8.609397989048027
+      ],
+      "walk_vx_range": [
+        0.3049330756659332,
+        0.7449143248663992
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "transfers": [
+        {
+          "catch_s": 1.6800000000000013,
+          "midpoint_s": 1.6800000000000013,
+          "unload_s": 1.7280000000000013,
+          "transfer_s": 1.7280000000000013,
+          "min_rear_plate_N": 0.0,
+          "max_midpoint_mm": 62.33022330595037,
+          "knee_deg_at_transfer": 25.99846017091795,
+          "knee_ahead_mm_at_transfer": -34.066185714531656
+        }
+      ],
+      "transfer_pass": true,
+      "midpoint_pass": true,
+      "unload_pass": true,
+      "lift_pass": false,
+      "second_catch": false,
+      "handoffs": [],
+      "aborts": [],
+      "tension": [
+        {
+          "N": 332.0300070827274,
+          "t": 1.6800000000000013,
+          "phase": "ms_load"
+        },
+        {
+          "N": 374.1911586700381,
+          "t": 1.416000000000001,
+          "phase": "swing"
+        }
+      ],
+      "compression": [
+        {
+          "N": 162.18536162926713,
+          "t": 1.7360000000000013,
+          "phase": "ms_load"
+        },
+        {
+          "N": 320.77619880494154,
+          "t": 1.6980000000000013,
+          "phase": "ms_load"
+        }
+      ],
+      "tension_penalty": 105099.90735982181
+    },
+    {
+      "seed": 1,
+      "fell": true,
+      "end_s": 2.37599999999996,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.536,
+          1,
+          0.274,
+          -41
+        ]
+      ],
+      "peak_vx": 0.7989717890744272,
+      "peak_strap_N": 355.0152752324469,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        5.110749872188576,
+        8.256065643314484
+      ],
+      "walk_vx_range": [
+        0.31887088424871535,
+        0.7989717890744272
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "transfers": [
+        {
+          "catch_s": 1.5360000000000011,
+          "midpoint_s": 1.5360000000000011,
+          "unload_s": 1.5840000000000012,
+          "transfer_s": 1.5840000000000012,
+          "min_rear_plate_N": 0.0,
+          "max_midpoint_mm": 70.19567767044101,
+          "knee_deg_at_transfer": 26.1185117836139,
+          "knee_ahead_mm_at_transfer": -28.26054643576392
+        }
+      ],
+      "transfer_pass": true,
+      "midpoint_pass": true,
+      "unload_pass": true,
+      "lift_pass": false,
+      "second_catch": false,
+      "handoffs": [],
+      "aborts": [],
+      "tension": [
+        {
+          "N": 326.19680971639406,
+          "t": 1.5360000000000011,
+          "phase": "ms_load"
+        },
+        {
+          "N": 355.0152752324469,
+          "t": 1.274000000000001,
+          "phase": "swing"
+        }
+      ],
+      "compression": [
+        {
+          "N": 82.74277433068914,
+          "t": 1.6980000000000013,
+          "phase": "ms_load"
+        },
+        {
+          "N": 338.3556184739481,
+          "t": 1.5320000000000011,
+          "phase": "plant"
+        }
+      ],
+      "tension_penalty": 93034.31812512536
+    },
+    {
+      "seed": 2,
+      "fell": true,
+      "end_s": 2.7719999999999163,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.824,
+          1,
+          0.288,
+          -27
+        ]
+      ],
+      "peak_vx": 0.7814741717352187,
+      "peak_strap_N": 365.1715153687053,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        5.879411368076374,
+        8.803502890123237
+      ],
+      "walk_vx_range": [
+        0.30081388631980177,
+        0.7814741717352187
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "transfers": [
+        {
+          "catch_s": 1.8240000000000014,
+          "midpoint_s": 1.8240000000000014,
+          "unload_s": 1.8600000000000014,
+          "transfer_s": 1.8600000000000014,
+          "min_rear_plate_N": 0.0,
+          "max_midpoint_mm": 62.413148185671616,
+          "knee_deg_at_transfer": 27.821920774137272,
+          "knee_ahead_mm_at_transfer": -27.78432207430087
+        }
+      ],
+      "transfer_pass": true,
+      "midpoint_pass": true,
+      "unload_pass": true,
+      "lift_pass": false,
+      "second_catch": false,
+      "handoffs": [],
+      "aborts": [],
+      "tension": [
+        {
+          "N": 350.71212077132884,
+          "t": 1.8240000000000014,
+          "phase": "ms_load"
+        },
+        {
+          "N": 365.1715153687053,
+          "t": 1.5600000000000012,
+          "phase": "swing"
+        }
+      ],
+      "compression": [
+        {
+          "N": 186.21069382970649,
+          "t": 1.8780000000000014,
+          "phase": "ms_load"
+        },
+        {
+          "N": 317.7184400786844,
+          "t": 1.8400000000000014,
+          "phase": "ms_load"
+        }
+      ],
+      "tension_penalty": 99333.08409980603
+    },
+    {
+      "seed": 3,
+      "fell": true,
+      "end_s": 2.603999999999935,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.692,
+          1,
+          0.301,
+          -24
+        ]
+      ],
+      "peak_vx": 0.7571489937526704,
+      "peak_strap_N": 366.7082833472461,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        5.542794921238476,
+        8.727792798623245
+      ],
+      "walk_vx_range": [
+        0.30147669602971194,
+        0.7571489937526704
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "transfers": [
+        {
+          "catch_s": 1.6920000000000013,
+          "midpoint_s": 1.6920000000000013,
+          "unload_s": 1.7400000000000013,
+          "transfer_s": 1.7400000000000013,
+          "min_rear_plate_N": 0.0,
+          "max_midpoint_mm": 58.87333552613702,
+          "knee_deg_at_transfer": 26.009185024424482,
+          "knee_ahead_mm_at_transfer": -37.59709300378417
+        }
+      ],
+      "transfer_pass": true,
+      "midpoint_pass": true,
+      "unload_pass": true,
+      "lift_pass": false,
+      "second_catch": false,
+      "handoffs": [],
+      "aborts": [],
+      "tension": [
+        {
+          "N": 330.16276950312624,
+          "t": 1.6920000000000013,
+          "phase": "ms_load"
+        },
+        {
+          "N": 366.7082833472461,
+          "t": 1.428000000000001,
+          "phase": "swing"
+        }
+      ],
+      "compression": [
+        {
+          "N": 79.48822934984275,
+          "t": 1.7540000000000013,
+          "phase": "ms_load"
+        },
+        {
+          "N": 394.3440294257419,
+          "t": 1.6840000000000013,
+          "phase": "plant"
+        }
+      ],
+      "tension_penalty": 100304.13674075952
+    },
+    {
+      "seed": 4,
+      "fell": true,
+      "end_s": 2.55599999999994,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.644,
+          1,
+          0.291,
+          -24
+        ]
+      ],
+      "peak_vx": 0.7144905083854406,
+      "peak_strap_N": 358.66296465585435,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        5.178976386505851,
+        8.637265549545313
+      ],
+      "walk_vx_range": [
+        0.29908965349060124,
+        0.7144905083854406
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "transfers": [
+        {
+          "catch_s": 1.6440000000000012,
+          "midpoint_s": 1.6440000000000012,
+          "unload_s": 1.6920000000000013,
+          "transfer_s": 1.6920000000000013,
+          "min_rear_plate_N": 0.0,
+          "max_midpoint_mm": 58.878211043041,
+          "knee_deg_at_transfer": 26.337317629391798,
+          "knee_ahead_mm_at_transfer": -33.92827112849689
+        }
+      ],
+      "transfer_pass": true,
+      "midpoint_pass": true,
+      "unload_pass": true,
+      "lift_pass": false,
+      "second_catch": false,
+      "handoffs": [],
+      "aborts": [],
+      "tension": [
+        {
+          "N": 337.5668654305423,
+          "t": 1.6440000000000012,
+          "phase": "ms_load"
+        },
+        {
+          "N": 358.66296465585435,
+          "t": 1.382000000000001,
+          "phase": "swing"
+        }
+      ],
+      "compression": [
+        {
+          "N": 93.91570446144648,
+          "t": 1.7040000000000013,
+          "phase": "ms_load"
+        },
+        {
+          "N": 356.5359606308932,
+          "t": 1.6420000000000012,
+          "phase": "plant"
+        }
+      ],
+      "tension_penalty": 95272.82575014119
+    },
+    {
+      "seed": 5,
+      "fell": true,
+      "end_s": 2.603999999999935,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.74,
+          1,
+          0.288,
+          -29
+        ]
+      ],
+      "peak_vx": 0.7568341486299682,
+      "peak_strap_N": 353.9988384644708,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        5.451801563888779,
+        8.47733523085303
+      ],
+      "walk_vx_range": [
+        0.3128514652826132,
+        0.7568341486299682
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "transfers": [
+        {
+          "catch_s": 1.7400000000000013,
+          "midpoint_s": 1.7400000000000013,
+          "unload_s": 1.7880000000000014,
+          "transfer_s": 1.7880000000000014,
+          "min_rear_plate_N": 0.0,
+          "max_midpoint_mm": 64.51216927427441,
+          "knee_deg_at_transfer": 25.486935552168706,
+          "knee_ahead_mm_at_transfer": -34.091068025494415
+        }
+      ],
+      "transfer_pass": true,
+      "midpoint_pass": true,
+      "unload_pass": true,
+      "lift_pass": false,
+      "second_catch": false,
+      "handoffs": [],
+      "aborts": [],
+      "tension": [
+        {
+          "N": 324.2479446179408,
+          "t": 1.7400000000000013,
+          "phase": "ms_load"
+        },
+        {
+          "N": 353.9988384644708,
+          "t": 1.480000000000001,
+          "phase": "swing"
+        }
+      ],
+      "compression": [
+        {
+          "N": 167.41341400908297,
+          "t": 1.7980000000000014,
+          "phase": "ms_load"
+        },
+        {
+          "N": 340.26074851300854,
+          "t": 1.7600000000000013,
+          "phase": "ms_load"
+        }
+      ],
+      "tension_penalty": 92415.2937877474
+    },
+    {
+      "seed": 6,
+      "fell": true,
+      "end_s": 2.3159999999999665,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.452,
+          1,
+          0.267,
+          -44
+        ]
+      ],
+      "peak_vx": 0.739630564497416,
+      "peak_strap_N": 355.4354120491278,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        4.909890451167784,
+        8.42363561853502
+      ],
+      "walk_vx_range": [
+        0.29608007945135373,
+        0.739630564497416
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "transfers": [
+        {
+          "catch_s": 1.452000000000001,
+          "midpoint_s": 1.452000000000001,
+          "unload_s": 1.500000000000001,
+          "transfer_s": 1.500000000000001,
+          "min_rear_plate_N": 0.0,
+          "max_midpoint_mm": 63.181200480984856,
+          "knee_deg_at_transfer": 29.706879045727437,
+          "knee_ahead_mm_at_transfer": -16.8789852096608
+        }
+      ],
+      "transfer_pass": true,
+      "midpoint_pass": true,
+      "unload_pass": true,
+      "lift_pass": false,
+      "second_catch": false,
+      "handoffs": [],
+      "aborts": [],
+      "tension": [
+        {
+          "N": 355.4354120491278,
+          "t": 1.452000000000001,
+          "phase": "ms_load"
+        },
+        {
+          "N": 347.63633873941654,
+          "t": 1.1980000000000008,
+          "phase": "swing"
+        }
+      ],
+      "compression": [
+        {
+          "N": 105.74907581750259,
+          "t": 1.5120000000000011,
+          "phase": "ms_load"
+        },
+        {
+          "N": 331.57664541285806,
+          "t": 1.472000000000001,
+          "phase": "ms_load"
+        }
+      ],
+      "tension_penalty": 93290.79093362049
+    },
+    {
+      "seed": 7,
+      "fell": true,
+      "end_s": 2.483999999999948,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.632,
+          1,
+          0.289,
+          -29
+        ]
+      ],
+      "peak_vx": 0.7560746343987934,
+      "peak_strap_N": 345.8557696687075,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        5.152117983897485,
+        8.412057291887571
+      ],
+      "walk_vx_range": [
+        0.3073489709274865,
+        0.7560746343987934
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "transfers": [
+        {
+          "catch_s": 1.6320000000000012,
+          "midpoint_s": 1.6320000000000012,
+          "unload_s": 1.6800000000000013,
+          "transfer_s": 1.6800000000000013,
+          "min_rear_plate_N": 0.0,
+          "max_midpoint_mm": 64.04099908528218,
+          "knee_deg_at_transfer": 25.485930731362554,
+          "knee_ahead_mm_at_transfer": -35.38369542294484
+        }
+      ],
+      "transfer_pass": true,
+      "midpoint_pass": true,
+      "unload_pass": true,
+      "lift_pass": false,
+      "second_catch": false,
+      "handoffs": [],
+      "aborts": [],
+      "tension": [
+        {
+          "N": 315.96424242740244,
+          "t": 1.6320000000000012,
+          "phase": "ms_load"
+        },
+        {
+          "N": 345.8557696687075,
+          "t": 1.374000000000001,
+          "phase": "swing"
+        }
+      ],
+      "compression": [
+        {
+          "N": 100.97951073784655,
+          "t": 1.6920000000000013,
+          "phase": "ms_load"
+        },
+        {
+          "N": 334.8656794201414,
+          "t": 1.6500000000000012,
+          "phase": "ms_load"
+        }
+      ],
+      "tension_penalty": 87530.63644626332
+    },
+    {
+      "seed": 8,
+      "fell": false,
+      "end_s": 1.500000000000001,
+      "n_steps": 0,
+      "steps": [],
+      "peak_vx": 0.05901228971342313,
+      "peak_strap_N": 107.82261001425748,
+      "phase_end": "lean",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        0.0,
+        0.0
+      ],
+      "walk_vx_range": null,
+      "gate_2": false,
+      "gate_4": false,
+      "transfers": [],
+      "transfer_pass": false,
+      "midpoint_pass": false,
+      "unload_pass": false,
+      "lift_pass": false,
+      "second_catch": false,
+      "handoffs": [],
+      "aborts": [],
+      "tension": [
+        {
+          "N": 107.82261001425748,
+          "t": 0.7400000000000005,
+          "phase": "lean"
+        },
+        {
+          "N": 82.84617802600462,
+          "t": 0.18000000000000013,
+          "phase": "lean"
+        }
+      ],
+      "compression": [
+        {
+          "N": 9.319386526938578,
+          "t": 0.0,
+          "phase": "lean"
+        },
+        {
+          "N": 13.44418734551821,
+          "t": 0.7440000000000005,
+          "phase": "lean"
+        }
+      ],
+      "tension_penalty": 3343.454228860909
+    },
+    {
+      "seed": 9,
+      "fell": true,
+      "end_s": 2.4599999999999507,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.608,
+          1,
+          0.289,
+          -28
+        ]
+      ],
+      "peak_vx": 0.7414675387752052,
+      "peak_strap_N": 347.2866896442548,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        5.216309596628511,
+        8.382879544941412
+      ],
+      "walk_vx_range": [
+        0.3047242474714693,
+        0.7414675387752052
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "transfers": [
+        {
+          "catch_s": 1.6080000000000012,
+          "midpoint_s": 1.6080000000000012,
+          "unload_s": 1.6560000000000012,
+          "transfer_s": 1.6560000000000012,
+          "min_rear_plate_N": 0.0,
+          "max_midpoint_mm": 62.0770825558635,
+          "knee_deg_at_transfer": 25.686612555900524,
+          "knee_ahead_mm_at_transfer": -35.09202162136904
+        }
+      ],
+      "transfer_pass": true,
+      "midpoint_pass": true,
+      "unload_pass": true,
+      "lift_pass": false,
+      "second_catch": false,
+      "handoffs": [],
+      "aborts": [],
+      "tension": [
+        {
+          "N": 320.58531117290585,
+          "t": 1.6080000000000012,
+          "phase": "ms_load"
+        },
+        {
+          "N": 347.2866896442548,
+          "t": 1.342000000000001,
+          "phase": "swing"
+        }
+      ],
+      "compression": [
+        {
+          "N": 98.61491743173822,
+          "t": 1.6680000000000013,
+          "phase": "ms_load"
+        },
+        {
+          "N": 319.47074030849353,
+          "t": 1.6260000000000012,
+          "phase": "ms_load"
+        }
+      ],
+      "tension_penalty": 88379.37583963948
+    },
+    {
+      "seed": 10,
+      "fell": true,
+      "end_s": 2.3639999999999612,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.488,
+          1,
+          0.273,
+          -43
+        ]
+      ],
+      "peak_vx": 0.744500179378006,
+      "peak_strap_N": 360.218231449069,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        4.918634293493154,
+        8.47727977706673
+      ],
+      "walk_vx_range": [
+        0.3018240848964414,
+        0.744500179378006
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "transfers": [
+        {
+          "catch_s": 1.488000000000001,
+          "midpoint_s": 1.488000000000001,
+          "unload_s": 1.5360000000000011,
+          "transfer_s": 1.5360000000000011,
+          "min_rear_plate_N": 0.0,
+          "max_midpoint_mm": 64.03597340163866,
+          "knee_deg_at_transfer": 29.85727126994129,
+          "knee_ahead_mm_at_transfer": -18.100803194333213
+        }
+      ],
+      "transfer_pass": true,
+      "midpoint_pass": true,
+      "unload_pass": true,
+      "lift_pass": false,
+      "second_catch": false,
+      "handoffs": [],
+      "aborts": [],
+      "tension": [
+        {
+          "N": 360.218231449069,
+          "t": 1.488000000000001,
+          "phase": "ms_load"
+        },
+        {
+          "N": 353.4511332795604,
+          "t": 1.2340000000000009,
+          "phase": "swing"
+        }
+      ],
+      "compression": [
+        {
+          "N": 103.47394289514908,
+          "t": 1.5480000000000012,
+          "phase": "ms_load"
+        },
+        {
+          "N": 313.70344877904535,
+          "t": 1.5060000000000011,
+          "phase": "ms_load"
+        }
+      ],
+      "tension_penalty": 96235.35112338813
+    },
+    {
+      "seed": 11,
+      "fell": true,
+      "end_s": 2.6159999999999335,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.812,
+          1,
+          0.278,
+          -33
+        ]
+      ],
+      "peak_vx": 0.8381121613954831,
+      "peak_strap_N": 364.110069967083,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        5.055625725982706,
+        8.215946769684193
+      ],
+      "walk_vx_range": [
+        0.3362790464112939,
+        0.8381121613954831
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "transfers": [
+        {
+          "catch_s": 1.8120000000000014,
+          "midpoint_s": 1.8120000000000014,
+          "unload_s": 1.8600000000000014,
+          "transfer_s": 1.8600000000000014,
+          "min_rear_plate_N": 0.0,
+          "max_midpoint_mm": 81.71635925536677,
+          "knee_deg_at_transfer": 23.12038272646636,
+          "knee_ahead_mm_at_transfer": -36.456523134150345
+        }
+      ],
+      "transfer_pass": true,
+      "midpoint_pass": true,
+      "unload_pass": true,
+      "lift_pass": false,
+      "second_catch": false,
+      "handoffs": [],
+      "aborts": [],
+      "tension": [
+        {
+          "N": 291.9832692410898,
+          "t": 1.8420000000000014,
+          "phase": "ms_load"
+        },
+        {
+          "N": 364.110069967083,
+          "t": 1.5420000000000011,
+          "phase": "swing"
+        }
+      ],
+      "compression": [
+        {
+          "N": 141.86689051963467,
+          "t": 1.8660000000000014,
+          "phase": "ms_load"
+        },
+        {
+          "N": 283.42007310723824,
+          "t": 1.8300000000000014,
+          "phase": "ms_load"
+        }
+      ],
+      "tension_penalty": 98665.13605472578
+    }
+  ],
+  "best_seed": 7,
+  "timing_gate": false,
+  "tension_benchmark_met": false
+}

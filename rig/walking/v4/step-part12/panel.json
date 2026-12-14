@@ -1,0 +1,511 @@
+{
+  "initial_sigma": 0.06,
+  "rounds": 6,
+  "seed": 712,
+  "params": {
+    "plate_N": 20.0,
+    "front_N": 120.0,
+    "com_m": 0.03,
+    "speed_mps": 0.45,
+    "retract_m": 0.0075,
+    "retract_rate_mps": 0.085,
+    "shoulder_share": 0.85,
+    "step_m": 0.3,
+    "height_scale": 1.0
+  },
+  "best_is_nominal_diagnostic": true,
+  "validation": {
+    "n": 12,
+    "passes": 0,
+    "falls": 11,
+    "steps": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "triggered": 0,
+    "hard_filtered": 12
+  },
+  "cases": [
+    {
+      "seed": 0,
+      "fell": true,
+      "end_s": 2.627999999999932,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.68,
+          1,
+          0.29,
+          -26
+        ]
+      ],
+      "peak_vx": 1.4202335235614838,
+      "peak_strap_N": 440.31155214546476,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        15.281382847445945,
+        8.15542960234134
+      ],
+      "walk_vx_range": [
+        0.3366387603507166,
+        1.4202335235614838
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "violations": [
+        "strap_over_60_N"
+      ],
+      "search_survival_s": 0.0,
+      "handoffs": [],
+      "aborts": [],
+      "max_hold_ms": 0.0,
+      "wrist_saturation_fraction": 0.4885844748858447,
+      "touchdowns": [],
+      "passed": false
+    },
+    {
+      "seed": 1,
+      "fell": true,
+      "end_s": 2.4239999999999546,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.536,
+          1,
+          0.274,
+          -41
+        ]
+      ],
+      "peak_vx": 1.4440536873991163,
+      "peak_strap_N": 427.86628998243737,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        13.485939707086862,
+        7.857336313547911
+      ],
+      "walk_vx_range": [
+        0.34270767253827084,
+        1.4440536873991163
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "violations": [
+        "strap_over_60_N"
+      ],
+      "search_survival_s": 0.0,
+      "handoffs": [],
+      "aborts": [],
+      "max_hold_ms": 0.0,
+      "wrist_saturation_fraction": 0.5099009900990099,
+      "touchdowns": [],
+      "passed": false
+    },
+    {
+      "seed": 2,
+      "fell": true,
+      "end_s": 2.8079999999999123,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.824,
+          1,
+          0.288,
+          -27
+        ]
+      ],
+      "peak_vx": 1.4218261191418708,
+      "peak_strap_N": 430.49711096807823,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        15.967871773588882,
+        8.263270766621833
+      ],
+      "walk_vx_range": [
+        0.33510601088844594,
+        1.4218261191418708
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "violations": [
+        "strap_over_60_N"
+      ],
+      "search_survival_s": 0.0,
+      "handoffs": [],
+      "aborts": [],
+      "max_hold_ms": 0.0,
+      "wrist_saturation_fraction": 0.47435897435897434,
+      "touchdowns": [],
+      "passed": false
+    },
+    {
+      "seed": 3,
+      "fell": true,
+      "end_s": 2.639999999999931,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.692,
+          1,
+          0.301,
+          -24
+        ]
+      ],
+      "peak_vx": 1.39242775528239,
+      "peak_strap_N": 443.79207675078,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        16.429256661586038,
+        8.249097205921332
+      ],
+      "walk_vx_range": [
+        0.3392150786587978,
+        1.39242775528239
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "violations": [
+        "strap_over_60_N"
+      ],
+      "search_survival_s": 0.0,
+      "handoffs": [],
+      "aborts": [],
+      "max_hold_ms": 0.0,
+      "wrist_saturation_fraction": 0.4863636363636364,
+      "touchdowns": [],
+      "passed": false
+    },
+    {
+      "seed": 4,
+      "fell": true,
+      "end_s": 2.6159999999999335,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.644,
+          1,
+          0.291,
+          -24
+        ]
+      ],
+      "peak_vx": 1.4473907482617172,
+      "peak_strap_N": 442.9766360173592,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        16.49678913278091,
+        8.185100286219946
+      ],
+      "walk_vx_range": [
+        0.32890918648014095,
+        1.4473907482617172
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "violations": [
+        "strap_over_60_N"
+      ],
+      "search_survival_s": 0.0,
+      "handoffs": [],
+      "aborts": [],
+      "max_hold_ms": 0.0,
+      "wrist_saturation_fraction": 0.5,
+      "touchdowns": [],
+      "passed": false
+    },
+    {
+      "seed": 5,
+      "fell": true,
+      "end_s": 2.6519999999999295,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.74,
+          1,
+          0.288,
+          -29
+        ]
+      ],
+      "peak_vx": 1.4193112007632462,
+      "peak_strap_N": 429.3988220974058,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        14.501774587840966,
+        7.973495052755702
+      ],
+      "walk_vx_range": [
+        0.3424366480923414,
+        1.4193112007632462
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "violations": [
+        "strap_over_60_N"
+      ],
+      "search_survival_s": 0.0,
+      "handoffs": [],
+      "aborts": [],
+      "max_hold_ms": 0.0,
+      "wrist_saturation_fraction": 0.4751131221719457,
+      "touchdowns": [],
+      "passed": false
+    },
+    {
+      "seed": 6,
+      "fell": true,
+      "end_s": 2.3879999999999586,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.452,
+          1,
+          0.267,
+          -44
+        ]
+      ],
+      "peak_vx": 1.4580816300647372,
+      "peak_strap_N": 416.775679208266,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        14.131241972904396,
+        8.057632905004368
+      ],
+      "walk_vx_range": [
+        0.3284862742348541,
+        1.4580816300647372
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "violations": [
+        "strap_over_60_N"
+      ],
+      "search_survival_s": 0.0,
+      "handoffs": [],
+      "aborts": [],
+      "max_hold_ms": 0.0,
+      "wrist_saturation_fraction": 0.5326633165829145,
+      "touchdowns": [],
+      "passed": false
+    },
+    {
+      "seed": 7,
+      "fell": true,
+      "end_s": 2.5319999999999427,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.632,
+          1,
+          0.289,
+          -29
+        ]
+      ],
+      "peak_vx": 1.4577458357851134,
+      "peak_strap_N": 427.64855567382097,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        14.594484314664113,
+        7.921608743553958
+      ],
+      "walk_vx_range": [
+        0.3425458288374401,
+        1.4577458357851134
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "violations": [
+        "strap_over_60_N"
+      ],
+      "search_survival_s": 0.0,
+      "handoffs": [],
+      "aborts": [],
+      "max_hold_ms": 0.0,
+      "wrist_saturation_fraction": 0.4881516587677725,
+      "touchdowns": [],
+      "passed": false
+    },
+    {
+      "seed": 8,
+      "fell": false,
+      "end_s": 1.500000000000001,
+      "n_steps": 0,
+      "steps": [],
+      "peak_vx": 0.05901228971342313,
+      "peak_strap_N": 107.82261001425748,
+      "phase_end": "lean",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        0.0,
+        0.0
+      ],
+      "walk_vx_range": null,
+      "gate_2": false,
+      "gate_4": false,
+      "violations": [
+        "strap_over_60_N"
+      ],
+      "search_survival_s": 0.0,
+      "handoffs": [],
+      "aborts": [],
+      "max_hold_ms": 0.0,
+      "wrist_saturation_fraction": 0.0,
+      "touchdowns": [],
+      "passed": false
+    },
+    {
+      "seed": 9,
+      "fell": true,
+      "end_s": 2.519999999999944,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.608,
+          1,
+          0.289,
+          -28
+        ]
+      ],
+      "peak_vx": 1.4578837842593493,
+      "peak_strap_N": 439.0348613752287,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        14.12483786679543,
+        7.966657264538506
+      ],
+      "walk_vx_range": [
+        0.33857242914148533,
+        1.4578837842593493
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "violations": [
+        "strap_over_60_N"
+      ],
+      "search_survival_s": 0.0,
+      "handoffs": [],
+      "aborts": [],
+      "max_hold_ms": 0.0,
+      "wrist_saturation_fraction": 0.49523809523809526,
+      "touchdowns": [],
+      "passed": false
+    },
+    {
+      "seed": 10,
+      "fell": true,
+      "end_s": 2.4239999999999546,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.488,
+          1,
+          0.273,
+          -43
+        ]
+      ],
+      "peak_vx": 1.4369946577882504,
+      "peak_strap_N": 414.56161662184763,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        14.166470582043617,
+        8.084248610862874
+      ],
+      "walk_vx_range": [
+        0.33457546735097854,
+        1.4369946577882504
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "violations": [
+        "strap_over_60_N"
+      ],
+      "search_survival_s": 0.0,
+      "handoffs": [],
+      "aborts": [],
+      "max_hold_ms": 0.0,
+      "wrist_saturation_fraction": 0.5247524752475248,
+      "touchdowns": [],
+      "passed": false
+    },
+    {
+      "seed": 11,
+      "fell": true,
+      "end_s": 2.663999999999928,
+      "n_steps": 1,
+      "steps": [
+        [
+          1.812,
+          1,
+          0.278,
+          -33
+        ]
+      ],
+      "peak_vx": 1.4727755243664504,
+      "peak_strap_N": 408.5405331791379,
+      "phase_end": "ms_load",
+      "arcs": [],
+      "releases": [],
+      "rejected_contacts": [],
+      "slip_mm": [
+        11.536765552647182,
+        7.522806132564428
+      ],
+      "walk_vx_range": [
+        0.34866427013611284,
+        1.4727755243664504
+      ],
+      "gate_2": false,
+      "gate_4": false,
+      "violations": [
+        "strap_over_60_N"
+      ],
+      "search_survival_s": 0.0,
+      "handoffs": [],
+      "aborts": [],
+      "max_hold_ms": 0.0,
+      "wrist_saturation_fraction": 0.45495495495495497,
+      "touchdowns": [],
+      "passed": false
+    }
+  ],
+  "replay_seed": 0
+}

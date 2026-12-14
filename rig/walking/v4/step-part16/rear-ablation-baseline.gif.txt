@@ -1,0 +1,1 @@
+The live progress trigger starts a rear swing for a joint torque comparison.

@@ -1,0 +1,14 @@
+{
+  "base": {
+    "full": 0,
+    "touched": 0,
+    "falls": 12,
+    "best_seed": 10
+  },
+  "teacher": {
+    "full": 0,
+    "touched": 0,
+    "falls": 12,
+    "best_seed": 4
+  }
+}

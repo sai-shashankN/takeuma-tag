@@ -1,0 +1,1 @@
+Iteration 4 (hand-built): plant aimed at the predicted capture point (lands 0.37 m ahead), new pole lands ~vertical, but the back pole barely lifts and keeps pushing the rider forward; topples at ~1.4 m/s.

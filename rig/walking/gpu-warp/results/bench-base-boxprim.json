@@ -1,0 +1,98 @@
+{
+  "tag": "base-boxprim",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "iterations": 60,
+  "ls_iterations": 4,
+  "solver": "newton",
+  "no_nativeccd": true,
+  "nconmax": 32,
+  "njmax": 128,
+  "warp": [
+    {
+      "worlds": 256,
+      "ticks": 150,
+      "seconds": 0.4756814750001013,
+      "steps_per_s": 484357.73118966,
+      "ticks_per_s": 80726.28853160999,
+      "nacon_last": 1994,
+      "naconmax": 8192,
+      "nefc_max_last": 43,
+      "njmax": 128,
+      "nan_worlds": 0,
+      "fallen_worlds": 0
+    },
+    {
+      "worlds": 1024,
+      "ticks": 150,
+      "seconds": 1.226311166999949,
+      "steps_per_s": 751522.1460916847,
+      "ticks_per_s": 125253.69101528078,
+      "nacon_last": 7981,
+      "naconmax": 32768,
+      "nefc_max_last": 43,
+      "njmax": 128,
+      "nan_worlds": 0,
+      "fallen_worlds": 0
+    },
+    {
+      "worlds": 4096,
+      "ticks": 150,
+      "seconds": 4.945101084000044,
+      "steps_per_s": 745465.0445725787,
+      "ticks_per_s": 124244.17409542979,
+      "nacon_last": 31871,
+      "naconmax": 131072,
+      "nefc_max_last": 43,
+      "njmax": 128,
+      "nan_worlds": 0,
+      "fallen_worlds": 0
+    },
+    {
+      "worlds": 8192,
+      "ticks": 150,
+      "seconds": 10.247736304,
+      "steps_per_s": 719456.4517748348,
+      "ticks_per_s": 119909.40862913914,
+      "nacon_last": 63771,
+      "naconmax": 262144,
+      "nefc_max_last": 43,
+      "njmax": 128,
+      "nan_worlds": 0,
+      "fallen_worlds": 0
+    }
+  ],
+  "cpu": [
+    {
+      "worlds": 256,
+      "ticks": 50,
+      "threads": 28,
+      "seconds": 0.17420714399986537,
+      "steps_per_s": 440854.4806868503,
+      "ticks_per_s": 73475.74678114172
+    },
+    {
+      "worlds": 1024,
+      "ticks": 50,
+      "threads": 28,
+      "seconds": 0.7165173480000249,
+      "steps_per_s": 428740.49157005106,
+      "ticks_per_s": 71456.74859500851
+    },
+    {
+      "worlds": 4096,
+      "ticks": 50,
+      "threads": 28,
+      "seconds": 2.739520701999936,
+      "steps_per_s": 448545.61569946795,
+      "ticks_per_s": 74757.60261657799
+    },
+    {
+      "worlds": 8192,
+      "ticks": 50,
+      "threads": 28,
+      "seconds": 5.624963746000049,
+      "steps_per_s": 436909.4826162421,
+      "ticks_per_s": 72818.24710270701
+    }
+  ]
+}
