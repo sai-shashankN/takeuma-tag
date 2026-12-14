@@ -1,4 +1,4 @@
-"""Pull-aware periodic sway (version A)..
+"""Pull-aware periodic sway (version A).
 At each sway peak the swing hand pulls its pole up with force F, delivered through the swing arm's position
 actuators as feedforward: tau = J_palm(arm dofs)^T F -> delta ctrl = tau / kp. Ramp 0.15 s, hold 0.35 s, release 0.3 s.
 The orbit is re-recorded with the pull in the reference and periodic gains are recomputed on it, so the LQR plans

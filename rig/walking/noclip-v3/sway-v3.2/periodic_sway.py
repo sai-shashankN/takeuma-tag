@@ -1,4 +1,4 @@
-"""Periodic LQR sway on v3.3..
+"""Periodic LQR sway on v3.3.
 
 1. Run the exact-contact pose sway (seed_run.PoseSway, standing gains) until it settles and record one cycle of
    (qpos, qvel, ctrl, warmstart) at the control rate: a dynamically consistent orbit with contacts held.

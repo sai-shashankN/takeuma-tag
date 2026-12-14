@@ -192,7 +192,7 @@
     <position name="left_hip_yaw" joint="left_hip_yaw" class="legmotor" />
     <position name="right_hip_yaw" joint="right_hip_yaw" class="legmotor" />
   </actuator>
-  <!-- v4.3: the full-pose welds below are kept but inactive. Each foot is held only by a toe
+  <!-- v4.3 (owner-approved): the full-pose welds below are kept but inactive. Each foot is held only by a toe
        and a heel lift-off strap (the tendons above): slack while the shoe sits on the footrest, taut only if that end of the
        shoe rises more than 4 mm. They can't push or hold the foot sideways; friction does that, like a real foot.
        Original v4.2 note: each foot is strapped to its footrest (a slightly soft weld at the mounted pose), so it can't step off the block.

@@ -1,4 +1,4 @@
-"""Scripted hand-pull lift from the steady sway (step 1)..
+"""Scripted hand-pull lift from the steady sway (step 1).
 The swing hand pulls its pole up: +F on the pole at the palm point and -F on the hand (an internal arm force,
 equal and opposite), ramped 0.15 s, held 0.35 s, released 0.15 s, centred on the sway peak where the stance side
 carries most load. The periodic sway LQR keeps running underneath. Reports swing cap/shoe loads, chatter, CoM error."""

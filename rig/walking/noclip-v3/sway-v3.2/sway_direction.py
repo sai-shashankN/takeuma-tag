@@ -1,5 +1,5 @@
 """Minimum-kinetic-energy sway direction that shifts the CoM sideways while (to first order) the shoes stay put
-on their blocks, palms stay on the grips and the caps neither slide nor lift.."""
+on their blocks, palms stay on the grips and the caps neither slide nor lift."""
 import numpy as np, mujoco
 from seed_run import contact_residual
 

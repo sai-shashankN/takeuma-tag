@@ -1,5 +1,5 @@
 """Run the sway seed controller (standing LQR tracking a sinusoidal knot-direction setpoint) for a long time,
-and score it on the milestone-1 gate. (continuing v3-07)."""
+and score it on the milestone-1 gate (continuing v3-07)."""
 import argparse, json, sys
 from pathlib import Path
 import mujoco, numpy as np

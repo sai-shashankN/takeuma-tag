@@ -1,4 +1,4 @@
-"""Continuous alternating steps: the next step catches the fall, no stopping on one pole.
+"""Continuous alternating steps (owner): the next step catches the fall, no stopping on one pole.
 
 Step 1 is part 7c / iteration 4's capture-point-aimed right step. From its touchdown on, a generic alternating machine runs:
   ms_load  - brief load-up of the new stance pole (share ramps onto it)
@@ -399,7 +399,7 @@ def run(ref, frozen, seed, p=None, record=False, *, controller=MultiStep):
     def sample_slip(data,dt):
         if observe is not None:
             observe(data,dt)
-        # Owner's rule (his own landing pose has the stilt ~3 deg back): a planted stilt may land
+        # Owner's rule, relaxed (the owner's own landing pose has the stilt ~3 deg back): a planted stilt may land
         # leaning back up to BACK_TILT_MAX (6 deg) while the body vaults over it, but it is a fall if it leans back
         # more than that, or stays more than BACK_HOLD_DEG (2 deg) back for longer than BACK_HOLD_S (150 ms).
         for side in range(2):
