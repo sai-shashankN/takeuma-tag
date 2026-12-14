@@ -12,22 +12,28 @@ import mujoco
 import numpy as np
 import torch
 import warp as wp
-from rsl_rl.models import MLPModel
+from rsl_rl.utils import resolve_class
 
 from env import (
     ACTION_SCALE, BACK_ANGLE, BACK_HOLD_ANGLE, CONTACT_N, DECIMATION, DT, EPISODE_STEPS,
     FALL_CAUSES, HERE, HOLD_STEPS, LIFTOFF_CLEARANCE_M, M3_COMMAND_MIN, M3_COMMAND_SPAN,
-    M3_EDGE_X, M3_EPISODE_STEPS,
+    M3_EDGE_X, M3_EPISODE_STEPS, M4_MAX_YAW_RATE,
     MODEL, PERIOD_S, POLICY_DT, SWING_RATIO, TILT_COS,
-    ClockEnv, IterationMetrics, Observation, PushSchedule, Rig, reward_terms,
+    ClockEnv, IterationMetrics, Observation, PushSchedule, Rig, heading_motion, heading_reference,
+    reward_terms,
 )
+from steering import load_steering_weights
 from train import training_config
 
 
 class CpuWorld:
-    def __init__(self, rig, q, v, command, *, m3=False, push_seed=None):
+    def __init__(self, rig, q, v, command, *, m3=False, yaw_command=None, push_seed=None):
         self.rig = rig
-        self.m3 = m3
+        self.m4 = yaw_command is not None
+        self.m3 = m3 or self.m4
+        self.yaw_command = torch.tensor([float(yaw_command)]) if self.m4 else None
+        self.last_landing_xy = [None, None]
+        self.strides = [[], []]
         self.pushes = PushSchedule(1, "cpu", push_seed) if push_seed is not None else None
         if self.pushes is not None:
             self.pushes.reset(torch.ones(1, dtype=torch.bool))
@@ -57,7 +63,7 @@ class CpuWorld:
         return self.observe(
             *(torch.as_tensor(np.asarray(a)[None], dtype=torch.float32)
               for a in (d.qpos, d.qvel, d.xpos, d.xmat.reshape(-1, 3, 3), d.geom_xpos)),
-            self.action, torch.tensor([self.steps]), self.command,
+            self.action, torch.tensor([self.steps]), self.command, self.yaw_command,
         )
 
     def contact_state(self):
@@ -81,7 +87,10 @@ class CpuWorld:
         hit = self.contact_state()
         grounded = self.loads >= CONTACT_N
         pole_axis = d.xmat[r.poles].reshape(-1, 3, 3)[..., 2]
-        lean = np.arctan2(-pole_axis[:, 0], pole_axis[:, 2])
+        forward = d.xmat[r.rider, [0, 3]]
+        forward /= max(np.linalg.norm(forward), 1e-3)
+        fore_lean = pole_axis[:, :2] @ forward if self.m4 else pole_axis[:, 0]
+        lean = np.arctan2(-fore_lean, pole_axis[:, 2])
         self.dwell = np.where(grounded & (lean > BACK_HOLD_ANGLE), self.dwell + 1, 0)
         if not self.cause:
             if d.xmat[r.rider, 8] < TILT_COS:
@@ -109,6 +118,13 @@ class CpuWorld:
                 self.phase_events.append(dict(event=("liftoff", "touchdown")[kind], side=int(side),
                                               t_s=t, phase_cycles=float(phase)))
         if len(landings):
+            if self.m4:
+                for side in landings:
+                    point = d.geom_xpos[r.tips[side], :2].copy()
+                    previous = self.last_landing_xy[side]
+                    if previous is not None:
+                        self.strides[side].append(float((point - previous) @ forward))
+                    self.last_landing_xy[side] = point
             side = int(landings[np.argmax(self.loads[landings])])
             if not self.catches or self.catches[-1]["side"] != side:
                 self.catches.append(dict(t_s=t, side=side))
@@ -142,7 +158,12 @@ class CpuWorld:
         self.contact_state()
         self.steps += 1
         if self.m3 and not self.cause:
-            self.floor_end = bool(d.xpos[r.rider, 0] > M3_EDGE_X)
+            if self.m4:
+                offset = np.abs(d.xpos[r.rider, :2] - r.floor_xy)
+                tips = np.abs(d.geom_xpos[r.tips, :2] - r.floor_xy)
+                self.floor_end = bool(np.any(offset > r.floor_half_size - .2) or np.any(tips > r.floor_half_size))
+            else:
+                self.floor_end = bool(d.xpos[r.rider, 0] > M3_EDGE_X)
             cycle_steps = round(PERIOD_S / POLICY_DT)
             mid_swing_step = round(cycle_steps * SWING_RATIO / 2)
             phase_step = self.steps % cycle_steps
@@ -157,8 +178,15 @@ class CpuWorld:
         spatial = d.cvel[r.poles]
         offset = d.geom_xpos[r.tips] - d.subtree_com[r.model.body_rootid[r.poles]]
         tip_v = spatial[:, 3:] + np.cross(spatial[:, :3], offset)
+        speed = torch.tensor([d.qvel[r.base_dof]], dtype=torch.float32)
+        yaw_rate, heading_cos = None, None
+        if self.m4:
+            reference = heading_reference(torch.tensor([self.steps]), self.yaw_command)
+            speed, yaw_rate, heading_cos = heading_motion(
+                torch.from_numpy(d.xmat[r.rider].reshape(1, 3, 3)),
+                torch.from_numpy(d.qvel[None, r.base_dof:r.base_dof + 6]), reference)
         return reward_terms(
-            torch.tensor([self.steps]), self.command, torch.tensor([d.qvel[r.base_dof]], dtype=torch.float32),
+            torch.tensor([self.steps]), self.command, speed.float(),
             torch.tensor(self.loads[None] / r.weight, dtype=torch.float32),
             torch.tensor(tip_v[None, :, :2], dtype=torch.float32),
             torch.tensor([d.xmat[r.rider, 8]], dtype=torch.float32),
@@ -168,18 +196,23 @@ class CpuWorld:
             self.action - last_action, torch.tensor([float(not self.cause)]),
             clearance=torch.tensor((d.geom_xpos[r.tips, 2] - r.radii - r.floor_z)[None],
                                    dtype=torch.float32) if self.m3 else None,
+            yaw_rate=yaw_rate.float() if self.m4 else None, yaw_command=self.yaw_command,
+            heading_cos=heading_cos.float() if self.m4 else None,
         )
 
 
-def parity(device, count, steps, *, m3=False):
+def parity(device, count, steps, *, m3=False, m4=False):
     """Compare identical seeded states/actions over a short contact-rich rollout."""
-    env = ClockEnv(count, device, m3=m3)
+    env = ClockEnv(count, device, m3=m3, m4=m4)
+    m3 = env.m3
     r = env.rig
     rng = torch.Generator().manual_seed(137)
     sample = r.reset_sample(rng, count, torch.device("cpu"), m3=m3)
     env.reset(torch.ones(count, dtype=torch.bool, device=env.device),
               sample=tuple(a.to(env.device) for a in sample))
-    native = [CpuWorld(r, q.numpy(), v.numpy(), c, m3=m3) for q, v, c in zip(*sample, strict=True)]
+    yaw = env.yaw_command.tolist() if m4 else [None] * count
+    native = [CpuWorld(r, q.numpy(), v.numpy(), c, m3=m3, yaw_command=w)
+              for q, v, c, w in zip(*sample, yaw, strict=True)]
     if m3:
         # Apply one scheduled pulse early enough for a short paired rollout.
         env.pushes.next_step.fill_(10)
@@ -241,7 +274,8 @@ def mount_hold(env):
     q0 = wp.to_torch(env.data.qpos).clone()
     action = torch.zeros_like(env.last_action)
     native_q0 = q0[0].cpu().numpy() if env.m3 else r.q0
-    native = CpuWorld(r, native_q0, np.zeros(r.model.nv), .35, m3=env.m3)
+    native = CpuWorld(r, native_q0, np.zeros(r.model.nv), .35, m3=env.m3,
+                      yaw_command=0. if env.m4 else None)
     drift = torch.zeros((), device=env.device)
     steps = round(1 / (DECIMATION * DT))
     for _ in range(steps):
@@ -253,17 +287,19 @@ def mount_hold(env):
                 native_final_qpos_drift=float(np.max(abs(native.data.qpos - native_q0))))
 
 
-def replay(ckpt, name, *, m3=False):
+def replay(ckpt, name, *, m3=False, m4=False):
+    m3 = m3 or m4
     r = Rig()
     actor = None
     rows, traces = [], []
-    metrics = IterationMetrics("cpu", m3=m3)
+    metrics = IterationMetrics("cpu", m3=m3, m4=m4)
     episode_steps = M3_EPISODE_STEPS if m3 else EPISODE_STEPS
     all_clearance = []
     phases = np.zeros((4, 3))
     checkpoint_iteration = None
     started = perf_counter()
     seed_count = 8
+    yaw_commands = (0., .3, -.3, -.1, .1, .2, -.2, 0.)
     for seed in range(seed_count):
         rng = torch.Generator().manual_seed(seed)
         q, v, command = r.reset_sample(rng, 1, torch.device("cpu"), noisy=ckpt is not None, m3=m3)
@@ -271,15 +307,18 @@ def replay(ckpt, name, *, m3=False):
             # Use one seeded draw per speed band so every checkpoint covers the command range.
             command = M3_COMMAND_MIN + (seed * M3_COMMAND_SPAN + command - M3_COMMAND_MIN) / seed_count
         world = CpuWorld(r, q[0].numpy(), v[0].numpy(), command[0], m3=m3,
+                         yaw_command=yaw_commands[seed] if m4 else None,
                          push_seed=seed + 1000 if m3 else None)
         if ckpt and actor is None:
-            cfg = training_config()
-            actor_cfg = dict(cfg["actor"])
-            actor_cfg.pop("class_name")
-            actor = MLPModel(world.obs(), cfg["obs_groups"], "actor", r.model.nu, **actor_cfg)
+            cfg = training_config(hips=r.hip_pitch if m4 else None)
+            actor_class, actor_cfg = resolve_class(cfg["actor"])
+            actor = actor_class(world.obs(), cfg["obs_groups"], "actor", r.model.nu, **actor_cfg)
             saved = torch.load(ckpt, map_location="cpu", weights_only=True)
             checkpoint_iteration = (saved.get("infos") or {}).get("completed_updates", saved["iter"])
-            actor.load_state_dict(saved["actor_state_dict"])
+            if m4:
+                load_steering_weights(actor, saved["actor_state_dict"])
+            else:
+                actor.load_state_dict(saved["actor_state_dict"])
             actor.eval()
         frames = [world.frame()]
         while not world.cause and not world.floor_end and world.steps < episode_steps:
@@ -309,6 +348,8 @@ def replay(ckpt, name, *, m3=False):
                 pushes=world.push_events, mid_swing_samples=len(world.mid_swing_clearance),
                 mean_mid_swing_clearance_m=mean(world.mid_swing_clearance) if world.mid_swing_clearance else None,
             )
+        if m4:
+            rows[-1].update(steering_metrics(world, frames))
         traces.append(frames)
     best = max(rows, key=lambda row: (row["catches"], row["end_s"]))
     out = HERE / "runs" / name
@@ -327,10 +368,23 @@ def replay(ckpt, name, *, m3=False):
             mean_mid_swing_clearance_m=mean(all_clearance) if all_clearance else None,
             mean_pushes=mean(len(row["pushes"]) for row in rows),
         )
+    if m4:
+        report["track_plot"] = "track.png"
+        report["turn_radius_method"] = "pelvis path length divided by absolute net heading change; null below 0.1 rad"
+        report["summary"].update(
+            mean_heading_rmse_rad=mean(row["heading_rmse_rad"] for row in rows),
+            mean_abs_yaw_rate_error_rad_s=mean(abs(row["mean_yaw_rate_rad_s"] - row["yaw_command_rad_s"])
+                                              for row in rows),
+        )
+        plot_tracks(r, out / report["track_plot"], rows, traces)
     (out / "replay.json").write_text(json.dumps(report, indent=2) + "\n")
     print(json.dumps(report, indent=2), flush=True)
 
-    if m3:
+    if m4:
+        caption = (f"Seed {best['seed']} made {best['catches']} alternating catches in {best['end_s']:.2f} seconds "
+                   f"with a yaw command of {best['yaw_command_rad_s']:+.2f} rad/s "
+                   f"and measured {best['mean_yaw_rate_rad_s']:+.2f} rad/s.")
+    elif m3:
         caption = (f"Seed {best['seed']} made {best['catches']} alternating catches in {best['end_s']:.2f} seconds "
                    f"with a {best['command_mps']:.2f} m/s command and {len(best['pushes'])} pushes.")
     elif ckpt:
@@ -338,6 +392,70 @@ def replay(ckpt, name, *, m3=False):
     else:
         caption = f"With zero action, the unpushed mount held for {best['end_s']:.2f} seconds."
     publish(r, out, name, traces[best["seed"]], caption, DT, follow=m3)
+
+
+def steering_metrics(world, frames):
+    poses = np.stack([frame["q"] for frame in frames])
+    t = np.array([frame["t"] for frame in frames])
+    w, x, y, z = poses[:, 3:7].T
+    yaw = np.unwrap(np.arctan2(2. * (w * z + x * y), 1. - 2. * (y * y + z * z)))
+    turn = yaw - yaw[0]
+    command = float(world.yaw_command[0])
+    error = (turn - command * t + np.pi) % (2 * np.pi) - np.pi
+    distance = float(np.linalg.norm(np.diff(poses[:, :2], axis=0), axis=1).sum())
+    duration = max(float(t[-1]), DT)
+    mean_rate = float(turn[-1] / duration)
+    target = command * (t[1:] + t[:-1]) / 2
+    direction = np.column_stack((np.cos(target), np.sin(target)))
+    forward_speed = float((np.diff(poses[:, :2], axis=0) * direction).sum() / duration)
+    left, right = [mean(strides) if strides else None for strides in world.strides]
+    return dict(yaw_command_rad_s=command, mean_yaw_rate_rad_s=mean_rate,
+                heading_rmse_rad=float(np.sqrt(np.mean(error ** 2))), final_heading_error_rad=float(error[-1]),
+                turn_radius_m=distance / abs(turn[-1]) if abs(turn[-1]) >= .1 else None,
+                commanded_turn_radius_m=float(world.command[0]) / abs(command) if command else None,
+                path_length_m=distance, end_y_m=float(poses[-1, 1]), mean_speed_mps=forward_speed,
+                mean_left_stride_m=left, mean_right_stride_m=right,
+                right_minus_left_stride_m=right - left if right is not None and left is not None else None)
+
+
+def plot_tracks(rig, path, rows, traces):
+    from PIL import Image, ImageDraw, ImageFont
+
+    image = Image.new("RGB", (910, 650), "#ffffff")
+    draw = ImageDraw.Draw(image)
+    label = ImageFont.load_default(size=16)
+    title = ImageFont.load_default(size=24)
+    colors = ("#36454f", "#995008", "#115caa", "#5a70ae", "#ad650c", "#a33631", "#177669", "#77746a")
+    origin_x, origin_y, scale = 330., 320., 60.
+
+    def pixels(x, y):
+        return (origin_x + scale * x, origin_y - scale * y)
+
+    low, high = rig.floor_xy - rig.floor_half_size, rig.floor_xy + rig.floor_half_size
+    draw.rectangle((pixels(low[0], high[1]), pixels(high[0], low[1])), fill="#f1f5f2", outline="#343d37", width=2)
+    for tick in range(-4, 5):
+        draw.line((pixels(tick, low[1]), pixels(tick, high[1])), fill="#c9d3ce")
+        draw.line((pixels(low[0], tick), pixels(high[0], tick)), fill="#c9d3ce")
+        draw.text(pixels(tick, low[1] - .25), str(tick), fill="#27322e", anchor="mt", font=label)
+        draw.text(pixels(low[0] - .2, tick), str(tick), fill="#27322e", anchor="rm", font=label)
+    draw.text((90, 26), "Pelvis tracks", fill="#20302a", font=title)
+    draw.text((origin_x, 610), "World x (m)", fill="#27322e", anchor="mt", font=label)
+    draw.text((22, 60), "World y (m)", fill="#27322e", font=label)
+    draw.text((596, 78), "Seed / yaw command", fill="#27322e", font=label)
+    for index, (color, row, trace) in enumerate(zip(colors, rows, traces, strict=True)):
+        xy = [pixels(*frame["q"][:2]) for frame in trace[::10]]
+        xy.append(pixels(*trace[-1]["q"][:2]))
+        draw.line(xy, fill=color, width=3)
+        px, py = xy[-1]
+        draw.ellipse((px - 4, py - 4, px + 4, py + 4), fill=color, outline="#ffffff")
+        legend_y = 112 + 35 * index
+        draw.line((596, legend_y + 9, 620, legend_y + 9), fill=color, width=3)
+        draw.text((632, legend_y), f"{row['seed']}   {row['yaw_command_rad_s']:+.2f} rad/s", fill="#27322e", font=label)
+    px, py = pixels(*traces[0][0]["q"][:2])
+    draw.ellipse((px - 5, py - 5, px + 5, py + 5), fill="#ffffff", outline="#27322e", width=2)
+    draw.text((596, 420), "Open circle  Start", fill="#27322e", font=label)
+    draw.text((596, 447), "Filled circle  End", fill="#27322e", font=label)
+    image.save(path)
 
 
 def publish(rig, out, name, frames, caption, frame_dt, *, follow=False):
@@ -399,7 +517,9 @@ def main():
     mode.add_argument("--zero-action", action="store_true")
     mode.add_argument("--parity-only", action="store_true")
     parser.add_argument("--name", default="replay")
-    parser.add_argument("--m3", action="store_true", help="20 s robustness environment")
+    variants = parser.add_mutually_exclusive_group()
+    variants.add_argument("--m3", action="store_true", help="20 s robustness environment")
+    variants.add_argument("--m4", action="store_true", help="20 s steering environment")
     parser.add_argument("--device", default="cpu", help="Warp device for parity")
     parser.add_argument("--envs", type=int, default=2, help="worlds for parity")
     parser.add_argument("--steps", type=int, default=50, help="policy steps per parity world")
@@ -410,11 +530,11 @@ def main():
         parser.error("--name must be one directory name")
     torch.set_num_threads(1)
     if args.parity_only:
-        if not parity(args.device, args.envs, args.steps, m3=args.m3):
+        if not parity(args.device, args.envs, args.steps, m3=args.m3, m4=args.m4):
             raise SystemExit(1)
     else:
         with torch.inference_mode():
-            replay(args.checkpoint, args.name, m3=args.m3)
+            replay(args.checkpoint, args.name, m3=args.m3, m4=args.m4)
 
 
 if __name__ == "__main__":

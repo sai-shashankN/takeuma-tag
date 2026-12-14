@@ -162,7 +162,7 @@ def lean_timing():
         loads[:, 0] = 20 * grounded
         wp.launch(detect_fall, n, inputs=[
             *wp_arrays, 0, 1, 2, .75 * 1.2, TILT_COS, BACK_ANGLE, BACK_HOLD_ANGLE,
-            HOLD_STEPS, CONTACT_N, wp.from_torch(dwell), wp.from_torch(cause),
+            HOLD_STEPS, CONTACT_N, False, wp.from_torch(dwell), wp.from_torch(cause),
         ], device="cpu")
         for i, code in enumerate(cause.tolist()):
             if actual[i] is None and code:

@@ -11,7 +11,17 @@
   "m1-a-1999:1797229502",
   "m3-m1-regression:1797229858",
   "m3-baseline:1797229861",
-  "m3-baseline:1797229927"
+  "m3-baseline:1797229927",
+  "m3-a-500:1797233359",
+  "m3-a-1000:1797233741",
+  "m3-a-1500:1797233825",
+  "m4-warm-start:1797234203",
+  "m4-m3-regression:1797234324",
+  "m4-warm-start:1797234325",
+  "m4-warm-start:1797234451",
+  "m4-a-500:1797236828",
+  "m4-a-1000:1797236917",
+  "m4-a-1500:1797237005"
  ],
  "entries": [
   {
@@ -55,10 +65,24 @@
    "checkpoint": "rl-clock/runs/m1-a/model_1500.pt",
    "mean_catches": 40.875,
    "mean_upright_s": 17.3475000000006
+  },
+  {
+   "n": 7,
+   "run": "m3-a-1000",
+   "checkpoint": "rl-clock/runs/m3-a/updates_1000.pt",
+   "mean_catches": 43.375,
+   "mean_upright_s": 17.497500000000617
+  },
+  {
+   "n": 8,
+   "run": "m3-a-1500",
+   "checkpoint": "rl-clock/runs/m3-a/updates_1500.pt",
+   "mean_catches": 43.375,
+   "mean_upright_s": 17.52000000000064
   }
  ],
  "best_score": [
-  40.875,
-  17.3475000000006
+  43.375,
+  17.52000000000064
  ]
 }

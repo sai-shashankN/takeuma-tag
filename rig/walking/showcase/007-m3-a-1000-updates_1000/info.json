@@ -1,0 +1,7 @@
+{
+ "n": 7,
+ "run": "m3-a-1000",
+ "checkpoint": "rl-clock/runs/m3-a/updates_1000.pt",
+ "mean_catches": 43.375,
+ "mean_upright_s": 17.497500000000617
+}

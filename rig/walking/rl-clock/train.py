@@ -3,6 +3,8 @@
 import argparse
 import json
 import math
+import os
+import signal
 from importlib.metadata import version
 from pathlib import Path
 from time import perf_counter
@@ -11,23 +13,49 @@ import torch
 from rsl_rl.runners import OnPolicyRunner
 
 from env import ClockEnv, HERE
+from steering import load_steering_weights
 
 ROLLOUT_STEPS = 24
 
 
-def training_config():
+def training_config(*, hips=None):
     model = dict(class_name="MLPModel", hidden_dims=[256, 128, 64], activation="elu",
                  obs_normalization=True)
+    actor = dict(model, distribution_cfg=dict(class_name="GaussianDistribution", init_std=.3))
+    if hips is not None:
+        actor.update(class_name="steering:SteeringActor", hips=hips)
     return dict(
         num_steps_per_env=ROLLOUT_STEPS, save_interval=50, logger="tensorboard",
         obs_groups={"actor": ["policy"], "critic": ["policy"]},
-        actor=dict(model, distribution_cfg=dict(class_name="GaussianDistribution", init_std=.3)),
+        actor=actor,
         critic=model,
         algorithm=dict(class_name="PPO", num_learning_epochs=5, num_mini_batches=4,
                        learning_rate=.001, schedule="adaptive", desired_kl=.01,
                        clip_param=.2, value_loss_coef=1., entropy_coef=.01,
                        gamma=.99, lam=.95, max_grad_norm=1.),
     )
+
+
+class TrainingStopped(Exception):
+    """Stop the runner after its current PPO update finishes."""
+
+
+def save_update(runner, out, completed):
+    path = out / f"updates_{completed}.pt"
+    temporary = out / f".{path.name}.tmp"
+    try:
+        runner.save(str(temporary), infos={"completed_updates": completed})
+        with temporary.open("rb") as file:
+            os.fsync(file.fileno())
+        temporary.replace(path)
+        directory = os.open(out, os.O_RDONLY | os.O_DIRECTORY)
+        try:
+            os.fsync(directory)
+        finally:
+            os.close(directory)
+    finally:
+        temporary.unlink(missing_ok=True)
+    return path
 
 
 def smoke_gate(rows):
@@ -56,8 +84,13 @@ def main():
     parser.add_argument("--name", default="clock")
     parser.add_argument("--device", default="cuda:0")
     parser.add_argument("--smoke-gate", action="store_true")
-    parser.add_argument("--m3", action="store_true", help="20 s robustness environment")
-    parser.add_argument("--resume", type=Path, help="warm-start the actor and critic from a checkpoint")
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument("--m3", action="store_true", help="20 s robustness environment")
+    modes.add_argument("--m4", action="store_true", help="20 s steering environment")
+    checkpoints = parser.add_mutually_exclusive_group()
+    checkpoints.add_argument("--resume", type=Path, help="warm-start the actor and critic from a checkpoint")
+    checkpoints.add_argument("--continue-from", type=Path,
+                             help="continue the same variant with optimizer state and update numbering")
     args = parser.parse_args()
     if args.envs < 1 or args.iters < 1:
         parser.error("--envs and --iters must be positive")
@@ -67,22 +100,43 @@ def main():
         parser.error("--name must be one directory name")
     if version("rsl-rl-lib") != "6.1.0":
         raise RuntimeError("This trainer targets rsl-rl-lib 6.1.0")
+    stop_signal = None
+
+    def request_stop(signum, _frame):
+        nonlocal stop_signal
+        stop_signal = stop_signal or signal.Signals(signum)
+
+    signal.signal(signal.SIGINT, request_stop)
+    signal.signal(signal.SIGTERM, request_stop)
     torch.set_num_threads(1)
     torch.manual_seed(0)
     out = HERE / "runs" / args.name
     out.mkdir(parents=True, exist_ok=False)
-    env = ClockEnv(args.envs, args.device, log_iterations=True, m3=args.m3)
-    cfg = training_config()
-    if args.m3:
+    env = ClockEnv(args.envs, args.device, log_iterations=True, m3=args.m3, m4=args.m4)
+    cfg = training_config(hips=env.rig.hip_pitch if args.m4 else None)
+    if env.m3:
         # Keep the runner's initial and final saves plus the exact update milestones below.
         cfg["save_interval"] = args.iters
     runner = OnPolicyRunner(env, cfg, log_dir=str(out), device=str(env.device))
     # The local library lives inside this checkout. Keep the run log scoped to training.
     runner.logger.git_status_repos.clear()
-    if args.resume is not None:
-        runner.load(str(args.resume), load_cfg={"actor": True, "critic": True},
-                    map_location=str(env.device))
+    if args.continue_from is not None:
+        runner.load(str(args.continue_from), map_location=str(env.device))
+        print(f"Continuing from {args.continue_from}", flush=True)
+    elif args.resume is not None:
+        if args.m4:
+            saved = torch.load(args.resume, weights_only=True, map_location=env.device)
+            load_steering_weights(runner.alg.actor, saved["actor_state_dict"])
+            load_steering_weights(runner.alg.critic, saved["critic_state_dict"])
+            if "mlp.yaw_gain" not in saved["actor_state_dict"]:
+                # M3 hip samples have std near 5, which buries the bounded steering adjustment.
+                with torch.no_grad():
+                    runner.alg.actor.distribution.std_param[env.rig.hip_pitch] = .3
+        else:
+            runner.load(str(args.resume), load_cfg={"actor": True, "critic": True},
+                        map_location=str(env.device))
         print(f"Warm-started actor and critic from {args.resume}", flush=True)
+    previous_updates = 0 if runner.current_learning_iteration is None else runner.current_learning_iteration + 1
     rows = []
     started = iteration_start = perf_counter()
 
@@ -99,16 +153,24 @@ def main():
         print(line, flush=True)
         iteration_start = perf_counter()
 
-    runner.iteration_callbacks.append(log_iteration)
-    if args.m3:
-        def save_milestone(active_runner, iteration, _losses, _stats):
-            completed = iteration + 1
-            if completed % 500 == 0:
-                active_runner.save(str(out / f"updates_{completed}.pt"),
-                                   infos={"completed_updates": completed})
+    def save_milestone(active_runner, iteration, _losses, _stats):
+        completed = iteration + 1
+        if completed % 100 == 0:
+            save_update(active_runner, out, completed)
+        if stop_signal is not None:
+            raise TrainingStopped
 
-        runner.iteration_callbacks.append(save_milestone)
-    runner.learn(args.iters)
+    runner.iteration_callbacks.extend((log_iteration, save_milestone))
+    try:
+        if stop_signal is None:
+            runner.learn(args.iters)
+    except TrainingStopped:
+        pass
+    if stop_signal is not None:
+        completed = previous_updates + len(rows)
+        path = save_update(runner, out, completed)
+        print(f"{stop_signal.name}: saved {path} after {completed} complete updates", flush=True)
+        raise SystemExit(128 + int(stop_signal))
     if env.device.type == "cuda":
         torch.cuda.synchronize(env.device)
     elapsed = perf_counter() - started

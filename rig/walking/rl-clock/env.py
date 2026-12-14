@@ -42,6 +42,9 @@ M3_COMMAND_MIN = .2
 M3_COMMAND_SPAN = .4
 M3_CLEARANCE_M = .08
 M3_MID_SWING_SIGMA = .07
+M4_MAX_YAW_RATE = .3
+M4_STRAIGHT_FRACTION = .25
+M4_CLEARANCE_WEIGHT = .22
 
 
 class Rig:
@@ -60,12 +63,15 @@ class Rig:
         self.dadr = m.jnt_dofadr[joints]
         self.rider = m.body("rider").id
         self.base_dof = int(m.joint("rider_base").dofadr[0])
+        self.hip_pitch = [m.actuator(side + "_hip_pitch").id for side in ("left", "right")]
         self.floor = m.geom("floor").id
         self.tips = [m.geom(side + "_tip").id for side in ("left", "right")]
         self.poles = [int(m.geom_bodyid[tip]) for tip in self.tips]
         self.radii = m.geom_size[self.tips, 0]
         d = self.mounted_data()
         self.floor_z = float(d.geom_xpos[self.floor, 2])
+        self.floor_xy = d.geom_xpos[self.floor, :2].copy()
+        self.floor_half_size = m.geom_size[self.floor, :2].copy()
         self.height = float(d.xpos[self.rider, 2] - self.floor_z)
         self.weight = float(m.body_mass.sum() * abs(m.opt.gravity[2]))
         self.minimum_height = self.floor_z + PELVIS_HEIGHT_FRACTION * self.height
@@ -100,7 +106,8 @@ def clock(steps):
 
 
 def reward_terms(steps, command, speed, load, tip_vxy, up_z, height_delta,
-                 torque, joint_v, action_delta, alive, *, clearance=None):
+                 torque, joint_v, action_delta, alive, *, clearance=None,
+                 yaw_rate=None, yaw_command=None, heading_cos=None):
     phase = clock(steps)
     swing = torch.sigmoid(16 * (torch.cos(2 * torch.pi * (phase - SWING_RATIO / 2))
                                 - np.cos(np.pi * SWING_RATIO)))
@@ -119,8 +126,28 @@ def reward_terms(steps, command, speed, load, tip_vxy, up_z, height_delta,
         from_mid_swing = (phase - SWING_RATIO / 2 + .5) % 1. - .5
         mid_swing = torch.exp(-.5 * (from_mid_swing / M3_MID_SWING_SIGMA).square())
         height_score = (clearance / M3_CLEARANCE_M).clamp(0., 1.)
-        terms += (.15 * (mid_swing * height_score).sum(dim=1) * alive,)
+        weight = M4_CLEARANCE_WEIGHT if yaw_command is not None else .15
+        terms += (weight * (mid_swing * height_score).sum(dim=1) * alive,)
+    if yaw_command is not None:
+        rate_score = torch.exp(-((yaw_rate - yaw_command) / .25).square())
+        heading_score = torch.exp(3. * (heading_cos.clamp(-1., 1.) - 1.))
+        terms += ((.45 * rate_score + .25 * heading_score) * alive,)
     return POLICY_DT * torch.stack(terms, dim=1)
+
+
+def heading_reference(steps, yaw_command):
+    angle = steps * POLICY_DT * yaw_command
+    return torch.stack((angle.cos(), angle.sin()), dim=-1)
+
+
+def heading_motion(rotation, base_velocity, reference):
+    """Speed along the reference and heading rate of the rider's projected forward axis."""
+    forward = rotation[..., :2, 0]
+    norm_sq = (forward * forward).sum(dim=-1).clamp_min(1e-6)
+    speed = (base_velocity[..., :2] * reference).sum(dim=-1)
+    yaw_rate = (rotation[..., 2, 1:] * base_velocity[..., 4:6]).sum(dim=-1) / norm_sq
+    heading_cos = (forward * reference).sum(dim=-1) / norm_sq.sqrt()
+    return speed, yaw_rate, heading_cos
 
 
 class PushSchedule:
@@ -167,8 +194,10 @@ def phase_summary(moments):
 class IterationMetrics:
     """Accumulate policy steps and completed episodes without synchronizing the device per step."""
 
-    def __init__(self, device, *, m3=False):
+    def __init__(self, device, *, m3=False, m4=False):
         self.reward_names = (*REWARD_TERMS, "mid_swing_clearance") if m3 else REWARD_TERMS
+        if m4:
+            self.reward_names += ("heading_tracking",)
         self.termination_names = (*TERMINATIONS, "floor_end") if m3 else TERMINATIONS
         self.reward = torch.zeros(len(self.reward_names), device=device)
         self.counts = torch.zeros(len(self.termination_names), dtype=torch.long, device=device)
@@ -212,7 +241,7 @@ class Observation:
         self.neutral = torch.as_tensor(rig.q0[rig.qadr], dtype=torch.float32, device=device)
         self.tip_floor = torch.as_tensor(rig.radii + rig.floor_z, dtype=torch.float32, device=device)
 
-    def __call__(self, qpos, qvel, xpos, xmat, geom, last_action, steps, command):
+    def __call__(self, qpos, qvel, xpos, xmat, geom, last_action, steps, command, yaw_command=None):
         r = self.rig
         rotation = xmat[:, r.rider]
         # Free-joint translation is world-frame and angular velocity is body-frame.
@@ -220,12 +249,16 @@ class Observation:
         body_velocity = (rotation.transpose(-1, -2) @ base[:, :3, None]).squeeze(-1)
         phase = 2 * torch.pi * clock(steps)
         tips = geom.index_select(1, self.tip_ids)
-        policy = torch.cat((
+        tip_x = tips[..., 0] - xpos[:, r.rider, 0:1]
+        features = (
             -rotation[:, 2, :], base[:, 3:], body_velocity, qpos.index_select(1, self.qadr) - self.neutral,
             qvel.index_select(1, self.dadr), last_action, phase.sin(), phase.cos(),
-            tips[..., 2] - self.tip_floor, tips[..., 0] - xpos[:, r.rider, 0:1],
+            tips[..., 2] - self.tip_floor, tip_x,
             command[:, None],
-        ), dim=1)
+        )
+        if yaw_command is not None:
+            features += (yaw_command[:, None],)
+        policy = torch.cat(features, dim=1)
         return TensorDict({"policy": policy}, batch_size=[qpos.shape[0]])
 
 
@@ -253,13 +286,19 @@ def floor_contacts(nacon: wp.array[int], pairs: wp.array[wp.vec2i], worlds: wp.a
 def detect_fall(xpos: wp.array2d[wp.vec3], xmat: wp.array2d[wp.mat33], loads: wp.array2d[float],
                 hit: wp.array[int], overflow: wp.array[int], rider: int, left: int, right: int,
                 minimum_height: float, tilt_cos: float, back_angle: float, hold_angle: float,
-                hold_steps: int, contact_n: float, dwell: wp.array2d[int], cause: wp.array[int]):
+                hold_steps: int, contact_n: float, heading_relative: bool,
+                dwell: wp.array2d[int], cause: wp.array[int]):
     w = wp.tid()
     reason = int(0)
     for side in range(2):
         pole = left if side == 0 else right
         rotation = xmat[w, pole]
-        lean = wp.atan2(-rotation[0, 2], rotation[2, 2])
+        forward = rotation[0, 2]
+        if heading_relative:
+            rider_rot = xmat[w, rider]
+            fx, fy = rider_rot[0, 0], rider_rot[1, 0]
+            forward = (fx * forward + fy * rotation[1, 2]) / wp.sqrt(wp.max(fx * fx + fy * fy, 1e-6))
+        lean = wp.atan2(-forward, rotation[2, 2])
         grounded = loads[w, side] >= contact_n
         dwell[w, side] = dwell[w, side] + 1 if grounded and lean > hold_angle else 0
         if grounded and lean > back_angle:
@@ -308,7 +347,7 @@ def record_phases(times: wp.array[float], xpos: wp.array2d[wp.vec3], loads: wp.a
 class ClockEnv(VecEnv):
     """Batched Warp physics with torch observations, rewards and masked resets."""
 
-    def __init__(self, num_envs, device, seed=0, log_iterations=False, *, m3=False):
+    def __init__(self, num_envs, device, seed=0, log_iterations=False, *, m3=False, m4=False):
         # Keep generated kernels in this workspace by default.
         wp.config.kernel_cache_dir = os.environ.get("WARP_CACHE_PATH", str(HERE / "runs" / ".warp-cache"))
         wp.init()
@@ -317,7 +356,8 @@ class ClockEnv(VecEnv):
             self.device = torch.device("cuda", torch.cuda.current_device())
         self.wp_device = wp.get_device(str(self.device))
         self.num_envs = num_envs
-        self.m3 = m3
+        self.m3 = m3 = m3 or m4
+        self.m4 = m4
         self.rig = r = Rig()
         self.observe = Observation(r, self.device)
         self.pole_ids = torch.as_tensor(r.poles, device=self.device)
@@ -331,11 +371,19 @@ class ClockEnv(VecEnv):
                             command_mps=(.2, .6), push_n=(30, 60), push_s=(.1, .2),
                             push_interval_s=(2, 4), mid_swing_clearance_m=M3_CLEARANCE_M)
         self.generator = torch.Generator(device=self.device).manual_seed(seed)
+        self.yaw_command = None
+        if m4:
+            self.cfg.update(yaw_rate_rad_s=(-M4_MAX_YAW_RATE, M4_MAX_YAW_RATE),
+                            straight_fraction=M4_STRAIGHT_FRACTION, clearance_weight=M4_CLEARANCE_WEIGHT)
+            self.yaw_rng = torch.Generator(device=self.device).manual_seed(seed + 2)
+            self.yaw_command = torch.zeros(num_envs, device=self.device)
+            self.floor_xy = self.tensor(r.floor_xy)
+            self.floor_limits = self.tensor(r.floor_half_size)
         self.pushes = PushSchedule(num_envs, self.device, seed + 1) if m3 else None
         self.last_action = torch.zeros((num_envs, self.num_actions), device=self.device)
         self.episode_length_buf = torch.zeros(num_envs, dtype=torch.long, device=self.device)
         self.command = torch.zeros(num_envs, device=self.device)
-        self.metrics = IterationMetrics(self.device, m3=m3) if log_iterations else None
+        self.metrics = IterationMetrics(self.device, m3=m3, m4=m4) if log_iterations else None
         self.ctrl0 = self.tensor(r.ctrl0)
         self.ctrl_lo, self.ctrl_hi = self.tensor(r.model.actuator_ctrlrange.T)
         with self.scope():
@@ -396,6 +444,10 @@ class ClockEnv(VecEnv):
         self.last_action.masked_fill_(col, 0)
         self.episode_length_buf.masked_fill_(mask, 0)
         self.command.copy_(torch.where(mask, command, self.command))
+        if self.m4:
+            yaw, straight = torch.rand((2, self.num_envs), device=self.device, generator=self.yaw_rng)
+            yaw = torch.where(straight < M4_STRAIGHT_FRACTION, 0., (2 * yaw - 1.) * M4_MAX_YAW_RATE)
+            self.yaw_command.copy_(torch.where(mask, yaw, self.yaw_command))
         if self.pushes is not None:
             self.pushes.reset(mask)
 
@@ -419,7 +471,7 @@ class ClockEnv(VecEnv):
             wp.launch(detect_fall, self.num_envs, inputs=[
                 d.xpos, d.xmat, self.loads, self.body_hit, d.overflow, r.rider, *r.poles,
                 r.minimum_height, TILT_COS, BACK_ANGLE, BACK_HOLD_ANGLE, HOLD_STEPS,
-                CONTACT_N, self.dwell, self.cause,
+                CONTACT_N, self.m4, self.dwell, self.cause,
             ])
             if self.metrics is not None:
                 wp.launch(record_phases, (self.num_envs, 2), inputs=[
@@ -432,7 +484,7 @@ class ClockEnv(VecEnv):
     def get_observations(self):
         d = self.data
         return self.observe(*(wp.to_torch(a) for a in (d.qpos, d.qvel, d.xpos, d.xmat, d.geom_xpos)),
-                            self.last_action, self.episode_length_buf, self.command)
+                            self.last_action, self.episode_length_buf, self.command, self.yaw_command)
 
     def rewards(self, action, cause):
         d, r = self.data, self.rig
@@ -446,16 +498,22 @@ class ClockEnv(VecEnv):
         tip_v = spatial[..., 3:] + torch.linalg.cross(spatial[..., :3], offset)
         torque = wp.to_torch(d.actuator_force)
         joint_v = v.index_select(1, self.observe.dadr)
-        return reward_terms(self.episode_length_buf, self.command, v[:, r.base_dof], load,
+        speed, yaw_rate, heading_cos = v[:, r.base_dof], None, None
+        if self.m4:
+            reference = heading_reference(self.episode_length_buf, self.yaw_command)
+            speed, yaw_rate, heading_cos = heading_motion(rotation[:, r.rider], v[:, r.base_dof:r.base_dof + 6],
+                                                          reference)
+        return reward_terms(self.episode_length_buf, self.command, speed, load,
                             tip_v[..., :2], rotation[:, r.rider, 2, 2],
                             xpos[:, r.rider, 2] - r.floor_z - r.height, torque, joint_v,
                             action - self.last_action, (cause == 0).float(),
-                            clearance=tip_pos[..., 2] - self.observe.tip_floor if self.m3 else None)
+                            clearance=tip_pos[..., 2] - self.observe.tip_floor if self.m3 else None,
+                            yaw_rate=yaw_rate, yaw_command=self.yaw_command, heading_cos=heading_cos)
 
     def iteration_report(self, elapsed):
         phases = wp.to_torch(self.phase_moments).sum(dim=0).cpu().numpy()
         row = self.metrics.report(elapsed, phases)
-        self.metrics = IterationMetrics(self.device, m3=self.m3)
+        self.metrics = IterationMetrics(self.device, m3=self.m3, m4=self.m4)
         with self.scope():
             self.phase_moments.zero_()
         return row
@@ -482,7 +540,14 @@ class ClockEnv(VecEnv):
         done = timeout | (cause != 0)
         floor_end = None
         if self.m3:
-            floor_end = (wp.to_torch(self.data.xpos)[:, self.rig.rider, 0] > M3_EDGE_X) & (cause == 0)
+            xy = wp.to_torch(self.data.xpos)[:, self.rig.rider, :2]
+            if self.m4:
+                tips = wp.to_torch(self.data.geom_xpos).index_select(1, self.observe.tip_ids)
+                edge = ((xy - self.floor_xy).abs() > self.floor_limits - .2).any(dim=-1)
+                edge |= ((tips[..., :2] - self.floor_xy).abs() > self.floor_limits).any(dim=(1, 2))
+            else:
+                edge = xy[:, 0] > M3_EDGE_X
+            floor_end = edge & (cause == 0)
             timeout &= ~floor_end
             done |= floor_end
         if self.metrics is not None:
