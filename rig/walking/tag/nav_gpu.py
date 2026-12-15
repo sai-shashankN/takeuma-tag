@@ -58,6 +58,8 @@ class RealNav:
         self.last_cmd = torch.zeros(n, 2, device=self.dev)
         self.prev_cmd = torch.zeros(n, 2, device=self.dev)
         self.t = torch.zeros(n, dtype=torch.long, device=self.dev)
+        self.record = None            # set to a list to keep qpos of the first record_n envs every env step
+        self.record_n = 0
         self.reset(torch.ones(n, dtype=torch.bool, device=self.dev))
 
     def rand(self, *shape):
@@ -143,6 +145,8 @@ class RealNav:
                 action = self.actor(e.get_observations())
             _, _, _, extras = e.step(action, auto_reset=False)
             fell |= extras["fall_cause"] != 0
+            if self.record is not None:
+                self.record.append(wp.to_torch(e.data.qpos)[:self.record_n].cpu().clone())
         p1 = self.pose()
         dh = torch.atan2(torch.sin(p1[:, 2] - p0[:, 2]), torch.cos(p1[:, 2] - p0[:, 2]))
         v = ((p1[:, 0] - p0[:, 0]) * torch.cos(p0[:, 2]) + (p1[:, 1] - p0[:, 1]) * torch.sin(p0[:, 2])) / CYCLE_S

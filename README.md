@@ -233,7 +233,13 @@ games, because the walker can't hold top speed for 30 s. A small cost for holdin
 | Runner | Time above 0.5 m/s | Real walker: escaped / fell / caught |
 |---|---|---|
 | Sprinter | 93 % | 47 % / 47 % / 7 % |
-| **Cruise at 0.45, sprint to dodge** | **26 %** | **56 % / 31 % / 13 %** (still training) |
+| Cruise at 0.45, sprint to dodge | 26 % | 57 % / 32 % / 12 % |
+| **... and walking into a wall counts as a fall** | | **78 % / 4 % / 18 %** |
+
+The cruiser still fell in a third of its games, and replaying them showed why: 160 of 164 falls happened within half a
+metre of a wall. On the stand-in a wall just stops the rider, so hugging walls looked like a free escape; on the real
+walker, walking into one knocks the rider over. Once the stand-in counted that as a fall too, the runner learned to
+really dodge.
 
 **PPO vs GR2PO.** Everything here trains with PPO, which uses a second small network (a critic) to judge each action.
 GR2PO, a recent critic-free method for robot control, instead compares each game's actual result with all the other
@@ -248,19 +254,60 @@ A tie on escaping, and GR2PO trains about twice as fast, but it sprints almost t
 makes the real walker fall. It also needs whole games per training round, which on the full physics is about 5× more per
 round. Its own paper has it slightly behind PPO on all three robots it tested. PPO stays.
 
+### Phase 11: two riders, and a runner that unlearned
+
+<p align="center"><img src="docs/media/16-two-riders.gif" width="400" alt="Two riders: chaser and runner"><br>
+<sub>Two learned riders on the full physics: the chaser (blue / green) catches the runner (red / yellow).</sub></p>
+
+Now both sides are riders. Each navigator steers its own real walker and sees where the other rider really is; both
+learn at the same time, and part of the games are played against older versions of the other side so neither forgets
+how to beat a style it already beat. A first round on the stand-in didn't carry over (the new chaser fell more and won
+less on the real walkers), so the game moved to the full physics: 2 × 2,048 riders at once.
+
+| Same 256 games each | Chaser wins | Runner wins |
+|---|---|---|
+| Starting chaser vs starting runner | 99 | 157 |
+| Trained chaser vs starting runner | 115 | 141 |
+
+The chaser got better, and mostly more efficient: it walks slower but closes the gap twice as fast per metre walked
+(0.18 → 0.37 m), takes a much more direct path, and when it doesn't head straight at the runner it angles toward where
+the runner is going more often than before.
+
+**Setback: the runner unlearned.** At first it improved (170 wins against the starting chaser), then it got steadily
+worse: slower, turning a third more, and losing speed with every turn in an open arena.
+
+| Runner vs the *starting* chaser | Wins out of 256 |
+|---|---|
+| Starting runner | 157 |
+| After a little self-play | **170** |
+| After a lot more | 123 |
+
+It wasn't trading an old strategy for a better one: against the trained chaser, the starting runner (which never saw
+it) wins 141 games and the trained runner only 98. The chaser gets feedback on every step it closes in, while the runner
+mostly learns from "escaped or not" at the end, so the chaser pulls ahead and the runner drifts. The run was stopped
+early; the best runner and the trained chaser are kept.
+
+**Next on the walker: its own rhythm.** The walker steps on a fixed clock, so the only way to go faster was longer
+steps, and long steps tip the rider back. Real riders mostly step faster. The walker now gets to speed its stepping clock
+up or slow it down, and finds its own top speed: the fastest commands rise only while it tracks them, doesn't fall
+more, and still turns, stops and walks backward as well as before. In training now.
+
 ## Next
 
-1. Cut the runner's falls on the real walker.
-2. Two riders: one chases, one flees, both learning against each other (and against older versions of each other, so
-   neither forgets how to beat a style it already beat).
-3. Fine-tune the walker on the commands tag actually produces.
-4. Terrain: slopes, sand, mud.
+1. Finish the walker's own rhythm and top speed.
+2. Let the navigators learn their own braking points on the new walker (slow down for a sharp turn, speed up out of
+   it) instead of fixed limits.
+3. Fix the runner's drift in self-play: more games against the starting chasers, and a cost for turns that don't gain
+   distance.
+4. Later: obstacles and a maze to play in, then terrain (slopes, sand, mud).
 
 ## Where things are
 
 - **Learned gait (current):** [`rig/walking/rl-clock/`](rig/walking/rl-clock/): GPU environment, PPO trainer, replay.
 - **Tag (navigator and chase):** [`rig/walking/tag/`](rig/walking/tag/): stand-in fit, chaser and runner trainers
-  (stand-in and full-physics GPU), the GR2PO comparison, full-physics tests. Arena: [`rig/takeuma_v4.2-arena.xml`](rig/takeuma_v4.2-arena.xml).
+  (stand-in and full-physics GPU), two-rider self-play and matches, the GR2PO comparison, full-physics tests. Arenas:
+  [`rig/takeuma_v4.2-arena.xml`](rig/takeuma_v4.2-arena.xml) (one rider),
+  [`rig/takeuma_v4.2-arena2.xml`](rig/takeuma_v4.2-arena2.xml) (two riders).
   Saved milestones with checkpoints, replays and scores: [`rig/walking/showcase/`](rig/walking/showcase/).
 - **Model:** [`rig/takeuma_v4.2.xml`](rig/takeuma_v4.2.xml); earlier phases and models in [`rig/`](rig/).
 - **README GIFs** are rendered from saved replays with [`rig/tools/render_gif.py`](rig/tools/render_gif.py) and

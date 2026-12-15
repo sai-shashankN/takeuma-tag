@@ -1,0 +1,325 @@
+<mujoco model="Takeuma Tag v4 candidate - rigid grips and two-axis wrists">
+  <compiler angle="radian"/>
+
+  <option integrator="implicitfast" cone="elliptic" iterations="60"/>
+
+  <visual>
+    <global offwidth="960" offheight="720"/>
+    <headlight ambient="0.39 0.39 0.39"/>
+  </visual>
+
+  <default>
+    <joint armature="0.035" damping="3"/>
+    <geom type="capsule" contype="4" friction="0.88 0.02 0.002"/>
+    <default class="teal">
+      <geom rgba="0.21 0.58 0.49 1"/>
+    </default>
+    <default class="blue">
+      <geom rgba="0.31 0.46 0.59 1"/>
+    </default>
+    <default class="shoe">
+      <geom size="0.11 0.046 0.029" type="box" contype="8" friction="0.6 0.01 0.0005" rgba="0.13 0.17 0.19 1"/>
+    </default>
+    <default class="legmotor">
+      <general forcerange="-190 190" input="pos" biastype="affine" gainprm="380" biasprm="0 -380 -27"/>
+    </default>
+    <default class="armmotor">
+      <general forcerange="-95 95" input="pos" biastype="affine" gainprm="240" biasprm="0 -240 -19"/>
+    </default>
+    <default class="wristmotor">
+      <general forcerange="-65 65" input="pos" biastype="affine" gainprm="180" biasprm="0 -180 -12"/>
+    </default>
+    <default class="b_main">
+      <default class="b_teal">
+        <geom rgba="0.21 0.58 0.49 1"/>
+      </default>
+      <default class="b_blue">
+        <geom rgba="0.31 0.46 0.59 1"/>
+      </default>
+      <default class="b_shoe">
+        <geom size="0.11 0.046 0.029" type="box" contype="8" friction="0.6 0.01 0.0005" rgba="0.13 0.17 0.19 1"/>
+      </default>
+      <default class="b_legmotor">
+        <general forcerange="-190 190" input="pos" biastype="affine" gainprm="380" biasprm="0 -380 -27"/>
+      </default>
+      <default class="b_armmotor">
+        <general forcerange="-95 95" input="pos" biastype="affine" gainprm="240" biasprm="0 -240 -19"/>
+      </default>
+      <default class="b_wristmotor">
+        <general forcerange="-65 65" input="pos" biastype="affine" gainprm="180" biasprm="0 -180 -12"/>
+      </default>
+    </default>
+  </default>
+
+  <asset>
+    <texture type="2d" colorspace="auto" name="floor_pattern" builtin="checker" rgb1="0.18 0.24 0.22" rgb2="0.22 0.29 0.25" width="256" height="256"/>
+    <texture type="2d" colorspace="auto" name="b_floor_pattern" builtin="checker" rgb1="0.18 0.24 0.22" rgb2="0.22 0.29 0.25" width="256" height="256"/>
+    <material name="floor_material" texture="floor_pattern" texrepeat="36 36" texuniform="true"/>
+    <material name="b_floor_material" texture="b_floor_pattern" texrepeat="9 9" texuniform="true"/>
+  </asset>
+
+  <worldbody>
+    <geom name="floor" size="16 16 0.1" type="plane" contype="1" conaffinity="14" material="floor_material"/>
+    <geom name="wall_north" size="16.2 0.1 0.5" pos="0 16.1 0.5" type="box" contype="1" conaffinity="14" rgba="0.55 0.42 0.28 1"/>
+    <geom name="wall_south" size="16.2 0.1 0.5" pos="0 -16.1 0.5" type="box" contype="1" conaffinity="14" rgba="0.55 0.42 0.28 1"/>
+    <geom name="wall_east" size="0.1 16 0.5" pos="16.1 0 0.5" type="box" contype="1" conaffinity="14" rgba="0.55 0.42 0.28 1"/>
+    <geom name="wall_west" size="0.1 16 0.5" pos="-16.1 0 0.5" type="box" contype="1" conaffinity="14" rgba="0.55 0.42 0.28 1"/>
+    <camera name="profile" quat="0.747999 0.600905 0.176487 0.219689" pos="2.7 -4.2 2.1"/>
+    <light pos="0 -3 5" dir="0 0.371391 -0.928477"/>
+    <light pos="5 5 6" dir="-0.348155 -0.348155 -0.870388" diffuse="0.4 0.4 0.4"/>
+    <light pos="-5 -5 6" dir="0.348155 0.348155 -0.870388" diffuse="0.4 0.4 0.4"/>
+    <body name="rider" pos="0 0 1.35">
+      <inertial pos="0.00180556 0 0.249" quat="0.999965 0 0.00833056 0" mass="36" diaginertia="1.46317 1.39631 0.276967"/>
+      <joint name="rider_base" type="free" armature="0" damping="0"/>
+      <geom name="pelvis" size="0.105214 0.0547859" pos="0 0 0.017" quat="0.707107 0.707107 0 0" rgba="0.19 0.27 0.31 1" mass="0"/>
+      <geom name="abdomen" size="0.115 0.0875" pos="0 0 0.1555" quat="0 1 0 0" rgba="0.25 0.34 0.36 1" mass="0"/>
+      <geom name="chest" size="0.128 0.056" pos="0 0 0.343" quat="0.707107 0.707107 0 0" rgba="0.28 0.37 0.38 1" mass="0"/>
+      <geom name="head" size="0.0854868 0.0275132" pos="0.013 0 0.553" quat="0 1 0 0" rgba="0.8 0.6 0.45 1" mass="0"/>
+      <body name="left_thigh" pos="0 0.127 0">
+        <joint name="left_hip_yaw" range="-0.52 0.52"/>
+        <joint name="left_hip_roll" range="-0.55 0.55" axis="1 0 0"/>
+        <joint name="left_hip_pitch" range="-1 1" axis="0 -1 0"/>
+        <geom class="teal" size="0.066 0.161" pos="0 0 -0.199" mass="7"/>
+        <body name="left_shin" pos="0 0 -0.405">
+          <joint name="left_knee" range="-1.8 0.08" axis="0 -1 0"/>
+          <geom class="teal" size="0.047 0.16" pos="0 0 -0.195" mass="3.2"/>
+          <body name="left_foot" pos="0 0 -0.4">
+            <joint name="left_ankle_pitch" range="-0.75 0.75" axis="0 -1 0"/>
+            <joint name="left_ankle_roll" range="-0.55 0.55" axis="1 0 0"/>
+            <geom name="left_shoe" class="shoe" pos="0.053 0 -0.038" mass="1"/>
+          </body>
+        </body>
+      </body>
+      <body name="left_upper_arm" pos="0 0.174 0.405">
+        <joint name="left_shoulder_roll" range="-0.75 0.75" axis="1 0 0"/>
+        <joint name="left_shoulder_pitch" range="-1.25 1.45" axis="0 -1 0"/>
+        <geom class="teal" size="0.037 0.117" pos="0 0 -0.139" mass="2"/>
+        <body name="left_forearm" pos="0 0 -0.285">
+          <joint name="left_elbow" range="-0.06 2.55" axis="0 -1 0"/>
+          <geom class="teal" size="0.031 0.1055" pos="0 0 -0.1305" mass="1.3"/>
+          <body name="left_hand" pos="0 0 -0.265">
+            <joint name="left_wrist_pitch" range="-1.5 0.75" axis="0 -1 0"/>
+            <joint name="left_wrist_roll" range="-0.75 0.75" axis="1 0 0"/>
+            <geom size="0.038" type="sphere" rgba="0.8 0.6 0.45 1" mass="0.5"/>
+            <site name="left_palm" size="0.009" rgba="0.17 0.21 0.18 1"/>
+            <body name="left_pole" quat="0.391175 -0.00264891 0.920266 0.00925973">
+              <inertial pos="-0.0157943 0 -0.851365" quat="0.707066 0.00756714 0.00756714 0.707066" mass="1.4" diaginertia="0.354246 0.351924 0.00319532"/>
+              <geom name="left_shaft" size="0.02 0.8195" pos="0 0 -0.6375" quat="0 1 0 0" contype="32" conaffinity="36" friction="0.5 0.005 0.0001" rgba="0.82 0.64 0.33 1" mass="0"/>
+              <geom name="left_tip" size="0.026" pos="0.000475824 2.2181e-05 -1.472" type="sphere" contype="64" conaffinity="44" friction="0.8 0.01 0.0005" rgba="0.08 0.08 0.08 1" mass="0"/>
+              <geom size="0.026 0.02" pos="0 0 -1.466" quat="0 1 0 0" type="cylinder" contype="0" conaffinity="0" rgba="0.08 0.08 0.08 1" mass="0"/>
+              <geom name="left_peg" size="0.125 0.055 0.02" pos="-0.0691 0 -1.1773" quat="0.996822 0 -0.0796655 0" type="box" contype="16" conaffinity="117" friction="0.6 0.01 0.0005" rgba="0.72 0.51 0.24 1" mass="0"/>
+              <site name="left_grip" size="0.01" rgba="0.95 0.77 0.4 1"/>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="right_thigh" pos="0 -0.127 0">
+        <joint name="right_hip_yaw" range="-0.52 0.52"/>
+        <joint name="right_hip_roll" range="-0.55 0.55" axis="1 0 0"/>
+        <joint name="right_hip_pitch" range="-1 1" axis="0 -1 0"/>
+        <geom class="blue" size="0.066 0.161" pos="0 0 -0.199" mass="7"/>
+        <body name="right_shin" pos="0 0 -0.405">
+          <joint name="right_knee" range="-1.8 0.08" axis="0 -1 0"/>
+          <geom class="blue" size="0.047 0.16" pos="0 0 -0.195" mass="3.2"/>
+          <body name="right_foot" pos="0 0 -0.4">
+            <joint name="right_ankle_pitch" range="-0.75 0.75" axis="0 -1 0"/>
+            <joint name="right_ankle_roll" range="-0.55 0.55" axis="1 0 0"/>
+            <geom name="right_shoe" class="shoe" pos="0.053 0 -0.038" mass="1"/>
+          </body>
+        </body>
+      </body>
+      <body name="right_upper_arm" pos="0 -0.174 0.405">
+        <joint name="right_shoulder_roll" range="-0.75 0.75" axis="1 0 0"/>
+        <joint name="right_shoulder_pitch" range="-1.25 1.45" axis="0 -1 0"/>
+        <geom class="blue" size="0.037 0.117" pos="0 0 -0.139" mass="2"/>
+        <body name="right_forearm" pos="0 0 -0.285">
+          <joint name="right_elbow" range="-0.06 2.55" axis="0 -1 0"/>
+          <geom class="blue" size="0.031 0.1055" pos="0 0 -0.1305" mass="1.3"/>
+          <body name="right_hand" pos="0 0 -0.265">
+            <joint name="right_wrist_pitch" range="-1.5 0.75" axis="0 -1 0"/>
+            <joint name="right_wrist_roll" range="-0.75 0.75" axis="1 0 0"/>
+            <geom size="0.038" type="sphere" rgba="0.8 0.6 0.45 1" mass="0.5"/>
+            <site name="right_palm" size="0.009" rgba="0.17 0.21 0.18 1"/>
+            <body name="right_pole" quat="0.391175 0.00264916 0.920266 -0.00925682">
+              <inertial pos="-0.0157943 0 -0.851365" quat="0.707066 0.00756714 0.00756714 0.707066" mass="1.4" diaginertia="0.354246 0.351924 0.00319532"/>
+              <geom name="right_shaft" size="0.02 0.8195" pos="0 0 -0.6375" quat="0 1 0 0" contype="32" conaffinity="36" friction="0.5 0.005 0.0001" rgba="0.82 0.64 0.33 1" mass="0"/>
+              <geom name="right_tip" size="0.026" pos="0.000475817 -2.21806e-05 -1.472" type="sphere" contype="64" conaffinity="44" friction="0.8 0.01 0.0005" rgba="0.08 0.08 0.08 1" mass="0"/>
+              <geom size="0.026 0.02" pos="0 0 -1.466" quat="0 1 0 0" type="cylinder" contype="0" conaffinity="0" rgba="0.08 0.08 0.08 1" mass="0"/>
+              <geom name="right_peg" size="0.125 0.055 0.02" pos="-0.0691 0 -1.1773" quat="0.996822 0 -0.0796655 0" type="box" contype="16" conaffinity="117" friction="0.6 0.01 0.0005" rgba="0.72 0.51 0.24 1" mass="0"/>
+              <site name="right_grip" size="0.01" rgba="0.95 0.77 0.4 1"/>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="b_rider" pos="0 0 1.35">
+      <inertial pos="0.00180556 0 0.249" quat="0.999965 0 0.00833056 0" mass="36" diaginertia="1.46317 1.39631 0.276967"/>
+      <joint name="b_rider_base" type="free" armature="0" damping="0"/>
+      <geom name="b_pelvis" size="0.105214 0.0547859" pos="0 0 0.017" quat="0.707107 0.707107 0 0" rgba="0.45 0.16 0.14 1" mass="0"/>
+      <geom name="b_abdomen" size="0.115 0.0875" pos="0 0 0.1555" quat="0 1 0 0" rgba="0.45 0.16 0.14 1" mass="0"/>
+      <geom name="b_chest" size="0.128 0.056" pos="0 0 0.343" quat="0.707107 0.707107 0 0" rgba="0.45 0.16 0.14 1" mass="0"/>
+      <geom name="b_head" size="0.0854868 0.0275132" pos="0.013 0 0.553" quat="0 1 0 0" rgba="0.8 0.6 0.45 1" mass="0"/>
+      <body name="b_left_thigh" pos="0 0.127 0">
+        <joint name="b_left_hip_yaw" range="-0.52 0.52"/>
+        <joint name="b_left_hip_roll" range="-0.55 0.55" axis="1 0 0"/>
+        <joint name="b_left_hip_pitch" range="-1 1" axis="0 -1 0"/>
+        <geom class="b_teal" size="0.066 0.161" pos="0 0 -0.199" rgba="0.85 0.72 0.2 1" mass="7"/>
+        <body name="b_left_shin" pos="0 0 -0.405">
+          <joint name="b_left_knee" range="-1.8 0.08" axis="0 -1 0"/>
+          <geom class="b_teal" size="0.047 0.16" pos="0 0 -0.195" rgba="0.85 0.72 0.2 1" mass="3.2"/>
+          <body name="b_left_foot" pos="0 0 -0.4">
+            <joint name="b_left_ankle_pitch" range="-0.75 0.75" axis="0 -1 0"/>
+            <joint name="b_left_ankle_roll" range="-0.55 0.55" axis="1 0 0"/>
+            <geom name="b_left_shoe" class="b_shoe" pos="0.053 0 -0.038" mass="1"/>
+          </body>
+        </body>
+      </body>
+      <body name="b_left_upper_arm" pos="0 0.174 0.405">
+        <joint name="b_left_shoulder_roll" range="-0.75 0.75" axis="1 0 0"/>
+        <joint name="b_left_shoulder_pitch" range="-1.25 1.45" axis="0 -1 0"/>
+        <geom class="b_teal" size="0.037 0.117" pos="0 0 -0.139" rgba="0.85 0.72 0.2 1" mass="2"/>
+        <body name="b_left_forearm" pos="0 0 -0.285">
+          <joint name="b_left_elbow" range="-0.06 2.55" axis="0 -1 0"/>
+          <geom class="b_teal" size="0.031 0.1055" pos="0 0 -0.1305" rgba="0.85 0.72 0.2 1" mass="1.3"/>
+          <body name="b_left_hand" pos="0 0 -0.265">
+            <joint name="b_left_wrist_pitch" range="-1.5 0.75" axis="0 -1 0"/>
+            <joint name="b_left_wrist_roll" range="-0.75 0.75" axis="1 0 0"/>
+            <geom size="0.038" type="sphere" rgba="0.8 0.6 0.45 1" mass="0.5"/>
+            <site name="b_left_palm" size="0.009" rgba="0.17 0.21 0.18 1"/>
+            <body name="b_left_pole" quat="0.391175 -0.00264891 0.920266 0.00925973">
+              <inertial pos="-0.0157943 0 -0.851365" quat="0.707066 0.00756714 0.00756714 0.707066" mass="1.4" diaginertia="0.354246 0.351924 0.00319532"/>
+              <geom name="b_left_shaft" size="0.02 0.8195" pos="0 0 -0.6375" quat="0 1 0 0" contype="32" conaffinity="36" friction="0.5 0.005 0.0001" rgba="0.82 0.64 0.33 1" mass="0"/>
+              <geom name="b_left_tip" size="0.026" pos="0.000475824 2.2181e-05 -1.472" type="sphere" contype="64" conaffinity="44" friction="0.8 0.01 0.0005" rgba="0.08 0.08 0.08 1" mass="0"/>
+              <geom size="0.026 0.02" pos="0 0 -1.466" quat="0 1 0 0" type="cylinder" contype="0" conaffinity="0" rgba="0.08 0.08 0.08 1" mass="0"/>
+              <geom name="b_left_peg" size="0.125 0.055 0.02" pos="-0.0691 0 -1.1773" quat="0.996822 0 -0.0796655 0" type="box" contype="16" conaffinity="117" friction="0.6 0.01 0.0005" rgba="0.72 0.51 0.24 1" mass="0"/>
+              <site name="b_left_grip" size="0.01" rgba="0.95 0.77 0.4 1"/>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="b_right_thigh" pos="0 -0.127 0">
+        <joint name="b_right_hip_yaw" range="-0.52 0.52"/>
+        <joint name="b_right_hip_roll" range="-0.55 0.55" axis="1 0 0"/>
+        <joint name="b_right_hip_pitch" range="-1 1" axis="0 -1 0"/>
+        <geom class="b_blue" size="0.066 0.161" pos="0 0 -0.199" rgba="0.85 0.45 0.18 1" mass="7"/>
+        <body name="b_right_shin" pos="0 0 -0.405">
+          <joint name="b_right_knee" range="-1.8 0.08" axis="0 -1 0"/>
+          <geom class="b_blue" size="0.047 0.16" pos="0 0 -0.195" rgba="0.85 0.45 0.18 1" mass="3.2"/>
+          <body name="b_right_foot" pos="0 0 -0.4">
+            <joint name="b_right_ankle_pitch" range="-0.75 0.75" axis="0 -1 0"/>
+            <joint name="b_right_ankle_roll" range="-0.55 0.55" axis="1 0 0"/>
+            <geom name="b_right_shoe" class="b_shoe" pos="0.053 0 -0.038" mass="1"/>
+          </body>
+        </body>
+      </body>
+      <body name="b_right_upper_arm" pos="0 -0.174 0.405">
+        <joint name="b_right_shoulder_roll" range="-0.75 0.75" axis="1 0 0"/>
+        <joint name="b_right_shoulder_pitch" range="-1.25 1.45" axis="0 -1 0"/>
+        <geom class="b_blue" size="0.037 0.117" pos="0 0 -0.139" rgba="0.85 0.45 0.18 1" mass="2"/>
+        <body name="b_right_forearm" pos="0 0 -0.285">
+          <joint name="b_right_elbow" range="-0.06 2.55" axis="0 -1 0"/>
+          <geom class="b_blue" size="0.031 0.1055" pos="0 0 -0.1305" rgba="0.85 0.45 0.18 1" mass="1.3"/>
+          <body name="b_right_hand" pos="0 0 -0.265">
+            <joint name="b_right_wrist_pitch" range="-1.5 0.75" axis="0 -1 0"/>
+            <joint name="b_right_wrist_roll" range="-0.75 0.75" axis="1 0 0"/>
+            <geom size="0.038" type="sphere" rgba="0.8 0.6 0.45 1" mass="0.5"/>
+            <site name="b_right_palm" size="0.009" rgba="0.17 0.21 0.18 1"/>
+            <body name="b_right_pole" quat="0.391175 0.00264916 0.920266 -0.00925682">
+              <inertial pos="-0.0157943 0 -0.851365" quat="0.707066 0.00756714 0.00756714 0.707066" mass="1.4" diaginertia="0.354246 0.351924 0.00319532"/>
+              <geom name="b_right_shaft" size="0.02 0.8195" pos="0 0 -0.6375" quat="0 1 0 0" contype="32" conaffinity="36" friction="0.5 0.005 0.0001" rgba="0.82 0.64 0.33 1" mass="0"/>
+              <geom name="b_right_tip" size="0.026" pos="0.000475817 -2.21806e-05 -1.472" type="sphere" contype="64" conaffinity="44" friction="0.8 0.01 0.0005" rgba="0.08 0.08 0.08 1" mass="0"/>
+              <geom size="0.026 0.02" pos="0 0 -1.466" quat="0 1 0 0" type="cylinder" contype="0" conaffinity="0" rgba="0.08 0.08 0.08 1" mass="0"/>
+              <geom name="b_right_peg" size="0.125 0.055 0.02" pos="-0.0691 0 -1.1773" quat="0.996822 0 -0.0796655 0" type="box" contype="16" conaffinity="117" friction="0.6 0.01 0.0005" rgba="0.72 0.51 0.24 1" mass="0"/>
+              <site name="b_right_grip" size="0.01" rgba="0.95 0.77 0.4 1"/>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <contact>
+    <pair geom1="floor" geom2="left_tip" condim="6" friction="1.5 1.5 0.03 0.0015 0.0015" solref="0.015" solreffriction="0.004 1" solimp="0.8 0.9 0.003"/>
+    <pair geom1="floor" geom2="right_tip" condim="6" friction="1.5 1.5 0.03 0.0015 0.0015" solref="0.015" solreffriction="0.004 1" solimp="0.8 0.9 0.003"/>
+    <pair geom1="left_shoe" geom2="left_shaft" friction="0.6 0.6" solimp="0.6 0.9 0.004"/>
+    <pair geom1="right_shoe" geom2="right_shaft" friction="0.6 0.6" solimp="0.6 0.9 0.004"/>
+    <pair geom1="left_shoe" geom2="right_shaft" friction="0.6 0.6"/>
+    <pair geom1="left_shaft" geom2="right_shoe" friction="0.6 0.6"/>
+    <pair geom1="left_shoe" geom2="left_peg" condim="4" friction="1.3 1.3 0.05"/>
+    <pair geom1="right_shoe" geom2="right_peg" condim="4" friction="1.3 1.3 0.05"/>
+    <pair geom1="left_shoe" geom2="right_peg" condim="4" friction="1.3 1.3 0.05"/>
+    <pair geom1="left_peg" geom2="right_shoe" condim="4" friction="1.3 1.3 0.05"/>
+    <pair geom1="floor" geom2="b_left_tip" condim="6" friction="1.5 1.5 0.03 0.0015 0.0015" solref="0.015" solreffriction="0.004 1" solimp="0.8 0.9 0.003"/>
+    <pair geom1="floor" geom2="b_right_tip" condim="6" friction="1.5 1.5 0.03 0.0015 0.0015" solref="0.015" solreffriction="0.004 1" solimp="0.8 0.9 0.003"/>
+    <pair geom1="b_left_shoe" geom2="b_left_shaft" friction="0.6 0.6" solimp="0.6 0.9 0.004"/>
+    <pair geom1="b_right_shoe" geom2="b_right_shaft" friction="0.6 0.6" solimp="0.6 0.9 0.004"/>
+    <pair geom1="b_left_shoe" geom2="b_right_shaft" friction="0.6 0.6"/>
+    <pair geom1="b_left_shaft" geom2="b_right_shoe" friction="0.6 0.6"/>
+    <pair geom1="b_left_shoe" geom2="b_left_peg" condim="4" friction="1.3 1.3 0.05"/>
+    <pair geom1="b_right_shoe" geom2="b_right_peg" condim="4" friction="1.3 1.3 0.05"/>
+    <pair geom1="b_left_shoe" geom2="b_right_peg" condim="4" friction="1.3 1.3 0.05"/>
+    <pair geom1="b_left_peg" geom2="b_right_shoe" condim="4" friction="1.3 1.3 0.05"/>
+    <exclude body1="left_hand" body2="left_pole"/>
+    <exclude body1="left_forearm" body2="left_pole"/>
+    <exclude body1="right_hand" body2="right_pole"/>
+    <exclude body1="right_forearm" body2="right_pole"/>
+    <exclude body1="b_left_hand" body2="b_left_pole"/>
+    <exclude body1="b_left_forearm" body2="b_left_pole"/>
+    <exclude body1="b_right_hand" body2="b_right_pole"/>
+    <exclude body1="b_right_forearm" body2="b_right_pole"/>
+  </contact>
+
+  <equality>
+    <weld name="left_strap" body1="left_pole" body2="left_foot" relpose="-0.193255 -0.009824 -1.11023 0.99682 0.000132 -0.079665 -0.00165" solref="0.01"/>
+    <weld name="right_strap" body1="right_pole" body2="right_foot" relpose="-0.193255 0.009822 -1.11023 0.99682 -0.000132 -0.079665 0.001648" solref="0.01"/>
+    <weld name="b_left_strap" body1="b_left_pole" body2="b_left_foot" relpose="-0.193255 -0.009824 -1.11023 0.99682 0.000132 -0.079665 -0.00165" solref="0.01"/>
+    <weld name="b_right_strap" body1="b_right_pole" body2="b_right_foot" relpose="-0.193255 0.009822 -1.11023 0.99682 -0.000132 -0.079665 0.001648" solref="0.01"/>
+  </equality>
+
+  <actuator>
+    <general name="left_hip_roll" class="legmotor" joint="left_hip_roll" ctrlrange="-0.55 0.55"/>
+    <general name="left_hip_pitch" class="legmotor" joint="left_hip_pitch" ctrlrange="-1 1"/>
+    <general name="left_knee" class="legmotor" joint="left_knee" ctrlrange="-1.8 0.08"/>
+    <general name="left_ankle_pitch" class="legmotor" joint="left_ankle_pitch" ctrlrange="-0.75 0.75"/>
+    <general name="left_ankle_roll" class="legmotor" joint="left_ankle_roll" ctrlrange="-0.55 0.55"/>
+    <general name="left_shoulder_roll" class="armmotor" joint="left_shoulder_roll" ctrlrange="-0.75 0.75"/>
+    <general name="left_shoulder_pitch" class="armmotor" joint="left_shoulder_pitch" ctrlrange="-1.25 1.45"/>
+    <general name="left_elbow" class="armmotor" joint="left_elbow" ctrlrange="-0.06 2.55"/>
+    <general name="right_hip_roll" class="legmotor" joint="right_hip_roll" ctrlrange="-0.55 0.55"/>
+    <general name="right_hip_pitch" class="legmotor" joint="right_hip_pitch" ctrlrange="-1 1"/>
+    <general name="right_knee" class="legmotor" joint="right_knee" ctrlrange="-1.8 0.08"/>
+    <general name="right_ankle_pitch" class="legmotor" joint="right_ankle_pitch" ctrlrange="-0.75 0.75"/>
+    <general name="right_ankle_roll" class="legmotor" joint="right_ankle_roll" ctrlrange="-0.55 0.55"/>
+    <general name="right_shoulder_roll" class="armmotor" joint="right_shoulder_roll" ctrlrange="-0.75 0.75"/>
+    <general name="right_shoulder_pitch" class="armmotor" joint="right_shoulder_pitch" ctrlrange="-1.25 1.45"/>
+    <general name="right_elbow" class="armmotor" joint="right_elbow" ctrlrange="-0.06 2.55"/>
+    <general name="left_wrist_pitch" class="wristmotor" joint="left_wrist_pitch" ctrlrange="-1.5 0.75"/>
+    <general name="left_wrist_roll" class="wristmotor" joint="left_wrist_roll" ctrlrange="-0.75 0.75"/>
+    <general name="right_wrist_pitch" class="wristmotor" joint="right_wrist_pitch" ctrlrange="-1.5 0.75"/>
+    <general name="right_wrist_roll" class="wristmotor" joint="right_wrist_roll" ctrlrange="-0.75 0.75"/>
+    <general name="left_hip_yaw" class="legmotor" joint="left_hip_yaw" ctrlrange="-0.52 0.52"/>
+    <general name="right_hip_yaw" class="legmotor" joint="right_hip_yaw" ctrlrange="-0.52 0.52"/>
+    <general name="b_left_hip_roll" class="b_legmotor" joint="b_left_hip_roll" ctrlrange="-0.55 0.55"/>
+    <general name="b_left_hip_pitch" class="b_legmotor" joint="b_left_hip_pitch" ctrlrange="-1 1"/>
+    <general name="b_left_knee" class="b_legmotor" joint="b_left_knee" ctrlrange="-1.8 0.08"/>
+    <general name="b_left_ankle_pitch" class="b_legmotor" joint="b_left_ankle_pitch" ctrlrange="-0.75 0.75"/>
+    <general name="b_left_ankle_roll" class="b_legmotor" joint="b_left_ankle_roll" ctrlrange="-0.55 0.55"/>
+    <general name="b_left_shoulder_roll" class="b_armmotor" joint="b_left_shoulder_roll" ctrlrange="-0.75 0.75"/>
+    <general name="b_left_shoulder_pitch" class="b_armmotor" joint="b_left_shoulder_pitch" ctrlrange="-1.25 1.45"/>
+    <general name="b_left_elbow" class="b_armmotor" joint="b_left_elbow" ctrlrange="-0.06 2.55"/>
+    <general name="b_right_hip_roll" class="b_legmotor" joint="b_right_hip_roll" ctrlrange="-0.55 0.55"/>
+    <general name="b_right_hip_pitch" class="b_legmotor" joint="b_right_hip_pitch" ctrlrange="-1 1"/>
+    <general name="b_right_knee" class="b_legmotor" joint="b_right_knee" ctrlrange="-1.8 0.08"/>
+    <general name="b_right_ankle_pitch" class="b_legmotor" joint="b_right_ankle_pitch" ctrlrange="-0.75 0.75"/>
+    <general name="b_right_ankle_roll" class="b_legmotor" joint="b_right_ankle_roll" ctrlrange="-0.55 0.55"/>
+    <general name="b_right_shoulder_roll" class="b_armmotor" joint="b_right_shoulder_roll" ctrlrange="-0.75 0.75"/>
+    <general name="b_right_shoulder_pitch" class="b_armmotor" joint="b_right_shoulder_pitch" ctrlrange="-1.25 1.45"/>
+    <general name="b_right_elbow" class="b_armmotor" joint="b_right_elbow" ctrlrange="-0.06 2.55"/>
+    <general name="b_left_wrist_pitch" class="b_wristmotor" joint="b_left_wrist_pitch" ctrlrange="-1.5 0.75"/>
+    <general name="b_left_wrist_roll" class="b_wristmotor" joint="b_left_wrist_roll" ctrlrange="-0.75 0.75"/>
+    <general name="b_right_wrist_pitch" class="b_wristmotor" joint="b_right_wrist_pitch" ctrlrange="-1.5 0.75"/>
+    <general name="b_right_wrist_roll" class="b_wristmotor" joint="b_right_wrist_roll" ctrlrange="-0.75 0.75"/>
+    <general name="b_left_hip_yaw" class="b_legmotor" joint="b_left_hip_yaw" ctrlrange="-0.52 0.52"/>
+    <general name="b_right_hip_yaw" class="b_legmotor" joint="b_right_hip_yaw" ctrlrange="-0.52 0.52"/>
+  </actuator>
+</mujoco>

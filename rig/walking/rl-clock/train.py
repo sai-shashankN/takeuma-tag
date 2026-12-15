@@ -12,7 +12,7 @@ from time import perf_counter
 import torch
 from rsl_rl.runners import OnPolicyRunner
 
-from env import ClockEnv, DirectionalTurnCurriculum, HERE, M4C_PLACEMENT_ACTIONS
+from env import ClockEnv, DirectionalTurnCurriculum, HERE, M4C_PLACEMENT_ACTIONS, RHYTHM
 from steering import load_steering_weights
 
 ROLLOUT_STEPS = 24
@@ -87,6 +87,28 @@ def smoke_gate(rows):
                 iterations_per_window=window, passed=all(gates.values()))
 
 
+def extend_for_rhythm(model, state, at):
+    """Grow a saved walker by one observation (inserted at `at`, neutral) and one action (appended, starts at 0)."""
+    target, state = model.state_dict(), dict(state)
+    for key, new in target.items():
+        old = state.get(key)
+        if old is None or old.shape == new.shape:
+            continue
+        is_input = old.dim() >= 2 or "normalizer" in key     # 1-D tensors are per-action unless a normaliser
+        if is_input and old.shape[:-1] == new.shape[:-1] and new.shape[-1] == old.shape[-1] + 1:
+            # A new observation column: weights 0; normaliser centred on rate 1.
+            fill = {"_mean": 1., "_var": .04, "_std": .2}.get(key.rsplit(".", 1)[-1], 0.)
+            col = torch.full((*old.shape[:-1], 1), fill, dtype=old.dtype, device=old.device)
+            state[key] = torch.cat((old[..., :at], col, old[..., at:]), dim=-1) if new.shape[-1] - 1 > at \
+                else torch.cat((old, col), dim=-1)
+        elif old.dim() and old.shape[1:] == new.shape[1:] and new.shape[0] == old.shape[0] + 1:
+            fill = .25 if key.endswith("std_param") else 0.
+            state[key] = torch.cat((old, torch.full((1, *old.shape[1:]), fill, dtype=old.dtype, device=old.device)))
+        else:
+            raise ValueError(f"cannot extend {key}: {tuple(old.shape)} -> {tuple(new.shape)}")
+    return state
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--envs", type=int, default=4096)
@@ -147,9 +169,16 @@ def main():
     elif args.resume is not None:
         if env.m4:
             saved = torch.load(args.resume, weights_only=True, map_location=env.device)
+            if env.rhythm and saved["actor_state_dict"]["distribution.std_param"].numel() < env.num_actions:
+                # The rhythm input sits right after the speed command; the rhythm action is the last output.
+                at = env.get_observations()["policy"].shape[1] - 4
+                for key in ("actor_state_dict", "critic_state_dict"):
+                    model = runner.alg.actor if key == "actor_state_dict" else runner.alg.critic
+                    saved[key] = extend_for_rhythm(model, saved[key], at)
+                print(f"Added the rhythm input (obs {at}) and output to {args.resume}", flush=True)
             load_steering_weights(runner.alg.actor, saved["actor_state_dict"])
             load_steering_weights(runner.alg.critic, saved["critic_state_dict"])
-            if args.m4c and saved["actor_state_dict"]["distribution.std_param"].numel() < env.num_actions:
+            if args.m4c and not env.rhythm and saved["actor_state_dict"]["distribution.std_param"].numel() < env.num_actions:
                 with torch.no_grad():
                     runner.alg.actor.distribution.std_param[-M4C_PLACEMENT_ACTIONS:] = .25
             if "mlp.0.weight" in saved["actor_state_dict"] and "mlp.yaw_gain" not in saved["actor_state_dict"]:

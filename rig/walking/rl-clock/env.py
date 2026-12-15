@@ -50,6 +50,9 @@ STOP_EPS = .05
 
 def sample_speed(u_speed, u_mode):
     """Forward speed in [SPEED_MIN, SPEED_MAX]; with STOP_FRACTION 0; with BACKWARD_FRACTION -[BACKWARD_MIN, MAX]."""
+    if SPEED_TOP_FRACTION > 0:
+        top = torch.rand_like(u_speed) < SPEED_TOP_FRACTION
+        u_speed = torch.where(top, 1. - (SPEED_BAND / M3_COMMAND_SPAN) * torch.rand_like(u_speed), u_speed)
     forward = M3_COMMAND_MIN + M3_COMMAND_SPAN * u_speed
     backward = -(BACKWARD_MIN + (BACKWARD_MAX - BACKWARD_MIN) * u_speed)
     speed = torch.where(u_mode < STOP_FRACTION, torch.zeros_like(forward), forward)
@@ -76,10 +79,133 @@ M4B_HIP_YAW_LIMIT = .26
 M4B_PLACEMENT_ACTIONS = 3
 M4B_CLEARANCE_WEIGHT = .45
 M4B_YAW_FILTER = POLICY_DT / .4
-M4C_PLACEMENT_ACTIONS = M4B_PLACEMENT_ACTIONS + 1
+# Own step rhythm: one extra action sets how fast the gait clock runs (rate 1 = the 0.8 s cycle).
+RHYTHM = os.environ.get("RHYTHM", "0") == "1"
+RHYTHM_RANGE = float(os.environ.get("RHYTHM_RANGE", ".35"))   # rate = exp(range * action): cycle 0.56-1.14 s
+RHYTHM_TAU_S = .15                                             # rate follows its action with this lag
+RHYTHM_RATE_LIMITS = (.7, 1.6)                                 # cycle 0.5-1.14 s
+# Starting guess for the rhythm: the old cycle up to the old top speed, then step faster in proportion (same
+# step length); the walker's own rhythm action adjusts around it.
+RHYTHM_PRIOR_MPS = float(os.environ.get("RHYTHM_PRIOR_MPS", ".7"))
+SPEED_CAP_MAX = float(os.environ.get("SPEED_CAP_MAX", "1.1"))
+GENTLE_TURN = .3
+RHYTHM_ACTION_RATE = .05      # cost on changing the rhythm action from one step to the next
+
+
+def rhythm_rate(action, command):
+    prior = (command / RHYTHM_PRIOR_MPS).clamp_min(1.)
+    return (prior * torch.exp(RHYTHM_RANGE * action.clamp(-1, 1))).clamp(*RHYTHM_RATE_LIMITS)
+M4C_PLACEMENT_ACTIONS = M4B_PLACEMENT_ACTIONS + 1 + int(RHYTHM)
+# Self-found top speed: the speed range grows while the fastest commands are tracked without falls.
+SPEED_AUTO = os.environ.get("SPEED_AUTO", "0") == "1"
+SPEED_TOP_FRACTION = float(os.environ.get("SPEED_TOP_FRACTION", "0"))  # share of commands in the top band
+SPEED_BAND = .1
 M4C_HIP_TURN_LIMITS = (float(os.environ.get("HIP_TURN_RIGHT", ".18")), .36)  # right, left
 M4C_STEP_ASSIST = .125
 M4C_YAW_WEIGHT = 3.5
+
+
+class SpeedCap:
+    """Grow (or shrink) the top commanded speed, but only while every other skill holds.
+
+    Measured on commands within GATE_BAND of the cap, and (for tracking) only once a command has been held for 1 s.
+    Each window (`samples` settled rider-steps at the cap) the cap may rise by `step`, after two passing windows in a
+    row and not before `hold_windows` windows, if all hold:
+      - at the cap: mean |speed error| < track_mps and mean shortfall < .05 m/s;
+      - at the cap: falls <= 1.25 x ordinary forward walking + 0.002/s;
+      - turning at the cap (enough samples each way) about as accurate as turning at ordinary speeds;
+      - vs the first window (the starting walker): falls, ordinary turning and stop/backward not clearly worse.
+    It drops by `step` (not below its start) if falls at the cap or its speed error get clearly worse than allowed."""
+
+    GATE_BAND = .03
+    KEYS = ("band_n", "band_err", "band_short", "band_live", "band_falls", "fwd_live", "fwd_falls", "all_live",
+            "all_falls", "bt_left", "bt_right", "bt_err", "turn_n", "turn_err", "slow_n", "slow_err")
+
+    def __init__(self, device, samples=float(os.environ.get("SPEED_CAP_SAMPLES", "3e5")), step=.05,
+                 track_mps=float(os.environ.get("SPEED_CAP_TRACK", ".07")),
+                 hold_windows=int(os.environ.get("SPEED_CAP_HOLD", "3")), min_turn=float(os.environ.get("SPEED_CAP_MIN_TURN", "1e4"))):
+        self.start = self.cap = M3_COMMAND_MIN + M3_COMMAND_SPAN
+        self.samples, self.step, self.track, self.hold, self.min_turn = samples, step, track_mps, hold_windows, min_turn
+        self.acc = torch.zeros(len(self.KEYS), device=device)
+        self.baseline = None
+        self.windows = self.passes = 0
+        self.history = []
+
+    def add(self, command, speed, fell, alive, yaw_rate=None, yaw_command=None, settled=None):
+        forward = command > STOP_EPS
+        band = (command > self.cap - self.GATE_BAND - 1e-6) & forward
+        live = alive.float()
+        ok = live if settled is None else live * settled.float()
+        err = (speed - command).abs()
+        f = fell.float()
+        z = torch.zeros((), device=command.device)
+        bt = (band & forward).float() * ok
+        if yaw_rate is not None and yaw_command is not None:
+            yerr = (yaw_rate - yaw_command).abs()
+            turning = (yaw_command != 0.).float()
+            # At the cap only gentle turns count: sharp turns may simply be impossible at top speed, and
+            # the navigator limits turning there anyway; they must not freeze the speed cap.
+            gentle = (yaw_command.abs() <= GENTLE_TURN).float()
+            btl, btr = bt * gentle * (yaw_command > 0).float(), bt * gentle * (yaw_command < 0).float()
+            ot = (~band & forward).float() * turning * ok
+            turn = (btl.sum(), btr.sum(), (yerr * (btl + btr)).sum(), ot.sum(), (yerr * ot).sum())
+        else:
+            turn = (z, z, z, z, z)
+        slow = (~forward).float() * ok
+        fwd = (~band & forward).float()
+        self.acc += torch.stack((
+            bt.sum(), (err * bt).sum(), ((command - speed) * bt).sum(), (band.float() * live).sum(), (band.float() * f).sum(),
+            (fwd * live).sum(), (fwd * f).sum(), live.sum(), f.sum(), *turn, slow.sum(), (err * slow).sum()))
+
+    def maybe_update(self):
+        """Called once per training iteration (keeps GPU syncs out of the step loop)."""
+        if float(self.acc[0]) >= self.samples:
+            self.update()
+
+    def stats(self):
+        a = dict(zip(self.KEYS, self.acc.tolist()))
+        per = lambda num, den: a[num] / max(a[den], 1.)
+        rate = lambda num, den: a[num] / max(a[den] * POLICY_DT, 1e-6)
+        return dict(band_err=per("band_err", "band_n"), band_short=per("band_short", "band_n"),
+                    band_falls_s=rate("band_falls", "band_live"), fwd_falls_s=rate("fwd_falls", "fwd_live"),
+                    all_falls_s=rate("all_falls", "all_live"),
+                    band_turn_err=a["bt_err"] / max(a["bt_left"] + a["bt_right"], 1.),
+                    band_turn_samples=min(a["bt_left"], a["bt_right"]),
+                    turn_err=per("turn_err", "turn_n"), slow_err=per("slow_err", "slow_n"))
+
+    def update(self):
+        st = self.stats()
+        self.windows += 1
+        if self.baseline is None:
+            self.baseline = dict(st)
+        b = self.baseline
+        allowed = 1.25 * st["fwd_falls_s"] + .002
+        checks = dict(
+            speed_at_cap=st["band_err"] < self.track and st["band_short"] < .05,
+            falls_at_cap=st["band_falls_s"] <= allowed,
+            turning_at_cap=st["band_turn_samples"] >= self.min_turn
+            and st["band_turn_err"] <= 1.25 * max(st["turn_err"], .05) + .02,
+            falls_overall=st["all_falls_s"] <= 1.25 * b["all_falls_s"] + .002,
+            turning=st["turn_err"] <= 1.25 * b["turn_err"] + .02,
+            stop_and_backward=st["slow_err"] <= 1.25 * b["slow_err"] + .02)
+        passed = all(checks.values())
+        self.passes = self.passes + 1 if passed else 0
+        old = self.cap
+        if passed and self.passes >= 2 and self.windows > self.hold and old + self.step <= SPEED_CAP_MAX + 1e-6:
+            self.cap, self.passes = old + self.step, 0
+        elif st["band_falls_s"] > 2 * allowed or st["band_err"] > 2 * self.track:
+            self.cap, self.passes = max(self.start, old - self.step), 0
+        global M3_COMMAND_SPAN
+        M3_COMMAND_SPAN = self.cap - M3_COMMAND_MIN
+        self.history.append(dict(window=self.windows, cap=round(old, 3), new_cap=round(self.cap, 3),
+                                 failed=[k for k, ok in checks.items() if not ok],
+                                 **{k: round(v, 4) for k, v in st.items()}))
+        self.acc.zero_()
+
+    def report(self):
+        st = self.stats()
+        return dict(cap_mps=round(self.cap, 3), band_seconds=round(float(self.acc[0]) * POLICY_DT, 1),
+                    band_track_err=round(st["band_err"], 3), changes=self.history[-2:])
 
 
 class Rig:
@@ -207,14 +333,17 @@ def torso_lean_term(rotation, alive):
 
 def reward_terms(steps, command, speed, load, tip_vxy, up_z, height_delta,
                  torque, joint_v, action_delta, alive, *, clearance=None,
-                 yaw_rate=None, yaw_command=None, heading_cos=None, m4b=False, yaw_weight=None):
+                 yaw_rate=None, yaw_command=None, heading_cos=None, m4b=False, yaw_weight=None, rate=None):
     phase = clock(steps)
+    # Phase-window terms are scaled by the clock rate, so a window is worth the same however long it lasts in real
+    # time: slowing the clock in a rewarded window (or racing through a penalised one) gains nothing.
+    per_phase = 1. if rate is None else rate
     swing = torch.sigmoid(16 * (torch.cos(2 * torch.pi * (phase - SWING_RATIO / 2))
                                 - np.cos(np.pi * SWING_RATIO)))
     terms = (
         2. * torch.exp(-((speed - command) / .2).square()),
-        -.65 * (swing * load).sum(dim=1),
-        -.65 * ((1 - swing) * tip_vxy.square().sum(dim=-1)).sum(dim=1),
+        -.65 * (swing * load).sum(dim=1) * per_phase,
+        -.65 * ((1 - swing) * tip_vxy.square().sum(dim=-1)).sum(dim=1) * per_phase,
         .3 * alive,
         -.5 * (1 - up_z),
         -4. * height_delta.square(),
@@ -229,10 +358,10 @@ def reward_terms(steps, command, speed, load, tip_vxy, up_z, height_delta,
         if m4b:
             shortfall = ((.05 - clearance.clamp_min(0.)) / .05).clamp_min(0.)
             lift = M4B_CLEARANCE_WEIGHT * height_score - .30 * shortfall
-            terms += ((mid_swing * lift).sum(dim=1) * alive,)
+            terms += ((mid_swing * lift).sum(dim=1) * alive * per_phase,)
         else:
             weight = M4_CLEARANCE_WEIGHT if yaw_command is not None else .15
-            terms += (weight * (mid_swing * height_score).sum(dim=1) * alive,)
+            terms += (weight * (mid_swing * height_score).sum(dim=1) * alive * per_phase,)
     if yaw_command is not None:
         heading_score = torch.exp(3. * (heading_cos.clamp(-1., 1.) - 1.))
         error_sq = (yaw_rate - yaw_command).square()
@@ -495,7 +624,7 @@ class Observation:
         self.tip_floor = torch.as_tensor(rig.radii + rig.floor_z, dtype=torch.float32, device=device)
 
     def __call__(self, qpos, qvel, xpos, xmat, geom, last_action, steps, command, yaw_command=None, *,
-                 heading_feedback=False, target_heading=None):
+                 heading_feedback=False, target_heading=None, rate=None):
         r = self.rig
         rotation = xmat[:, r.rider]
         # Free-joint translation is world-frame and angular velocity is body-frame.
@@ -513,6 +642,8 @@ class Observation:
             tips[..., 2] - self.tip_floor, tip_x,
             command[:, None],
         )
+        if rate is not None:
+            features += (rate[:, None],)
         if yaw_command is not None:
             features += (yaw_command[:, None],)
         if heading_feedback:
@@ -626,7 +757,15 @@ class ClockEnv(VecEnv):
         self.observe = Observation(r, self.device)
         self.pole_ids = torch.as_tensor(r.poles, device=self.device)
         self.root_ids = torch.as_tensor(r.model.body_rootid[r.poles], dtype=torch.long, device=self.device)
-        self.num_actions = r.model.nu + (M4B_PLACEMENT_ACTIONS if m4b else 0) + int(m4c)
+        self.num_actions = r.model.nu + (M4B_PLACEMENT_ACTIONS if m4b else 0) + int(m4c) + int(RHYTHM and m4c)
+        self.rhythm = RHYTHM and m4c
+        self.clock_steps = torch.zeros(num_envs, device=device)
+        self.rate = torch.ones(num_envs, device=device)
+        self.rhythm_action_stats = torch.zeros(3, device=device)   # saturated, sum of action, count
+        self.since_command = torch.zeros(num_envs, dtype=torch.long, device=device)
+        self.last_rhythm_action = torch.zeros(num_envs, device=device)
+        self.speed_cap = SpeedCap(device) if SPEED_AUTO and m3 else None
+        self.rate_stats = torch.zeros(3, 4, device=device)   # by command band (<0.3, <0.5, <0.7, faster): sum rate, sum rate^2, count, sum cmd
         self.max_episode_length = M3_EPISODE_STEPS if m3 else EPISODE_STEPS
         self.cfg = dict(period_s=PERIOD_S, swing_ratio=SWING_RATIO, action_scale=ACTION_SCALE,
                         policy_dt=POLICY_DT, episode_s=10)
@@ -737,6 +876,11 @@ class ClockEnv(VecEnv):
             mjw.kinematics(self.model, d)
         self.last_action.masked_fill_(col, 0)
         self.episode_length_buf.masked_fill_(mask, 0)
+        self.clock_steps.masked_fill_(mask, 0.)
+        self.rate.copy_(torch.where(mask, rhythm_rate(torch.zeros_like(command), command) if self.rhythm
+                                    else torch.ones_like(command), self.rate))
+        self.since_command.masked_fill_(mask, 0)
+        self.last_rhythm_action.masked_fill_(mask, 0.)
         self.command.copy_(torch.where(mask, command, self.command))
         if self.m4:
             self.yaw_command.copy_(torch.where(mask, self.sample_yaw(mask), self.yaw_command))
@@ -795,8 +939,13 @@ class ClockEnv(VecEnv):
     def get_observations(self):
         d = self.data
         return self.observe(*(wp.to_torch(a) for a in (d.qpos, d.qvel, d.xpos, d.xmat, d.geom_xpos)),
-                            self.last_action, self.episode_length_buf, self.command, self.yaw_command,
-                            heading_feedback=self.m4c, target_heading=self.target_heading if self.m4 else None)
+                            self.last_action, self.phase_steps(), self.command, self.yaw_command,
+                            heading_feedback=self.m4c, target_heading=self.target_heading if self.m4 else None,
+                            rate=self.rate if self.rhythm else None)
+
+    def phase_steps(self):
+        """Steps of the gait clock: real policy steps, or with an own rhythm the clock's own (faster/slower) count."""
+        return self.clock_steps if self.rhythm else self.episode_length_buf
 
     def rewards(self, action, cause):
         d, r = self.data, self.rig
@@ -817,16 +966,20 @@ class ClockEnv(VecEnv):
                                                           reference)
         if self.m4b:
             yaw_rate = self.curriculum.measure(yaw_rate)
-        terms = reward_terms(self.episode_length_buf, self.command, speed, load,
+        self.last_speed, self.last_yaw_rate = speed, yaw_rate
+        terms = reward_terms(self.phase_steps(), self.command, speed, load,
                             tip_v[..., :2], rotation[:, r.rider, 2, 2],
                             xpos[:, r.rider, 2] - r.floor_z - r.height, torque, joint_v,
                             action - self.last_action, (cause == 0).float(),
                             clearance=tip_pos[..., 2] - self.observe.tip_floor if self.m3 else None,
                             yaw_rate=yaw_rate, yaw_command=self.yaw_command, heading_cos=heading_cos, m4b=self.m4b,
-                            yaw_weight=directional_yaw_weight(self.curriculum.levels) if self.m4c else None)
+                            yaw_weight=directional_yaw_weight(self.curriculum.levels) if self.m4c else None,
+                            rate=self.rate if self.rhythm else None)
         if self.step_through:
-            extra = step_through_term(self.episode_length_buf, tip_pos[..., :2], rotation[:, r.rider, :2, 0],
+            extra = step_through_term(self.phase_steps(), tip_pos[..., :2], rotation[:, r.rider, :2, 0],
                                       (cause == 0).float(), self.command)
+            if self.rhythm:
+                extra = extra * self.rate
             narrow = stance_width_term(tip_pos[..., :2], rotation[:, r.rider, :2, 0], (cause == 0).float())
             lean = torso_lean_term(rotation[:, r.rider], (cause == 0).float())
             hold = torch.zeros_like(extra)
@@ -845,6 +998,19 @@ class ClockEnv(VecEnv):
         row = self.metrics.report(elapsed, phases)
         if self.m4b:
             row["yaw_curriculum"] = self.curriculum.report()
+        if self.speed_cap is not None:
+            self.speed_cap.maybe_update()
+            row["speed_cap"] = self.speed_cap.report()
+        if self.rhythm:
+            n = self.rate_stats[2].clamp_min(1)
+            row["rhythm"] = {k: dict(cycle_s=round(PERIOD_S / float(self.rate_stats[0, j] / n[j]), 3),
+                                     command_mps=round(float(self.rate_stats[1, j] / n[j]), 3),
+                                     share=round(float(n[j] / n.sum()), 3))
+                             for j, k in enumerate(("<0.3", "0.3-0.5", "0.5-0.7", ">0.7")) if self.rate_stats[2, j] > 0}
+            sat, total, n_act = self.rhythm_action_stats.tolist()
+            row["rhythm_action"] = dict(mean=round(total / max(n_act, 1), 3), saturated=round(sat / max(n_act, 1), 3))
+            self.rhythm_action_stats.zero_()
+            self.rate_stats.zero_()
         self.metrics = IterationMetrics(self.device, m3=self.m3, m4=self.m4, step_through=self.step_through)
         with self.scope():
             self.phase_moments.zero_()
@@ -855,10 +1021,10 @@ class ClockEnv(VecEnv):
         targets = self.ctrl0 + ACTION_SCALE * action
         if self.m4b:
             end = self.rig.model.nu + M4B_PLACEMENT_ACTIONS
-            pitch, hip_yaw = placement_offsets(self.episode_length_buf, self.yaw_command,
+            pitch, hip_yaw = placement_offsets(self.phase_steps(), self.yaw_command,
                                                actions[:, self.rig.model.nu:end].clamp(-1, 1))
             if self.m4c:
-                length, turn = walking_turn_offsets(self.episode_length_buf, self.yaw_command,
+                length, turn = walking_turn_offsets(self.phase_steps(), self.yaw_command,
                                                     wp.to_torch(self.loads) / self.rig.weight,
                                                     actions[:, end].clamp(-1, 1))
                 pitch += length
@@ -879,6 +1045,14 @@ class ClockEnv(VecEnv):
             else:
                 wp.capture_launch(self.graph)
         self.episode_length_buf += 1
+        self.since_command += 1
+        if self.rhythm:
+            target = rhythm_rate(actions[:, self.num_actions - 1], self.command)
+            self.rhythm_action_stats += torch.stack(((actions[:, self.num_actions - 1].abs() > .95).float().sum(),
+                                                     actions[:, self.num_actions - 1].sum(),
+                                                     torch.tensor(float(self.num_envs), device=self.device)))
+            self.rate += (target - self.rate) * min(1., POLICY_DT / RHYTHM_TAU_S)
+            self.clock_steps += self.rate
         if self.m4:
             self.target_heading += self.yaw_command * POLICY_DT
         cause = wp.to_torch(self.cause).clone()
@@ -887,6 +1061,10 @@ class ClockEnv(VecEnv):
         cause.masked_fill_(~valid, 6)
         terms = self.rewards(action, cause)
         rewards = torch.nan_to_num(terms.sum(dim=1), nan=0., posinf=0., neginf=0.)
+        if self.rhythm:
+            a_r = actions[:, self.num_actions - 1].clamp(-1, 1)
+            rewards = rewards - POLICY_DT * RHYTHM_ACTION_RATE * (a_r - self.last_rhythm_action).square() * (cause == 0)
+            self.last_rhythm_action.copy_(a_r)
         timeout = (self.episode_length_buf >= self.max_episode_length) & (cause == 0)
         done = timeout | (cause != 0)
         floor_end = None
@@ -903,6 +1081,14 @@ class ClockEnv(VecEnv):
             done |= floor_end
         if self.metrics is not None:
             self.metrics.add(terms, cause, timeout, self.episode_length_buf, floor_end)
+        if self.speed_cap is not None:
+            self.speed_cap.add(self.command, self.last_speed, cause != 0, cause == 0, self.last_yaw_rate,
+                               self.yaw_command, settled=self.since_command > round(1. / POLICY_DT))
+        if self.rhythm:
+            band = torch.bucketize(self.command, torch.tensor([.3, .5, .7], device=self.device))
+            live = ((cause == 0) & (self.command > STOP_EPS)).float()
+            for j, v in enumerate((self.rate, self.command, torch.ones_like(self.rate))):
+                self.rate_stats[j].index_add_(0, band, v * live)
         yaw_change = None
         if YAW_CHANGE_S > 0 and self.m4:
             yaw_change = (torch.rand(self.num_envs, device=self.device, generator=self.generator)
@@ -915,6 +1101,7 @@ class ClockEnv(VecEnv):
             fresh = sample_speed(torch.rand(self.num_envs, device=self.device, generator=self.generator),
                                  torch.rand(self.num_envs, device=self.device, generator=self.generator))
             self.command.copy_(torch.where(change & ~done, fresh, self.command))
+            self.since_command.masked_fill_(change & ~done, 0)
         if yaw_change is not None:
             # A mask makes the curriculum start a new attempt for the changed envs.
             self.yaw_command.copy_(torch.where(yaw_change, self.sample_yaw(yaw_change if self.m4b else None),

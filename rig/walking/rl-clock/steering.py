@@ -9,7 +9,7 @@ from rsl_rl.modules.distribution import GaussianDistribution
 from torch import nn
 from torch.distributions import Normal
 
-from env import M4_MAX_YAW_RATE, M4B_PLACEMENT_ACTIONS, M4C_PLACEMENT_ACTIONS, SWING_RATIO
+from env import M4_MAX_YAW_RATE, M4B_PLACEMENT_ACTIONS, M4C_PLACEMENT_ACTIONS, RHYTHM, SWING_RATIO
 
 
 class PlacementGaussian(GaussianDistribution):
@@ -74,7 +74,7 @@ class PlacementNetwork(nn.Module):
         super().__init__()
         self.heading_features = 2 if m4c else 0
         self.gait_features = input_dim - 1 - self.heading_features - steering_history
-        steering_actions = steering_history or (M4B_PLACEMENT_ACTIONS + int(m4c))
+        steering_actions = steering_history or (M4B_PLACEMENT_ACTIONS + int(m4c) + int(RHYTHM and m4c))
         self.gait = MLP(self.gait_features, output_dim - steering_actions, hidden_dims, activation)
         self.placement = MLP(input_dim, steering_actions, [32], activation)
         nn.init.zeros_(self.placement.output_layer.weight)

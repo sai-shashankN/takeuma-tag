@@ -15,6 +15,7 @@ import torch
 import warp as wp
 from rsl_rl.utils import resolve_class
 
+import env
 from env import (
     ACTION_SCALE, BACK_ANGLE, BACK_HOLD_ANGLE, CONTACT_N, DECIMATION, DT, EPISODE_STEPS,
     FALL_CAUSES, HERE, HOLD_STEPS, LIFTOFF_CLEARANCE_M, M3_COMMAND_MIN, M3_COMMAND_SPAN, STOP_EPS,
@@ -35,7 +36,11 @@ class CpuWorld:
         self.m4c = m4c
         self.m4b = m4b = m4b or m4c
         self.yaw_weight = directional_yaw_weight([0, 0]) if m4c and yaw_weight is None else yaw_weight
-        self.num_actions = rig.model.nu + (M4B_PLACEMENT_ACTIONS if m4b else 0) + int(m4c)
+        self.rhythm = env.RHYTHM and m4c
+        self.num_actions = rig.model.nu + (M4B_PLACEMENT_ACTIONS if m4b else 0) + int(m4c) + int(self.rhythm)
+        self.clock = 0.            # gait-clock steps (= self.steps unless the walker sets its own rhythm)
+        self.rate = 1.
+        self.cycle_log = []
         self.filtered_yaw_rate = torch.zeros(1)
         self.m4 = yaw_command is not None or m4b
         self.m3 = m3 or self.m4
@@ -58,6 +63,8 @@ class CpuWorld:
         forward = self.data.xmat[rig.rider].reshape(3, 3)[:2, 0]
         self.target_heading = torch.tensor([float(np.arctan2(forward[1], forward[0]))]) if self.m4 else None
         self.command = torch.tensor([float(command)])
+        if self.rhythm:
+            self.rate = float(env.rhythm_rate(torch.zeros(1), self.command)[0])
         self.action = torch.zeros(1, rig.model.nu)
         self.steps = 0
         self.cause = 0
@@ -75,8 +82,9 @@ class CpuWorld:
         return self.observe(
             *(torch.as_tensor(np.asarray(a)[None], dtype=torch.float32)
               for a in (d.qpos, d.qvel, d.xpos, d.xmat.reshape(-1, 3, 3), d.geom_xpos)),
-            self.action, torch.tensor([self.steps]), self.command, self.yaw_command,
+            self.action, torch.tensor([self.clock if self.rhythm else self.steps]), self.command, self.yaw_command,
             heading_feedback=self.m4c, target_heading=self.target_heading if self.m4 else None,
+            rate=torch.tensor([self.rate]) if self.rhythm else None,
         )
 
     def contact_state(self):
@@ -156,7 +164,7 @@ class CpuWorld:
         r = self.rig
         targets = r.ctrl0 + ACTION_SCALE * action[0, :r.model.nu].numpy()
         if self.m4b:
-            steps = torch.tensor([self.steps])
+            steps = torch.tensor([self.clock if self.rhythm else self.steps])
             end = r.model.nu + M4B_PLACEMENT_ACTIONS
             pitch, hip_yaw = placement_offsets(steps, self.yaw_command, action[:, r.model.nu:end])
             if self.m4c:
@@ -196,6 +204,13 @@ class CpuWorld:
         mujoco.mj_forward(r.model, d)
         self.contact_state()
         self.steps += 1
+        if self.rhythm:
+            target = float(env.rhythm_rate(action[0, self.num_actions - 1:], self.command)[0])
+            self.rate += (target - self.rate) * min(1., POLICY_DT / env.RHYTHM_TAU_S)
+            self.clock += self.rate
+            self.cycle_log.append(PERIOD_S / self.rate)
+        else:
+            self.clock = float(self.steps)
         if self.m4:
             self.target_heading += self.yaw_command * POLICY_DT
         if self.m3 and not self.cause:
@@ -230,7 +245,7 @@ class CpuWorld:
             if self.m4b:
                 yaw_rate = self.filtered_yaw_rate.lerp_(yaw_rate.float(), M4B_YAW_FILTER)
         return reward_terms(
-            torch.tensor([self.steps]), self.command, speed.float(),
+            torch.tensor([self.clock if self.rhythm else self.steps]), self.command, speed.float(),
             torch.tensor(self.loads[None] / r.weight, dtype=torch.float32),
             torch.tensor(tip_v[None, :, :2], dtype=torch.float32),
             torch.tensor([d.xmat[r.rider, 8]], dtype=torch.float32),
@@ -405,6 +420,7 @@ def replay(ckpt, name, *, m3=False, m4=False, m4b=False, m4c=False, m4c_gate=Fal
                          command_mps=float(command[0]), end_s=elapsed,
                          mean_speed_mps=float((world.data.qpos[0] - q[0, 0]) / elapsed),
                          fall_cause=FALL_CAUSES[world.cause] if world.cause else None,
+                         mean_cycle_s=float(np.mean(world.cycle_log[50:])) if len(world.cycle_log) > 50 else PERIOD_S,
                          phase_events=world.phase_events,
                          held_one_second=one_second is not None and (not world.cause or elapsed > 1 + DT / 2),
                          max_mount_drift_1s=(
