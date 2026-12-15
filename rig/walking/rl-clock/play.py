@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import os
 import sys
 from pathlib import Path
 from statistics import mean
@@ -16,7 +17,7 @@ from rsl_rl.utils import resolve_class
 
 from env import (
     ACTION_SCALE, BACK_ANGLE, BACK_HOLD_ANGLE, CONTACT_N, DECIMATION, DT, EPISODE_STEPS,
-    FALL_CAUSES, HERE, HOLD_STEPS, LIFTOFF_CLEARANCE_M, M3_COMMAND_MIN, M3_COMMAND_SPAN,
+    FALL_CAUSES, HERE, HOLD_STEPS, LIFTOFF_CLEARANCE_M, M3_COMMAND_MIN, M3_COMMAND_SPAN, STOP_EPS,
     M3_EDGE_X, M3_EPISODE_STEPS, M4_MAX_YAW_RATE, M4B_PLACEMENT_ACTIONS, M4B_YAW_FILTER,
     M4B_YAW_LEVELS,
     MODEL, PERIOD_S, POLICY_DT, SWING_RATIO, TILT_COS,
@@ -39,6 +40,7 @@ class CpuWorld:
         self.m4 = yaw_command is not None or m4b
         self.m3 = m3 or self.m4
         self.yaw_command = torch.tensor([float(yaw_command or 0.)]) if self.m4 else None
+        self.target_heading = torch.zeros(1)
         self.last_landing_xy = [None, None]
         self.strides = [[], []]
         self.step_widths = [[], []]
@@ -53,6 +55,8 @@ class CpuWorld:
         self.data.qpos[:] = q
         self.data.qvel[:] = v
         mujoco.mj_forward(rig.model, self.data)
+        forward = self.data.xmat[rig.rider].reshape(3, 3)[:2, 0]
+        self.target_heading = torch.tensor([float(np.arctan2(forward[1], forward[0]))]) if self.m4 else None
         self.command = torch.tensor([float(command)])
         self.action = torch.zeros(1, rig.model.nu)
         self.steps = 0
@@ -72,7 +76,7 @@ class CpuWorld:
             *(torch.as_tensor(np.asarray(a)[None], dtype=torch.float32)
               for a in (d.qpos, d.qvel, d.xpos, d.xmat.reshape(-1, 3, 3), d.geom_xpos)),
             self.action, torch.tensor([self.steps]), self.command, self.yaw_command,
-            heading_feedback=self.m4c,
+            heading_feedback=self.m4c, target_heading=self.target_heading if self.m4 else None,
         )
 
     def contact_state(self):
@@ -100,6 +104,8 @@ class CpuWorld:
         forward /= max(np.linalg.norm(forward), 1e-3)
         fore_lean = pole_axis[:, :2] @ forward if self.m4 else pole_axis[:, 0]
         lean = np.arctan2(-fore_lean, pole_axis[:, 2])
+        if float(self.command[0]) < -STOP_EPS:
+            lean = np.zeros_like(lean)
         self.dwell = np.where(grounded & (lean > BACK_HOLD_ANGLE), self.dwell + 1, 0)
         if not self.cause:
             if d.xmat[r.rider, 8] < TILT_COS:
@@ -190,6 +196,8 @@ class CpuWorld:
         mujoco.mj_forward(r.model, d)
         self.contact_state()
         self.steps += 1
+        if self.m4:
+            self.target_heading += self.yaw_command * POLICY_DT
         if self.m3 and not self.cause:
             if self.m4:
                 offset = np.abs(d.xpos[r.rider, :2] - r.floor_xy)
@@ -214,7 +222,7 @@ class CpuWorld:
         speed = torch.tensor([d.qvel[r.base_dof]], dtype=torch.float32)
         yaw_rate, heading_cos = None, None
         if self.m4:
-            reference = heading_reference(torch.tensor([self.steps]), self.yaw_command)
+            reference = torch.stack((self.target_heading.cos(), self.target_heading.sin()), dim=-1)
             speed, yaw_rate, heading_cos = heading_motion(
                 torch.from_numpy(d.xmat[r.rider].reshape(1, 3, 3)),
                 torch.from_numpy(d.qvel[None, r.base_dof:r.base_dof + 6]), reference)
@@ -356,6 +364,10 @@ def replay(ckpt, name, *, m3=False, m4=False, m4b=False, m4c=False, m4c_gate=Fal
         if m4c:
             yaw_weight = directional_yaw_weight(levels)
     cases = list(enumerate(yaw_commands))
+    # REPLAY_CASES="speed:yaw,..." replays fixed commands (e.g. stop, backward, pivot) instead of the speed bands.
+    fixed = [tuple(map(float, c.split(":"))) for c in os.environ.get("REPLAY_CASES", "").split(",") if c]
+    if fixed:
+        cases = [(seed, yaw) for seed, (_, yaw) in enumerate(fixed)]
     if m4c_gate:
         cases = [(seed, yaw) for yaw in (0., .1, -.1) for seed in range(seed_count)]
     for seed, yaw in cases:
@@ -364,6 +376,8 @@ def replay(ckpt, name, *, m3=False, m4=False, m4b=False, m4c=False, m4c_gate=Fal
         if m3:
             # Use one seeded draw per speed band so every checkpoint covers the command range.
             command = M3_COMMAND_MIN + (seed * M3_COMMAND_SPAN + command - M3_COMMAND_MIN) / seed_count
+            if fixed:
+                command = torch.full_like(command, fixed[seed][0])
         world = world_type(r, q[0].numpy(), v[0].numpy(), command[0], m3=m3,
                          yaw_command=yaw if m4 else None,
                          push_seed=seed + 1000 if m3 else None, m4b=m4b, m4c=m4c, yaw_weight=yaw_weight)
@@ -571,7 +585,7 @@ def track_image(rig, rows, traces, *, title="Pelvis tracks"):
     draw.text((origin_x, 610), "World x (m)", fill="#27322e", anchor="mt", font=label)
     draw.text((22, 60), "World y (m)", fill="#27322e", font=label)
     draw.text((596, 78), "Seed / yaw command", fill="#27322e", font=label)
-    for index, (color, row, trace) in enumerate(zip(colors, rows, traces, strict=True)):
+    for index, (color, row, trace) in enumerate(zip(colors * 4, rows, traces)):
         xy = [pixels(*frame["q"][:2]) for frame in trace[::10]]
         xy.append(pixels(*trace[-1]["q"][:2]))
         draw.line(xy, fill=color, width=3)

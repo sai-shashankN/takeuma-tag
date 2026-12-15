@@ -3,17 +3,27 @@
 A MuJoCo rider on two hand-held Japanese takeuma (bamboo stilts), learning to stand, lift a pole, step, walk, steer,
 and eventually play tag. The stilts have point tips and no ankle, so every step is a controlled fall onto a pole.
 
-<p align="center"><img src="docs/media/00-current.gif" width="420" alt="Current learned gait"></p>
+<table><tr>
+<td><img src="docs/media/13-chase.gif" width="400" alt="Chasing a fleeing target"></td>
+<td><img src="docs/media/14-chase-topdown.gif" width="400" alt="The same chase from above"></td>
+</tr></table>
 
-<p align="center"><b>Current walker:</b> learned on the GPU, walks upright, steers on command, shrugs off shoves.</p>
+<p align="center"><b>Where it is now:</b> a learned walker that a second network steers, chasing a target that runs away.
+Above: the rider (green) catches a fleeing runner (red, 0.33 m/s).</p>
 
 | Current walker | |
 |---|---|
-| Falls in 8 runs of 20 s, with random shoves | **0** |
-| Turn command → actual turn (rad/s) | +0.30 → +0.30, −0.30 → −0.26, ±0.22 → +0.25 / −0.20 |
-| Torso lean | +1° (slightly forward) |
+| Falls in 10 runs of 20 s, with random shoves | **0** |
+| Moves | forward up to 0.6 m/s, stop, step backward, pivot on the spot, turn while walking |
+| Turn command → actual turn (rad/s) | pivot ±0.6 → +0.51 / −0.55, walking ±0.5 → +0.54 / −0.57 |
+| Torso lean | about upright (−1°) |
 | Stance width (stilt tips, sideways) | 30 cm |
 | Gait | alternating steps on a clock, both stilts passing each other |
+
+| Chasing (64 chases on the full physics, with shoves) | |
+|---|---|
+| Walk to a fixed goal anywhere, even behind | **63 / 64** reached |
+| Catch a moving target (still, straight, wandering or fleeing) | **56 / 64** caught |
 
 ## From the first model to now
 
@@ -24,11 +34,21 @@ and eventually play tag. The stilts have point tips and no ankle, so every step 
 <td><img src="docs/media/02-push-recovery.gif" width="360"><br><sub>An LQR balance controller catching a backward push.</sub></td>
 </tr></table>
 
+**Setbacks.** The first standing search sat at its 3 s stage for hundreds of generations, and its one "pass" turned
+out to be a timing artefact: the rider was already falling forward and the clock ran out first. With both tips side by
+side there is no base of support front to back, so standing is balancing an upright pendulum on a line. An LQR test
+first had to prove that standing still was possible at all, before a controller could be built around it.
+
 ### Phase 2: lifting one pole while balancing on the other
 
 <table><tr>
 <td><img src="docs/media/03-pole-lift.gif" width="360"><br><sub>RL (PPO, lift v6): lift one pole, hold, and replant it without falling.</sub></td>
 </tr></table>
+
+**Setbacks.** Lift v6 was the peak of a long line. v5 regressed, v7 plateaued, v8 fell in all 120 tests at first,
+behaviour cloning collapsed under PPO, and the best it reached after that stalled at about 30 %. Holding the lifted
+pole still hit a ceiling of about a quarter of a second, whatever the training. That's when I dropped the in-place hold
+and went for a forward step instead: real riders never hold a pole in the air anyway.
 
 ### Phase 3: the first steps
 
@@ -37,6 +57,10 @@ and eventually play tag. The stilts have point tips and no ankle, so every step 
 <td><img src="docs/media/05-three-steps.gif" width="360"><br><sub>Three continuous scripted steps on the first stilt model.</sub></td>
 </tr></table>
 
+**Setbacks.** The step learned to replant the pole where it lifted it (0 mm forward), then fell in every test at
+5 mm, then fell off a second cliff between 1 and 2 mm. Both cliffs were jumps in the reference motion it was
+following, not limits of the rider. And a first search over forward steps got 0 of 36.
+
 ### Phase 4: a new stilt model and a hand-built walker
 
 <table><tr>
@@ -44,6 +68,24 @@ and eventually play tag. The stilts have point tips and no ankle, so every step 
 <td><img src="docs/media/07-scripted-multistep.gif" width="300"><br><sub>First multi-step scripted walker: capture-point stepping.</sub></td>
 <td><img src="docs/media/08-scripted-best.gif" width="300"><br><sub>Best scripted walker after GPU search over its settings.</sub></td>
 </tr></table>
+
+**Watching real riders.** I don't ride takeuma; I studied videos of riders from several angles and turned what I
+saw into rules for the rider. Two of those, drawn over the model (red is what a real rider does, yellow/green what
+the model did):
+
+<table><tr>
+<td><img src="docs/figures/end-of-step-pose.png" width="300"><br><sub>End of a step: lean the whole body forward first, so gravity carries it over the new pole, then step. Stepping before the lean moves you forward tips you backward.</sub></td>
+<td><img src="docs/figures/trailing-pole-arc.png" width="300"><br><sub>The second step starts from behind the body, not from standing: the trailing pole needs a higher, longer arc to come through.</sub></td>
+</tr></table>
+
+Others from the same videos: the hand on the pole is the pivot and the foot drives the swing, riders steer by step
+length rather than twisting the poles, and the feet never leave the footrests, so the model's feet are fixed to them
+(like a cyclist's feet on the pedals).
+
+**Setbacks.** The feet slid off the footrests under load, which real feet don't do, so the feet are now fixed to the
+footrests. The scripted swing then went through about thirty rounds of fixes: the second pole hitting the floor
+early, landing short, catching before the drop, rolling too far forward. Most rounds gained nothing, and a GPU search
+over its settings mostly found longer and longer third steps that nothing could recover from.
 
 The scripted walker topped out at **5–7 steps**. Even with hindsight search per step, the swing stilt landed short and
 the body ran away over it. The hand-built swing itself was the ceiling.
@@ -81,6 +123,10 @@ turn**. The arms never twist the poles.
 
 </td></tr></table>
 
+**Setbacks.** The first steering version simply ignored the turn command. Making the step-length reward stronger only
+got 15–20 % of the command. The real block was the gait itself: one stilt led and the other only caught up to it, so
+there was no step length left to change on one side.
+
 ### Phase 7: what went wrong, and the fix
 
 Training against random shoves quietly taught a beginner's defensive posture: leaning back to brake, a splayed
@@ -104,16 +150,66 @@ each other.
 | Falls (8 × 20 s, shoves) | 0 | **0** |
 | Steering | yes | **yes** |
 
+### Phase 8: moving freely
+
+The walker learned the rest of what a tag player needs: hold a straight line, stop, step backward, pivot on the spot,
+and turn at any heading, not only the one it started with.
+
+| | Phase 7 walker | Now |
+|---|---|---|
+| Holding a straight line | drifted off | within 5° in most runs |
+| Stop / step backward / pivot | no | **yes** (backward is a short shuffle) |
+| Fastest turn, left / right (rad/s) | 0.30 / 0.26 | **0.54 / 0.57** |
+| Turning after a pivot | swung back to its start heading | **holds any heading** |
+
+Two hidden bugs held turning back: its turn practice never got harder because it was graded wrongly once commands
+changed mid-run, and the right hip had half the turning range of the left, a leftover from an old fix.
+
+### Phase 9: going places (tag, stages 1 and 2)
+
+A second, small network now drives the walker: once per gait cycle it reads where the goal is and sends a speed and a
+turn. It trains on a fast stand-in fitted to how the real walker responds, then gets tested on the full physics.
+
+<table><tr>
+<td><img src="docs/media/12-turn-around.gif" width="340"><br><sub>Goal behind the rider: it now pivots and goes, instead of looping round.</sub></td>
+<td><img src="docs/media/goal-paths.png" width="340"><br><sub>16 trips to goals in every direction (circles); every one reached.</sub></td>
+</tr></table>
+
+| Walk to a goal | First navigator | Now |
+|---|---|---|
+| Reached (16 trips) | 16 / 16 | **16 / 16** |
+| Average time | 8.0 s | **5.8 s** |
+| Path vs straight line | +25 % | **+10 %** |
+| Goal behind the rider | 13.6 s | **5.6 s** |
+
+Falls came from the commands, not the walker: braking hard from full speed, or flipping the turn left-right. Riders
+don't do that either, so the navigator now slows down before sharp turns and can't brake or reverse a turn all at once.
+
+Then the goal started moving: a runner that stands still, walks straight, wanders, or flees (always slower than the
+rider, and turning no faster than a stilt rider can).
+
+| Target | Caught (64 chases) |
+|---|---|
+| Still | 15 / 16 |
+| Walking straight | 15 / 16 |
+| Wandering | 14 / 16 |
+| Fleeing | 12 / 16 |
+| **Total** | **56 / 64** |
+
+What's left: 4 falls, and fleers that hug the walls of a small 8 × 8 m floor. A walker variant trained on fast-changing commands did not reduce them, so the fix belongs in the
+chase itself.
+
 ## Next
 
-1. Hold a straight line without drifting, and vary step length with speed (short and long steps).
-2. Stop, start, step backward and pivot.
-3. A tag player on top that sends speed and turn commands to the walker, then fine-tune the walker on what tag demands.
+1. Cut the last falls in the chase, and a bigger arena.
+2. Two riders: one chases, one flees, both learning against each other.
+3. Fine-tune the walker on the commands tag actually produces.
 4. Terrain: slopes, sand, mud.
 
 ## Where things are
 
 - **Learned gait (current):** [`rig/walking/rl-clock/`](rig/walking/rl-clock/): GPU environment, PPO trainer, replay.
+- **Tag (navigator and chase):** [`rig/walking/tag/`](rig/walking/tag/): stand-in fit, navigator trainer, full-physics tests.
   Saved milestones with checkpoints, replays and scores: [`rig/walking/showcase/`](rig/walking/showcase/).
 - **Model:** [`rig/takeuma_v4.2.xml`](rig/takeuma_v4.2.xml); earlier phases and models in [`rig/`](rig/).
 - **README GIFs** are rendered from saved replays with [`rig/tools/render_gif.py`](rig/tools/render_gif.py) and

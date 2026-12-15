@@ -1,1 +1,1 @@
-[BEST: WHOA walker + steering, upright, m4h-whoa-1500] Seed 0 made 51 alternating catches in 20.00 seconds with a yaw command of +0.00 rad/s and measured +0.03 rad/s.
+[STAGE 2 chase: navigator steering the walker after a fleeing target, 0.33 m/s] caught in 8.0 s; 56/64 targets caught overall

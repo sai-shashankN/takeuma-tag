@@ -127,3 +127,10 @@ rig/walking/step-v3.3/ppo-v12f-strict/
 *.md
 !/README.md
 /archive/
+/rig/walking/showcase/010-m4j-straight-1000/m4j-straight-1000.gif
+/rig/walking/showcase/011-m4k-sbp-1500/m4k-sbp-1500.gif
+/rig/walking/tag/runs/*/*
+!/rig/walking/tag/runs/nav3/navigator.pt
+!/rig/walking/tag/runs/nav3/eval.json
+!/rig/walking/tag/runs/chase3/navigator.pt
+!/rig/walking/tag/runs/chase3/eval.json
