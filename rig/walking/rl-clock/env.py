@@ -15,7 +15,10 @@ from rsl_rl.env import VecEnv
 from tensordict import TensorDict
 
 HERE = Path(__file__).resolve().parent
-MODEL = HERE.parents[1] / "takeuma_v4.2.xml"
+BASE_MODEL = HERE.parents[1] / "takeuma_v4.2.xml"
+# TAKEUMA_MODEL swaps in a scene built around the same rider (e.g. the walled tag arena); the mount pose
+# check still runs on the rider model it was saved for.
+MODEL = Path(os.environ.get("TAKEUMA_MODEL", BASE_MODEL))
 DT = .002
 DECIMATION = 10
 POLICY_DT = DT * DECIMATION
@@ -83,7 +86,7 @@ class Rig:
     def __init__(self):
         self.model = mujoco.MjModel.from_xml_path(str(MODEL))
         mount = json.loads((HERE.parent / "v4" / "mount-v4.2.json").read_text())
-        if hashlib.sha256(MODEL.read_bytes()).hexdigest() != mount["model_sha256"]:
+        if hashlib.sha256(BASE_MODEL.read_bytes()).hexdigest() != mount["model_sha256"]:
             raise ValueError("The mount pose was saved for a different rig")
         m = self.model
         if m.opt.timestep != DT or not np.all((m.actuator_gaintype == 0) & (m.actuator_biastype == 1)):
@@ -105,6 +108,8 @@ class Rig:
         self.floor_z = float(d.geom_xpos[self.floor, 2])
         self.floor_xy = d.geom_xpos[self.floor, :2].copy()
         self.floor_half_size = m.geom_size[self.floor, :2].copy()
+        # A walled arena has no floor edge to fall off: walls stop the rider, so no "floor_end" ending.
+        self.walled = any(m.geom(i).name.startswith("wall_") for i in range(m.ngeom))
         self.height = float(d.xpos[self.rider, 2] - self.floor_z)
         self.weight = float(m.body_mass.sum() * abs(m.opt.gravity[2]))
         self.minimum_height = self.floor_z + PELVIS_HEIGHT_FRACTION * self.height
@@ -893,7 +898,7 @@ class ClockEnv(VecEnv):
                 edge |= ((tips[..., :2] - self.floor_xy).abs() > self.floor_limits).any(dim=(1, 2))
             else:
                 edge = xy[:, 0] > M3_EDGE_X
-            floor_end = edge & (cause == 0)
+            floor_end = edge & (cause == 0) & (not self.rig.walled)
             timeout &= ~floor_end
             done |= floor_end
         if self.metrics is not None:

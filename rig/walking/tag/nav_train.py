@@ -18,23 +18,29 @@ import torch.nn as nn
 
 HERE = Path(__file__).resolve().parent
 CYCLE_S = .8
-SPEED_RANGE = (-.3, .7)
+SPEED_RANGE = (-.3, .6)   # 0.6 m/s: the fastest the walker was tested at
 TURN_LIMIT = float(os.environ.get("TURN_LIMIT", ".6"))  # must match the walker checkpoint
-FLOOR_HALF = 4.0
-SAFE_HALF = 3.3          # goals and starts stay inside this
-EDGE_HALF = 3.7          # the walker's run ends past this (floor edge)
+ARENA_HALF = float(os.environ.get("ARENA_HALF", "16"))  # 32 x 32 m arena closed by solid walls
+WALL_GAP = .4            # the rider's centre stays at least this far from a wall (stilts and arms reach out)
+SAFE_HALF = ARENA_HALF - .6   # the runner and the starts stay inside this
 GOAL_RADIUS = .3
 TURN_STEP = .3           # the turn command may change at most this much per cycle (fast reversals made it fall)
+TURN_STEP_FAST = .15     # ... and only half that near top speed
+SPEED_STEP = .2          # forward speed may rise or drop at most this much per cycle (sudden braking or launching fell)
 
 
-SPEED_STEP = .2          # forward speed may drop at most this much per cycle (sudden braking from full speed fell)
+def fast(speed):
+    """0 at 0.3 m/s and below, 1 at 0.6 m/s."""
+    return ((speed - .3) / .3).clamp(0., 1.)
 
 
 def limit_turn_change(cmd, prev):
     """prev: (n, 2) previous (speed, turn) actually sent."""
-    turn = prev[:, 1] + (cmd[:, 1] - prev[:, 1]).clamp(-TURN_STEP, TURN_STEP)
+    step = TURN_STEP - (TURN_STEP - TURN_STEP_FAST) * fast(prev[:, 0])
+    turn = prev[:, 1] + torch.maximum(torch.minimum(cmd[:, 1] - prev[:, 1], step), -step)
     floor = torch.where(prev[:, 0] > 0., prev[:, 0] - SPEED_STEP, torch.full_like(prev[:, 0], -1.))
-    speed = torch.maximum(cmd[:, 0], floor)
+    ceiling = prev[:, 0].clamp_min(0.) + SPEED_STEP
+    speed = torch.minimum(torch.maximum(cmd[:, 0], floor), ceiling)
     return torch.stack([speed, turn], dim=-1)
 EPISODE_CYCLES = 38      # ~30 s
 OBS_DIM = 11
@@ -82,10 +88,11 @@ def obs_from(state, goal, goal_vel, last_cmd):
     c, s = torch.cos(h), torch.sin(h)
     gvx = c * goal_vel[:, 0] + s * goal_vel[:, 1]
     gvy = -s * goal_vel[:, 0] + c * goal_vel[:, 1]
-    # Distance to the nearest floor edge along the heading, so it learns to keep off the edge later.
-    return torch.stack([dist / 4., torch.sin(bearing), torch.cos(bearing), v / .7, w / TURN_LIMIT,
-                        last_cmd[:, 0], last_cmd[:, 1], gvx / .7, gvy / .7,
-                        (EDGE_HALF - x.abs()) / 4., (EDGE_HALF - y.abs()) / 4.], dim=-1)
+    # Distance to the walls (information only: being near a wall costs nothing). Saturates 4 m out.
+    wall_x = ((ARENA_HALF - WALL_GAP - x.abs()) / 4.).clamp(max=1.)
+    wall_y = ((ARENA_HALF - WALL_GAP - y.abs()) / 4.).clamp(max=1.)
+    return torch.stack([(dist / 4.).clamp(max=3.), torch.sin(bearing), torch.cos(bearing), v / .7, w / TURN_LIMIT,
+                        last_cmd[:, 0], last_cmd[:, 1], gvx / .7, gvy / .7, wall_x, wall_y], dim=-1)
 
 
 def scale_action(raw):
@@ -93,9 +100,9 @@ def scale_action(raw):
     a = torch.tanh(raw)
     lo, hi = SPEED_RANGE
     speed = lo + (a[:, 0] + 1) * .5 * (hi - lo)
-    # Fast turns only at moderate speed: above 0.3 m/s the turn limit shrinks, to half at 0.7 m/s
+    # Fast turns only at moderate speed: above 0.3 m/s the turn limit shrinks, to a quarter (0.15 rad/s) at 0.6 m/s
     # (full-speed sharp turns and quick left-right swings were what made the walker fall).
-    turn_max = TURN_LIMIT * (1. - .5 * ((speed - .3) / .4).clamp(0., 1.))
+    turn_max = TURN_LIMIT * (1. - .75 * fast(speed))
     # Backing up: sharp turns only near standstill, half the limit at -0.15 m/s and below.
     turn_max = turn_max * (1. - .5 * (-speed / .15).clamp(0., 1.))
     return torch.stack([speed, a[:, 1] * turn_max], dim=-1), a
@@ -124,12 +131,12 @@ class StandIn:
         k = int(m.sum())
         if k == 0:
             return
-        start = (2 * self.rand(k, 2) - 1) * (SAFE_HALF - .3)
+        start = (2 * self.rand(k, 2) - 1) * (SAFE_HALF - .5)
         head = (2 * self.rand(k) - 1) * math.pi
         goal = torch.empty(k, 2, device=self.dev)
         todo = torch.ones(k, dtype=torch.bool, device=self.dev)
         for _ in range(20):
-            r = 1. + 2.5 * self.rand(k)
+            r = 1. + (4. if self.moving else 2.5) * self.rand(k)
             ang = (2 * self.rand(k) - 1) * math.pi
             cand = start + torch.stack([r * torch.cos(ang), r * torch.sin(ang)], -1)
             ok = todo & (cand.abs() <= SAFE_HALF).all(-1)
@@ -186,6 +193,8 @@ class StandIn:
         s[:, 0] += v_avg * torch.cos(h_mid) * CYCLE_S
         s[:, 1] += v_avg * torch.sin(h_mid) * CYCLE_S
         s[:, 2] = torch.atan2(torch.sin(s[:, 2] + w_avg * CYCLE_S), torch.cos(s[:, 2] + w_avg * CYCLE_S))
+        # Solid walls: the rider is stopped by them (no penalty, no ending).
+        s[:, :2] = s[:, :2].clamp(-(ARENA_HALF - WALL_GAP), ARENA_HALF - WALL_GAP)
         s[:, 3], s[:, 4] = v_new, w_new
         if self.moving:
             self.goal, self.goal_vel = move_runner(
@@ -196,11 +205,11 @@ class StandIn:
         bear1 = torch.atan2(self.goal[:, 1] - s[:, 1], self.goal[:, 0] - s[:, 0]) - s[:, 2]
         bear1 = torch.atan2(torch.sin(bear1), torch.cos(bear1)).abs()
         reached = dist1 < GOAL_RADIUS
-        off = (s[:, :2].abs() > EDGE_HALF).any(-1)
+        off = torch.zeros_like(reached)   # walls now: nobody leaves the arena
         timeout = self.t >= EPISODE_CYCLES
         change = ((cmd_unit - self.last_cmd) ** 2).sum(-1)
         reward = (2. * (dist0 - dist1) + .3 * (bear0 - bear1) - .05 - .06 * change
-                  + 5. * reached.float() - 10. * off.float())
+                  + 5. * reached.float())
         self.last_cmd = cmd_unit.detach().clone()
         done = reached | off | timeout
         info = dict(reached=reached, off=off, timeout=timeout & ~reached & ~off, t=self.t.clone())

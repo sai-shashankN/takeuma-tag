@@ -9,20 +9,26 @@ import math
 from multiprocessing import Pool
 from pathlib import Path
 
+import os
+
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
+# The tag arena: the same rider in a 32 x 32 m floor closed by walls.
+os.environ.setdefault("TAKEUMA_MODEL", str(HERE.parents[1] / "takeuma_v4.2-arena.xml"))
+from nav_train import SAFE_HALF  # noqa: E402
 
 
-def cases(n, seed=123):
+def cases(n, seed=123, far=3.5):
+    """Starts anywhere in the arena (walls included in the picture), goals 1 m to `far` away."""
     rng = np.random.default_rng(seed)
     out = []
     while len(out) < n:
-        start = rng.uniform(-2.8, 2.8, 2)
+        start = rng.uniform(-(SAFE_HALF - .5), SAFE_HALF - .5, 2)
         head = rng.uniform(-math.pi, math.pi)
-        r, ang = rng.uniform(1., 3.5), rng.uniform(-math.pi, math.pi)
+        r, ang = rng.uniform(1., far), rng.uniform(-math.pi, math.pi)
         goal = start + r * np.array([math.cos(ang), math.sin(ang)])
-        if np.all(np.abs(goal) <= 3.3):
+        if np.all(np.abs(goal) <= SAFE_HALF):
             out.append((start.tolist(), head, goal.tolist()))
     return out
 
@@ -35,7 +41,7 @@ def runner_setup(n, seed=321):
 
 
 def run_case(args):
-    k, (start, head, goal), nav_path, walker_ckpt, runner = args
+    k, (start, head, goal), nav_path, walker_ckpt, runner, sd = args
     import torch
     torch.set_num_threads(1)
     from nav_train import ActorCritic, CYCLE_S, EPISODE_CYCLES, GOAL_RADIUS, obs_from, scale_action, limit_turn_change
@@ -43,14 +49,14 @@ def run_case(args):
     saved = torch.load(nav_path, map_location="cpu", weights_only=True)
     net = ActorCritic()
     net.actor.load_state_dict(saved["actor"])
-    walker = Walker(walker_ckpt, start_xy=start, start_heading=head, pushes=True, seed=k) if walker_ckpt \
-        else Walker(start_xy=start, start_heading=head, pushes=True, seed=k)
+    walker = Walker(walker_ckpt, start_xy=start, start_heading=head, pushes=True, seed=k + sd) if walker_ckpt \
+        else Walker(start_xy=start, start_heading=head, pushes=True, seed=k + sd)
     from nav_train import move_runner
     goal_t = torch.tensor([goal], dtype=torch.float32)
     mode, rspd, rang = runner if runner else (0, 0., 0.)
     mode_t = torch.tensor([mode])
     vel_t = torch.tensor([[rspd * math.cos(rang), rspd * math.sin(rang)]], dtype=torch.float32)
-    rg = torch.Generator().manual_seed(1000 + k)
+    rg = torch.Generator().manual_seed(1000 + k + sd)
     runner_path = [tuple(goal)]
     last = torch.zeros(1, 2)
     path, v_meas, w_meas = [walker.pose()], 0., 0.
@@ -102,14 +108,15 @@ def run_case(args):
 
 def plot(rows, out):
     from PIL import Image, ImageDraw
+    from nav_train import ARENA_HALF
     S, pad = 640, 20
-    scale = (S - 2 * pad) / 8.
+    scale = (S - 2 * pad) / (2 * ARENA_HALF)
 
     def px(x, y):
-        return pad + (x + 4) * scale, S - (pad + (y + 4) * scale)
+        return pad + (x + ARENA_HALF) * scale, S - (pad + (y + ARENA_HALF) * scale)
     img = Image.new("RGB", (S, S), "white")
     d = ImageDraw.Draw(img)
-    d.rectangle([px(-4, 4), px(4, -4)], outline="#888")
+    d.rectangle([px(-ARENA_HALF, ARENA_HALF), px(ARENA_HALF, -ARENA_HALF)], outline="#a76", width=3)
     colors = {"reached": "#2a7", "fell": "#d33", "timeout": "#e90", "floor_edge": "#a5c"}
     for r in rows:
         pts = [px(p[0], p[1]) for p in r["path"]]
@@ -138,18 +145,22 @@ def main():
     p.add_argument("--checkpoint", default=None)
     p.add_argument("--cases", type=int, default=16)
     p.add_argument("--moving", action="store_true", help="stage 2: the goal is a scripted runner")
+    p.add_argument("--seed", type=int, default=0, help="offset for all case seeds (0 = the standard test)")
+    p.add_argument("--out", default=None, help="folder for results (default: next to the navigator)")
     a = p.parse_args()
     nav = Path(a.navigator).resolve()
-    with Pool(min(a.cases, 16)) as pool:
-        res = pool.map(run_case, [(k, c, str(nav), a.checkpoint, rn) for (k, c), rn in
-                                       zip(enumerate(cases(a.cases)), runner_setup(a.cases) if a.moving
+    out = Path(a.out).resolve() if a.out else nav.parent
+    out.mkdir(parents=True, exist_ok=True)
+    with Pool(min(a.cases, 30)) as pool:
+        res = pool.map(run_case, [(k, c, str(nav), a.checkpoint, rn, a.seed) for (k, c), rn in
+                                       zip(enumerate(cases(a.cases, seed=123 + a.seed, far=5. if a.moving else 3.5)), runner_setup(a.cases, seed=321 + a.seed) if a.moving
                                            else [None] * a.cases)])
     rows = [r for r, _ in res]
     for r, q in res:
         if len(q):
-            np.savez_compressed(nav.parent / f"case-{r['case']}.qpos.npz", qpos=q,
+            np.savez_compressed(out / f"case-{r['case']}.qpos.npz", qpos=q,
                                 t=np.arange(len(q)) * .002 * 10)
-    plot(rows, nav.parent / "paths.png")
+    plot(rows, out / "paths.png")
     summary = dict(reached=sum(r["result"] == "reached" for r in rows), cases=len(rows),
                    fell=sum(r["result"] == "fell" for r in rows),
                    timeout=sum(r["result"] == "timeout" for r in rows),
@@ -157,7 +168,7 @@ def main():
                    mean_time_reached_s=float(np.mean([r["time_s"] for r in rows if r["result"] == "reached"] or [0])),
                    mean_path_over_straight=float(np.mean([r["path_m"] / r["straight_line_m"] for r in rows
                                                           if r["result"] == "reached"] or [0])))
-    (nav.parent / "eval.json").write_text(json.dumps(dict(summary=summary, cases=[{k: v for k, v in r.items()
+    (out / "eval.json").write_text(json.dumps(dict(summary=summary, cases=[{k: v for k, v in r.items()
                                                                                if k not in ("path", "runner_path")} for r in rows]),
                                                      indent=1))
     print(json.dumps(summary, indent=1))

@@ -134,3 +134,6 @@ rig/walking/step-v3.3/ppo-v12f-strict/
 !/rig/walking/tag/runs/nav3/eval.json
 !/rig/walking/tag/runs/chase3/navigator.pt
 !/rig/walking/tag/runs/chase3/eval.json
+!/rig/walking/tag/runs/chase6/navigator.pt
+!/rig/walking/tag/runs/big-chase6/eval.json
+!/rig/walking/tag/runs/runner3/navigator.pt
