@@ -3,6 +3,8 @@
 A MuJoCo rider on two hand-held Japanese takeuma (bamboo stilts), learning to stand, lift a pole, step, walk, steer,
 and eventually play tag. The stilts have point tips and no ankle, so every step is a controlled fall onto a pole.
 
+Started June 2026; this repository was published in December 2026.
+
 <table><tr>
 <td><img src="docs/media/13-chase.gif" width="400" alt="Chasing a fleeing target"></td>
 <td><img src="docs/media/14-chase-topdown.gif" width="400" alt="The same chase from above"></td>

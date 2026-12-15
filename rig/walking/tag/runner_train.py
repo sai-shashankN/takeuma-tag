@@ -42,6 +42,8 @@ def chaser_step(goal, c_head, c_speed, c_top, c_lead, me_xy, me_head, me_v):
     return (goal + vel * CYCLE_S).clamp(-lim, lim), vel, c_head, c_speed
 
 
+WALL_CRASH_SPEED = .15   # m/s into a wall: on the real walker, walking into a wall at speed is a fall (runner4: 160 of
+                         # 164 falls were within 0.5 m of a wall). Being near a wall still costs nothing.
 CRUISE = .45      # m/s: above this the walker gets risky if held for long (runner2 held 0.57 m/s and fell in half its games)
 
 
@@ -86,19 +88,25 @@ class RunnerSchool(StandIn):
         s[:, 0] += v_avg * torch.cos(h_mid) * CYCLE_S
         s[:, 1] += v_avg * torch.sin(h_mid) * CYCLE_S
         s[:, 2] = torch.atan2(torch.sin(s[:, 2] + w_avg * CYCLE_S), torch.cos(s[:, 2] + w_avg * CYCLE_S))
-        s[:, :2] = s[:, :2].clamp(-(ARENA_HALF - WALL_GAP), ARENA_HALF - WALL_GAP)
+        lim = ARENA_HALF - WALL_GAP
+        into = ((s[:, 0].abs() > lim) & (s[:, 0] * torch.cos(s[:, 2]) * v_avg > 0) |
+                (s[:, 1].abs() > lim) & (s[:, 1] * torch.sin(s[:, 2]) * v_avg > 0))
+        crashed = into & (v_avg.abs() > WALL_CRASH_SPEED)
+        s[:, :2] = s[:, :2].clamp(-lim, lim)
         s[:, 3], s[:, 4] = v_new, w_new
         self.goal, self.goal_vel, self.c_head, self.c_speed = chaser_step(
             self.goal, self.c_head, self.c_speed, self.c_top, self.c_lead, s[:, :2], s[:, 2], s[:, 3])
         self.t += 1
         dist1 = torch.linalg.norm(self.goal - s[:, :2], dim=-1)
-        caught = dist1 < CATCH_RADIUS
-        escaped = (self.t >= EPISODE_CYCLES) & ~caught
+        caught = (dist1 < CATCH_RADIUS) & ~crashed
+        escaped = (self.t >= EPISODE_CYCLES) & ~caught & ~crashed
         change = ((cmd_unit - self.last_cmd) ** 2).sum(-1)
-        reward = runner_reward(dist0, dist1, change, caught, escaped, cmd[:, 0])
+        reward = torch.where(crashed, torch.full_like(dist0, -10.),
+                             runner_reward(dist0, dist1, change, caught, escaped, cmd[:, 0]))
         self.last_cmd = cmd_unit.detach().clone()
-        done = caught | escaped
-        info = dict(reached=escaped, off=caught, timeout=torch.zeros_like(caught), t=self.t.clone())
+        done = caught | escaped | crashed
+        # "timeout" slot = crashed into a wall (counts as a fall)
+        info = dict(reached=escaped, off=caught, timeout=crashed, t=self.t.clone())
         return reward, done, info
 
 
