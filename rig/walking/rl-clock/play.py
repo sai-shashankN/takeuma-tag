@@ -217,8 +217,11 @@ class CpuWorld:
             if self.m4:
                 offset = np.abs(d.xpos[r.rider, :2] - r.floor_xy)
                 tips = np.abs(d.geom_xpos[r.tips, :2] - r.floor_xy)
-                self.floor_end = not r.walled and bool(np.any(offset > r.floor_half_size - .2)
-                                                       or np.any(tips > r.floor_half_size))
+                if r.walled and env.WALL_END_M > 0:
+                    self.floor_end = bool(np.any(offset > r.floor_half_size - env.WALL_END_M))
+                else:
+                    self.floor_end = not r.walled and bool(np.any(offset > r.floor_half_size - .2)
+                                                           or np.any(tips > r.floor_half_size))
             else:
                 self.floor_end = bool(d.xpos[r.rider, 0] > M3_EDGE_X)
             cycle_steps = round(PERIOD_S / POLICY_DT)

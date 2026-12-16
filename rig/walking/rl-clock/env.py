@@ -88,7 +88,8 @@ RHYTHM_RATE_LIMITS = (.7, 1.6)                                 # cycle 0.5-1.14 
 # step length); the walker's own rhythm action adjusts around it.
 RHYTHM_PRIOR_MPS = float(os.environ.get("RHYTHM_PRIOR_MPS", ".7"))
 SPEED_CAP_MAX = float(os.environ.get("SPEED_CAP_MAX", "1.1"))
-GENTLE_TURN = .3
+WALL_END_M = float(os.environ.get("WALL_END_M", "0"))  # arena only: end runs this close to a wall
+GENTLE_TURN = float(os.environ.get("GENTLE_TURN", ".45"))  # lower half of the trained 0.3-0.6 rad/s walking turns
 RHYTHM_ACTION_RATE = .05      # cost on changing the rhythm action from one step to the next
 
 
@@ -111,7 +112,7 @@ class SpeedCap:
     Measured on commands within GATE_BAND of the cap, and (for tracking) only once a command has been held for 1 s.
     Each window (`samples` settled rider-steps at the cap) the cap may rise by `step`, after two passing windows in a
     row and not before `hold_windows` windows, if all hold:
-      - at the cap: mean |speed error| < track_mps and mean shortfall < .05 m/s;
+      - at the cap: mean |speed error| <= max(track_mps, 1.15 x ordinary forward error + .01), shortfall < .05 m/s;
       - at the cap: falls <= 1.25 x ordinary forward walking + 0.002/s;
       - turning at the cap (enough samples each way) about as accurate as turning at ordinary speeds;
       - vs the first window (the starting walker): falls, ordinary turning and stop/backward not clearly worse.
@@ -119,12 +120,17 @@ class SpeedCap:
 
     GATE_BAND = .03
     KEYS = ("band_n", "band_err", "band_short", "band_live", "band_falls", "fwd_live", "fwd_falls", "all_live",
-            "all_falls", "bt_left", "bt_right", "bt_err", "turn_n", "turn_err", "slow_n", "slow_err")
+            "all_falls", "bt_left", "bt_right", "bt_err", "turn_n", "turn_err", "slow_n", "slow_err", "fwd_n", "fwd_err")
 
     def __init__(self, device, samples=float(os.environ.get("SPEED_CAP_SAMPLES", "3e5")), step=.05,
                  track_mps=float(os.environ.get("SPEED_CAP_TRACK", ".07")),
                  hold_windows=int(os.environ.get("SPEED_CAP_HOLD", "3")), min_turn=float(os.environ.get("SPEED_CAP_MIN_TURN", "1e4"))):
+        global M3_COMMAND_SPAN
         self.start = self.cap = M3_COMMAND_MIN + M3_COMMAND_SPAN
+        # Resuming a run: carry on from the top speed it had already reached (the start stays the floor).
+        if os.environ.get("SPEED_CAP_START"):
+            self.cap = float(os.environ["SPEED_CAP_START"])
+            M3_COMMAND_SPAN = self.cap - M3_COMMAND_MIN
         self.samples, self.step, self.track, self.hold, self.min_turn = samples, step, track_mps, hold_windows, min_turn
         self.acc = torch.zeros(len(self.KEYS), device=device)
         self.baseline = None
@@ -153,9 +159,11 @@ class SpeedCap:
             turn = (z, z, z, z, z)
         slow = (~forward).float() * ok
         fwd = (~band & forward).float()
+        fwd_ok = fwd * ok
         self.acc += torch.stack((
             bt.sum(), (err * bt).sum(), ((command - speed) * bt).sum(), (band.float() * live).sum(), (band.float() * f).sum(),
-            (fwd * live).sum(), (fwd * f).sum(), live.sum(), f.sum(), *turn, slow.sum(), (err * slow).sum()))
+            (fwd * live).sum(), (fwd * f).sum(), live.sum(), f.sum(), *turn, slow.sum(), (err * slow).sum(),
+            fwd_ok.sum(), (err * fwd_ok).sum()))
 
     def maybe_update(self):
         """Called once per training iteration (keeps GPU syncs out of the step loop)."""
@@ -171,7 +179,8 @@ class SpeedCap:
                     all_falls_s=rate("all_falls", "all_live"),
                     band_turn_err=a["bt_err"] / max(a["bt_left"] + a["bt_right"], 1.),
                     band_turn_samples=min(a["bt_left"], a["bt_right"]),
-                    turn_err=per("turn_err", "turn_n"), slow_err=per("slow_err", "slow_n"))
+                    turn_err=per("turn_err", "turn_n"), slow_err=per("slow_err", "slow_n"),
+                    fwd_err=per("fwd_err", "fwd_n"))
 
     def update(self):
         st = self.stats()
@@ -181,7 +190,7 @@ class SpeedCap:
         b = self.baseline
         allowed = 1.25 * st["fwd_falls_s"] + .002
         checks = dict(
-            speed_at_cap=st["band_err"] < self.track and st["band_short"] < .05,
+            speed_at_cap=st["band_err"] <= max(self.track, 1.15 * st["fwd_err"] + .01) and st["band_short"] < .05,
             falls_at_cap=st["band_falls_s"] <= allowed,
             turning_at_cap=st["band_turn_samples"] >= self.min_turn
             and st["band_turn_err"] <= 1.25 * max(st["turn_err"], .05) + .02,
@@ -193,7 +202,7 @@ class SpeedCap:
         old = self.cap
         if passed and self.passes >= 2 and self.windows > self.hold and old + self.step <= SPEED_CAP_MAX + 1e-6:
             self.cap, self.passes = old + self.step, 0
-        elif st["band_falls_s"] > 2 * allowed or st["band_err"] > 2 * self.track:
+        elif st["band_falls_s"] > 2 * allowed or st["band_err"] > 2 * max(self.track, st["fwd_err"]):
             self.cap, self.passes = max(self.start, old - self.step), 0
         global M3_COMMAND_SPAN
         M3_COMMAND_SPAN = self.cap - M3_COMMAND_MIN
@@ -1076,7 +1085,13 @@ class ClockEnv(VecEnv):
                 edge |= ((tips[..., :2] - self.floor_xy).abs() > self.floor_limits).any(dim=(1, 2))
             else:
                 edge = xy[:, 0] > M3_EDGE_X
-            floor_end = edge & (cause == 0) & (not self.rig.walled)
+            if self.rig.walled and WALL_END_M > 0 and self.m4:
+                # Arena: end the run (like the floor's edge) before the rider reaches a wall, so fast straight runs
+                # aren't spent standing against it.
+                edge = ((xy - self.floor_xy).abs() > self.floor_limits - WALL_END_M).any(dim=-1)
+                floor_end = edge & (cause == 0)
+            else:
+                floor_end = edge & (cause == 0) & (not self.rig.walled)
             timeout &= ~floor_end
             done |= floor_end
         if self.metrics is not None:

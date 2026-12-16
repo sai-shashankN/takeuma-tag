@@ -16,11 +16,11 @@ Above: the rider (green) catches a fleeing runner (red, 0.33 m/s).</p>
 | Current walker | |
 |---|---|
 | Falls in 10 runs of 20 s, with random shoves | **0** |
-| Moves | forward up to 0.6 m/s, stop, step backward, pivot on the spot, turn while walking |
+| Moves | forward up to 1.45 m/s (its own limit), stop, step backward, pivot on the spot, turn while walking |
 | Turn command → actual turn (rad/s) | pivot ±0.6 → +0.51 / −0.55, walking ±0.5 → +0.54 / −0.57 |
 | Torso lean | about upright (−1°) |
 | Stance width (stilt tips, sideways) | 30 cm |
-| Gait | alternating steps on a clock, both stilts passing each other |
+| Gait | alternating steps at a rate it picks itself (0.52 s per cycle at top speed), both stilts passing each other |
 
 | Chasing (full physics, with shoves, 32 × 32 m walled arena) | |
 |---|---|
@@ -287,19 +287,45 @@ it) wins 141 games and the trained runner only 98. The chaser gets feedback on e
 mostly learns from "escaped or not" at the end, so the chaser pulls ahead and the runner drifts. The run was stopped
 early; the best runner and the trained chaser are kept.
 
-**Next on the walker: its own rhythm.** The walker steps on a fixed clock, so the only way to go faster was longer
-steps, and long steps tip the rider back. Real riders mostly step faster. The walker now gets to speed its stepping clock
-up or slow it down, and finds its own top speed: the fastest commands rise only while it tracks them, doesn't fall
-more, and still turns, stops and walks backward as well as before. In training now.
+### Phase 12: its own rhythm, and its own top speed
+
+<p align="center"><img src="docs/media/17-top-speed.gif" width="340" alt="The walker at its top speed"></p>
+
+The walker used to step on a fixed clock, so the only way to go faster was longer steps, and long steps tip the rider
+back. Real riders mostly step faster. So the walker now sets its own stepping rate, and nobody sets its top speed.
+The fastest command only goes up while, at that speed, it still tracks the command, doesn't fall more, and still
+turns; and while stopping, walking backward and turning in general don't get worse. If falls or error double, it
+drops back. It trained in a 64 × 64 m walled arena so fast runs had room.
+
+| Top speed it allowed itself | rounds of training |
+|---|---|
+| 0.7 → 0.8 m/s | first stretch, small floor |
+| 0.8 → 1.1 m/s | 32 × 32 m arena |
+| 1.1 → 1.45 m/s | 64 × 64 m arena, no ceiling |
+| stays at **1.45 m/s** | for the last ~6,400 rounds: it can't track faster commands closely enough |
+
+| At the end | |
+|---|---|
+| Command 1.45 m/s, straight / turning | 1.37 / 1.39 m/s, no falls |
+| Command 0.4 m/s, straight / turning | 0.43 / 0.43 m/s |
+| Stop, step backward, pivot both ways | clean, no falls |
+| Step cycle | 0.52 s at top speed, about 0.6 s at walking pace (was a fixed 0.8 s) |
+| Falls in training | about 3 % of runs (wider speed range than before) |
+
+**Setback:** for a while the top speed wouldn't move at all. The check compared tracking at top speed with a fixed
+number the walker never met even at ordinary speeds, and the "turning at top speed" test only counted turns gentler
+than any the walker actually made, so it had no samples. Both now compare the walker with itself. Then the small floor
+ended most fast runs early, so training moved to the walled arenas, where a run ends 2 m before a wall.
+
+This is where the prototype ends: a walker with its own step rhythm and a top speed it found itself.
 
 ## Next
 
-1. Finish the walker's own rhythm and top speed.
-2. Let the navigators learn their own braking points on the new walker (slow down for a sharp turn, speed up out of
+1. Let the navigators learn their own braking points on the new walker (slow down for a sharp turn, speed up out of
    it) instead of fixed limits.
-3. Fix the runner's drift in self-play: more games against the starting chasers, and a cost for turns that don't gain
+2. Fix the runner's drift in self-play: more games against the starting chasers, and a cost for turns that don't gain
    distance.
-4. Later: obstacles and a maze to play in, then terrain (slopes, sand, mud).
+3. Later: obstacles and a maze to play in, then terrain (slopes, sand, mud).
 
 ## Where things are
 
@@ -307,7 +333,8 @@ more, and still turns, stops and walks backward as well as before. In training n
 - **Tag (navigator and chase):** [`rig/walking/tag/`](rig/walking/tag/): stand-in fit, chaser and runner trainers
   (stand-in and full-physics GPU), two-rider self-play and matches, the GR2PO comparison, full-physics tests. Arenas:
   [`rig/takeuma_v4.2-arena.xml`](rig/takeuma_v4.2-arena.xml) (one rider),
-  [`rig/takeuma_v4.2-arena2.xml`](rig/takeuma_v4.2-arena2.xml) (two riders).
+  [`rig/takeuma_v4.2-arena2.xml`](rig/takeuma_v4.2-arena2.xml) (two riders),
+  [`rig/takeuma_v4.2-arena64.xml`](rig/takeuma_v4.2-arena64.xml) (64 × 64 m, walker top-speed training).
   Saved milestones with checkpoints, replays and scores: [`rig/walking/showcase/`](rig/walking/showcase/).
 - **Model:** [`rig/takeuma_v4.2.xml`](rig/takeuma_v4.2.xml); earlier phases and models in [`rig/`](rig/).
 - **README GIFs** are rendered from saved replays with [`rig/tools/render_gif.py`](rig/tools/render_gif.py) and
