@@ -1,0 +1,80 @@
+[
+  {
+    "name": "scratch-k12-kw40-s1",
+    "eval": "sweep-2--scratch-k12-kw40-s1--eval/eval.json",
+    "catch_rate": 0.6982421875,
+    "mean_time_to_catch_s": 9.264335664335665,
+    "fall_rate": 0.041015625,
+    "near_wall_falls": 7,
+    "open_falls": 35,
+    "mean_straight_speed_cmd": 1.3360342256355995,
+    "peak_lag": 1,
+    "anticipation_fraction": 0.5709436524100475,
+    "timeouts": 267
+  },
+  {
+    "name": "scratch-k12-kw40-s2",
+    "eval": "sweep-2--scratch-k12-kw40-s2--eval/eval.json",
+    "catch_rate": 0.7197265625,
+    "mean_time_to_catch_s": 9.431750339213027,
+    "fall_rate": 0.037109375,
+    "near_wall_falls": 5,
+    "open_falls": 33,
+    "mean_straight_speed_cmd": 1.274834058446997,
+    "peak_lag": 1,
+    "anticipation_fraction": 0.602757715036113,
+    "timeouts": 249
+  },
+  {
+    "name": "scratch-k12-kw40-s3",
+    "eval": "sweep-2--scratch-k12-kw40-s3--eval/eval.json",
+    "catch_rate": 0.75,
+    "mean_time_to_catch_s": 9.725000000000001,
+    "fall_rate": 0.0302734375,
+    "near_wall_falls": 5,
+    "open_falls": 26,
+    "mean_straight_speed_cmd": 1.2884575031255479,
+    "peak_lag": 1,
+    "anticipation_fraction": 0.5709010339734121,
+    "timeouts": 225
+  },
+  {
+    "name": "scratch-k30-kw80-s1",
+    "eval": "sweep-2--scratch-k30-kw80-s1--eval/eval.json",
+    "catch_rate": 0.703125,
+    "mean_time_to_catch_s": 9.955555555555557,
+    "fall_rate": 0.0341796875,
+    "near_wall_falls": 8,
+    "open_falls": 27,
+    "mean_straight_speed_cmd": 1.3631781878208444,
+    "peak_lag": 1,
+    "anticipation_fraction": 0.6218112244897959,
+    "timeouts": 269
+  },
+  {
+    "name": "scratch-k30-kw80-s2",
+    "eval": "sweep-2--scratch-k30-kw80-s2--eval/eval.json",
+    "catch_rate": 0.73046875,
+    "mean_time_to_catch_s": 9.948663101604279,
+    "fall_rate": 0.0263671875,
+    "near_wall_falls": 4,
+    "open_falls": 23,
+    "mean_straight_speed_cmd": 1.318489531740422,
+    "peak_lag": 1,
+    "anticipation_fraction": 0.6470588235294118,
+    "timeouts": 249
+  },
+  {
+    "name": "scratch-k30-kw80-s3",
+    "eval": "sweep-2--scratch-k30-kw80-s3--eval/eval.json",
+    "catch_rate": 0.71875,
+    "mean_time_to_catch_s": 9.821739130434782,
+    "fall_rate": 0.037109375,
+    "near_wall_falls": 9,
+    "open_falls": 29,
+    "mean_straight_speed_cmd": 1.3237825522626765,
+    "peak_lag": 1,
+    "anticipation_fraction": 0.6772068511198946,
+    "timeouts": 250
+  }
+]

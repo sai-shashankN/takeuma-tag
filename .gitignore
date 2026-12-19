@@ -139,3 +139,17 @@ rig/walking/step-v3.3/ppo-v12f-strict/
 !/rig/walking/tag/runs/runner3/navigator.pt
 /docs/map-drafts/
 /rig/walking/showcase/stage3/
+/rig/walking/braking/.warp-cache/
+*.tmp
+/rig/walking/showcase/brake-endless-*/
+/rig/walking/showcase/smoke-*/
+/rig/walking/braking/runs/*
+!/rig/walking/braking/runs/sweep-1/
+/rig/walking/braking/runs/sweep-1/*
+!/rig/walking/braking/runs/sweep-1/summary.json
+!/rig/walking/braking/runs/sweep-2/
+/rig/walking/braking/runs/sweep-2/*
+!/rig/walking/braking/runs/sweep-2/summary.json
+!/rig/walking/braking/runs/brake-endless-k12kw40/
+/rig/walking/braking/runs/brake-endless-k12kw40/*
+!/rig/walking/braking/runs/brake-endless-k12kw40/navigator-400.pt

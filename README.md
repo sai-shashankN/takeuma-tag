@@ -319,10 +319,48 @@ ended most fast runs early, so training moved to the walled arenas, where a run 
 
 This is where the prototype ends: a walker with its own step rhythm and a top speed it found itself.
 
+### Phase 13: braking points
+
+<p align="center"><img src="docs/media/18-braking-chase.gif" width="340" alt="The braking chaser catching a runner"></p>
+
+The chaser used to be held back by hand-set limits: a top speed, a cap on speeding up, and less turning at speed. They
+kept it upright but made it drive the same way into every corner. The limits now fade out early in training, and a
+fall costs more the faster and sharper it was turning, so the chaser has to learn for itself when to slow down. Before
+choosing the fall cost, I measured the walker's own fall risk on open floor: going fast in a straight line is nearly
+free, turning hard at 0.9 to 1.15 m/s is about four times riskier than slow walking, and right turns are riskier than
+left ones.
+
+| Chaser | Caught | Falls | Wall crashes | Straight speed |
+|---|---|---|---|---|
+| Old hand limits | 64 % | 8.0 % | 77 | 1.31 m/s |
+| Limits removed, started from the old chaser (8 variants) | 70 to 72 % | 3.5 to 5.5 % | 9 to 18 | 1.44 m/s |
+| Limits removed, trained from scratch (6 runs) | 70 to 75 % | 2.6 to 4.1 % | 4 to 9 | 1.28 to 1.36 m/s |
+
+Only the chasers trained from scratch learned braking points: they slow down one decision *before* a sharp turn and
+ease off step by step as turns get sharper (about 1.15 m/s almost straight down to 0.74 m/s in the sharpest turns).
+The ones started from the old chaser kept its habit of running nearly flat out until the turn and braking during it.
+Every from-scratch run did this, so it isn't a lucky seed.
+
+**Setback:** about one chase in four still ended with no catch. Nearly all of those were the chaser getting within a
+metre of a fleeing runner and then circling it: both turned at the same top rate, so the faster chaser always ran the
+wider circle. On top of that, a catch only counted at 0.3 m and only at the end of each 0.8 s decision, so the chaser
+could run straight through the catch zone without it counting. A catch now counts at 0.5 m at any moment, which cuts
+those timeouts from 22 % to 10 % with the same chaser:
+
+| Catch rule (same chaser, same 1,024 test chases) | Caught | Timeouts | Time to catch |
+|---|---|---|---|
+| 0.3 m, checked every 0.8 s (old) | 74.9 % | 225 | 8.6 s |
+| 0.3 m, checked continuously | 81.4 % | 169 | 8.5 s |
+| 0.5 m, checked every 0.8 s | 86.5 % | 123 | 8.2 s |
+| 0.5 m, checked continuously (new) | 89.2 % | 102 | 8.0 s |
+
+The chaser can now also see how the runner has been turning, so it can learn to cut inside instead of circling. It is
+training on from here.
+
 ## Next
 
-1. Let the navigators learn their own braking points on the new walker (slow down for a sharp turn, speed up out of
-   it) instead of fixed limits.
+1. Keep training the braking chaser and check that it learns to cut inside a turning runner, then train the runner
+   the same way.
 2. Fix the runner's drift in self-play: more games against the starting chasers, and a cost for turns that don't gain
    distance.
 3. Later: obstacles and a maze to play in, then terrain (slopes, sand, mud).
@@ -336,6 +374,9 @@ This is where the prototype ends: a walker with its own step rhythm and a top sp
   [`rig/takeuma_v4.2-arena2.xml`](rig/takeuma_v4.2-arena2.xml) (two riders),
   [`rig/takeuma_v4.2-arena64.xml`](rig/takeuma_v4.2-arena64.xml) (64 × 64 m, walker top-speed training).
   Saved milestones with checkpoints, replays and scores: [`rig/walking/showcase/`](rig/walking/showcase/).
+- **Braking chaser:** [`rig/walking/braking/`](rig/walking/braking/): chaser trainer without hand limits, fall-risk
+  measurement, tests (braking, falls by cause, catch rules), setup comparisons, a snapshot watcher and a chase GIF
+  renderer.
 - **Model:** [`rig/takeuma_v4.2.xml`](rig/takeuma_v4.2.xml); earlier phases and models in [`rig/`](rig/).
 - **README GIFs** are rendered from saved replays with [`rig/tools/render_gif.py`](rig/tools/render_gif.py) and
   [`rig/tools/shrink_gif.py`](rig/tools/shrink_gif.py).

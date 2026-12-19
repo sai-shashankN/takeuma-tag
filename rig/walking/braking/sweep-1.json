@@ -1,0 +1,123 @@
+[
+  {
+    "name": "old-limits",
+    "limits": "old",
+    "anneal_frac": 0.3,
+    "iters": 150,
+    "envs": 4096,
+    "cycles": 8,
+    "fall_f0": 20,
+    "tilt_obs": "none",
+    "fall_k": 30,
+    "fall_kw": 0
+  },
+  {
+    "name": "k12-kw0",
+    "limits": "anneal",
+    "anneal_frac": 0.3,
+    "iters": 150,
+    "envs": 4096,
+    "cycles": 8,
+    "fall_f0": 20,
+    "tilt_obs": "none",
+    "fall_k": 12,
+    "fall_kw": 0
+  },
+  {
+    "name": "k12-kw20",
+    "limits": "anneal",
+    "anneal_frac": 0.3,
+    "iters": 150,
+    "envs": 4096,
+    "cycles": 8,
+    "fall_f0": 20,
+    "tilt_obs": "none",
+    "fall_k": 12,
+    "fall_kw": 20
+  },
+  {
+    "name": "k12-kw40",
+    "limits": "anneal",
+    "anneal_frac": 0.3,
+    "iters": 150,
+    "envs": 4096,
+    "cycles": 8,
+    "fall_f0": 20,
+    "tilt_obs": "none",
+    "fall_k": 12,
+    "fall_kw": 40
+  },
+  {
+    "name": "k0-kw40",
+    "limits": "anneal",
+    "anneal_frac": 0.3,
+    "iters": 150,
+    "envs": 4096,
+    "cycles": 8,
+    "fall_f0": 20,
+    "tilt_obs": "none",
+    "fall_k": 0,
+    "fall_kw": 40
+  },
+  {
+    "name": "k12-kw80",
+    "limits": "anneal",
+    "anneal_frac": 0.3,
+    "iters": 150,
+    "envs": 4096,
+    "cycles": 8,
+    "fall_f0": 20,
+    "tilt_obs": "none",
+    "fall_k": 12,
+    "fall_kw": 80
+  },
+  {
+    "name": "k30-kw80",
+    "limits": "anneal",
+    "anneal_frac": 0.3,
+    "iters": 150,
+    "envs": 4096,
+    "cycles": 8,
+    "fall_f0": 20,
+    "tilt_obs": "none",
+    "fall_k": 30,
+    "fall_kw": 80
+  },
+  {
+    "name": "k12-kw40-tilt-critic",
+    "limits": "anneal",
+    "anneal_frac": 0.3,
+    "iters": 150,
+    "envs": 4096,
+    "cycles": 8,
+    "fall_f0": 20,
+    "tilt_obs": "critic",
+    "fall_k": 12,
+    "fall_kw": 40
+  },
+  {
+    "name": "k12-kw40-tilt-both",
+    "limits": "anneal",
+    "anneal_frac": 0.3,
+    "iters": 150,
+    "envs": 4096,
+    "cycles": 8,
+    "fall_f0": 20,
+    "tilt_obs": "both",
+    "fall_k": 12,
+    "fall_kw": 40
+  },
+  {
+    "name": "k12-kw40-scratch",
+    "limits": "anneal",
+    "anneal_frac": 0.3,
+    "iters": 150,
+    "envs": 4096,
+    "cycles": 8,
+    "fall_f0": 20,
+    "tilt_obs": "none",
+    "fall_k": 12,
+    "fall_kw": 40,
+    "init": "none"
+  }
+]
