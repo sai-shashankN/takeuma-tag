@@ -354,13 +354,33 @@ those timeouts from 22 % to 10 % with the same chaser:
 | 0.5 m, checked every 0.8 s | 86.5 % | 123 | 8.2 s |
 | 0.5 m, checked continuously (new) | 89.2 % | 102 | 8.0 s |
 
-The chaser can now also see how the runner has been turning, so it can learn to cut inside instead of circling. It is
-training on from here.
+The chaser can now also see how the runner has been turning, so it can learn to cut inside instead of circling.
+
+**Longer training.** Same 1,024 test chases, 0.5 m rule:
+
+| Round | Caught | Falls | Timeouts | Time to catch | Brakes before sharp turns | Straight speed |
+|---|---|---|---|---|---|---|
+| start | 89.2 % | 0.9 % | 102 | 8.0 s | 54 % | 1.29 m/s |
+| 1,000 | 92.4 % | 0.4 % | 74 | 8.1 s | 66 % | 1.40 m/s |
+| 2,000 | 93.3 % | 0.3 % | 66 | 8.0 s | 73 % | 1.39 m/s |
+
+It now runs nearly flat out on straights and brakes earlier into turns: the racing line.
+
+**Setback:** the gain did not come from seeing the runner turn. With those inputs switched off at test time the
+chaser scores almost the same (91.5 % vs 93.3 %), and under a strict 0.3 m rule it only improves from 81 % to about
+85 %. The circling is still there: when both turn as hard as they can at full speed, the chaser runs about 0.42 m
+outside the runner, which the 0.5 m rule sometimes counts as a catch.
+
+<p align="center"><img src="docs/media/19-circling.gif" width="260" alt="The chaser circling a fleeing runner"></p>
+
+So it is now training with a 0.4 m catch, which circling can never reach, to push it to slow down and cut inside.
+After 500 rounds nothing has moved yet (0.4 m: 89.1 % to 89.8 % caught; 0.3 m: 85.2 % to 85.6 %). If it stays flat,
+the next suspect is the runner: it turns as sharply at 1.2 m/s as the chaser can at any speed.
 
 ## Next
 
-1. Keep training the braking chaser and check that it learns to cut inside a turning runner, then train the runner
-   the same way.
+1. Get the braking chaser to cut inside a turning runner instead of circling it (tighter catch rule now; if that
+   fails, a runner that can't turn as sharply at speed), then train the runner the same way.
 2. Fix the runner's drift in self-play: more games against the starting chasers, and a cost for turns that don't gain
    distance.
 3. Later: obstacles and a maze to play in, then terrain (slopes, sand, mud).

@@ -153,3 +153,6 @@ rig/walking/step-v3.3/ppo-v12f-strict/
 !/rig/walking/braking/runs/brake-endless-k12kw40/
 /rig/walking/braking/runs/brake-endless-k12kw40/*
 !/rig/walking/braking/runs/brake-endless-k12kw40/navigator-400.pt
+!/rig/walking/braking/runs/brake-endless-v2/
+/rig/walking/braking/runs/brake-endless-v2/*
+!/rig/walking/braking/runs/brake-endless-v2/navigator-2000.pt
