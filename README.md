@@ -373,17 +373,86 @@ outside the runner, which the 0.5 m rule sometimes counts as a catch.
 
 <p align="center"><img src="docs/media/19-circling.gif" width="260" alt="The chaser circling a fleeing runner"></p>
 
-So it is now training with a 0.4 m catch, which circling can never reach, to push it to slow down and cut inside.
-After 500 rounds nothing has moved yet (0.4 m: 89.1 % to 89.8 % caught; 0.3 m: 85.2 % to 85.6 %). If it stays flat,
-the next suspect is the runner: it turns as sharply at 1.2 m/s as the chaser can at any speed.
+So I trained it with a 0.4 m catch, which circling can never reach, to push it to slow down and cut inside. Over
+1,161 rounds nothing moved (0.4 m: 89.1 % to 88.8 % caught; 0.3 m: 85.2 % to 85.4 %). The circling is geometry: a
+fleeing runner turns as sharply at 1.2 m/s as the chaser can at any speed, so the faster chaser can't get inside. I
+kept the 0.5 m chaser and left the runner as it is. It already has the harder job, watching the chaser and the
+surroundings at once, and I didn't want to weaken it to make the chaser look better.
+
+### Phase 14: the runner finds the hole
+
+<p align="center"><img src="docs/media/20-runner-circling.gif" width="300" alt="The runner circling the chaser"></p>
+
+Now the runner trains against the braking chaser, on the full physics. To keep it from beating one fixed opponent by a
+trick, it plays a pool of three chaser snapshots that pick slightly random moves, and it's tested on a snapshot it
+never trained against and on a plain scripted chaser that always heads straight for it. A fall always costs more than
+being caught, so falling on purpose never pays.
+
+| Runner (1,024 test chases each) | Escaped | Caught | Runner fell |
+|---|---|---|---|
+| Against the braking chaser | **99 %** | 0.5 % | 0.1 % |
+| Against a chaser it never trained with | 99 % | – | – |
+| Against a scripted straight-at-you chaser | 87 % | 4.7 % | (that chaser fell 7.8 %) |
+
+All three first training seeds got to 90 % or better within 200 rounds. **How:** it circles. 85 % of the time it's
+turning as hard as it can at about 1.3 m/s, well away from the walls, exactly the hole the chaser couldn't close. It's
+a real weakness in the chaser, not a scoring bug, and there's nothing more for the runner to learn in an empty box. So
+the next playground has walls in the middle.
+
+### Phase 15: the maze
+
+<table><tr>
+<td><img src="docs/media/21-maze-top.png" width="400" alt="The maze from above"></td>
+<td><img src="docs/media/22-maze-rider.png" width="400" alt="The maze at rider height"></td>
+</tr></table>
+
+A maze I laid out after the classic arcade one: 28 × 31 cells of 2 m (56 × 62 m), 1 m walls, 244 points on the paths,
+a box in the middle for the chaser with a door only the chaser can use, and the side tunnel wraps around to the other
+side. The riders' heads are at 1.9 m, so they can see each other over the walls but can't step over them. The game:
+the runner wins by collecting every point, the chaser wins by catching it first.
+
+The plan is staged: first the runner learns the maze alone with a few points, then the chaser joins, then the number
+of points grows to the full 244. Later, once both are at their best, the side that improves less gets more riders, and
+they learn to play as a team.
+
+**Setback: learning from nothing doesn't work in corridors.** In 2 m corridors, random steering hits a wall within
+about 8 s. After 36 rounds from scratch the runner took 0.03 points per game and had learned the only safe thing it
+could find: stand still.
+
+**The fix: a guide first.** A simple scripted guide follows the shortest path to the nearest point and slows down
+smoothly as the turn ahead gets sharper (I picked its speed and steering from a sweep of settings). On 10 points
+it finishes 93.9 % of games and falls in 6.1 %. The runner first copies the guide, including from spots the runner
+itself steered into, then practises on its own while the guide's pull fades out to nothing.
+
+**Setback:** the runner's value estimate learned nothing for 37 rounds, because it was learning at the same slow rate
+as the steering. It got its own, faster rate.
+
+Test games, no exploration noise, 512 each:
+
+| Runner | Points | Finished | Fell | Points per minute | Speed |
+|---|---|---|---|---|---|
+| Scripted guide | 10 | 93.9 % | 6.1 % | 2.50 | 0.61 m/s |
+| Round 250 | 10 | 0 % | 5.3 % | 0.78 | 0.23 m/s |
+| Round 500 | 10 | 11.9 % | 4.1 % | 1.33 | 0.33 m/s |
+| Round 750 | 10 | 96.9 % | 3.1 % | 1.79 | 0.42 m/s |
+| Round 1,000 | 10 | **97.5 %** | **2.5 %** | 1.88 | 0.44 m/s |
+| Round 1,625 (restarted at 20, now on 40) | 10 | 97.7 % | 2.3 % | 2.18 | 0.52 m/s |
+| Round 1,625 | 40 | 94.5 % | 5.5 % | 4.19 | 0.51 m/s |
+
+<p align="center"><img src="docs/media/23-maze-runner.gif" width="380" alt="The runner collecting points in the maze"><br>
+<sub>A 10-point test game, sped up 4×: the runner (dot at the bottom) walks the corridors to each point.</sub></p>
+
+By round 1,000 it finished more games and fell less than the guide it learned from, but more slowly. It then sat on 10
+points for hundreds of rounds, because the rule for moving up looked at practice games, where exploration noise keeps
+falls near 10 %. With that rule loosened, I restarted it at 20 points, and it moved up to 40 within 60 rounds.
 
 ## Next
 
-1. Get the braking chaser to cut inside a turning runner instead of circling it (tighter catch rule now; if that
-   fails, a runner that can't turn as sharply at speed), then train the runner the same way.
-2. Fix the runner's drift in self-play: more games against the starting chasers, and a cost for turns that don't gain
-   distance.
-3. Later: obstacles and a maze to play in, then terrain (slopes, sand, mud).
+1. Maze runner: grow from 40 points to the full 244, and get faster without falling more.
+2. Add the chaser to the maze: it starts in the box, both learn at once, against a pool of each other's older
+   versions so neither just learns one opponent.
+3. Then more riders on the weaker side and team play, the power-up points that swap the roles, and later terrain
+   (slopes, sand, mud).
 
 ## Where things are
 
@@ -397,6 +466,10 @@ the next suspect is the runner: it turns as sharply at 1.2 m/s as the chaser can
 - **Braking chaser:** [`rig/walking/braking/`](rig/walking/braking/): chaser trainer without hand limits, fall-risk
   measurement, tests (braking, falls by cause, catch rules), setup comparisons, a snapshot watcher and a chase GIF
   renderer.
+- **Runner and maze:** [`rig/walking/braking/`](rig/walking/braking/): runner trainer and tests against the braking
+  chaser; the maze game (paths, points, what the runner sees), its trainer with the guide and fading imitation, tests
+  and a GIF renderer. The maze itself: [`rig/maze/`](rig/maze/) (my layout and the script that builds
+  [`rig/takeuma_v4.2-maze.xml`](rig/takeuma_v4.2-maze.xml)).
 - **Model:** [`rig/takeuma_v4.2.xml`](rig/takeuma_v4.2.xml); earlier phases and models in [`rig/`](rig/).
 - **README GIFs** are rendered from saved replays with [`rig/tools/render_gif.py`](rig/tools/render_gif.py) and
   [`rig/tools/shrink_gif.py`](rig/tools/shrink_gif.py).

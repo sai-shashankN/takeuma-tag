@@ -218,8 +218,8 @@ class SpeedCap:
 
 
 class Rig:
-    def __init__(self):
-        self.model = mujoco.MjModel.from_xml_path(str(MODEL))
+    def __init__(self, model_path=None):
+        self.model = mujoco.MjModel.from_xml_path(str(MODEL if model_path is None else model_path))
         mount = json.loads((HERE.parent / "v4" / "mount-v4.2.json").read_text())
         if hashlib.sha256(BASE_MODEL.read_bytes()).hexdigest() != mount["model_sha256"]:
             raise ValueError("The mount pose was saved for a different rig")
@@ -717,6 +717,23 @@ def detect_fall(xpos: wp.array2d[wp.vec3], xmat: wp.array2d[wp.mat33], loads: wp
 
 
 @wp.kernel
+def record_rider_step(xpos: wp.array2d[wp.vec3], xmat: wp.array2d[wp.mat33],
+                      qvel: wp.array2d[float], cause: wp.array[int],
+                      rider: int, base: int, step: int, trace: wp.array3d[float]):
+    w = wp.tid()
+    xy = xpos[w, rider]
+    rotation = xmat[w, rider]
+    fx, fy = rotation[0, 0], rotation[1, 0]
+    norm_sq = fx * fx + fy * fy
+    # Same projected motion as heading_motion, at the step that reported the fall.
+    trace[step, w, 0] = xy[0]
+    trace[step, w, 1] = xy[1]
+    trace[step, w, 2] = (fx * qvel[w, base] + fy * qvel[w, base + 1]) / wp.max(wp.sqrt(norm_sq), 1e-12)
+    trace[step, w, 3] = (rotation[2, 1] * qvel[w, base + 4] + rotation[2, 2] * qvel[w, base + 5]) / wp.max(norm_sq, 1e-6)
+    trace[step, w, 4] = float(cause[w])
+
+
+@wp.kernel
 def record_phases(times: wp.array[float], xpos: wp.array2d[wp.vec3], loads: wp.array2d[float],
                   cause: wp.array[int], left: int, right: int, floor: float, left_r: float,
                   right_r: float, dt: float, period: float, contact_n: float, clearance_m: float,
@@ -743,11 +760,30 @@ def record_phases(times: wp.array[float], xpos: wp.array2d[wp.vec3], loads: wp.a
         moments[w, event, 2] += wp.cos(angle)
 
 
+@wp.kernel
+def record_qpos_step(qpos: wp.array2d[float], step: int, trace: wp.array3d[float]):
+    world, coordinate = wp.tid()
+    trace[step, world, coordinate] = qpos[world, coordinate]
+
+
+@wp.kernel
+def wrap_tunnel_step(qpos: wp.array2d[float], cause: wp.array[int], base: int,
+                     edge: float, south: float, north: float, wraps: wp.array2d[float]):
+    world = wp.tid()
+    x, y = qpos[world, base], qpos[world, base + 1]
+    if cause[world] == 0 and y > south and y <= north:
+        if x < -edge or x > edge:
+            shift = 2.0 * edge if x < -edge else -2.0 * edge
+            qpos[world, base] = x + shift
+            wraps[world, 0] += shift
+            wraps[world, 1] += 1.0
+
+
 class ClockEnv(VecEnv):
     """Batched Warp physics with torch observations, rewards and masked resets."""
 
     def __init__(self, num_envs, device, seed=0, log_iterations=False, *, m3=False, m4=False, m4b=False, m4c=False,
-                 step_through=False):
+                 step_through=False, trace_physics=False, trace_qpos=0, tunnel=None, model_path=None):
         # Keep generated kernels in this workspace by default.
         wp.config.kernel_cache_dir = os.environ.get("WARP_CACHE_PATH", str(HERE / "runs" / ".warp-cache"))
         wp.init()
@@ -762,7 +798,9 @@ class ClockEnv(VecEnv):
         m4 = m4 or m4b
         self.m3 = m3 = m3 or m4
         self.m4 = m4
-        self.rig = r = Rig()
+        self.rig = r = Rig(model_path)
+        self.tunnel = tunnel
+        self.base_qpos = int(r.model.joint("rider_base").qposadr[0]) if tunnel is not None else None
         self.observe = Observation(r, self.device)
         self.pole_ids = torch.as_tensor(r.poles, device=self.device)
         self.root_ids = torch.as_tensor(r.model.body_rootid[r.poles], dtype=torch.long, device=self.device)
@@ -830,6 +868,10 @@ class ClockEnv(VecEnv):
             self.cause = wp.zeros(num_envs, dtype=int)
             self.contact_state = wp.zeros((num_envs, 2), dtype=int)
             self.phase_moments = wp.zeros((num_envs, 4, 3), dtype=float)
+            self.rider_trace = wp.empty((DECIMATION, num_envs, 5), dtype=float) if trace_physics else None
+            self.qpos_trace = (wp.empty((DECIMATION, trace_qpos, r.model.nq), dtype=float)
+                               if trace_qpos else None)
+            self.tunnel_wraps = wp.zeros((num_envs, 2), dtype=float) if tunnel is not None else None
             self.graph = None
             mask = torch.ones(num_envs, dtype=torch.bool, device=self.device)
             initial = r.reset_sample(self.generator, num_envs, self.device, m3=m3)
@@ -928,7 +970,9 @@ class ClockEnv(VecEnv):
     def physics(self):
         d, r = self.data, self.rig
         self.cause.zero_()
-        for _ in range(DECIMATION):
+        for step in range(DECIMATION):
+            if self.qpos_trace is not None:
+                wp.launch(record_qpos_step, self.qpos_trace.shape[1:], inputs=[d.qpos, step, self.qpos_trace])
             mjw.step(self.model, d)
             # Cached contacts and pose describe the start of this physics step.
             self.contacts()
@@ -937,6 +981,14 @@ class ClockEnv(VecEnv):
                 r.minimum_height, TILT_COS, BACK_ANGLE, BACK_HOLD_ANGLE, HOLD_STEPS,
                 CONTACT_N, self.m4, self.travel_wp, self.dwell, self.cause,
             ])
+            if self.rider_trace is not None:
+                wp.launch(record_rider_step, self.num_envs, inputs=[
+                    d.xpos, d.xmat, d.qvel, self.cause, r.rider, r.base_dof, step, self.rider_trace,
+                ])
+            if self.tunnel is not None:
+                wp.launch(wrap_tunnel_step, self.num_envs, inputs=[
+                    d.qpos, self.cause, self.base_qpos, *self.tunnel, self.tunnel_wraps,
+                ])
             if self.metrics is not None:
                 wp.launch(record_phases, (self.num_envs, 2), inputs=[
                     d.time, d.geom_xpos, self.loads, self.cause, *r.tips, r.floor_z, *r.radii,

@@ -143,6 +143,7 @@
     const STEP = 1 / 120;
     const ROUND_SECONDS = 30;
     const RECOVERY_SECONDS = 2;
+    const GRACE_SECONDS = 1.5;
     const STUMBLE_LIMIT = 0.86;
 
     const arenas = {
@@ -174,7 +175,7 @@
     };
 
     function makeRider(x, y, heading, color) {
-      return { x, y, vx: 0, vy: 0, heading, color, tilt: 0, tiltRate: 0, down: 0, falls: 0, stride: 0, tagged: false };
+      return { x, y, vx: 0, vy: 0, heading, color, tilt: 0, tiltRate: 0, down: 0, grace: 0, falls: 0, stride: 0, tagged: false };
     }
 
     function fallRider(rider) {
@@ -194,8 +195,10 @@
     function moveRider(rider, input, walls, patches, dt, power = 1) {
       if (rider.down > 0) {
         rider.down = Math.max(0, rider.down - dt);
+        if (rider.down === 0) rider.grace = GRACE_SECONDS;
         return;
       }
+      if (rider.grace > 0) rider.grace = Math.max(0, rider.grace - dt);
 
       const speed = magnitude(rider);
       const turnRate = input.turn * 3.35 / (1 + speed / 136);
@@ -423,11 +426,15 @@
         const nx = distance ? dx / distance : 1;
         const ny = distance ? dy / distance : 0;
         const gap = Math.max(0, RADIUS * 2 + 0.25 - distance);
-        if (first.down <= 0 || second.down <= 0) {
+        // Just back on their feet: a bump only pushes them apart, so two riders can't knock each other down forever.
+        const shielded = first.grace > 0 || second.grace > 0;
+        if (!shielded && (first.down <= 0 || second.down <= 0)) {
           round.bumps.push({ x: (first.x + second.x) / 2, y: (first.y + second.y) / 2, time: round.elapsed });
         }
-        fallRider(first);
-        fallRider(second);
+        if (!shielded) {
+          fallRider(first);
+          fallRider(second);
+        }
 
         const movedFirst = tryShift(first, -nx * gap / 2, -ny * gap / 2, walls);
         const movedSecond = tryShift(second, nx * gap / 2, ny * gap / 2, walls);
@@ -520,6 +527,9 @@
       const bodyY = y + sy * tilt * 24 - (down ? 3 : 18);
 
       ctx.save();
+      if (rider.grace > 0) ctx.globalAlpha = 0.55 + 0.35 * Math.cos(rider.grace * 18);
+
+      ctx.save();
       ctx.strokeStyle = color;
       ctx.lineWidth = 2;
       ctx.globalAlpha = 0.45;
@@ -550,6 +560,7 @@
         ctx.fillStyle = '#6f3824';
         ctx.fillText(`${down.toFixed(1)} s`, x, y + 24);
       }
+      ctx.restore();
     }
 
     function draw() {

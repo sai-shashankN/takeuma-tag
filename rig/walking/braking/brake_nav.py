@@ -103,6 +103,27 @@ def wall_rays(pose, half=ARENA_HALF):
     return distance.masked_fill(directions == 0., math.inf).amin(dim=-1).clamp_min(0.)
 
 
+def local_velocity(velocity, heading):
+    vx, vy = velocity.unbind(dim=-1)
+    c, s = heading.cos(), heading.sin()
+    return torch.stack([c * vx + s * vy, -s * vx + c * vy], dim=-1)
+
+
+def chaser_observation(state, goal, goal_vel, last_unit, history, arena_half,
+                       runner_vel_history=None, runner_turn=None, tilt=None, tilt_change=None):
+    base = obs_from(state, goal, goal_vel, last_unit)
+    base[:, (3, 7, 8)] *= 0.7 / SPEED_RANGE[1]
+    # Retain the legacy axis clearances in base for warm-start compatibility.
+    walls = (wall_rays(state[:, :3], arena_half) / 10.).clamp_max(1.5)
+    parts = [base, history.flatten(1), walls]
+    if runner_vel_history is not None:
+        local = local_velocity(runner_vel_history, state[:, 2:3])
+        parts.extend((local.flatten(1) / 0.7, runner_turn[:, None]))
+    if tilt is not None:
+        parts.append(torch.stack([tilt, tilt_change], dim=-1) / 0.3)
+    return torch.cat(parts, dim=-1)
+
+
 def limit_scale(mode, iteration, iterations, fraction):
     """Fraction of the old intervention applied, from 1 (old) to 0 (free)."""
     if mode != "anneal":
@@ -155,13 +176,14 @@ def move_runner(goal, vel, mode, chaser, rand, randn):
 
 class WalkerWorld:
     """Physics and cycle measurements shared by training, evaluation and hazard sampling."""
-    def __init__(self, n, device, checkpoint, seed):
+    def __init__(self, n, device, checkpoint, seed, *, trace_physics=False, trace_qpos=0,
+                 model_path=None, tunnel=None):
         import env as clock_env
         import play
         from walker import CYCLE_STEPS
 
         configured_model = Path(os.environ["TAKEUMA_MODEL"]).resolve()
-        if clock_env.MODEL.resolve() != configured_model:
+        if model_path is None and clock_env.MODEL.resolve() != configured_model:
             raise RuntimeError(f"ClockEnv already loaded with {clock_env.MODEL}, "
                                f"but TAKEUMA_MODEL is {configured_model}")
         self.cycle_steps = CYCLE_STEPS
@@ -171,9 +193,13 @@ class WalkerWorld:
         if self.dev.type == "cuda" and not torch.cuda.is_available():
             raise RuntimeError("CUDA is unavailable in this process")
         self.gen = torch.Generator(device=self.dev).manual_seed(seed + 7)
-        self.env = clock_env.ClockEnv(n, self.dev, seed=seed, m4c=True)
+        self.env = clock_env.ClockEnv(n, self.dev, seed=seed, m4c=True, trace_physics=trace_physics,
+                                      trace_qpos=trace_qpos, tunnel=tunnel, model_path=model_path)
         model = self.env.rig.model
-        half = abs(model.geom("wall_east").pos[0]) - model.geom("wall_east").size[0]
+        if model_path is None:
+            half = abs(model.geom("wall_east").pos[0]) - model.geom("wall_east").size[0]
+        else:
+            half = model.geom("floor").size[0]
         self.arena_half = float(half)
         saved = torch.load(checkpoint, map_location=self.dev, weights_only=True)
         cfg = play.training_config(hips=self.env.rig.hip_pitch, m4b=True, m4c=True)
@@ -226,7 +252,7 @@ class WalkerWorld:
         return start
 
     @torch.no_grad()
-    def cycle(self, cmd, *, step_samples=None):
+    def cycle(self, cmd, *, step_samples=None, on_policy_step=None):
         e = self.env
         e.command.copy_(cmd[:, 0].clamp(*SPEED_RANGE))
         e.yaw_command.copy_(cmd[:, 1].clamp(-TURN_LIMIT, TURN_LIMIT))
@@ -243,6 +269,8 @@ class WalkerWorld:
                 step_samples.append((current[:, :2], live & torch.isfinite(current[:, :2]).all(dim=-1)))
             state = torch.where(live[:, None] & torch.isfinite(current), current, state)
             cause = torch.where(live, extra["fall_cause"], cause)
+            if on_policy_step is not None:
+                on_policy_step(extra)
         return cause, state[:, :3], state[:, 3:]
 
 
@@ -311,20 +339,11 @@ class RealNav(WalkerWorld):
 
     def obs(self):
         state = torch.cat([self.pose(), self.meas], dim=-1)
-        base = obs_from(state, self.goal, self.goal_vel, self.last_unit)
-        base[:, (3, 7, 8)] *= 0.7 / SPEED_RANGE[1]
-        # Retain the legacy axis clearances in base for warm-start compatibility.
-        walls = (wall_rays(state[:, :3], self.arena_half) / 10.).clamp_max(1.5)
-        parts = [base, self.history.flatten(1), walls]
-        if self.runner_obs == "history":
-            vx, vy = self.runner_vel_history.unbind(dim=-1)
-            heading = state[:, 2:3]
-            c, s = heading.cos(), heading.sin()
-            local = torch.stack([c * vx + s * vy, -s * vx + c * vy], dim=-1)
-            parts.extend((local.flatten(1) / 0.7, self.runner_turn[:, None]))
-        if self.tilt_obs != "none":
-            parts.append(torch.stack([self.tilt, self.tilt_change], dim=-1) / 0.3)
-        return torch.cat(parts, dim=-1)
+        return chaser_observation(
+            state, self.goal, self.goal_vel, self.last_unit, self.history, self.arena_half,
+            getattr(self, "runner_vel_history", None), getattr(self, "runner_turn", None),
+            self.tilt if self.tilt_obs != "none" else None, self.tilt_change,
+        )
 
     def target_geometry(self, pose):
         delta = self.goal - pose[:, :2]
