@@ -399,14 +399,15 @@ turning as hard as it can at about 1.3 m/s, well away from the walls, exactly th
 a real weakness in the chaser, not a scoring bug, and there's nothing more for the runner to learn in an empty box. So
 the next playground has walls in the middle.
 
-### Phase 15: the maze
+### Phase 15: the maze, inspired by Pac-Man
 
 <table><tr>
 <td><img src="docs/media/21-maze-top.png" width="400" alt="The maze from above"></td>
 <td><img src="docs/media/22-maze-rider.png" width="400" alt="The maze at rider height"></td>
 </tr></table>
 
-A maze I laid out after the classic arcade one: 28 × 31 cells of 2 m (56 × 62 m), 1 m walls, 244 points on the paths,
+This part is inspired by Pac-Man: the maze, the points, the chaser's box and the side tunnel all come from there, with
+two riders on stilts instead of Pac-Man and a ghost. I laid the maze out after the arcade one: 28 × 31 cells of 2 m (56 × 62 m), 1 m walls, 244 points on the paths,
 a box in the middle for the chaser with a door only the chaser can use, and the side tunnel wraps around to the other
 side. The riders' heads are at 1.9 m, so they can see each other over the walls but can't step over them. The game:
 the runner wins by collecting every point, the chaser wins by catching it first.
@@ -451,8 +452,8 @@ falls near 10 %. With that rule loosened, I restarted it at 20 points, and it mo
 1. Maze runner: grow from 40 points to the full 244, and get faster without falling more.
 2. Add the chaser to the maze: it starts in the box, both learn at once, against a pool of each other's older
    versions so neither just learns one opponent.
-3. Then more riders on the weaker side and team play, the power-up points that swap the roles, and later terrain
-   (slopes, sand, mud).
+3. Then more from Pac-Man: probably the super orbs first (a few special points that let the runner chase the chaser for
+   a short while), then more riders on the weaker side and team play. Later, terrain (slopes, sand, mud).
 
 ## Where things are
 
