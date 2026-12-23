@@ -407,14 +407,43 @@ the next playground has walls in the middle.
 </tr></table>
 
 This part is inspired by Pac-Man: the maze, the points, the chaser's box and the side tunnel all come from there, with
-two riders on stilts instead of Pac-Man and a ghost. I laid the maze out after the arcade one: 28 × 31 cells of 2 m (56 × 62 m), 1 m walls, 244 points on the paths,
-a box in the middle for the chaser with a door only the chaser can use, and the side tunnel wraps around to the other
+two riders on stilts instead of Pac-Man and a ghost. I laid the maze out after the arcade one: 28 × 31 cells of 2 m (56 × 62 m), 1 m walls,
+244 points on the paths, a box in the middle for the chaser with a door only the chaser can use, and the side tunnel wraps around to the other
 side. The riders' heads are at 1.9 m, so they can see each other over the walls but can't step over them. The game:
 the runner wins by collecting every point, the chaser wins by catching it first.
 
 The plan is staged: first the runner learns the maze alone with a few points, then the chaser joins, then the number
 of points grows to the full 244. Later, once both are at their best, the side that improves less gets more riders, and
 they learn to play as a team.
+
+**Rules and settings of the two-rider game** (the runner's solo training uses the same maze and time limit, with its own
+scoring):
+
+| Setting | Value |
+|---|---|
+| Points in play | 10 of the 244 for now, picked fresh each game: scattered (60 % of games) or in one cluster (40 %) |
+| Starts | chaser somewhere in its box; runner at least 30 m of corridor away from the box door |
+| Collecting a point | the runner's body passes within 0.7 m of it |
+| Catch | the two riders within 0.5 m of each other, checked at every physics step |
+| Time limit | set per game: 1.5 × the time a 0.6 m/s walk takes to visit every point, always going to the nearest one next, plus 8 s |
+| Out of time | the game ends and counts against the runner, so just surviving is not a win |
+| Decisions | each rider picks a speed (−0.3 to 1.45 m/s) and a turn rate (up to ±0.6 rad/s) every 0.8 s |
+| Practice | 1,024 games at once on one GPU |
+
+| What happens | Runner | Chaser |
+|---|---|---|
+| Runner collects a point | +1 | −1 |
+| All points collected | +5 | −5 |
+| Runner caught | −25 | +25 |
+| Runner falls | −25, and 5 or more extra for its own fall | +25 |
+| Chaser falls | +5, and +1 for each point left | the same amount lost, and 5 or more extra for its own fall |
+| Out of time | −12.5 | +12.5 |
+| Every decision (0.8 s) | −0.03 | 0 |
+| Ending a decision within 0.35 m of a wall | −0.2 | −0.2 |
+
+The extra cost of a fall grows with speed and turning. Both also get a small nudge for getting closer to their goal: the
+nearest point for the runner, the runner for the chaser. The big numbers are for 10 points and grow with the number of
+points in play.
 
 **Setback: learning from nothing doesn't work in corridors.** In 2 m corridors, random steering hits a wall within
 about 8 s. After 36 rounds from scratch the runner took 0.03 points per game and had learned the only safe thing it
