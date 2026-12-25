@@ -426,8 +426,9 @@ scoring):
 | Collecting a point | the runner's body passes within 0.7 m of it |
 | Catch | the two riders within 0.5 m of each other, checked at every physics step |
 | Time limit | set per game: 1.5 × the time a 0.6 m/s walk takes to visit every point, always going to the nearest one next, plus 8 s |
-| Out of time | the game ends and counts against the runner, so just surviving is not a win |
+| Out of time | the game ends and counts against both riders |
 | Decisions | each rider picks a speed (−0.3 to 1.45 m/s) and a turn rate (up to ±0.6 rad/s) every 0.8 s |
+| Random shoves | none (the walker practises with them, the games don't use them) |
 | Practice | 1,024 games at once on one GPU |
 
 | What happens | Runner | Chaser |
@@ -437,8 +438,8 @@ scoring):
 | Runner caught | −25 | +25 |
 | Runner falls | −25, and 5 or more extra for its own fall | +25 |
 | Chaser falls | +5, and +1 for each point left | the same amount lost, and 5 or more extra for its own fall |
-| Out of time | −12.5 | +12.5 |
-| Every decision (0.8 s) | −0.03 | 0 |
+| Out of time | −12.5 | −12.5 (was +12.5, see phase 19) |
+| Every decision (0.8 s) | −0.08 (was −0.03) | −0.03 (was 0) |
 | Ending a decision within 0.35 m of a wall | −0.2 | −0.2 |
 
 The extra cost of a fall grows with speed and turning. Both also get a small nudge for getting closer to their goal: the
@@ -476,13 +477,114 @@ By round 1,000 it finished more games and fell less than the guide it learned fr
 points for hundreds of rounds, because the rule for moving up looked at practice games, where exploration noise keeps
 falls near 10 %. With that rule loosened, I restarted it at 20 points, and it moved up to 40 within 60 rounds.
 
+### Phase 16: the chaser joins
+
+The chaser first copied a scripted guide that aims ahead of the runner instead of tailing it, like the arcade ghost that
+ambushes. Then both learned at once, taking turns every 10 rounds, against each other and a pool of older versions.
+
+| Test (256 games, 10 points) | Caught | All points |
+|---|---|---|
+| Scripted chaser against the solo runner | 67.6 % | 26.2 % |
+| Chaser round 400 against the solo runner | 76.2 % | 11.3 % |
+| Runner round 400 against the scripted chaser | 54.7 % | 36.7 % |
+| Round 400 against round 400 | 69.9 % | 17.6 % |
+
+Both got better against fixed opponents, but the chaser pulled ahead: by round 1,000 it caught the runner in 76.6 % of
+games. In about half of those catches the runner simply walked into a chaser standing in front of it.
+
+### Phase 17: a runner in two parts
+
+One network had to learn two jobs, collecting and dodging, and learning one kept spoiling the other. So I split it: the
+collector is frozen and drives while the chaser is far, and a separate dodger takes over when the chaser comes within
+20 m of corridor, until it is more than 28 m away. Only the dodger trains.
+
+**Setback:** the dodger got caught less (60.2 → 51.0 %) but fell more, so it didn't score better. Slowing down in turns, a
+recovery move after a stumble and a higher cost for being near walls didn't fix that either. I dropped all three. The
+problem was in the walker.
+
+### Phase 18: a walker that doesn't trip in the maze
+
+About half or more of the falls came from touching walls, and the walker had never had a wall near it in training. I continued
+its training on moments recorded from real chases, mixed with its old open-floor practice so it kept its old skills.
+
+**Found on the way:** the random shoves from walker training were still on in the maze games. They are off there now.
+
+**Found on the way, the big one:** the walker's joint commands are so large that each joint is pushed fully one way or the
+other and flips abruptly. In training, random noise softens that. In the games there is no noise, so a hard switch from
+one turning side to the other toppled it about 6 % of the time. Sending each joint the average of what the noisy version
+would do brought that to 0 falls in 6,144 tries, with no extra training.
+
+| Maze games, no shoves | Runner fell | Chaser fell |
+|---|---|---|
+| Walker before the maze practice (512 games) | 8.4 % | 21.5 % |
+| After the maze practice (512 games) | 3.7 % | 12.7 % |
+| Better-dodging runner, better chaser (1,728 games) | 13.0 % | 13.0 % |
+| Same two riders, smoothed joints (1,728 games) | **3.4 %** | **4.7 %** |
+
+### Phase 19: running out the clock
+
+Trained again on the smoother walker, the runner was caught in 22.5 % of games instead of 53.8 %. But 37.0 % of games now
+ran out of time, twice as many as before: the two riders stood off around a block, about 10 m apart, each turning back
+about twice a minute.
+
+The scoring explained part of it. A timeout paid the chaser, and waiting cost the runner almost nothing. Now waiting costs
+both of them, and a timeout costs both.
+
+**Setback:** training only the runner on the new scoring didn't fix it. Timeouts stayed at 36.9 %. They only dropped once
+the chaser got its turn too.
+
+### Phase 20: taking turns
+
+Each side now trains alone against a frozen opponent, until it finds an answer. Then it is frozen and the other side gets
+its turn. Half the games are against the newest opponent and the rest against older ones, so nobody forgets. The pass
+marks are written down before each turn. There are no limits on speed or moves.
+
+<table><tr>
+<td><img src="docs/media/24-maze-caught.gif" width="380" alt="The earlier runner gets caught"></td>
+<td><img src="docs/media/25-maze-escape.gif" width="380" alt="The newer runner collects every point"></td>
+</tr></table>
+<sub>Same start, same chaser (red), sped up about 12×. Left: the runner before its last turn, caught with 4 points left. Right: after it, all
+10 points.</sub>
+
+1,728 test games per row:
+
+| After | Caught | All points | Runner fell | Chaser fell | Out of time |
+|---|---|---|---|---|---|
+| Start of these turns | 53.8 % | 19.6 % | 3.4 % | 4.7 % | 18.5 % |
+| Runner's turn | 22.5 % | 24.2 % | 8.3 % | 8.0 % | 37.0 % |
+| Runner again, new scoring | 19.6 % | 29.5 % | 8.1 % | 5.9 % | 36.9 % |
+| Chaser's turn | 41.4 % | 25.8 % | 7.5 % | 5.8 % | 19.6 % |
+| Runner's turn | **26.1 %** | **34.8 %** | 8.7 % | 8.4 % | 22.0 % |
+| Chaser's turn, halfway | 34.7 % | 30.4 % | 9.3 % | 10.2 % | 15.4 % |
+
+**How the runner got better.** I compared the saved positions from the first runner of these turns and the newest one, both
+against the same older chaser (1,728 and 512 games):
+
+| | Before | After |
+|---|---|---|
+| Caught from behind, per 100 minutes of play | 14.2 | **0.9** |
+| Walked into the chaser, per 100 minutes | 0.9 | 1.1 |
+| Its speed with the chaser 12–20 m away | 0.79 m/s | **0.91 m/s** |
+| The chaser's speed at that distance | 0.88 m/s | 0.89 m/s |
+| Time spent with the chaser within 6 m | 10.6 % | **2.4 %** |
+| Hard turns at 6–12 m (command above 0.4 rad/s) | 20 % | 36 % |
+
+- **It speeds up earlier.** It used to walk slower than the chaser until the chaser was close, and got reeled in. Now it
+  matches the chaser's speed from much further away.
+- **It turns harder while being chased, at the same speed.** That is probably also part of why it falls more.
+- **What it hasn't learned:** walking into a chaser in front of it is as common as before. Against the older chaser it now happens
+  about as often as being caught from behind.
+
+The chaser's answer so far is speed: in its current turn it is faster at close range, and catches from behind are back up.
+
+
 ## Next
 
-1. Maze runner: grow from 40 points to the full 244, and get faster without falling more.
-2. Add the chaser to the maze: it starts in the box, both learn at once, against a pool of each other's older
-   versions so neither just learns one opponent.
-3. Then more from Pac-Man: probably the super orbs first (a few special points that let the runner chase the chaser for
-   a short while), then more riders on the weaker side and team play. Later, terrain (slopes, sand, mud).
+1. Finish the chaser's current turn, and keep taking turns while each side still finds an answer.
+2. When a full turn stops changing the results: super orbs, a few special points that let the runner chase the chaser for
+   a short while. Then more riders on the weaker side and team play.
+3. Grow from 10 points to the full 244. Alone in the maze, the runner already finishes 89.6 % of 160-point games.
+4. Later, terrain (slopes, sand, mud).
 
 ## Where things are
 
@@ -500,6 +602,11 @@ falls near 10 %. With that rule loosened, I restarted it at 20 points, and it mo
   chaser; the maze game (paths, points, what the runner sees), its trainer with the guide and fading imitation, tests
   and a GIF renderer. The maze itself: [`rig/maze/`](rig/maze/) (my layout and the script that builds
   [`rig/takeuma_v4.2-maze.xml`](rig/takeuma_v4.2-maze.xml)).
+- **Two riders in the maze:** [`rig/walking/braking/`](rig/walking/braking/): the game and its scoring (`maze_chase.py`),
+  trainers for both at once (`maze_chase_train.py`), the runner's dodger (`maze_dodge_train.py`) and the chaser
+  (`maze_catch_train.py`), the walker's maze practice (`walker_bank.py`, `walker_tune.py`), test games and the measurements
+  behind the tables (`runner_patterns.py`, `standoff_report.py`, `fall_walls.py`). Frozen riders:
+  [`opponents/`](rig/walking/braking/opponents/), the maze walker: [`walkers/`](rig/walking/braking/walkers/).
 - **Model:** [`rig/takeuma_v4.2.xml`](rig/takeuma_v4.2.xml); earlier phases and models in [`rig/`](rig/).
 - **README GIFs** are rendered from saved replays with [`rig/tools/render_gif.py`](rig/tools/render_gif.py) and
   [`rig/tools/shrink_gif.py`](rig/tools/shrink_gif.py).

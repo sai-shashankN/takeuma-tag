@@ -174,6 +174,29 @@ def move_runner(goal, vel, mode, chaser, rand, randn):
     return new.clamp(-SAFE_HALF, SAFE_HALF), torch.where(new.abs() > SAFE_HALF, -vel, vel)
 
 
+def clamped_mean(mean, std):
+    """Mean of clamp(x, -1, 1) for normal x."""
+    lo, hi = (-1 - mean) / std, (1 - mean) / std
+    cdf, pdf = torch.special.ndtr, lambda z: torch.exp(-z * z / 2) / math.sqrt(2 * math.pi)
+    return 1 - cdf(hi) - cdf(lo) + mean * (cdf(hi) - cdf(lo)) + std * (pdf(lo) - pdf(hi))
+
+
+def smooth_joints(actor, joints):
+    """Without noise, send each joint the average of its clamped noisy target instead of the clamped mean,
+    which flips abruptly between its two ends. Sampled actions are unchanged."""
+    plain, std = actor.forward, actor.distribution.std_param.detach()[:joints]
+
+    def forward(obs, *args, stochastic_output=False, **kwargs):
+        out = plain(obs, *args, stochastic_output=stochastic_output, **kwargs)
+        if stochastic_output:
+            return out
+        out = out.clone()
+        out[:, :joints] = clamped_mean(out[:, :joints], std)
+        return out
+
+    actor.forward = forward
+
+
 class WalkerWorld:
     """Physics and cycle measurements shared by training, evaluation and hazard sampling."""
     def __init__(self, n, device, checkpoint, seed, *, trace_physics=False, trace_qpos=0,
@@ -208,6 +231,8 @@ class WalkerWorld:
                                  self.env.num_actions, **actor_cfg).to(self.dev)
         play.load_steering_weights(self.actor, saved["actor_state_dict"])
         self.actor.eval().requires_grad_(False)
+        if saved.get("smooth_joints"):
+            smooth_joints(self.actor, self.env.rig.model.nu)
 
     def rand(self, *shape):
         return torch.rand(*shape, device=self.dev, generator=self.gen)

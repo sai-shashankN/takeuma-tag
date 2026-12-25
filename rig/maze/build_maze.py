@@ -2,7 +2,8 @@
 
 Legend: '#' wall, '.' point, '@' big point (counts as a point for now), '-' chaser box floor, '--' in the box roof row
 = box door (solid for the runner, open for the chaser), ' ' open floor. Row 0 is north (+y).
-Usage: python build_maze.py [--cell 2.0] -> takeuma_v4.2-maze.xml next to the arena model, plus maze.json (points, starts).
+Usage: python build_maze.py [--cell 2.0] [--chaser].
+The chaser variant writes only its XML, with non-colliding door geoms.
 """
 import argparse
 import json
@@ -46,8 +47,14 @@ def main():
     p.add_argument("--cell", type=float, default=2.0, help="metres per grid cell")
     p.add_argument("--layout", type=Path, default=HERE / "layout.txt")
     p.add_argument("--base", type=Path, default=RIG / "takeuma_v4.2-arena.xml")
-    p.add_argument("--out", type=Path, default=RIG / "takeuma_v4.2-maze.xml")
+    p.add_argument("--out", type=Path)
+    p.add_argument("--chaser", action="store_true", help="write the maze with a visual-only door")
     a = p.parse_args()
+    if a.out is None:
+        a.out = RIG / ("takeuma_v4.2-maze-chaser.xml" if a.chaser else "takeuma_v4.2-maze.xml")
+    if a.chaser and a.out.resolve() in {(RIG / "takeuma_v4.2-maze.xml").resolve(),
+                                       (HERE / "maze.json").resolve()}:
+        p.error("--chaser requires an output separate from the runner XML and metadata")
     rows = load(a.layout)
     n_r, n_c, s = len(rows), len(rows[0]), a.cell
     half_x, half_y = n_c * s / 2, n_r * s / 2
@@ -64,10 +71,11 @@ def main():
         geoms.append(f'    <geom name="maze_wall_{i}" type="box" pos="{(x0 + x1) / 2:.3f} {(y0 + y1) / 2:.3f} {WALL_H}" '
                      f'size="{(c1 - c0 + 1) * s / 2:.3f} {(r1 - r0 + 1) * s / 2:.3f} {WALL_H}" contype="1" '
                      f'conaffinity="14" rgba="{WALL_RGBA}" />')
+    door_collisions = 'contype="0" conaffinity="0"' if a.chaser else 'contype="1" conaffinity="14"'
     for i, (r, c) in enumerate(door):
         x, y = xy(r, c)
         geoms.append(f'    <geom name="maze_door_{i}" type="box" pos="{x:.3f} {y:.3f} {WALL_H}" '
-                     f'size="{s / 2:.3f} {s * .5:.3f} {WALL_H}" contype="1" conaffinity="14" rgba="{DOOR_RGBA}" />')
+                     f'size="{s / 2:.3f} {s * .5:.3f} {WALL_H}" {door_collisions} rgba="{DOOR_RGBA}" />')
     # tunnel ends (row with open cells on both map edges) closed for now
     for r in range(n_r):
         for c in (0, n_c - 1):
@@ -100,7 +108,8 @@ def main():
     meta = dict(cell_m=s, cells=[n_c, n_r], size_m=[2 * half_x, 2 * half_y], points=points,
                 chaser_box=box, door=[xy(r, c) for r, c in door], runner_start=runner_start,
                 wall_geoms=len(geoms))
-    (HERE / "maze.json").write_text(json.dumps(meta, indent=1))
+    if not a.chaser:
+        (HERE / "maze.json").write_text(json.dumps(meta, indent=1))
     print(f"{a.out.name}: {2 * half_x:g} x {2 * half_y:g} m, {len(geoms)} wall geoms, {len(points)} points "
           f"({sum(p['big'] for p in points)} big), door cells {len(door)}, box cells {len(box)}, "
           f"runner start candidates {runner_start}")
